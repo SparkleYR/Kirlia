@@ -1,0 +1,36 @@
+{
+  "rosters": {
+    "chateau": [
+      "Ninetales-Alola",
+      "Rillaboom",
+      "Heatran",
+      "Vivillon",
+      "Garchomp",
+      "Goodra-Hisui"
+    ],
+    "school": [
+      "Staraptor",
+      "Whimsicott",
+      "Glimmora",
+      "Dragapult",
+      "Dondozo",
+      "Tatsugiri"
+    ],
+    "chad": [
+      "Ninetales",
+      "Latios",
+      "Rillaboom",
+      "Zangoose",
+      "Whimsicott",
+      "Pyroar"
+    ],
+    "sunday": [
+      "Metagross",
+      "Basculegion",
+      "Indeedee-F",
+      "Salamence",
+      "Whimsicott",
+      "Armarouge"
+    ]
+  }
+}

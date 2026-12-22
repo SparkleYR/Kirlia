@@ -44,3 +44,9 @@ docs/evidence/practice-*.jsonl.gz -text
 tests/fixtures/competitive/md-tournament-*.json text eol=lf
 tools/tournament_endgame*.cjs text eol=lf
 docs/evidence/tournament-*.jsonl.gz -text
+
+# Public provenance, benchmark and source fingerprints have portable byte identity.
+tests/fixtures/competitive/md-elite-*.json text eol=lf
+tests/fixtures/competitive/md-robust-*.json text eol=lf
+tools/endgame_guidance*.cjs text eol=lf
+docs/evidence/elite-phase-v2.jsonl.gz -text

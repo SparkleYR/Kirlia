@@ -63,4 +63,4 @@ if(require.main===module){const [dir,out,cohortText="1"]=process.argv.slice(2),c
   throw Error('Selected registrations differ from frozen study; do not combine campaigns');
  for(const [i,r] of summary.rosters.entries())if(r.source_sha256!==pinned.rosters[i].source_sha256)console.error('Provider response bytes changed for '+r.id+'; selected registration digest and placement still match');
  fs.writeFileSync(out,JSON.stringify(panel,null,2)+'\n');console.log(JSON.stringify(summary,null,2));}
-module.exports={fill,build,contract};
+module.exports={fill,build,contract,sources};

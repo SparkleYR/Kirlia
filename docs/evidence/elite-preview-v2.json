@@ -1,0 +1,1512 @@
+{
+  "panel_sha256": "1eb5dcc34ba5e11038aea7aea6a0ae6c1fb5e15e9d773d62e91368921b3169fb",
+  "seeds": [
+    64811,
+    64823
+  ],
+  "arms": [
+    "baseline",
+    "coherent",
+    "robust"
+  ],
+  "opposing_orders": [
+    "1234",
+    "3456",
+    "5612"
+  ],
+  "deadline_ms": 5000,
+  "rows": [
+    {
+      "id": "chateau",
+      "selection": {
+        "baseline": {
+          "arm": "baseline",
+          "order": "5614",
+          "elapsed_ms": 376.90485699999954,
+          "warmup_ms": 2125.852125999927,
+          "first_valid_ms": 197.04292400001577,
+          "fallback": false,
+          "stage": "stock",
+          "clock_expired": false,
+          "unsupported": false,
+          "plans": null,
+          "scored_cells": null,
+          "distinct_worlds": null
+        },
+        "coherent": {
+          "arm": "coherent",
+          "order": "5614",
+          "elapsed_ms": 489.4116830000712,
+          "warmup_ms": 2198.8554669999303,
+          "first_valid_ms": 261.3390060000711,
+          "fallback": false,
+          "stage": "stock",
+          "clock_expired": false,
+          "unsupported": true,
+          "plans": null,
+          "scored_cells": null,
+          "distinct_worlds": null
+        },
+        "robust": {
+          "arm": "robust",
+          "order": "5614",
+          "elapsed_ms": 467.34521099995163,
+          "warmup_ms": 2295.8998440000187,
+          "first_valid_ms": 248.26735999999983,
+          "fallback": false,
+          "stage": "stock",
+          "clock_expired": false,
+          "unsupported": true,
+          "plans": null,
+          "scored_cells": null,
+          "distinct_worlds": null
+        }
+      },
+      "games": [
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 7,
+          "ms": 2569.872886
+        },
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 7,
+          "ms": 405.3248560000002
+        },
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 6,
+          "ms": 182.25466099999994
+        },
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 6,
+          "ms": 170.73820700000033
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 7,
+          "ms": 121.26519800000005
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 7,
+          "ms": 86.17760700000008
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 6,
+          "ms": 70.30413399999998
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 6,
+          "ms": 76.01858700000003
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 7,
+          "ms": 137.30768099999977
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 7,
+          "ms": 150.07434000000012
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 6,
+          "ms": 151.5199930000008
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 6,
+          "ms": 131.26759999999922
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 111.36041999999998
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 107.15717300000051
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 10,
+          "ms": 251.80843399999958
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 10,
+          "ms": 371.0897589999995
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 89.31875599999967
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 85.2494200000001
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 10,
+          "ms": 184.99619600000005
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 10,
+          "ms": 202.17844200000036
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 70.52039100000002
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 52.5453379999999
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 10,
+          "ms": 151.93557299999975
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 10,
+          "ms": 151.01570999999967
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64811,
+          "swap": false,
+          "score": 0,
+          "turns": 16,
+          "ms": 147.16637600000013
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64811,
+          "swap": true,
+          "score": 0,
+          "turns": 16,
+          "ms": 111.89844799999992
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 7,
+          "ms": 186.73591100000067
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 7,
+          "ms": 165.94398999999976
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64811,
+          "swap": false,
+          "score": 0,
+          "turns": 16,
+          "ms": 162.7738900000004
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64811,
+          "swap": true,
+          "score": 0,
+          "turns": 16,
+          "ms": 368.2253190000001
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 7,
+          "ms": 150.47559300000012
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 7,
+          "ms": 144.888234
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64811,
+          "swap": false,
+          "score": 0,
+          "turns": 16,
+          "ms": 248.95671499999935
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64811,
+          "swap": true,
+          "score": 0,
+          "turns": 16,
+          "ms": 152.71381099999962
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 7,
+          "ms": 74.5738679999995
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 7,
+          "ms": 74.78580599999987
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "selection": {
+        "coherent": {
+          "arm": "coherent",
+          "order": "1635",
+          "elapsed_ms": 2408.010482000009,
+          "warmup_ms": 2612.1028740000156,
+          "first_valid_ms": 246.8483739999101,
+          "fallback": false,
+          "stage": "coherent",
+          "clock_expired": false,
+          "unsupported": false,
+          "plans": 90,
+          "scored_cells": null,
+          "distinct_worlds": null
+        },
+        "robust": {
+          "arm": "robust",
+          "order": "1536",
+          "elapsed_ms": 1147.7638459999753,
+          "warmup_ms": 3216.8851670001004,
+          "first_valid_ms": 642.47396199994,
+          "fallback": false,
+          "stage": "robust",
+          "clock_expired": false,
+          "unsupported": false,
+          "plans": 90,
+          "scored_cells": 24300,
+          "distinct_worlds": 3
+        },
+        "baseline": {
+          "arm": "baseline",
+          "order": "5614",
+          "elapsed_ms": 861.6448100000298,
+          "warmup_ms": 2020.0451919999978,
+          "first_valid_ms": 263.8459209999837,
+          "fallback": false,
+          "stage": "stock",
+          "clock_expired": false,
+          "unsupported": false,
+          "plans": null,
+          "scored_cells": null,
+          "distinct_worlds": null
+        }
+      },
+      "games": [
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64811,
+          "swap": false,
+          "score": 0,
+          "turns": 3,
+          "ms": 1554.411198
+        },
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64811,
+          "swap": true,
+          "score": 0,
+          "turns": 3,
+          "ms": 185.7171900000003
+        },
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64823,
+          "swap": false,
+          "score": 0,
+          "turns": 3,
+          "ms": 146.85793900000044
+        },
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64823,
+          "swap": true,
+          "score": 0,
+          "turns": 3,
+          "ms": 153.362298
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 3,
+          "ms": 159.54173400000036
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 3,
+          "ms": 88.25797000000011
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 165.54954700000008
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 151.37080399999968
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 3,
+          "ms": 67.20929100000012
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 3,
+          "ms": 87.82994599999984
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 120.54752699999972
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 94.61298400000032
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64811,
+          "swap": false,
+          "score": 0,
+          "turns": 5,
+          "ms": 186.69654600000013
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64811,
+          "swap": true,
+          "score": 0,
+          "turns": 5,
+          "ms": 141.7216309999999
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 8,
+          "ms": 400.26470800000016
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 8,
+          "ms": 88.48909300000014
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64811,
+          "swap": false,
+          "score": 0,
+          "turns": 5,
+          "ms": 116.11687399999937
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64811,
+          "swap": true,
+          "score": 0,
+          "turns": 5,
+          "ms": 81.75578500000029
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 55.53278399999999
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 79.54988099999991
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64811,
+          "swap": false,
+          "score": 0,
+          "turns": 6,
+          "ms": 54.92192400000022
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64811,
+          "swap": true,
+          "score": 0,
+          "turns": 6,
+          "ms": 76.49938199999997
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64823,
+          "swap": false,
+          "score": 0,
+          "turns": 6,
+          "ms": 153.047689
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64823,
+          "swap": true,
+          "score": 0,
+          "turns": 6,
+          "ms": 117.93694800000048
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64811,
+          "swap": false,
+          "score": 0,
+          "turns": 6,
+          "ms": 87.32929299999978
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64811,
+          "swap": true,
+          "score": 0,
+          "turns": 6,
+          "ms": 80.724647
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64823,
+          "swap": false,
+          "score": 0,
+          "turns": 6,
+          "ms": 196.24526100000003
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64823,
+          "swap": true,
+          "score": 0,
+          "turns": 6,
+          "ms": 81.92512399999941
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64811,
+          "swap": false,
+          "score": 0,
+          "turns": 6,
+          "ms": 141.3822110000001
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64811,
+          "swap": true,
+          "score": 0,
+          "turns": 6,
+          "ms": 200.69829800000025
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 175.7089930000002
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 138.63774600000033
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 7,
+          "ms": 132.2603650000001
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 7,
+          "ms": 105.74691100000018
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64823,
+          "swap": false,
+          "score": 0,
+          "turns": 6,
+          "ms": 107.13058000000001
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64823,
+          "swap": true,
+          "score": 0,
+          "turns": 6,
+          "ms": 133.646068
+        }
+      ]
+    },
+    {
+      "id": "chad",
+      "selection": {
+        "robust": {
+          "arm": "robust",
+          "order": "1456",
+          "elapsed_ms": 699.3781520000084,
+          "warmup_ms": 2958.0535740000187,
+          "first_valid_ms": 232.2108250000383,
+          "fallback": false,
+          "stage": "stock",
+          "clock_expired": false,
+          "unsupported": true,
+          "plans": null,
+          "scored_cells": null,
+          "distinct_worlds": null
+        },
+        "baseline": {
+          "arm": "baseline",
+          "order": "1456",
+          "elapsed_ms": 867.020225000033,
+          "warmup_ms": 3724.938672999997,
+          "first_valid_ms": 305.60708099994827,
+          "fallback": false,
+          "stage": "stock",
+          "clock_expired": false,
+          "unsupported": false,
+          "plans": null,
+          "scored_cells": null,
+          "distinct_worlds": null
+        },
+        "coherent": {
+          "arm": "coherent",
+          "order": "1456",
+          "elapsed_ms": 1040.9033399999998,
+          "warmup_ms": 7015.747174000012,
+          "first_valid_ms": 591.204059000006,
+          "fallback": false,
+          "stage": "stock",
+          "clock_expired": false,
+          "unsupported": true,
+          "plans": null,
+          "scored_cells": null,
+          "distinct_worlds": null
+        }
+      },
+      "games": [
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 3465.423778
+        },
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 353.02531100000033
+        },
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 275.5078139999996
+        },
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 512.1330039999993
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 489.5177359999998
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 130.58030300000064
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 75.26180300000033
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 97.48657800000001
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 170.4715699999997
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 104.57754999999997
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 55.701412000000346
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 77.58622600000035
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 175.74752199999966
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 122.48119299999962
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 466.6409139999996
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 113.35693900000024
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 305.3114569999998
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 216.801915
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 163.8659830000006
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 216.0711220000012
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 211.42602700000134
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 184.42679899999894
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 96.75466400000005
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 131.8295280000002
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 103.48171299999922
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 201.7671250000003
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 68.75423199999932
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 62.36111700000038
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 89.51657700000032
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 168.8309879999997
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 104.55876100000023
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 222.31130999999914
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 214.9072639999995
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 377.4740099999999
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 74.66489399999955
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 91.53088800000114
+        }
+      ]
+    },
+    {
+      "id": "sunday",
+      "selection": {
+        "baseline": {
+          "arm": "baseline",
+          "order": "1425",
+          "elapsed_ms": 961.3388059999579,
+          "warmup_ms": 4709.151109999993,
+          "first_valid_ms": 494.3732289999616,
+          "fallback": false,
+          "stage": "stock",
+          "clock_expired": false,
+          "unsupported": false,
+          "plans": null,
+          "scored_cells": null,
+          "distinct_worlds": null
+        },
+        "coherent": {
+          "arm": "coherent",
+          "order": "1635",
+          "elapsed_ms": 2814.905971999906,
+          "warmup_ms": 3186.8789810000635,
+          "first_valid_ms": 326.15109299990763,
+          "fallback": false,
+          "stage": "coherent",
+          "clock_expired": false,
+          "unsupported": false,
+          "plans": 90,
+          "scored_cells": null,
+          "distinct_worlds": null
+        },
+        "robust": {
+          "arm": "robust",
+          "order": "1524",
+          "elapsed_ms": 1290.5368430000408,
+          "warmup_ms": 4027.123956999958,
+          "first_valid_ms": 392.2749980000617,
+          "fallback": false,
+          "stage": "robust",
+          "clock_expired": false,
+          "unsupported": false,
+          "plans": 90,
+          "scored_cells": 24300,
+          "distinct_worlds": 3
+        }
+      },
+      "games": [
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64811,
+          "swap": false,
+          "score": 0,
+          "turns": 6,
+          "ms": 1680.3931029999999
+        },
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64811,
+          "swap": true,
+          "score": 0,
+          "turns": 6,
+          "ms": 183.03998600000023
+        },
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 181.47310400000015
+        },
+        {
+          "world": 0,
+          "plan": 0,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 187.7327949999999
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64811,
+          "swap": false,
+          "score": 0,
+          "turns": 8,
+          "ms": 652.3689990000003
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64811,
+          "swap": true,
+          "score": 0,
+          "turns": 8,
+          "ms": 422.7038999999995
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64823,
+          "swap": false,
+          "score": 0,
+          "turns": 7,
+          "ms": 201.6486560000003
+        },
+        {
+          "world": 0,
+          "plan": 1,
+          "seed": 64823,
+          "swap": true,
+          "score": 0,
+          "turns": 7,
+          "ms": 96.36370700000043
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 6,
+          "ms": 154.66534500000034
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 6,
+          "ms": 264.1196950000003
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 8,
+          "ms": 218.8787250000005
+        },
+        {
+          "world": 0,
+          "plan": 2,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 8,
+          "ms": 85.1868029999996
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 74.73524799999996
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 318.43048799999997
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 199.22143400000004
+        },
+        {
+          "world": 1,
+          "plan": 0,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 105.24481699999978
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 143.2934869999999
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 148.7581020000007
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 62.6360480000003
+        },
+        {
+          "world": 1,
+          "plan": 1,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 4,
+          "ms": 53.6847400000006
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 4,
+          "ms": 93.97600899999998
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 3,
+          "ms": 117.48182899999938
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 3,
+          "ms": 67.81906600000002
+        },
+        {
+          "world": 1,
+          "plan": 2,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 6,
+          "ms": 218.081005
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64811,
+          "swap": false,
+          "score": 0,
+          "turns": 5,
+          "ms": 221.68746999999985
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64811,
+          "swap": true,
+          "score": 0,
+          "turns": 5,
+          "ms": 207.06257600000026
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 71.60085299999992
+        },
+        {
+          "world": 2,
+          "plan": 0,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 181.8055970000005
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 160.08050699999967
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 84.92935200000011
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 6,
+          "ms": 207.26605599999948
+        },
+        {
+          "world": 2,
+          "plan": 1,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 6,
+          "ms": 147.29255000000012
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64811,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 193.1259259999988
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64811,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 284.5425489999998
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64823,
+          "swap": false,
+          "score": 1,
+          "turns": 5,
+          "ms": 167.235494999999
+        },
+        {
+          "world": 2,
+          "plan": 2,
+          "seed": 64823,
+          "swap": true,
+          "score": 1,
+          "turns": 5,
+          "ms": 159.50114600000052
+        }
+      ]
+    }
+  ]
+}

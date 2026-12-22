@@ -1,4 +1,4 @@
-"""Optional: download the three public standings for the offline tournament benchmark.
+"""Optional: download frozen public standings for the offline tournament benchmark.
 
 Fetched only on explicit invocation, never during CI, normal practice, or model inference.
 Save the upstream payloads only under ignored out/tournament-sources. Source:
@@ -19,11 +19,14 @@ CACHE = ROOT / "out/tournament-sources"
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--fetch", action="store_true", required=True, help="read public organizer standings")
-    parser.parse_args()
-    CACHE.mkdir(parents=True, exist_ok=True)
-    for entry in json.loads(MANIFEST.read_text(encoding="utf-8"))["rosters"]:
+    parser.add_argument("--elite", action="store_true", help="use the separate four-event M-D cohort")
+    args = parser.parse_args()
+    cache = ROOT / "out/elite-sources" if args.elite else CACHE
+    manifest = MANIFEST.with_name("md-elite-panel-v2.json") if args.elite else MANIFEST
+    cache.mkdir(parents=True, exist_ok=True)
+    for entry in json.loads(manifest.read_text(encoding="utf-8"))["events" if args.elite else "rosters"]:
         event = entry["event"]
-        out = CACHE / (event + ".json")
+        out = cache / (event + ".json")
         if out.exists():
             data = out.read_bytes()
         else:

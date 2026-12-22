@@ -122,3 +122,5 @@ node tools/practice_lean_positions.cjs $models $db $p $h out/new-opening.json
 ```
 
 On the measurement host the two full-game strata were separately CPU-pinned (seed 63301 on 0–3; 63349 on 4–5), balanced by arm within each; identical hardware allocation across seeds and a zero-contention end-user machine are not assumed. The public report includes each stratum as well as the pooled counts. A new run can time out differently or follow a different game trajectory with the same battle seed.
+
+Follow-up: [four new tournament registrations, phase-attributed deadline misses, robust preview and decision-sensitive endgames](MD_ELITE_PRACTICE.md).

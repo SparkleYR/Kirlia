@@ -1,0 +1,107 @@
+{
+  "schema": 2,
+  "sha256": "1eb5dcc34ba5e11038aea7aea6a0ae6c1fb5e15e9d773d62e91368921b3169fb",
+  "selection": "First qualifying public top-eight six per listed distinct organizer; absent from public priors and benchmarks, at least two species different from prior tournament sixes and accepted sixes. Replace any exhausted event in prespecified order.",
+  "events": [
+    {
+      "id": "chateau",
+      "event": "6b1a489c10f9412be58b9b99",
+      "title": "Champions League VGC December",
+      "date": "2026-12-19",
+      "entrants": 86,
+      "source": "https://play.limitlesstcg.com/tournament/6b1a489c10f9412be58b9b99/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b1a489c10f9412be58b9b99/standings",
+      "source_sha256": "25ff165fb5f73db492761b12c2130843f5fedaeec64b94f360401e112b35c875",
+      "skipped": [
+        [
+          1,
+          "field+fieldContext+otherPreview"
+        ],
+        [
+          2,
+          "field+fieldContext"
+        ]
+      ],
+      "place": 3,
+      "sheet": "https://play.limitlesstcg.com/tournament/6b1a489c10f9412be58b9b99/player/jewelrii/teamlist",
+      "registration": "garchomp/goodrahisui/heatran/ninetalesalola/rillaboom/vivillon",
+      "known_individual_sets": 3
+    },
+    {
+      "id": "school",
+      "event": "6b1ff595d3a8bbad63669793",
+      "title": "VGC Trainer School M/D #3",
+      "date": "2026-12-20",
+      "entrants": 192,
+      "source": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/standings",
+      "source_sha256": "c13db048dfe1049550193f4ba677f4394a7473c2a7f997477132ebb4e6940f87",
+      "skipped": [
+        [
+          1,
+          "field+fieldContext"
+        ],
+        [
+          2,
+          "field+fieldContext+public+otherPreview"
+        ],
+        [
+          3,
+          "field+fieldContext+otherPreview"
+        ]
+      ],
+      "place": 4,
+      "sheet": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/player/bastiblitz/teamlist",
+      "registration": "dondozo/dragapult/glimmora/staraptor/tatsugiri/whimsicott",
+      "known_individual_sets": 4
+    },
+    {
+      "id": "chad",
+      "event": "6b276a26d5f70d6bd1a1cce5",
+      "title": "Chadweezy95 Reg M-D",
+      "date": "2026-12-20",
+      "entrants": 72,
+      "source": "https://play.limitlesstcg.com/tournament/6b276a26d5f70d6bd1a1cce5/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b276a26d5f70d6bd1a1cce5/standings",
+      "source_sha256": "7e502505771a97cebfc825fde7ee618419c6c81ebcc98b6450caf20587e938e5",
+      "skipped": [
+        [
+          1,
+          "field+fieldContext"
+        ],
+        [
+          2,
+          "field+fieldContext+otherPreview"
+        ]
+      ],
+      "place": 3,
+      "sheet": "https://play.limitlesstcg.com/tournament/6b276a26d5f70d6bd1a1cce5/player/argylevgc/teamlist",
+      "registration": "latios/ninetales/pyroar/rillaboom/whimsicott/zangoose",
+      "known_individual_sets": 4
+    },
+    {
+      "id": "sunday",
+      "event": "6b20ed5e0b0fde77631de98b",
+      "title": "Sunday Showdown #10",
+      "date": "2026-12-20",
+      "entrants": 28,
+      "source": "https://play.limitlesstcg.com/tournament/6b20ed5e0b0fde77631de98b/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b20ed5e0b0fde77631de98b/standings",
+      "source_sha256": "1448b5d5e12d415d2a8e9cef3d02aac838661f60959b3b63a28966ca3fef26ef",
+      "skipped": [
+        [
+          1,
+          "field+fieldContext+public"
+        ],
+        [
+          2,
+          "field+fieldContext"
+        ]
+      ],
+      "place": 3,
+      "sheet": "https://play.limitlesstcg.com/tournament/6b20ed5e0b0fde77631de98b/player/gun01/teamlist",
+      "registration": "armarouge/basculegion/indeedeef/metagross/salamence/whimsicott",
+      "known_individual_sets": 4
+    }
+  ]
+}

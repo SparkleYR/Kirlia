@@ -1,0 +1,41 @@
+{
+  "schema": "elite-phase-v2",
+  "panel_sha256": "1eb5dcc34ba5e11038aea7aea6a0ae6c1fb5e15e9d773d62e91368921b3169fb",
+  "seeds": [
+    64901,
+    64933
+  ],
+  "deadline_ms": 5000,
+  "budget": 8192,
+  "arms": [
+    "baseline",
+    "lean"
+  ],
+  "seats": [
+    1,
+    2
+  ],
+  "rosters": [
+    "chateau",
+    "school",
+    "chad",
+    "sunday"
+  ],
+  "model_id": "e00e55cd0209c76d26ad1ef267d872f018de4468ccc711c42a5fa9a2dcd11fc1",
+  "simulator": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "sources": {
+    "elite_phase_trial.cjs": "49c7dd30e0c5550e01f09ef8900c494726478ba3c682509e1fce689d7f778dbe",
+    "phase_practice_match.cjs": "37e75d8ccdfbf2fc56efb4ab98cf97c909c1add0d25c7c5db8efaeddc07170e7",
+    "phase_practice_policy.cjs": "9dcb32736331a1320936fd7b9069769563a76e8517e825cbf79be2a8ee603846",
+    "phase_practice_watchdog.cjs": "f48103d6142fb285791815105b02bf89f297ec6ebb2606d00c1b86271920fd72",
+    "phase_practice_telemetry.cjs": "9a96c388de128c9fb1ff3f2608235facf1bd06351d97a77eaa4ddf129c6e8307",
+    "practice_reply_search.cjs": "2c180b4f65fb4c4a0b7df65e98ef0218bbc2ae84f04cab49bd4afa5740f4dd02",
+    "practice_lean_reply_search.cjs": "541411ab15ff645a1b0bb808492ff95e317a008150ec197e064d83c7b52df1bf",
+    "clock_policy.cjs": "9806f1843e19744bc6d6fead17aa8e016e4a10a1d976fb84035756573811d6c2",
+    "clock_watchdog.cjs": "b3d10064b4a23ac68dd6ff595939823d5a0bba83e74dc691b113b4af000d2bea",
+    "clock_worker.cjs": "9ebd1a3ef63340860dea05fa13ed28efcf8d6e368887903583754e6b98436bb1",
+    "bench_clock_games.cjs": "d103a49df4645c364b417b1739e8cb0ad6f81e285f35c8c5ff96722562bb008b",
+    "practice_projection.cjs": "ed46bcfc1ffe0577d770474f0db47a55a228742b6676060956bf6450111ce1f6",
+    "bench_frozen_bundle.py": "ee8ce05322166f0389e4c88c1dd7a6c6cbe6c2d99dc674a400228226867d3d02"
+  }
+}

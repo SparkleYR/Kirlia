@@ -1,0 +1,476 @@
+{
+  "panelHash": "1eb5dcc34ba5e11038aea7aea6a0ae6c1fb5e15e9d773d62e91368921b3169fb",
+  "seed": 64103,
+  "deadlineMs": 3000,
+  "budget": 240,
+  "orders": [
+    "3614",
+    "3456"
+  ],
+  "results": [
+    {
+      "roster": "chateau",
+      "seat": 1,
+      "realOrder": -1,
+      "arms": [
+        {
+          "arm": "stock",
+          "changed": null,
+          "orders": [
+            1,
+            -1,
+            1
+          ],
+          "orderCovered": true,
+          "nodes": 0,
+          "censoredNodes": false,
+          "firstMs": null,
+          "totalMs": 298.3341819999987,
+          "expiry": false,
+          "fallback": true,
+          "stage": null,
+          "choiceDigest": "d60bef1eedecee053ddc1f793ce0ec7ef542aaf858aba31d23d9ab3f7ba94b02",
+          "koOwn": 1,
+          "koFoe": 0,
+          "hpOwn": 2.0063694267515926,
+          "hpFoe": 4,
+          "inputDigest": "5a9c2afe37fb9c555c1fe104bc84efcc84117b5bb46dedc2d65272364a3ec88e"
+        },
+        {
+          "arm": "risk",
+          "changed": {
+            "status": "replaced",
+            "kind": "unrepresented_coverage",
+            "signature_rank": 5,
+            "slot": 0
+          },
+          "orders": [
+            1,
+            -1,
+            1
+          ],
+          "orderCovered": true,
+          "nodes": 0,
+          "censoredNodes": false,
+          "firstMs": null,
+          "totalMs": 316.81944699999985,
+          "expiry": false,
+          "fallback": true,
+          "stage": null,
+          "choiceDigest": "d60bef1eedecee053ddc1f793ce0ec7ef542aaf858aba31d23d9ab3f7ba94b02",
+          "koOwn": 1,
+          "koFoe": 0,
+          "hpOwn": 2.0063694267515926,
+          "hpFoe": 4,
+          "inputDigest": "5a9c2afe37fb9c555c1fe104bc84efcc84117b5bb46dedc2d65272364a3ec88e"
+        }
+      ]
+    },
+    {
+      "roster": "chateau",
+      "seat": 2,
+      "realOrder": -1,
+      "arms": [
+        {
+          "arm": "risk",
+          "changed": {
+            "status": "replaced",
+            "kind": "unrepresented_coverage",
+            "signature_rank": 5,
+            "slot": 0
+          },
+          "orders": [
+            1,
+            -1,
+            1
+          ],
+          "orderCovered": true,
+          "nodes": 0,
+          "censoredNodes": false,
+          "firstMs": null,
+          "totalMs": 298.9253499999995,
+          "expiry": false,
+          "fallback": true,
+          "stage": null,
+          "choiceDigest": "d60bef1eedecee053ddc1f793ce0ec7ef542aaf858aba31d23d9ab3f7ba94b02",
+          "koOwn": 1,
+          "koFoe": 0,
+          "hpOwn": 2.0063694267515926,
+          "hpFoe": 4,
+          "inputDigest": "1f402eb2879b4a3ff1a0dbb6d4c85f50307c23d5081f99578852223e31f0b72f"
+        },
+        {
+          "arm": "stock",
+          "changed": null,
+          "orders": [
+            1,
+            -1,
+            1
+          ],
+          "orderCovered": true,
+          "nodes": 0,
+          "censoredNodes": false,
+          "firstMs": null,
+          "totalMs": 431.42919599999914,
+          "expiry": false,
+          "fallback": true,
+          "stage": null,
+          "choiceDigest": "d60bef1eedecee053ddc1f793ce0ec7ef542aaf858aba31d23d9ab3f7ba94b02",
+          "koOwn": 1,
+          "koFoe": 0,
+          "hpOwn": 2.0063694267515926,
+          "hpFoe": 4,
+          "inputDigest": "1f402eb2879b4a3ff1a0dbb6d4c85f50307c23d5081f99578852223e31f0b72f"
+        }
+      ]
+    },
+    {
+      "roster": "school",
+      "seat": 1,
+      "realOrder": -1,
+      "arms": [
+        {
+          "arm": "risk",
+          "changed": {
+            "status": "replaced",
+            "kind": "unrepresented_coverage",
+            "signature_rank": 16,
+            "slot": 0
+          },
+          "orders": [
+            1,
+            -1,
+            -1
+          ],
+          "orderCovered": true,
+          "nodes": 8,
+          "censoredNodes": true,
+          "firstMs": 1864.4063019999994,
+          "totalMs": 3253.946365,
+          "expiry": true,
+          "fallback": false,
+          "stage": "actor",
+          "choiceDigest": "9965ab21c3eeab2939e3a42cdc336cddb976e58afecbb1dfe361e1fa2a3ce2c8",
+          "koOwn": 0,
+          "koFoe": 1,
+          "hpOwn": 4,
+          "hpFoe": 3,
+          "inputDigest": "1dfa1b023fe56757134f38f0be13f0eef9afa79115ff9178e19725d52b186bb7"
+        },
+        {
+          "arm": "stock",
+          "changed": null,
+          "orders": [
+            1,
+            -1,
+            -1
+          ],
+          "orderCovered": true,
+          "nodes": 6,
+          "censoredNodes": true,
+          "firstMs": null,
+          "totalMs": 3038.743255000001,
+          "expiry": true,
+          "fallback": true,
+          "stage": null,
+          "choiceDigest": "d60bef1eedecee053ddc1f793ce0ec7ef542aaf858aba31d23d9ab3f7ba94b02",
+          "koOwn": 1,
+          "koFoe": 0,
+          "hpOwn": 2.7961783439490446,
+          "hpFoe": 4,
+          "inputDigest": "1dfa1b023fe56757134f38f0be13f0eef9afa79115ff9178e19725d52b186bb7"
+        }
+      ]
+    },
+    {
+      "roster": "school",
+      "seat": 2,
+      "realOrder": -1,
+      "arms": [
+        {
+          "arm": "stock",
+          "changed": null,
+          "orders": [
+            1,
+            -1,
+            -1
+          ],
+          "orderCovered": true,
+          "nodes": 8,
+          "censoredNodes": true,
+          "firstMs": 1757.3977469999954,
+          "totalMs": 3043.024962999996,
+          "expiry": true,
+          "fallback": false,
+          "stage": "actor",
+          "choiceDigest": "9965ab21c3eeab2939e3a42cdc336cddb976e58afecbb1dfe361e1fa2a3ce2c8",
+          "koOwn": 0,
+          "koFoe": 1,
+          "hpOwn": 4,
+          "hpFoe": 3,
+          "inputDigest": "63b6b7516298181d346727649154b05be6ead7c1d7a0b273b37e3307da8a6d6c"
+        },
+        {
+          "arm": "risk",
+          "changed": {
+            "status": "replaced",
+            "kind": "unrepresented_coverage",
+            "signature_rank": 16,
+            "slot": 0
+          },
+          "orders": [
+            1,
+            -1,
+            -1
+          ],
+          "orderCovered": true,
+          "nodes": 138,
+          "censoredNodes": true,
+          "firstMs": 552.2962750000006,
+          "totalMs": 3007.0331189999997,
+          "expiry": true,
+          "fallback": false,
+          "stage": "screened",
+          "choiceDigest": "9965ab21c3eeab2939e3a42cdc336cddb976e58afecbb1dfe361e1fa2a3ce2c8",
+          "koOwn": 0,
+          "koFoe": 1,
+          "hpOwn": 4,
+          "hpFoe": 3,
+          "inputDigest": "63b6b7516298181d346727649154b05be6ead7c1d7a0b273b37e3307da8a6d6c"
+        }
+      ]
+    },
+    {
+      "roster": "chad",
+      "seat": 1,
+      "realOrder": -1,
+      "arms": [
+        {
+          "arm": "stock",
+          "changed": null,
+          "orders": [
+            1,
+            -1,
+            1
+          ],
+          "orderCovered": true,
+          "nodes": 110,
+          "censoredNodes": true,
+          "firstMs": 701.2738190000018,
+          "totalMs": 3000.7039609999993,
+          "expiry": true,
+          "fallback": false,
+          "stage": "screened",
+          "choiceDigest": "8431474e3bd6366f20ba942e4c018bb840cbecdfe8496ca0dcb664e4c17a65da",
+          "koOwn": 0,
+          "koFoe": 1,
+          "hpOwn": 4,
+          "hpFoe": 2.8870056497175143,
+          "inputDigest": "b10a01c912992d3fcd1ebf83bb08655d9fdb654ab7228eeb1ab67d99edcfcb71"
+        },
+        {
+          "arm": "risk",
+          "changed": {
+            "status": "replaced",
+            "kind": "unrepresented_coverage",
+            "signature_rank": 14,
+            "slot": 0
+          },
+          "orders": [
+            1,
+            -1,
+            1
+          ],
+          "orderCovered": true,
+          "nodes": 162,
+          "censoredNodes": true,
+          "firstMs": 584.706330999994,
+          "totalMs": 3005.1129530000035,
+          "expiry": true,
+          "fallback": false,
+          "stage": "screened",
+          "choiceDigest": "8431474e3bd6366f20ba942e4c018bb840cbecdfe8496ca0dcb664e4c17a65da",
+          "koOwn": 0,
+          "koFoe": 1,
+          "hpOwn": 4,
+          "hpFoe": 2.8870056497175143,
+          "inputDigest": "b10a01c912992d3fcd1ebf83bb08655d9fdb654ab7228eeb1ab67d99edcfcb71"
+        }
+      ]
+    },
+    {
+      "roster": "chad",
+      "seat": 2,
+      "realOrder": -1,
+      "arms": [
+        {
+          "arm": "risk",
+          "changed": {
+            "status": "replaced",
+            "kind": "unrepresented_coverage",
+            "signature_rank": 14,
+            "slot": 0
+          },
+          "orders": [
+            1,
+            -1,
+            1
+          ],
+          "orderCovered": true,
+          "nodes": 146,
+          "censoredNodes": true,
+          "firstMs": 903.7448290000029,
+          "totalMs": 3005.5863919999974,
+          "expiry": true,
+          "fallback": false,
+          "stage": "screened",
+          "choiceDigest": "8431474e3bd6366f20ba942e4c018bb840cbecdfe8496ca0dcb664e4c17a65da",
+          "koOwn": 0,
+          "koFoe": 1,
+          "hpOwn": 4,
+          "hpFoe": 2.8870056497175143,
+          "inputDigest": "cd463bc13c877cd8a88176770e1432efb2143dec16e1befbc05c776bfac88c21"
+        },
+        {
+          "arm": "stock",
+          "changed": null,
+          "orders": [
+            1,
+            -1,
+            1
+          ],
+          "orderCovered": true,
+          "nodes": 186,
+          "censoredNodes": false,
+          "firstMs": 576.1129260000016,
+          "totalMs": 2487.450477000006,
+          "expiry": false,
+          "fallback": false,
+          "stage": "refined",
+          "choiceDigest": "623935773ac6c85a17ee14dba1e7d267887e87791a0c20272142856b46c8c91f",
+          "koOwn": 0,
+          "koFoe": 1,
+          "hpOwn": 3.2595853628075435,
+          "hpFoe": 2.898305084745763,
+          "inputDigest": "cd463bc13c877cd8a88176770e1432efb2143dec16e1befbc05c776bfac88c21"
+        }
+      ]
+    },
+    {
+      "roster": "sunday",
+      "seat": 1,
+      "realOrder": 1,
+      "arms": [
+        {
+          "arm": "risk",
+          "changed": {
+            "status": "replaced",
+            "kind": "unrepresented_coverage",
+            "signature_rank": 7,
+            "slot": 1
+          },
+          "orders": [
+            1,
+            -1,
+            1
+          ],
+          "orderCovered": true,
+          "nodes": 186,
+          "censoredNodes": false,
+          "firstMs": 558.809586000003,
+          "totalMs": 2547.636645999999,
+          "expiry": false,
+          "fallback": false,
+          "stage": "refined",
+          "choiceDigest": "855aeb02ca96fda1aea3fd18d7972dfc6e89580ca1f15904c65634033277bc70",
+          "koOwn": 0,
+          "koFoe": 1,
+          "hpOwn": 3.5598851005370302,
+          "hpFoe": 3,
+          "inputDigest": "9f916831fc0fd19266ae53142c8204fd256ca7f80c8aa0248879e05ffcaca208"
+        },
+        {
+          "arm": "stock",
+          "changed": null,
+          "orders": [
+            1,
+            -1,
+            1
+          ],
+          "orderCovered": true,
+          "nodes": 186,
+          "censoredNodes": false,
+          "firstMs": 493.3944019999908,
+          "totalMs": 1958.3932669999922,
+          "expiry": false,
+          "fallback": false,
+          "stage": "refined",
+          "choiceDigest": "855aeb02ca96fda1aea3fd18d7972dfc6e89580ca1f15904c65634033277bc70",
+          "koOwn": 0,
+          "koFoe": 1,
+          "hpOwn": 3.5598851005370302,
+          "hpFoe": 3,
+          "inputDigest": "9f916831fc0fd19266ae53142c8204fd256ca7f80c8aa0248879e05ffcaca208"
+        }
+      ]
+    },
+    {
+      "roster": "sunday",
+      "seat": 2,
+      "realOrder": 1,
+      "arms": [
+        {
+          "arm": "stock",
+          "changed": null,
+          "orders": [
+            1,
+            -1,
+            1
+          ],
+          "orderCovered": true,
+          "nodes": 94,
+          "censoredNodes": true,
+          "firstMs": 974.2874179999926,
+          "totalMs": 3007.728952999998,
+          "expiry": true,
+          "fallback": false,
+          "stage": "actor",
+          "choiceDigest": "be7d7d96501c4d829282454fdb61bd86fd3bd2434cec5c9a238ec858d367b937",
+          "koOwn": 0,
+          "koFoe": 0,
+          "hpOwn": 3.7219251336898393,
+          "hpFoe": 4,
+          "inputDigest": "bf0eb0d38404189ba0e1412f392529e17239a74e639231b398de8c37395decd4"
+        },
+        {
+          "arm": "risk",
+          "changed": {
+            "status": "replaced",
+            "kind": "unrepresented_coverage",
+            "signature_rank": 7,
+            "slot": 1
+          },
+          "orders": [
+            1,
+            -1,
+            1
+          ],
+          "orderCovered": true,
+          "nodes": 106,
+          "censoredNodes": true,
+          "firstMs": 827.2689640000026,
+          "totalMs": 3000.5209650000033,
+          "expiry": true,
+          "fallback": false,
+          "stage": "screened",
+          "choiceDigest": "855aeb02ca96fda1aea3fd18d7972dfc6e89580ca1f15904c65634033277bc70",
+          "koOwn": 0,
+          "koFoe": 1,
+          "hpOwn": 3.5598851005370302,
+          "hpFoe": 3,
+          "inputDigest": "bf0eb0d38404189ba0e1412f392529e17239a74e639231b398de8c37395decd4"
+        }
+      ]
+    }
+  ]
+}
