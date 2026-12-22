@@ -6,6 +6,7 @@ jobs:
   vgc:
     runs-on: ${{ matrix.os }}
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
         python: ['3.12', '3.14']
@@ -19,7 +20,11 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: python -m pip install -e ".[live]"
       - run: python tools/setup_simulator.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: python tools/setup_simulator.py --regulation M-D
         env:
           GH_TOKEN: ${{ github.token }}
       - run: npm run test:bridge
