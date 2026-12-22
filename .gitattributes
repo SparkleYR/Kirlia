@@ -21,3 +21,6 @@ src/python/kirlia/md_live.py text eol=lf
 tests/fixtures/competitive/md-clock-*.json text eol=lf
 tools/clock_*.cjs text eol=lf
 tools/bench_clock_games.cjs text eol=lf
+
+# Historical rain diagnostic verifies exact stored artifact bytes.
+tests/fixtures/engine/md-rain-horizon-diagnosis.json text eol=lf
