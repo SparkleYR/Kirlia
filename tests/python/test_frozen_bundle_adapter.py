@@ -1,10 +1,12 @@
 """Leakage and dispatch checks, deliberately without research/private weights."""
 from copy import deepcopy
+import json
 from pathlib import Path
 from subprocess import TimeoutExpired
 import unittest
 
 from kirlia.advisor import LiveAdvisor
+from kirlia.engine.catalog import load_catalog
 from tools.bench_frozen_bundle import evaluate, hydrate
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -15,6 +17,7 @@ SKIP = unittest.skipUnless(DB.is_file(), 'pinned M-D database required')
 class StubPlanner:
     """Not a model: check capture interception and dispatch only."""
     cache_key = None
+    experimental_first_entry_coverage = False
 
     def evaluate_position(self, scenarios, ledger, joint, depth=2):
         return {'stub': True}
@@ -52,6 +55,7 @@ class FrozenAdapterTests(unittest.TestCase):
         second=evaluate(self.advisor,payload,scenarios_only=True)
         self.assertEqual(first['request'],second['request'])
         self.assertEqual(first['status'],'scenarios_only')
+        self.assertIs(first['experimental_first_entry_coverage'],False)
         self.assertIsNone(first['results'])
         known=first['request']['scenarios'][0]['opponent']
         self.assertEqual(known['pelipper']['moves'],['tailwind'])
@@ -67,6 +71,21 @@ class FrozenAdapterTests(unittest.TestCase):
         payload['scenario']['opponent'][0]['species']='heatran'
         with self.assertRaises(ValueError):
             hydrate(self.advisor,payload)
+
+    def test_confirmed_stretchy_mega_maps_to_stretchy_preview_and_rejects_wrong_style(self):
+        source=ROOT/'tests/fixtures/engine/sources.json'
+        self.advisor.catalog=load_catalog(json.loads(source.read_text())['rules'],source)
+        sample=fixture()
+        sample['opponent_preview'][:2]=['tatsugiristretchy','dondozo']
+        sample['ledger']['pokemon']['opponent']={
+            'tatsugiristretchymega':{'hp':.7,'was_active':True,'moves':['muddywater'],'item':'tatsugirinite'},
+            'dondozo':{'hp':.8,'was_active':True,'moves':['protect']}}
+        sample['scenario']['opponent']=[{'species':'tatsugiristretchymega'},{'species':'dondozo'}]
+        hydrate(self.advisor,sample)
+        self.assertEqual(self.advisor.ledger.forms['opponent'],{'tatsugiristretchy':'tatsugiristretchymega'})
+        sample['opponent_preview'][0]='tatsugiridroopy'
+        with self.assertRaises(ValueError):
+            hydrate(self.advisor,sample)
 
     def test_full_dispatch_uses_wrapped_evaluator_and_restores_method(self):
         original=self.advisor.planner.evaluate_position

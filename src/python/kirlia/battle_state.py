@@ -32,6 +32,50 @@ class BattleLedger:
             'volatiles': {}, 'item_active': None, 'fainted': False, 'hp': None, 'last_move': None,
             'active_turns': None})
 
+    @staticmethod
+    def start_rest(record, turn, decrement=(1,1)):
+        # Only a resolved success banner calls this (never the use line).
+        if turn <= 0:
+            record.pop('rest_sleep', None)
+            return
+        previous=record.get('rest_sleep')
+        # If this appears to repeat an earlier success banner without a new
+        # resolved Rest use, do not silently restart a previously known clock.
+        remaining=[3,3] if not previous or previous['started_turn']==turn or (
+            record.get('last_move')=='rest' and record.get('last_move_turn')==turn) else [previous['remaining'][0],3]
+        record['rest_sleep'] = {'source':'confirmed Rest success', 'started_turn':turn,
+                                'remaining':remaining, 'decrement':list(decrement),
+                                'accounted_turns':{str(turn):'rest'}}
+
+    @staticmethod
+    def account_rest_turn(record, turn, decrement=None):
+        sleep = record.get('rest_sleep')
+        if not sleep or turn <= sleep['started_turn']:
+            return
+        kind='unobserved' if decrement is None else 'no_action' if decrement==(0,0) else 'attempt'
+        prior=sleep['accounted_turns'].get(str(turn))
+        if prior:
+            if decrement is None or prior==kind:
+                return
+            # Conflicting chronology cannot establish an exact Rest duration.
+            record.pop('rest_sleep',None)
+            return
+        sleep['accounted_turns'][str(turn)]=kind
+        low, high = sleep['remaining']
+        if decrement is None:
+            # No identified action opportunity: at most one ordinary action
+            # could have occurred. Retain the unconsumed upper bound and do
+            # not present elapsed turns as exact sleep consumption.
+            sleep['remaining'] = [max(1,low-sleep['decrement'][1]),high]
+        else:
+            dmin, dmax = decrement
+            if high <= dmin:
+                # A further confirmed inability contradicts this Rest's
+                # duration; do not carry a disproven cause into the simulator.
+                record.pop('rest_sleep',None)
+            else:
+                sleep['remaining'] = [max(1, low-dmax), high-dmin]
+
     def set_form(self, side, base, form):
         if self.forms[side].get(base) == form:
             return
@@ -58,11 +102,21 @@ class BattleLedger:
         health = record.get('health') or ''
         zero = '0/'+health.split('/')[-1].strip() if '/' in health else '0%'
         record.update(fainted=True, hp=0, health=zero, boosts={}, volatiles={}, was_active=True)
+        record.pop('rest_sleep',None)
 
     def advance(self, turn, source):
         if turn <= self.turn:
             return
         delta = turn-self.turn if self.turn else turn-1
+        for side in self.mons.values():
+            for record in side.values():
+                if record.get('status') != 'slp':
+                    record.pop('rest_sleep',None)
+                elif record.get('rest_sleep'):
+                    # Unknown opportunities only widen the timer. A gap in
+                    # frames is not evidence of a sleep tick.
+                    for elapsed in range(self.turn,turn):
+                        self.account_rest_turn(record,elapsed)
         self.turn, self.turn_source = turn, source
         self.seen.clear()
         self.reducer.pending.clear()
@@ -102,10 +156,14 @@ class BattleLedger:
         else:
             self.field[name] = record
 
-    def update_active(self, active, *, from_preview=False):
+    def update_active(self, active, *, from_preview=False, confirm_decision=False):
         for side, rows in active.items():
             previous_slots = self.slots[side].copy()
             visible = {row['species'] for row in rows}
+            if confirm_decision and self.decision_open and len(visible)==2:
+                for species, record in self.mons[side].items():
+                    if species not in visible and record.get('was_active'):
+                        self.account_rest_turn(record,self.turn,(0,0))
             for row in rows:
                 species = row['species']
                 record = self.mon(side, species)
@@ -242,8 +300,12 @@ class BattleLedger:
                     (('is paralyzed', 'was paralyzed'), 'par'), (('badly poisoned',), 'tox'),
                     (('was poisoned',), 'psn'), (('was frozen', 'frozen solid'), 'frz')):
                     if any(phrase in lower for phrase in phrases):
+                        if status!='slp' or ('fell asleep' in lower and
+                            (record.get('rest_sleep') or {}).get('started_turn')!=self.turn):
+                            record.pop('rest_sleep',None)
                         record.update(status=status, status_known=True)
                 if any(phrase in lower for phrase in ('woke up', 'thawed out', 'cured of', 'healed its burn')):
+                    record.pop('rest_sleep',None)
                     record.update(status=None, status_known=True)
                 if re.search(r'\bfainted\b', lower):
                     self.faint(record)

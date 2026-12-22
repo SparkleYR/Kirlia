@@ -11,6 +11,7 @@ import time
 from threading import RLock
 import unicodedata
 from .battle_state import BattleLedger, MAJOR, STAT_NAMES
+from .form_identity import registered_source
 from .metagame import Metagame
 from .match_recording import result_outcome
 from .player import PlayerProfile, STATIC_FIELDS
@@ -119,10 +120,14 @@ class LiveAdvisor:
         species = self.ledger.forms[side].get(species, species)
         if 'moves' in values:
             values['moves'] = self.legal_moves(species, values['moves'])[:4]
-        base = identifier(self.data['species'][species].get('baseSpecies', ''))
+        exact_mega = self.data['species'][species].get('isMega') and getattr(self,'catalog',None) is not None
+        base = registered_source(self,species) if exact_mega else identifier(self.data['species'][species].get('baseSpecies', ''))
         initial = {'species': species, 'moves': [], 'item': None, 'ability': None,
                    **deepcopy(self.known[side].get(base, {}))}
         initial['species'] = species
+        if exact_mega and base!=species:
+            # A base-form ability is not an observation of its Mega ability.
+            initial['ability']=None
         record = self.known[side].setdefault(species, initial)
         record.update(values)
         if values.get('item'):
@@ -216,7 +221,9 @@ class LiveAdvisor:
                 self.note(mon, side=side, _remember=persist_team, **values)
                 mon = self.ledger.forms[side].get(mon, mon)
                 if 'status' in values:
-                    self.ledger.mon(side, mon).update(status=values['status'], status_known=True)
+                    record=self.ledger.mon(side,mon)
+                    record.pop('rest_sleep',None)
+                    record.update(status=values['status'], status_known=True)
                 if 'boosts' in values:
                     self.ledger.mon(side, mon)['boosts'] = dict(values['boosts'])
             if persist_team and any(isinstance(entry, dict) and 'moves' in entry for entry in payload.get('own_team', [])):
@@ -642,8 +649,10 @@ class LiveAdvisor:
                         record = self.ledger.mon(side, mon['species'])
                         # Do not downgrade an already observed toxic poison.
                         if not (status == 'psn' and record['status'] == 'tox'):
+                            if status!='slp':
+                                record.pop('rest_sleep',None)
                             record.update(status=status, status_known=True)
-        self.ledger.update_active(active,from_preview=self.previous_preview)
+        self.ledger.update_active(active,from_preview=self.previous_preview,confirm_decision=True)
         result = {'phase': self.phase, 'active': active, 'selecting': selecting, 'visible_moves': visible_moves,
                   'own_team': [self.describe(mon) for mon in self.own_team],
                   'opponent_team': [self.describe(mon, 'opponent') for mon in self.opponent_team], 'preview_icons': recognized,

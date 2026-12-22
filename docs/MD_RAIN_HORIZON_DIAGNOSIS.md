@@ -94,7 +94,7 @@ The public synthetic artifact `tests/fixtures/engine/md-rain-horizon-diagnosis.j
 From the repo root:
 
 ```sh
-# Fast: verifies pinned fixture/source hashes, all 144 terminal cells and
+# Fast: verifies pinned fixture/historical source provenance, all 144 terminal cells and
 # same-reply arithmetic. No new policy search or terminal battles.
 node tools/clock_rain_diagnosis.cjs
 
@@ -108,6 +108,6 @@ node tools/audit_pruning.cjs guard-switch-rain > out/rain-terminal-audit.jsonl
 node tools/clock_rain_diagnosis.cjs --terminal-audit out/rain-terminal-audit.jsonl
 ```
 
-The saved diagnostic predates the clock worker's one-line atomic counter callback; the verifier pins both the original candidate bytes and the subsequent counter-hook-only revision. The production search source hash is unchanged.
+The saved diagnostic predates the clock worker's one-line atomic counter callback; the verifier pins both the original candidate bytes and the subsequent counter-hook-only revision. At the published frozen study revision the production search source hash matched the saved diagnostic. On later maintenance revisions the default verifier still checks the literal archived artifact against its fixed SHA-256, the archived arithmetic and frozen source digest (and the exact earlier Git source when available), but reports whether the current source matches. A shallow checkout may only verify the recorded historical digest. Recompute with `--rerun` only in a detached checkout of the exact frozen revision described in [MD_CLOCK_REPRODUCTION.md](MD_CLOCK_REPRODUCTION.md); changed runtime source is rejected.
 
 These controls diagnose one already examined synthetic board. Two seeds and a fixed continuation policy provide a finite oracle comparison, not a statistically independent estimate of tournament strength. No new competitive policy was selected on this case, and the sealed multi-archetype clock experiment is the appropriate independent test. The finding supports evaluating horizon, response coverage and complete outcomes; it does not justify universally banning Protect, mechanically widening every shortlist, or treating the board score as a win-rate estimate.

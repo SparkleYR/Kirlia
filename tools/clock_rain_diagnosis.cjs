@@ -4,9 +4,14 @@
 // Optional --rerun executes only its first/second-ply and staged diagnostic.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {createHash}=require('node:crypto');
+const {execFileSync}=require('node:child_process');
 const {fixtures,utility}=require('./audit_pruning.cjs');
 const ROOT=path.resolve(__dirname,'..');
 const SAVED=path.join(ROOT,'tests/fixtures/engine/md-rain-horizon-diagnosis.json');
+const FROZEN_REVISION='745508052ffb4cd5ce04ad9660c41e7b8a925231';
+const LIVE_MODEL_PATH='src/python/kirlia/simulator/live-model.cjs';
+const FROZEN_LIVE_MODEL_SHA='2cf61a267af60831239adb4188ef447b133fe5eef6018b6e4e1d2fb51fd9174b';
+const FROZEN_ARTIFACT_SHA='7e681f5d6be9cdbb4d56c5e666c9568e4648bf2a245a6122f728f4be6d8cc094';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const approx=(a,b,label)=>assert.ok(Number.isFinite(a)&&Number.isFinite(b)&&Math.abs(a-b)<1e-9,`${label}: ${a} != ${b}`);
 function fixture(saved){return fixtures.find(f=>f.id===saved.fixture);}
@@ -15,10 +20,32 @@ function terminalSubset(saved,row,cols){
  assert.ok(cols.every(c=>Array.isArray(values[c])&&values[c].length===saved.terminal_seeds.length));
  return utility(Object.fromEntries(cols.map(c=>[c,values[c]])));
 }
-function verifySaved(saved=JSON.parse(fs.readFileSync(SAVED))){
+function readFrozenArtifact(){
+ const bytes=fs.readFileSync(SAVED);
+ assert.equal(sha(bytes),FROZEN_ARTIFACT_SHA,'Saved historical diagnostic literal bytes differ');
+ return JSON.parse(bytes);
+}
+function verifySaved(saved=readFrozenArtifact(),{requireCurrentSource=false}={}){
+ assert.deepEqual(saved,readFrozenArtifact(),'Supplied diagnosis differs from the pinned artifact');
  const f=fixture(saved);assert.ok(f,'Missing known development fixture');
  assert.equal(sha(JSON.stringify(f)),saved.fixture_sha256);
- assert.equal(sha(fs.readFileSync(path.join(ROOT,'src/python/kirlia/simulator/live-model.cjs'))),saved.live_model_sha256);
+ // The stored evidence belongs to the earlier published revision, not
+ // later maintenance source. Default mode verifies saved arithmetic and
+ // provenance, while any simulation rerun still demands exact source bytes.
+ assert.equal(saved.live_model_sha256,FROZEN_LIVE_MODEL_SHA);
+ const current=sha(fs.readFileSync(path.join(ROOT,LIVE_MODEL_PATH)));
+ const current_source_matches=current===saved.live_model_sha256;
+ if(requireCurrentSource)assert.ok(current_source_matches,'Rerun requires the exact frozen source at '+FROZEN_REVISION);
+ let historical_source_status=current_source_matches?'current_source_exact':'recorded_frozen_hash_only';
+ if(!current_source_matches){
+  let historical=null;
+  try{historical=execFileSync('git',['-C',ROOT,'show',FROZEN_REVISION+':'+LIVE_MODEL_PATH],{stdio:['ignore','pipe','ignore']});}
+  catch{/* Shallow CI checkout may not contain historical Git objects. */}
+  if(historical){
+   assert.equal(sha(historical),FROZEN_LIVE_MODEL_SHA,'Historical Git source differs from frozen digest');
+   historical_source_status='historical_git_source_exact';
+  }
+ }
  const policy=fs.readFileSync(path.join(ROOT,'tools/clock_policy.cjs'));
  assert.equal(sha(policy),saved.clock_policy_counter_hook_sha256);
  assert.equal(sha(policy.toString('utf8').replace('  options.onNode?.();\n','')),saved.clock_policy_diagnostic_sha256);
@@ -43,7 +70,7 @@ function verifySaved(saved=JSON.parse(fs.readFileSync(SAVED))){
   const result=terminalSubset(saved,row.row,subset.replies.map(r=>r.choice));
   approx(result.lower,row.terminalRobust.lower,'four-reply terminal utility');
  }
- return {fixture:f.id,fixture_sha256:saved.fixture_sha256,verified_terminal_continuations:d.controlledTargets.length*actual.length*saved.terminal_seeds.length,
+ return {fixture:f.id,fixture_sha256:saved.fixture_sha256,artifact_sha256:FROZEN_ARTIFACT_SHA,frozen_revision:FROZEN_REVISION,current_source_matches,historical_source_status,verified_terminal_continuations:d.controlledTargets.length*actual.length*saved.terminal_seeds.length,
   reply_counts:d.replies,candidates:d.controlledTargets.map(r=>({row:r.row,
    immediate_screened:r.immediateScreenedWeighted.robust,terminal_same_screen:r.terminalScreened.lower,
    terminal_all:r.terminalAll.lower})),
@@ -119,7 +146,7 @@ function rerun(saved){
  return {first_ply_second_ply_and_staged:'same recommendation, score and node outputs matched',target_rows:targets.length};
 }
 if(require.main===module){
- const saved=JSON.parse(fs.readFileSync(SAVED)),result=verifySaved(saved);
+ const saved=readFrozenArtifact(),result=verifySaved(saved,{requireCurrentSource:process.argv.includes('--rerun')});
  const ix=process.argv.indexOf('--terminal-audit');
  if(ix>=0){assert.ok(process.argv[ix+1],'Supply JSONL terminal audit path');Object.assign(result,checkTerminalAudit(saved,process.argv[ix+1]));}
  if(process.argv.includes('--rerun'))Object.assign(result,rerun(saved));

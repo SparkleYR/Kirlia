@@ -231,6 +231,45 @@ class EffectReducer:
         compact=key(text)
         side=side_from(text)
         last=self.last if self.last and self.last[0]==ledger.turn else None
+        # A successful Rest has an explicit sleep-and-heal banner. A move
+        # name alone can fail (e.g. terrain, full HP); only the success banner
+        # establishes status. Resolve the named side/subject exactly, never
+        # assign sleep to a merely plausible or similarly named Pokémon.
+        rested = re.fullmatch(r'(?:the (opposing)\s+)?(.+?)\s+(slept and restored its hp|is fast asleep|woke up)[!.]?', text)
+        if rested:
+            actor_side = 'opponent' if rested[1] else 'own'
+            label = key(rested[2])
+            roster = set(advisor.opponent_team if actor_side=='opponent' else advisor.own_team)
+            roster.update(ledger.slots[actor_side].values())
+            aliases = advisor.foe_aliases.get(label, set()) if actor_side=='opponent' else set()
+            exact = {m for m in roster if label in (m, key(advisor.data['species'][m]['name']))}
+            possible = {ledger.forms[actor_side].get(m,m) for m in exact | (aliases & roster)}
+            resolved=len(possible)==1
+            if resolved:
+                actor = possible.pop()
+                record = ledger.mon(actor_side,actor)
+                if not record.get('confirmed_faint'):
+                    known=advisor.known[actor_side].get(actor,{}).get('ability')
+                    options={key(v) for v in advisor.data['species'][actor]['abilities'].values()}
+                    decrement=(2,2) if known=='earlybird' or options=={'earlybird'} else (1,2) if not known and 'earlybird' in options else (1,1)
+                    if rested[3]=='slept and restored its hp':
+                        record.update(status='slp', status_known=True)
+                        ledger.start_rest(record,ledger.turn,decrement)
+                        self.log(ledger,'rest','observed successful sleep-and-heal banner',side=actor_side,actor=actor)
+                    elif rested[3]=='woke up':
+                        record.pop('rest_sleep',None)
+                        record.update(status=None,status_known=True)
+                    else:
+                        record.update(status='slp',status_known=True)
+                        # Early Bird consumes two native sleep ticks per
+                        # attempted action. Unknown ability retains a range.
+                        ledger.account_rest_turn(record,ledger.turn,decrement)
+                # Do not set a precise HP from prose; later HUD readings remain
+                # the source of current HP and the paired-plan guard is intact.
+            # Keep existing generic status recognition for fuzzy/unknown
+            # ordinary sleep text; only exact Rest success is consumed.
+            if rested[3]=='slept and restored its hp' or resolved:
+                return True
         if re.search(r'\bswallow(?:ed|s)?\b|wasswallowed',text) and ('dondozo' in compact or 'tatsugiri' in compact):
             for option in ([side] if side else ('own','opponent')):
                 roster=advisor.own_team if option=='own' else advisor.opponent_team

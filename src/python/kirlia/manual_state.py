@@ -3,9 +3,12 @@ from copy import deepcopy
 from difflib import SequenceMatcher
 import re
 from .advisor import identifier as key
+from .form_identity import registered_source
 
 
 def base(a, mon):
+    if a.data['species'][mon].get('isMega'):
+        return registered_source(a,mon)
     return key(a.data['species'][mon].get('baseSpecies') or mon)
 
 

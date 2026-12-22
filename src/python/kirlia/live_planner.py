@@ -5,6 +5,7 @@ import json
 import math
 from pathlib import Path
 
+from .form_identity import registered_source
 from .simulator import SimulatorClient, SimulatorError
 from .replay_learning import ReplayMoveModel, context_key
 from .tournaments import TournamentSets
@@ -27,8 +28,9 @@ def rank_options(rows):
 
 
 class LivePlanner:
-    def __init__(self, client, meta):
+    def __init__(self, client, meta, *, experimental_first_entry_coverage=False):
         self.client, self.meta = client, meta
+        self.experimental_first_entry_coverage = experimental_first_entry_coverage
         self.cache_key = None
         self.cache = None
         self.tournaments = TournamentSets()
@@ -83,7 +85,7 @@ class LivePlanner:
             brought = side == 'own' and mon in picks
             if mon in active_ids or mon in forms or not (brought or state.get('was_active')) or state.get('fainted'):
                 continue
-            base=''.join(c.lower() for c in advisor.data['species'][mon].get('baseSpecies','') if c.isalnum())
+            base=registered_source(advisor,mon) if advisor.data['species'][mon].get('isMega') else ''.join(c.lower() for c in advisor.data['species'][mon].get('baseSpecies','') if c.isalnum())
             record=advisor.known[side].get(mon,advisor.known[side].get(base,{}))
             if side=='own' and len(advisor.legal_moves(mon,record.get('moves',[])))!=4:
                 continue
@@ -96,9 +98,8 @@ class LivePlanner:
         potential=[]
         if (getattr(advisor,'manual_policy',False) and len(advisor.opponent_team)==6 and
                 len(active['opponent'])==2 and not (result or {}).get('unknown_slot')):
-            from .manual_state import base
-            seen={base(advisor,m) for m,r in advisor.ledger.mons['opponent'].items() if r.get('was_active') or r.get('fainted')}
-            seen.update(base(advisor,m['species']) for m in active['opponent'])
+            seen={registered_source(advisor,m) for m,r in advisor.ledger.mons['opponent'].items() if r.get('was_active') or r.get('fainted')}
+            seen.update(registered_source(advisor,m['species']) for m in active['opponent'])
             if len(seen)<4:
                 # Stress-test a switch into the most threatening coverage.
                 # No hidden reserve is written to the player's observations.
@@ -109,7 +110,7 @@ class LivePlanner:
                     return sum(max(0,max(advisor.effectiveness(t,advisor.data['species'][r['species']])
                         for r in active['opponent'])-advisor.effectiveness(t,advisor.data['species'][mon])) for t in attacks)
                 def reserve_risk(mon):
-                    on_board={base(advisor,r['species']) for r in active['opponent']}
+                    on_board={registered_source(advisor,r['species']) for r in active['opponent']}
                     combo=(mon=='dondozo' and any(m.startswith('tatsugiri') for m in on_board) or
                            mon.startswith('tatsugiri') and 'dondozo' in on_board)
                     return cover(mon)+(3 if combo else 0)
@@ -130,7 +131,8 @@ class LivePlanner:
                     choices = row.get('hypotheses') or [row['species']]
                     mon = choices[index%len(choices)]
                     species = advisor.data['species'][mon]
-                    base = ''.join(c.lower() for c in species.get('baseSpecies', '') if c.isalnum())
+                    base = (registered_source(advisor,mon) if species.get('isMega') else
+                            ''.join(c.lower() for c in species.get('baseSpecies', '') if c.isalnum()))
                     record = advisor.known[side].get(mon, advisor.known[side].get(base, {}))
                     profile = self.meta.profile(mon)
                     candidates = self.tournaments.candidates(base if species.get('isMega') else mon, record,
@@ -138,6 +140,25 @@ class LivePlanner:
                     reserved_items={value.get('item') for key,value in advisor.known[side].items() if key not in (mon,base) and value.get('item')}
                     candidates=[value for value in candidates if not value.get('item') or value['item'] not in assigned_items|reserved_items or value['item']==record.get('item')]
                     submitted = candidates[min(index,len(candidates)-1)] if candidates else {}
+                    # Reserve one existing uncertainty world for a plausible
+                    # first-entry-exclusive response that prevalence ranking
+                    # otherwise drops. Use an actual compatible set, not a
+                    # fabricated reveal or an added fourth simulation world.
+                    if (self.experimental_first_entry_coverage and side=='opponent' and not benched
+                            and index==worlds-1 and candidates
+                            and all(candidate.get('md') for candidate in candidates)
+                            and advisor.ledger.mon(side,mon).get('active_turns')==0
+                            and len(record.get('moves',()))<4):
+                        entry={move for move in advisor.legal_moves(mon,['fakeout','firstimpression'])
+                               if record.get('move_pp',{}).get(move)!=0}
+                        covered={m for candidate in candidates[:worlds] for m in candidate['moves']}
+                        missing=entry-covered-set(record.get('moves',()))
+                        variant=next((candidate for candidate in candidates if missing.intersection(candidate['moves'])
+                                      and len(advisor.legal_moves(mon,candidate['moves']))==len(candidate['moves'])),None)
+                        if variant:
+                            submitted=variant
+                            label=', '.join(sorted(missing.intersection(variant['moves'])))
+                            assumptions.add(f'{species["name"]}: first-entry {label} coverage hypothesis from a compatible registration.')
                     if submitted.get('md'):
                         assumptions.add(f'{species["name"]} uses a compatible M-D registration hypothesis. Stat points are sampled.')
                     elif submitted:
@@ -147,7 +168,7 @@ class LivePlanner:
                     profile_id, mega_item = mon, None
                     if side == 'opponent' and index and not submitted and not advisor.ledger.forms['opponent'] and not species.get('isMega') and not record.get('item') and advisor.ledger.mon(side, mon).get('item_active') is not False:
                         forms = [row for row in advisor.data['species'].values() if row.get('isMega') and
-                                 ''.join(c.lower() for c in row.get('baseSpecies','') if c.isalnum()) == mon and row.get('requiredItem')]
+                                 registered_source(advisor,row['id']) == mon and row.get('requiredItem')]
                         forms.sort(key=lambda row:-self.meta.profile(row['id']).get('usage',0))
                         if forms and not (index==1 and species['baseStats']['spe']>=100 and 'tailwind' in species['learnset']):
                             form = forms[min(index-1,len(forms)-1)]
@@ -367,7 +388,7 @@ class LivePlanner:
                 result['warnings'].append({'level':'info','text':f"Self-play moves unavailable. {policy['reason']}"})
         for foe in result.get('opponent_options', []):
             species=advisor.data['species'][foe['species']]
-            base=''.join(c.lower() for c in species.get('baseSpecies','') if c.isalnum())
+            base=registered_source(advisor,foe['species']) if species.get('isMega') else foe['species']
             record=advisor.known['opponent'].get(foe['species'],advisor.known['opponent'].get(base,{}))
             sets=self.tournaments.candidates(base if species.get('isMega') else foe['species'],record,
                 advisor.opponent_team,form=foe['species'] if species.get('isMega') else None)

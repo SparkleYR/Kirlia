@@ -10,6 +10,7 @@ from pathlib import Path
 import time
 
 from .advisor import LiveAdvisor
+from .form_identity import registered_source
 from .battle_state import GUARDS
 from .data import Catalog
 from .engine.bundle import load_bundle
@@ -29,7 +30,8 @@ class MDAdvisor(LiveAdvisor):
     manual_policy = False
     preview_cache = None
 
-    def __init__(self, database, client, models, icons=None, profile_path=None):
+    def __init__(self, database, client, models, icons=None, profile_path=None, *,
+                 experimental_first_entry_coverage=False):
         with closing(Catalog(database)) as data:
             expected = (client.metadata["format"], client.metadata["revision"])
             if (data.metadata["format_id"], data.metadata["source_revision"]) != expected:
@@ -42,7 +44,8 @@ class MDAdvisor(LiveAdvisor):
             raise ValueError("M-D model and live simulator use different source revisions")
         # The previous season's usage and correlated sets have a distinct scope.
         self.meta = Metagame(format_id=client.format)
-        self.planner = MDPlanner(client, self.meta, self.catalog, self.model)
+        self.planner = MDPlanner(client, self.meta, self.catalog, self.model,
+                                 experimental_first_entry_coverage=experimental_first_entry_coverage)
         self.meta.replay_report = {**self.planner.tournaments.metadata(), 'model_id':self.model['model_id'],
             'weights':'Relative reply weights from execution, registrations, revealed moves and board pressure'}
         self.policy_status = client.request("policy-status")
@@ -347,8 +350,8 @@ class MDField:
 
 
 class MDPlanner(LivePlanner):
-    def __init__(self, client, meta, catalog, model):
-        super().__init__(client, meta)
+    def __init__(self, client, meta, catalog, model, *, experimental_first_entry_coverage=False):
+        super().__init__(client, meta, experimental_first_entry_coverage=experimental_first_entry_coverage)
         self.catalog, self.model = catalog, model
         self.tournaments = MDField(catalog)
         self.replay.model = {}
@@ -357,7 +360,7 @@ class MDPlanner(LivePlanner):
         form = self.catalog.species.get(mon)
         if not form:
             return {}
-        candidates = sorted(set(form["moves"] or self.catalog.species.get(form["base"], {}).get("moves", ())))
+        candidates = sorted(set(form["moves"] or self.catalog.species.get(registered_source(advisor,mon), {}).get("moves", ())))
         candidates = advisor.legal_moves(mon, candidates)
         if not candidates:
             return {}
@@ -367,7 +370,7 @@ class MDPlanner(LivePlanner):
         hp = next((member.get("hp") for member in active["opponent"] if member["species"] == mon), None)
         faced = [member["species"] for member in active["own"]]
         species = advisor.data['species'][mon]
-        base = form['base'] if species.get('isMega') else mon
+        base = registered_source(advisor,mon)
         record = advisor.known['opponent'].get(mon, advisor.known['opponent'].get(base,{}))
         revealed = record.get("moves", ())
         if len(revealed)>=4:
@@ -442,7 +445,7 @@ class MDPlanner(LivePlanner):
         result['opponent_model'] = dict(self.meta.replay_report)
         for row in result.get("opponent_options", []):
             mon = row['species']
-            base = self.catalog.species[mon]['base'] if advisor.data['species'][mon].get('isMega') else mon
+            base = registered_source(advisor,mon)
             row['registrations'] = n = self.tournaments.counts.get(base,0)
             row['basis'] = row['set_model'] = f'M-D registrations for {base} ({n} sets). Frequencies include all builds.'
             row['action_model'] = analysis["opponent_model"]

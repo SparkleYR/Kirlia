@@ -23,6 +23,7 @@ from subprocess import TimeoutExpired
 import time
 
 from kirlia.advisor import identifier
+from kirlia.form_identity import registered_source
 from kirlia.md_live import MDAdvisor
 from kirlia.simulator.client import MD_FORMAT, SimulatorClient
 
@@ -34,8 +35,7 @@ STATE_FIELDS = ('hp', 'status', 'boosts', 'volatiles', 'fainted', 'confirmed_fai
 
 
 def base(advisor, mon):
-    species = advisor.data['species'][mon]
-    return identifier(species['baseSpecies']) if species.get('isMega') else mon
+    return registered_source(advisor,mon)
 
 
 def hydrate(advisor, sample):
@@ -163,6 +163,7 @@ def evaluate(advisor, sample, scenarios_only=False):
     status = position.get('analysis',{}).get('status','waiting')
     return {'id':sample.get('id'),'model_id':advisor.model['model_id'],
             'status':status,'request':request,
+            'experimental_first_entry_coverage':planner.experimental_first_entry_coverage,
             'results':None if status=='scenarios_only' else {
               'analysis':position.get('analysis'),'suggestions':position['suggestions'],
               'warnings':position['warnings'],'speed_estimates':position.get('speed_estimates'),
@@ -179,13 +180,16 @@ def main():
     parser.add_argument('--models', type=Path, required=True, help='Exact existing frozen bundle, never trained by this script')
     parser.add_argument('--input', type=Path, required=True, help='JSONL file or - for persistent stdin')
     parser.add_argument('--scenarios-only', action='store_true')
+    parser.add_argument('--experimental-first-entry-coverage', action='store_true',
+                        help='Offline practice only: reserve an uncertainty world for a compatible, omitted first-entry response')
     parser.add_argument('--timeout', type=float, default=60)
     args = parser.parse_args()
     if not (args.models/'manifest.json').is_file():
         parser.error('Exact frozen bundle manifest not found. No model will be generated.')
     source_context = nullcontext(sys.stdin) if str(args.input) == '-' else args.input.open(encoding='utf8')
     with SimulatorClient(format=MD_FORMAT,timeout=args.timeout) as client, source_context as source:
-        advisor = MDAdvisor(args.database,client,args.models)
+        advisor = MDAdvisor(args.database,client,args.models,
+                            experimental_first_entry_coverage=args.experimental_first_entry_coverage)
         for line in source:
             if not line.strip():
                 continue

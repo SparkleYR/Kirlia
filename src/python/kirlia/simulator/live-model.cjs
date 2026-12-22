@@ -68,7 +68,19 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0) {
           mon.status=observed.status;
           mon.statusState=battle.initEffectState({id:observed.status,target:mon,stage:0});
         }
-        if (mon.status==='slp') mon.statusState.time=1+scenarioIndex;
+        if (mon.status==='slp') {
+          const proof=observed.rest_sleep, span=proof?.remaining;
+          if (proof?.source==='confirmed Rest success' && Array.isArray(span) && span.length===2 &&
+              span.every(t=>Number.isInteger(t)&&t>=1&&t<=3) && span[0]<=span[1]) {
+            // Native Rest starts at 3 and the engine decrements before each
+            // attempted move. Proven exact counters apply to every world.
+            // Uncertain remaining ticks keep their endpoints across worlds;
+            // for a single world choose the adverse end for each side.
+            const endpoint=(scenarioIndex+index)%2;
+            mon.statusState.startTime=3;
+            mon.statusState.time=span[endpoint?0:1];
+          } else mon.statusState.time=1+scenarioIndex;
+        }
         if (observed.item_active === false) mon.clearItem();
         mon.hp = Math.max(1,Math.round(mon.maxhp * Math.max(0,Math.min(1,observed.hp ?? 1))));
         mon.activeTurns = observed.active_turns ?? 1;
