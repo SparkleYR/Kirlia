@@ -397,7 +397,9 @@ class TestCounterfactualEngine(unittest.TestCase):
                 for side,mons in (('own',['corviknight','primarina']),('opponent',['venusaur','gyarados']))}
         view={'active':active,'phase':'move_selection','selecting':'corviknight','visible_moves':['bodypress','roost'],'warnings':[],'suggestions':[]}
         LivePlanner(self.client,advisor.meta).analyze(advisor,view)
-        self.assertEqual(view['analysis']['status'],'ready')
+        self.assertEqual(view['analysis']['status'],'conditional')
+        self.assertEqual(view['analysis']['reason_code'],'own_hp_unread')
+        self.assertTrue(view['damage_estimates'])
         self.assertTrue(any('Current own HP is unreadable' in row['text'] for row in view['warnings']))
         self.assertFalse(any(len(row.get('actions',[]))>1 for row in view['suggestions']))
 

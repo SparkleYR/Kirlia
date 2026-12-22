@@ -11,6 +11,7 @@ Example (if original own team is the shipped practice sheet):
 Otherwise set --own-team /private/original-team.txt. No assets are copied.
 """
 import argparse
+from copy import deepcopy
 import gzip
 import json
 from pathlib import Path
@@ -35,7 +36,21 @@ def eligible(view, target, min_turn):
             and all(member.get('hp') != 0 for side in active.values() for member in side))
 
 
-def replay(trace, advisor, target='fight_or_switch', min_turn=3, observation_index=None):
+def kernel_counts(model):
+    """Public aggregate: no actor/target names or state from the archive."""
+    search = model.get('search', {})
+    return {
+        'raw_ranked_count': len(model.get('recommendations', [])),
+        'worlds': [{'legal_joint': w.get('legal_joint'), 'screened_joint': w.get('screened_joint')}
+                   for w in model.get('scenarios', [])],
+        'candidate_counts': search.get('candidate_counts', {}),
+        'refined_candidates': search.get('refined_candidates'),
+        'policy_active': (model.get('policy') or {}).get('active'),
+    }
+
+
+def replay(trace, advisor, target='fight_or_switch', min_turn=3, observation_index=None,
+           diagnose=False, counterfactual=None):
     current = {}
     # Only same-frame archived observations of icons/HP substitute absent pixels.
     advisor.full_own_bar = lambda *_: False
@@ -49,6 +64,30 @@ def replay(trace, advisor, target='fight_or_switch', min_turn=3, observation_ind
         if m.get('hp') is not None and abs(x - m.get('x', 0)) < .05), None)
     observe, search = advisor._observe, advisor.battle_advice
     original_preview = advisor.preview_advice
+    evaluate = advisor.planner.evaluate_position if (diagnose or counterfactual) else None
+    debug = {}
+    frozen = {}
+
+    def inspect(scenarios, state, joint, depth=2):
+        debug['joint_requested'] = joint
+        debug['requested_depth'] = depth
+        debug['own_move_counts'] = [[len(m.get('moves', [])) for m in w['own']] for w in scenarios]
+        debug['foe_move_counts'] = [[len(m.get('moves', [])) for m in w['opponent']] for w in scenarios]
+        debug['known_own_hp'] = [[state.get('pokemon', {}).get('own', {}).get(m['species'], {}).get('hp') is not None
+                                  for m in w['own']] for w in scenarios]
+        debug['scenario_known_four'] = [w.get('known_four', {}) for w in scenarios]
+        if counterfactual:
+            frozen.update(scenarios=deepcopy(scenarios), state=deepcopy(state), joint=joint, depth=depth)
+        answer = evaluate(scenarios, state, joint, depth)
+        debug['kernel'] = kernel_counts(answer)
+        debug['raw_rejected_by_registered_moves'] = sum(
+            not all(a.get('kind') == 'switch' or a.get('move') in advisor.legal_moves(a['actor'], [a.get('move')])
+                    for a in r.get('actions', []))
+            for r in answer.get('recommendations', [])
+        )
+        return answer
+    if diagnose or counterfactual:
+        advisor.planner.evaluate_position = inspect
     # This flag substitutes the image-presence decision path; image readers are
     # replaced above. Earlier planner calls are skipped to keep this replay
     # focused on the selected decision rather than repeated old recommendations.
@@ -77,7 +116,7 @@ def replay(trace, advisor, target='fight_or_switch', min_turn=3, observation_ind
                 view = advisor.observe_manual(event['ocr'])
                 if chosen:
                     analysis = view.get('analysis', {})
-                    return {
+                    report = {
                         'chronological_engine_observations': seen,
                         'turn': view['battle_state']['turn'],
                         'phase': view['phase'],
@@ -90,11 +129,40 @@ def replay(trace, advisor, target='fight_or_switch', min_turn=3, observation_ind
                         'sampled_scenarios': analysis.get('scenario_count'),
                         'error': bool(analysis.get('error')),
                         'evidence_mode': 'archived_ocr_and_same_frame_image_labels; no prior search'}
+                    if diagnose or counterfactual:
+                        debug['active_hp_known'] = {side: [m.get('hp') is not None for m in rows]
+                                                    for side, rows in view['active'].items()}
+                        debug['registered_move_conflicts'] = sum(
+                            bool(advisor.known['own'].get(m['species'], {}).get('moves_conflict'))
+                            for m in view['active']['own'])
+                        debug['analysis_ready'] = analysis.get('status') == 'ready'
+                        debug['recommendation_count_after_mapping'] = len(view.get('suggestions', []))
+                        report['diagnostic'] = debug
+                    if counterfactual and frozen:
+                        hypothetical = deepcopy(frozen)
+                        hypothetical['state'] = deepcopy(frozen['state'])
+                        if counterfactual == 'single-world':
+                            hypothetical['scenarios'] = hypothetical['scenarios'][:1]
+                        elif counterfactual == 'force-joint':
+                            hypothetical['joint'] = True
+                        # This computes a separate, explicitly hypothetical
+                        # offline kernel call, never displayed as live advice.
+                        start_cf = time.perf_counter()
+                        try:
+                            answer = evaluate(**hypothetical)
+                            report['counterfactual'] = {
+                                'kind': counterfactual, 'compute_seconds': time.perf_counter() - start_cf,
+                                **kernel_counts(answer)}
+                        except Exception as exc:
+                            report['counterfactual'] = {'kind': counterfactual, 'error_type': type(exc).__name__}
+                    return report
         return {'status':'target_not_found','chronological_engine_observations':seen}
     finally:
         advisor._observe = observe
         advisor.battle_advice = search
         advisor.preview_advice = original_preview
+        if diagnose or counterfactual:
+            advisor.planner.evaluate_position = evaluate
 
 
 def main():
@@ -110,6 +178,9 @@ def main():
     parser.add_argument('--min-turn',type=int,default=3)
     parser.add_argument('--observation-index',type=int,help='Override phase filter; 1-based chronological engine observation index')
     parser.add_argument('--timeout',type=float,default=60)
+    parser.add_argument('--diagnose', action='store_true', help='Anonymous eligibility/kernel/adapter counts')
+    parser.add_argument('--counterfactual', choices=['single-world','force-joint'],
+                        help='After ordinary prediction, run one explicitly hypothetical kernel call')
     args = parser.parse_args()
     original = practice_sheet()['paste'] if args.practice_sheet else args.own_team.read_text(encoding='utf8')
     with SimulatorClient(format=MD_FORMAT,timeout=args.timeout) as client:
@@ -118,7 +189,7 @@ def main():
         if not checked['valid'] or len(checked['team']) != 6:
             parser.error('The original own six must be legal under the pinned M-D format.')
         advisor.configure(dict(own_team=checked['team']))
-        result = replay(args.trace,advisor,args.target,args.min_turn,args.observation_index)
+        result = replay(args.trace,advisor,args.target,args.min_turn,args.observation_index,args.diagnose,args.counterfactual)
         print(json.dumps(result,ensure_ascii=False,allow_nan=False),flush=True)
         if advisor.planner.client is not client:
             advisor.planner.close()

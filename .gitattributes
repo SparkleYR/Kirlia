@@ -16,3 +16,8 @@ src/python/kirlia/simulator/md_policy.cjs text eol=lf
 tools/bench_frozen_bundle.py text eol=lf
 src/python/kirlia/live_planner.py text eol=lf
 src/python/kirlia/md_live.py text eol=lf
+
+# Frozen offline clock experiment manifests are distributed by byte hash.
+tests/fixtures/competitive/md-clock-*.json text eol=lf
+tools/clock_*.cjs text eol=lf
+tools/bench_clock_games.cjs text eol=lf

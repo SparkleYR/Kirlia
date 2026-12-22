@@ -1,0 +1,1005 @@
+{
+  "schema": 1,
+  "scope": "Existing synthetic guard-switch-rain development fixture; no real battle data or sealed clock holdout.",
+  "fixture": "guard-switch-rain",
+  "fixture_sha256": "3339b824efd03e5977ebafe3c2c04a33f88f37f381ff35cc4574fafff721d37e",
+  "live_model_sha256": "2cf61a267af60831239adb4188ef447b133fe5eef6018b6e4e1d2fb51fd9174b",
+  "clock_policy_diagnostic_sha256": "7a85482879093c2dffd8a24c0b3249ca7335269fca22bc3f388055daf30ce494",
+  "clock_policy_counter_hook_sha256": "9806f1843e19744bc6d6fead17aa8e016e4a10a1d976fb84035756573811d6c2",
+  "terminal_seeds": [
+    [
+      8711,
+      113,
+      4225,
+      1984
+    ],
+    [
+      8711,
+      114,
+      4232,
+      1984
+    ]
+  ],
+  "terminal_turn_cap": 12,
+  "terminal_continuations": {
+    "move 2, move 1 1": {
+      "move 1 -2, move 1 -1": [
+        1,
+        1
+      ],
+      "move 1 -2, move 1 1": [
+        1,
+        1
+      ],
+      "move 1 -2, move 1 2": [
+        0,
+        0
+      ],
+      "move 1 -2, move 2": [
+        1,
+        1
+      ],
+      "move 1 -2, switch 3": [
+        1,
+        1
+      ],
+      "move 1 1, move 1 -1": [
+        1,
+        1
+      ],
+      "move 1 1, move 1 1": [
+        1,
+        1
+      ],
+      "move 1 1, move 1 2": [
+        0,
+        0
+      ],
+      "move 1 1, move 2": [
+        1,
+        1
+      ],
+      "move 1 1, switch 3": [
+        1,
+        1
+      ],
+      "move 1 2, move 1 -1": [
+        1,
+        1
+      ],
+      "move 1 2, move 1 1": [
+        1,
+        1
+      ],
+      "move 1 2, move 1 2": [
+        0,
+        0
+      ],
+      "move 1 2, move 2": [
+        1,
+        1
+      ],
+      "move 1 2, switch 3": [
+        1,
+        1
+      ],
+      "move 2, move 1 -1": [
+        0,
+        0
+      ],
+      "move 2, move 1 1": [
+        0,
+        0
+      ],
+      "move 2, move 1 2": [
+        0,
+        0
+      ],
+      "move 2, move 2": [
+        0,
+        0
+      ],
+      "move 2, switch 3": [
+        1,
+        1
+      ],
+      "switch 3, move 1 -1": [
+        1,
+        1
+      ],
+      "switch 3, move 1 1": [
+        1,
+        1
+      ],
+      "switch 3, move 1 2": [
+        0,
+        0
+      ],
+      "switch 3, move 2": [
+        1,
+        1
+      ]
+    },
+    "move 2, move 2 1": {
+      "move 1 -2, move 1 -1": [
+        1,
+        1
+      ],
+      "move 1 -2, move 1 1": [
+        1,
+        1
+      ],
+      "move 1 -2, move 1 2": [
+        0,
+        1
+      ],
+      "move 1 -2, move 2": [
+        1,
+        1
+      ],
+      "move 1 -2, switch 3": [
+        1,
+        1
+      ],
+      "move 1 1, move 1 -1": [
+        1,
+        1
+      ],
+      "move 1 1, move 1 1": [
+        1,
+        1
+      ],
+      "move 1 1, move 1 2": [
+        0,
+        1
+      ],
+      "move 1 1, move 2": [
+        1,
+        1
+      ],
+      "move 1 1, switch 3": [
+        1,
+        1
+      ],
+      "move 1 2, move 1 -1": [
+        1,
+        1
+      ],
+      "move 1 2, move 1 1": [
+        1,
+        1
+      ],
+      "move 1 2, move 1 2": [
+        0,
+        1
+      ],
+      "move 1 2, move 2": [
+        1,
+        1
+      ],
+      "move 1 2, switch 3": [
+        1,
+        1
+      ],
+      "move 2, move 1 -1": [
+        0,
+        0
+      ],
+      "move 2, move 1 1": [
+        0,
+        0
+      ],
+      "move 2, move 1 2": [
+        0,
+        0
+      ],
+      "move 2, move 2": [
+        0,
+        0
+      ],
+      "move 2, switch 3": [
+        1,
+        1
+      ],
+      "switch 3, move 1 -1": [
+        0,
+        1
+      ],
+      "switch 3, move 1 1": [
+        1,
+        0
+      ],
+      "switch 3, move 1 2": [
+        0,
+        0
+      ],
+      "switch 3, move 2": [
+        1,
+        0
+      ]
+    },
+    "move 2, move 3": {
+      "move 1 -2, move 1 -1": [
+        1,
+        1
+      ],
+      "move 1 -2, move 1 1": [
+        1,
+        1
+      ],
+      "move 1 -2, move 1 2": [
+        1,
+        1
+      ],
+      "move 1 -2, move 2": [
+        0,
+        0
+      ],
+      "move 1 -2, switch 3": [
+        1,
+        1
+      ],
+      "move 1 1, move 1 -1": [
+        1,
+        0
+      ],
+      "move 1 1, move 1 1": [
+        0,
+        0
+      ],
+      "move 1 1, move 1 2": [
+        0,
+        0
+      ],
+      "move 1 1, move 2": [
+        0,
+        0
+      ],
+      "move 1 1, switch 3": [
+        1,
+        1
+      ],
+      "move 1 2, move 1 -1": [
+        1,
+        0
+      ],
+      "move 1 2, move 1 1": [
+        0,
+        0
+      ],
+      "move 1 2, move 1 2": [
+        0,
+        0
+      ],
+      "move 1 2, move 2": [
+        0,
+        0
+      ],
+      "move 1 2, switch 3": [
+        1,
+        1
+      ],
+      "move 2, move 1 -1": [
+        0,
+        0
+      ],
+      "move 2, move 1 1": [
+        0,
+        0
+      ],
+      "move 2, move 1 2": [
+        0,
+        0
+      ],
+      "move 2, move 2": [
+        0,
+        0
+      ],
+      "move 2, switch 3": [
+        1,
+        1
+      ],
+      "switch 3, move 1 -1": [
+        0,
+        0
+      ],
+      "switch 3, move 1 1": [
+        1,
+        0
+      ],
+      "switch 3, move 1 2": [
+        1,
+        0
+      ],
+      "switch 3, move 2": [
+        1,
+        0
+      ]
+    }
+  },
+  "diagnostic": {
+    "fixture": "guard-switch-rain",
+    "originalDepth1": {
+      "policy": null,
+      "top": [
+        "move 2, move 3",
+        "move 2, move 2 1",
+        "move 2, move 1 1"
+      ],
+      "screened": [
+        12,
+        8
+      ],
+      "replies": [
+        {
+          "choice": "move 2, move 1 1",
+          "weight": 0.5
+        },
+        {
+          "choice": "move 1 2, move 1 1",
+          "weight": 1
+        },
+        {
+          "choice": "move 2, move 1 2",
+          "weight": 0.5
+        },
+        {
+          "choice": "switch 3, move 1 1",
+          "weight": 0.075
+        },
+        {
+          "choice": "switch 3, move 1 2",
+          "weight": 0.075
+        },
+        {
+          "choice": "move 2, move 2",
+          "weight": 1
+        },
+        {
+          "choice": "move 1 2, move 2",
+          "weight": 1
+        },
+        {
+          "choice": "move 2, switch 3",
+          "weight": 0.15
+        }
+      ],
+      "candidates": [
+        {
+          "choice": "move 2, move 3",
+          "retained": true,
+          "selected": true,
+          "mean": 0.004132609241339649,
+          "worst": 0,
+          "first": 0.0026861960068707723,
+          "final": 0.0026861960068707723,
+          "costs": {
+            "simulated_position": 0.0026861960068707723,
+            "tactical_adjustment": 0,
+            "actor": 0,
+            "preservation": 0,
+            "rollout": 0
+          },
+          "adverse": [
+            [
+              "pelipper",
+              "protect",
+              null
+            ],
+            [
+              "gyarados",
+              "waterfall",
+              "arcanine"
+            ]
+          ]
+        },
+        {
+          "choice": "move 2, move 1 1",
+          "retained": true,
+          "selected": true,
+          "mean": 0.5119075646983899,
+          "worst": -1.339490445859873,
+          "first": -0.1360817389970021,
+          "final": -0.1360817389970021,
+          "costs": {
+            "simulated_position": -0.1360817389970021,
+            "tactical_adjustment": 0,
+            "actor": 0,
+            "preservation": 0,
+            "rollout": 0
+          },
+          "adverse": [
+            [
+              "pelipper",
+              "protect",
+              null
+            ],
+            [
+              "gyarados",
+              "waterfall",
+              "venusaur"
+            ]
+          ]
+        },
+        {
+          "choice": "move 2, move 2 1",
+          "retained": true,
+          "selected": true,
+          "mean": 0.5863971250211764,
+          "worst": -1.339490445859873,
+          "first": -0.08766352478719092,
+          "final": -0.08766352478719092,
+          "costs": {
+            "simulated_position": -0.08766352478719092,
+            "tactical_adjustment": 0,
+            "actor": 0,
+            "preservation": 0,
+            "rollout": 0
+          },
+          "adverse": [
+            [
+              "pelipper",
+              "protect",
+              null
+            ],
+            [
+              "gyarados",
+              "waterfall",
+              "venusaur"
+            ]
+          ]
+        }
+      ]
+    },
+    "originalDepth2": {
+      "policy": null,
+      "top": [
+        "move 2, move 3",
+        "move 2, move 2 1",
+        "move 2, move 1 1"
+      ],
+      "screened": [
+        12,
+        8
+      ],
+      "replies": [
+        {
+          "choice": "move 2, move 1 1",
+          "weight": 0.5
+        },
+        {
+          "choice": "move 1 2, move 1 1",
+          "weight": 1
+        },
+        {
+          "choice": "move 2, move 1 2",
+          "weight": 0.5
+        },
+        {
+          "choice": "switch 3, move 1 1",
+          "weight": 0.075
+        },
+        {
+          "choice": "switch 3, move 1 2",
+          "weight": 0.075
+        },
+        {
+          "choice": "move 2, move 2",
+          "weight": 1
+        },
+        {
+          "choice": "move 1 2, move 2",
+          "weight": 1
+        },
+        {
+          "choice": "move 2, switch 3",
+          "weight": 0.15
+        }
+      ],
+      "candidates": [
+        {
+          "choice": "move 2, move 3",
+          "retained": true,
+          "selected": true,
+          "mean": 0.004132609241339649,
+          "worst": 0,
+          "first": 0.0026861960068707723,
+          "final": 0.8769787767534067,
+          "one_turn_score": 0.0026861960068707723,
+          "second_turn_mean": 1.3477517048476952,
+          "second_turn_worst": 1.3477517048476952,
+          "costs": {
+            "simulated_position": 0.8769787767534067,
+            "tactical_adjustment": 0,
+            "actor": 0,
+            "preservation": 0,
+            "rollout": 0
+          },
+          "adverse": [
+            [
+              "pelipper",
+              "protect",
+              null
+            ],
+            [
+              "gyarados",
+              "waterfall",
+              "arcanine"
+            ]
+          ]
+        },
+        {
+          "choice": "move 2, move 1 1",
+          "retained": true,
+          "selected": true,
+          "mean": 0.5119075646983899,
+          "worst": -1.339490445859873,
+          "first": -0.1360817389970021,
+          "final": -0.9152284710952024,
+          "one_turn_score": -0.1360817389970021,
+          "second_turn_mean": -1.3325608268370497,
+          "second_turn_worst": -1.3388699477257067,
+          "costs": {
+            "simulated_position": -0.9152284710952024,
+            "tactical_adjustment": 0,
+            "actor": 0,
+            "preservation": 0,
+            "rollout": 0
+          },
+          "adverse": [
+            [
+              "pelipper",
+              "protect",
+              null
+            ],
+            [
+              "gyarados",
+              "waterfall",
+              "venusaur"
+            ]
+          ]
+        },
+        {
+          "choice": "move 2, move 2 1",
+          "retained": true,
+          "selected": true,
+          "mean": 0.5863971250211764,
+          "worst": -1.339490445859873,
+          "first": -0.08766352478719092,
+          "final": -0.8982820961217686,
+          "one_turn_score": -0.08766352478719092,
+          "second_turn_mean": -1.3325608268370497,
+          "second_turn_worst": -1.3388699477257067,
+          "costs": {
+            "simulated_position": -0.8982820961217686,
+            "tactical_adjustment": 0,
+            "actor": 0,
+            "preservation": 0,
+            "rollout": 0
+          },
+          "adverse": [
+            [
+              "pelipper",
+              "protect",
+              null
+            ],
+            [
+              "gyarados",
+              "waterfall",
+              "venusaur"
+            ]
+          ]
+        }
+      ]
+    },
+    "manualSearchOnlySeparate": {
+      "policy": false,
+      "top": [
+        "move 2, move 2 1",
+        "move 2, move 1 1",
+        "move 1 2, move 2 1"
+      ],
+      "screened": [
+        15,
+        9
+      ],
+      "replies": [
+        {
+          "choice": "move 2, move 1 1",
+          "weight": 3.2676552477702194
+        },
+        {
+          "choice": "move 1 2, move 1 1",
+          "weight": 4.073255177543003
+        },
+        {
+          "choice": "move 2, move 1 2",
+          "weight": 2.5805483450441518
+        },
+        {
+          "choice": "switch 3, move 1 1",
+          "weight": 0.163382762388511
+        },
+        {
+          "choice": "switch 3, move 1 2",
+          "weight": 0.12902741725220757
+        },
+        {
+          "choice": "move 2, move 2",
+          "weight": 3
+        },
+        {
+          "choice": "move 1 2, move 2",
+          "weight": 1.0809822864161938
+        },
+        {
+          "choice": "move 2, switch 3",
+          "weight": 0.44999999999999996
+        },
+        {
+          "choice": "move 1 1, move 2",
+          "weight": 1.008508159443679
+        }
+      ],
+      "candidates": [
+        {
+          "choice": "move 2, move 3",
+          "retained": true,
+          "selected": false,
+          "reason": "ineffective or no progress",
+          "mean": 0.002791529877585898,
+          "worst": 0,
+          "first": 0.0018144944204308339
+        },
+        {
+          "choice": "move 2, move 1 1",
+          "retained": true,
+          "selected": true,
+          "mean": 0.36849284184679215,
+          "worst": -1.339490445859873,
+          "first": -0.22930130885054065,
+          "final": -0.22930130885054065,
+          "costs": {
+            "simulated_position": -0.22930130885054065,
+            "tactical_adjustment": 0,
+            "actor": 0,
+            "preservation": 0,
+            "rollout": 0
+          },
+          "adverse": [
+            [
+              "pelipper",
+              "protect",
+              null
+            ],
+            [
+              "gyarados",
+              "waterfall",
+              "venusaur"
+            ]
+          ]
+        },
+        {
+          "choice": "move 2, move 2 1",
+          "retained": true,
+          "selected": true,
+          "mean": 0.43700723718007467,
+          "worst": -1.339490445859873,
+          "first": -0.18476695188390702,
+          "final": -0.18476695188390702,
+          "costs": {
+            "simulated_position": -0.18476695188390702,
+            "tactical_adjustment": 0,
+            "actor": 0,
+            "preservation": 0,
+            "rollout": 0
+          },
+          "adverse": [
+            [
+              "pelipper",
+              "protect",
+              null
+            ],
+            [
+              "gyarados",
+              "waterfall",
+              "venusaur"
+            ]
+          ]
+        }
+      ]
+    },
+    "replies": {
+      "all": 24,
+      "plausible": 15,
+      "screened": 8
+    },
+    "controlledTargets": [
+      {
+        "row": "move 2, move 3",
+        "immediateScreenedWeighted": {
+          "mean": 0.004132609241339649,
+          "worst": 0,
+          "robust": 0.0026861960068707723
+        },
+        "immediateScreenedUniform": {
+          "mean": 0.02221277467220062,
+          "worst": 0,
+          "robust": 0.014438303536930402
+        },
+        "immediateAllUniform": {
+          "mean": 0.2998177478772219,
+          "worst": 0,
+          "robust": 0.19488153612019424
+        },
+        "immediatePlausibleUniform": {
+          "mean": 0.023693626317013994,
+          "worst": 0,
+          "robust": 0.015400857106059096
+        },
+        "terminalScreened": {
+          "lower": 0.125,
+          "upper": 0.125
+        },
+        "terminalAll": {
+          "lower": 0.19791666666666666,
+          "upper": 0.19791666666666666
+        },
+        "terminalPlausible": {
+          "lower": 0.15,
+          "upper": 0.15
+        }
+      },
+      {
+        "row": "move 2, move 1 1",
+        "immediateScreenedWeighted": {
+          "mean": 0.5119075646983899,
+          "worst": -1.339490445859873,
+          "robust": -0.1360817389970021
+        },
+        "immediateScreenedUniform": {
+          "mean": 0.3463811859802959,
+          "worst": -1.339490445859873,
+          "robust": -0.24367388516376323
+        },
+        "immediateAllUniform": {
+          "mean": 0.7901569841641,
+          "worst": -1.339490445859873,
+          "robust": 0.04478038365570941
+        },
+        "immediatePlausibleUniform": {
+          "mean": 0.5862244992153597,
+          "worst": -1.339490445859873,
+          "robust": -0.08777573156097174
+        },
+        "terminalScreened": {
+          "lower": 0.25,
+          "upper": 0.25
+        },
+        "terminalAll": {
+          "lower": 0.3333333333333333,
+          "upper": 0.3333333333333333
+        },
+        "terminalPlausible": {
+          "lower": 0.3,
+          "upper": 0.3
+        }
+      },
+      {
+        "row": "move 2, move 2 1",
+        "immediateScreenedWeighted": {
+          "mean": 0.5863971250211764,
+          "worst": -1.339490445859873,
+          "robust": -0.08766352478719092
+        },
+        "immediateScreenedUniform": {
+          "mean": 0.25177292880315194,
+          "worst": -1.339490445859873,
+          "robust": -0.3051692523289068
+        },
+        "immediateAllUniform": {
+          "mean": 0.8105125724755832,
+          "worst": -1.339490445859873,
+          "robust": 0.05801151605817351
+        },
+        "immediatePlausibleUniform": {
+          "mean": 0.5522539155050918,
+          "worst": -1.339490445859873,
+          "robust": -0.10985661097264582
+        },
+        "terminalScreened": {
+          "lower": 0.21875,
+          "upper": 0.21875
+        },
+        "terminalAll": {
+          "lower": 0.3333333333333333,
+          "upper": 0.3333333333333333
+        },
+        "terminalPlausible": {
+          "lower": 0.3,
+          "upper": 0.3
+        }
+      }
+    ],
+    "staged": [
+      {
+        "stage": "actor",
+        "nodes": 2,
+        "actions": [
+          {
+            "actor": "arcanine",
+            "move": "protect",
+            "target": null
+          },
+          {
+            "actor": "venusaur",
+            "move": "gigadrain",
+            "target": "pelipper"
+          }
+        ]
+      },
+      {
+        "stage": "screened",
+        "nodes": 18,
+        "actions": [
+          {
+            "actor": "arcanine",
+            "move": "protect",
+            "target": null
+          },
+          {
+            "actor": "venusaur",
+            "move": "gigadrain",
+            "target": "pelipper"
+          }
+        ],
+        "score": 0.481346828635722,
+        "compared": 4,
+        "cells": 2
+      },
+      {
+        "stage": "refined",
+        "nodes": 130,
+        "actions": [
+          {
+            "actor": "arcanine",
+            "move": "protect",
+            "target": null
+          },
+          {
+            "actor": "venusaur",
+            "move": "sludgebomb",
+            "target": "pelipper"
+          }
+        ],
+        "score": 0.6226977174147962,
+        "compared": 8,
+        "cells": 8
+      }
+    ],
+    "stagedComplete": true,
+    "stagedReason": null
+  },
+  "reply_diversity": {
+    "fixture": "guard-switch-rain",
+    "note": "Separate opt-in reply-diversity diagnostic; fixed 4 replies, 2 seeds per candidate; no default policy change.",
+    "defaultSubset": {
+      "replies": [
+        {
+          "choice": "move 1 2, move 1 1",
+          "tags": [
+            "attack"
+          ]
+        },
+        {
+          "choice": "move 2, move 1 1",
+          "tags": [
+            "guard",
+            "attack",
+            "guard_attack"
+          ]
+        },
+        {
+          "choice": "switch 3, move 1 1",
+          "tags": [
+            "positioning",
+            "attack"
+          ]
+        },
+        {
+          "choice": "move 1 2, move 2",
+          "tags": [
+            "attack",
+            "guard",
+            "guard_attack"
+          ]
+        }
+      ],
+      "results": [
+        {
+          "row": "move 2, move 3",
+          "immediateRobust": 0.009625535691286935,
+          "terminalRobust": {
+            "lower": 0.0625,
+            "upper": 0.0625
+          }
+        },
+        {
+          "row": "move 2, move 1 1",
+          "immediateRobust": 0.6226977174147962,
+          "terminalRobust": {
+            "lower": 0.375,
+            "upper": 0.375
+          }
+        },
+        {
+          "row": "move 2, move 2 1",
+          "immediateRobust": 0.5635220966264641,
+          "terminalRobust": {
+            "lower": 0.3125,
+            "upper": 0.3125
+          }
+        }
+      ]
+    },
+    "reservedGuardSwitchSubset": {
+      "replies": [
+        {
+          "choice": "move 1 2, move 1 1",
+          "tags": [
+            "attack"
+          ]
+        },
+        {
+          "choice": "move 2, move 1 1",
+          "tags": [
+            "guard",
+            "attack",
+            "guard_attack"
+          ]
+        },
+        {
+          "choice": "switch 3, move 1 1",
+          "tags": [
+            "positioning",
+            "attack"
+          ]
+        },
+        {
+          "choice": "move 1 2, move 2",
+          "tags": [
+            "attack",
+            "guard",
+            "guard_attack"
+          ]
+        }
+      ],
+      "results": [
+        {
+          "row": "move 2, move 3",
+          "immediateRobust": 0.009625535691286935,
+          "terminalRobust": {
+            "lower": 0.0625,
+            "upper": 0.0625
+          }
+        },
+        {
+          "row": "move 2, move 1 1",
+          "immediateRobust": 0.6226977174147962,
+          "terminalRobust": {
+            "lower": 0.375,
+            "upper": 0.375
+          }
+        },
+        {
+          "row": "move 2, move 2 1",
+          "immediateRobust": 0.5635220966264641,
+          "terminalRobust": {
+            "lower": 0.3125,
+            "upper": 0.3125
+          }
+        }
+      ]
+    }
+  }
+}

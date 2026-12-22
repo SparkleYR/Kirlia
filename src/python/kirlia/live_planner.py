@@ -334,6 +334,10 @@ class LivePlanner:
         result['analysis'] = {'status': 'ready', 'backend': model['backend'], 'scenario_count': len(model['scenarios']),
             'assumptions': assumptions, 'limits': model['limitations'], 'coverage': [
                 {'legal': row['legal_joint'], 'screened': row['screened_joint']} for row in model['scenarios']]}
+        if not hp_complete and complete and enemy_complete and own_alive and foe_alive and result['phase'] != 'target_selection':
+            # Current HP must be observed for a joint plan. Retain conditional
+            # damage/speed evidence, but don't label an ineligible plan ready.
+            result['analysis'].update(status='conditional', reason_code='own_hp_unread')
         result['analysis']['tournament_model'] = self.tournaments.metadata()
         result['analysis']['search'] = model.get('search',{})
         if short_clock:
@@ -467,7 +471,7 @@ class LivePlanner:
         elif not foe_alive:
             result['warnings'].insert(0, {'level': 'info', 'text': 'The second opposing slot is unreadable. Paired recommendations are withheld until the active field is confirmed.'})
         elif not hp_complete:
-            result['warnings'].insert(0, {'level': 'info', 'text': 'Current own HP is unreadable. Only conditional options are shown; a paired plan needs a clear HUD.'})
+            result['warnings'].insert(0, {'level': 'info', 'text': 'Current own HP is unreadable. Damage and speed estimates are conditional; a paired plan needs a clear HUD.'})
         if not result['suggestions'] and not manual:
             self.single_options(advisor, result)
         rank_options(result['suggestions'])
