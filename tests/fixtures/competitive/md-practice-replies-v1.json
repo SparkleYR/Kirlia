@@ -1,0 +1,31 @@
+{
+  "protocol": "offline-projected-reply-v1",
+  "base": "c862e8d84477c27aa0bfb4d1bb3b696940623e18",
+  "model_id": "e00e55cd0209c76d26ad1ef267d872f018de4468ccc711c42a5fa9a2dcd11fc1",
+  "rosters": [
+    "defensive-clock-2",
+    "setup-clock-2"
+  ],
+  "seeds": [
+    64109,
+    64151
+  ],
+  "seats": [
+    1,
+    2
+  ],
+  "deadline_ms": 5000,
+  "budget": 8192,
+  "code": {
+    "tools/practice_match.cjs": "996e8b2e520e1ee002d27efd1251799a112f0c59bd5cecf08d545eabdbb36895",
+    "tools/practice_projection.cjs": "ed46bcfc1ffe0577d770474f0db47a55a228742b6676060956bf6450111ce1f6",
+    "tools/practice_reply_search.cjs": "7b954b5338b392aae30ddca1f015cfa1416585734096863e4a05b650b49d29c3",
+    "tools/clock_policy.cjs": "9806f1843e19744bc6d6fead17aa8e016e4a10a1d976fb84035756573811d6c2",
+    "tools/bench_clock_games.cjs": "d103a49df4645c364b417b1739e8cb0ad6f81e285f35c8c5ff96722562bb008b",
+    "tools/clock_watchdog.cjs": "b3d10064b4a23ac68dd6ff595939823d5a0bba83e74dc691b113b4af000d2bea",
+    "tools/bench_frozen_bundle.py": "ee8ce05322166f0389e4c88c1dd7a6c6cbe6c2d99dc674a400228226867d3d02",
+    "tools/bench_public_view.cjs": "eba073a58beb38466b4b3d68e6a601fd41c2369d5777cead94931423b8ff51ab"
+  },
+  "primary": "All paired terminal outcomes including fallback. Both arms use corrected factual projection, same registered teams/frozen forecast, five seconds and 8192 nodes. Only reply/candidate portfolio changes; not an isolated effect of any one move.",
+  "limits": "Two previously unused synthetic roster clusters, two seeds, two seats, fixed leads and reference. Not ranked, no live interface and no physical screen latency."
+}

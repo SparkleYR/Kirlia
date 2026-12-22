@@ -103,6 +103,8 @@ Game frames, OCR diagnostics and the most recent recognized phase frames stay in
 
 ## Research and audited data
 
+[Run a local M-D simulated practice match](docs/MD_SIMULATED_PRACTICE.md) with evidence-based terrain, entry and guard state. Candidate, speed-world and preview experiments remain separate from the connected advisor.
+
 [Review a completed M-D recording](docs/MD_COMPLETED_REPLAY_REVIEW.md): verify Mega form, mirrored switch-in and Protect evidence; compare conditional damage and inspect the paired offline benchmark. No changes to the phone service or default strategy.
 
 The **Your next competitive team** section defaults to **My box · no new recruits**: species are constrained to the saved collection, while current M-C tournament/usage evidence guides sets and public sources supply item acquisition/prices. No shop/stat scan is required. The proposed six changes with the box, budget, pinned core and opposing roster. The [earlier box build](docs/CURRENT_BOX_TEAM.md) is a historical example. Add acquired Pokémon by name to automatically recompute; trial-only entries are excluded. Account scanning remains off by default.

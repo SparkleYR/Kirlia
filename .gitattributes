@@ -34,3 +34,8 @@ tests/fixtures/competitive/md-strategy-factorial*.json text eol=lf
 # Byte-pinned completed-replay experiment contract.
 tests/fixtures/competitive/md-postgame-entry-clock-v1.json text eol=lf
 docs/evidence/postgame-entry-v1.jsonl.gz -text
+
+# Byte-pinned offline practice campaigns.
+tests/fixtures/competitive/md-practice-*-v1.json text eol=lf
+tools/practice_plan_trial.cjs text eol=lf
+docs/evidence/practice-*.jsonl.gz -text

@@ -40,6 +40,7 @@ def review(path, data, review_order=False):
             ledger.turn = turn
             ledger.forms = deepcopy(snap['forms'])
             ledger.mons = deepcopy(snap['pokemon'])
+            ledger.field = deepcopy(snap.get('field',{}))
             ledger.slots = {s:{m['slot']:m['species'] for m in members
                                if m.get('slot') in (0,1) and m.get('species')}
                             for s,members in view['active'].items()}

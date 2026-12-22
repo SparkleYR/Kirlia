@@ -12,6 +12,10 @@ import re
 
 from kirlia.advisor import identifier
 from kirlia.battle_state import GUARDS
+try:
+    from .completed_terrain import TerrainEvidence
+except ImportError:
+    from completed_terrain import TerrainEvidence
 
 
 @contextmanager
@@ -49,6 +53,7 @@ class Evidence:
     """Consume only OCR and same-frame observations already available at a cutoff."""
     def __init__(self, data):
         self.data = data
+        self.terrain = TerrainEvidence(data)
         self.turn = 0
         self.board = {}
         self.roster = {'own': set(), 'opponent': set()}
@@ -109,6 +114,7 @@ class Evidence:
         self.board = pairs
 
     def feed(self, row):
+        self.terrain.feed(row)
         if row['kind'] in ('capture_gap','capture_error'):
             self.board = {}
             self.reactions.clear()
@@ -197,6 +203,8 @@ class Evidence:
         """Apply positive evidence to the postgame advisor's ephemeral ledger only."""
         ledger = advisor.ledger
         changed = []
+        setter=self.terrain.apply(ledger)
+        if setter:changed.append(Proof('terrain','own',setter,0))
         for proof in sorted(self.proofs,key=lambda p:(p.turn,p.kind,p.side,p.actor)):
             kind,side,actor,t = proof.kind,proof.side,proof.actor,proof.turn
             if not t <= ledger.turn or (kind!='mega' and ledger.turn>t+int(kind=='guard')):
