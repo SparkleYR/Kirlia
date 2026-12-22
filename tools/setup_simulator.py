@@ -1,0 +1,49 @@
+"""Acquire and compile the pinned simulator without installing a game server."""
+
+import argparse
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+REVISION = "1242c1e2d9763ba5b85d33f13aecb89bae19ae3d"
+DEFAULT_PATH = ROOT / "out/showdown/simulator"
+
+
+def run(command, cwd=ROOT, **kwargs):
+    subprocess.run(command, cwd=cwd, check=True, **kwargs)
+
+
+def setup(path=DEFAULT_PATH):
+    path = Path(path).resolve()
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        run(["gh", "repo", "clone", "smogon/pokemon-showdown", str(path), "--", "--depth", "1"])
+    revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=path, text=True).strip()
+    if revision != REVISION:
+        dirty = subprocess.check_output(["git", "status", "--porcelain"], cwd=path, text=True)
+        if dirty:
+            raise RuntimeError("Simulator checkout has local changes; use a clean destination")
+        run(["git", "fetch", "origin", REVISION, "--depth", "1"], cwd=path)
+        run(["git", "checkout", "--detach", REVISION], cwd=path)
+    npm = shutil.which("npm.cmd" if os.name == "nt" else "npm")
+    if not npm:
+        raise RuntimeError("Node.js >=22.18 and npm are required")
+    if not (ROOT / "node_modules/esbuild").is_dir():
+        run([npm, "ci", "--ignore-scripts", "--no-audit", "--no-fund"])
+    env = dict(os.environ, NODE_PATH=str(ROOT / "node_modules"))
+    run(["node", "build"], cwd=path, env=env)
+    # The bridge verifies this at startup, together with Git HEAD.
+    (path / "kirlia-runtime.json").write_text(json.dumps({
+        "repository": "smogon/pokemon-showdown", "revision": REVISION,
+        "format_id": "gen9championsvgc2026regmc",
+    }, indent=2) + "\n", encoding="utf-8")
+    print(f"Kirlia simulator ready: {path} ({REVISION})")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--path", type=Path, default=DEFAULT_PATH)
+    setup(parser.parse_args().path)

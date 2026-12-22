@@ -1,0 +1,184 @@
+{
+  "paste": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 21 HP / 32 SpA / 13 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+  "sets": [
+    {
+      "name": "Salamence",
+      "item": "Salamencite",
+      "ability": "Intimidate",
+      "nature": "Timid",
+      "moves": [
+        "Draco Meteor",
+        "Hyper Voice",
+        "Tailwind",
+        "Protect"
+      ],
+      "points": [
+        2,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "stats": [
+        172,
+        139,
+        100,
+        162,
+        100,
+        167
+      ],
+      "mega": {
+        "stats": [
+          172,
+          148,
+          150,
+          172,
+          110,
+          189
+        ],
+        "ability": "Aerilate"
+      }
+    },
+    {
+      "name": "Incineroar",
+      "item": "Sitrus Berry",
+      "ability": "Intimidate",
+      "nature": "Careful",
+      "moves": [
+        "Fake Out",
+        "Flare Blitz",
+        "Darkest Lariat",
+        "Parting Shot"
+      ],
+      "points": [
+        32,
+        0,
+        14,
+        0,
+        20,
+        0
+      ],
+      "stats": [
+        202,
+        135,
+        124,
+        90,
+        143,
+        80
+      ]
+    },
+    {
+      "name": "Rillaboom",
+      "item": "Assault Vest",
+      "ability": "Grassy Surge",
+      "nature": "Adamant",
+      "moves": [
+        "Fake Out",
+        "Grassy Glide",
+        "Wood Hammer",
+        "High Horsepower"
+      ],
+      "points": [
+        29,
+        32,
+        0,
+        0,
+        0,
+        5
+      ],
+      "stats": [
+        204,
+        194,
+        110,
+        72,
+        90,
+        110
+      ]
+    },
+    {
+      "name": "Heatran",
+      "item": "Shuca Berry",
+      "ability": "Flash Fire",
+      "nature": "Modest",
+      "moves": [
+        "Heat Wave",
+        "Earth Power",
+        "Flash Cannon",
+        "Protect"
+      ],
+      "points": [
+        21,
+        0,
+        0,
+        32,
+        0,
+        13
+      ],
+      "stats": [
+        187,
+        99,
+        126,
+        200,
+        126,
+        110
+      ]
+    },
+    {
+      "name": "Primarina",
+      "item": "Leftovers",
+      "ability": "Liquid Voice",
+      "nature": "Modest",
+      "moves": [
+        "Hyper Voice",
+        "Moonblast",
+        "Haze",
+        "Protect"
+      ],
+      "points": [
+        32,
+        0,
+        14,
+        20,
+        0,
+        0
+      ],
+      "stats": [
+        187,
+        84,
+        108,
+        182,
+        136,
+        80
+      ]
+    },
+    {
+      "name": "Sneasler",
+      "item": "White Herb",
+      "ability": "Unburden",
+      "nature": "Jolly",
+      "moves": [
+        "Close Combat",
+        "Dire Claw",
+        "Fake Out",
+        "Protect"
+      ],
+      "points": [
+        2,
+        32,
+        0,
+        0,
+        0,
+        32
+      ],
+      "stats": [
+        157,
+        182,
+        80,
+        54,
+        100,
+        189
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "preview": "4d29662fbdb9404e0645ade195a95d0cea5f9fbda476b058810e3c4695363cd0",
+  "teams": [
+    "5b7b19f2ef5742c5",
+    "903167c3e97a2ffa"
+  ],
+  "chosen": [
+    "1425",
+    "3624"
+  ],
+  "seed": 270309,
+  "gamesPerLine": 128,
+  "lines": {
+    "1245": {
+      "leads": [
+        "Salamence",
+        "Incineroar"
+      ],
+      "trained": 1,
+      "variable": 116
+    },
+    "1425": {
+      "leads": [
+        "Salamence",
+        "Heatran"
+      ],
+      "trained": 29,
+      "variable": 118
+    },
+    "1524": {
+      "leads": [
+        "Salamence",
+        "Primarina"
+      ],
+      "trained": 72,
+      "variable": 113
+    },
+    "2415": {
+      "leads": [
+        "Incineroar",
+        "Heatran"
+      ],
+      "trained": 10,
+      "variable": 92
+    },
+    "2514": {
+      "leads": [
+        "Incineroar",
+        "Primarina"
+      ],
+      "trained": 86,
+      "variable": 115
+    },
+    "4512": {
+      "leads": [
+        "Heatran",
+        "Primarina"
+      ],
+      "trained": 120,
+      "variable": 107
+    }
+  }
+}

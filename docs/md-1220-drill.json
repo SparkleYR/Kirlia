@@ -1,0 +1,236 @@
+{
+  "pelipper archaludon": {
+    "best": "rillaboom sneasler",
+    "fit": {
+      "wins": {
+        "pelipper archaludon|archaludon/basculegion/golisopod/pelipper/raichu/sneasler": {
+          "salamence incineroar": 6,
+          "salamence rillaboom": 0,
+          "salamence heatran": 1,
+          "salamence primarina": 4,
+          "salamence sneasler": 12,
+          "incineroar rillaboom": 6,
+          "incineroar heatran": 8,
+          "incineroar primarina": 1,
+          "incineroar sneasler": 15,
+          "rillaboom heatran": 7,
+          "rillaboom primarina": 1,
+          "rillaboom sneasler": 14,
+          "heatran primarina": 3,
+          "heatran sneasler": 15,
+          "primarina sneasler": 7,
+          "default": 0
+        },
+        "pelipper archaludon|archaludon/charizard/grimmsnarl/pelipper/swampert/venusaur": {
+          "salamence incineroar": 0,
+          "salamence rillaboom": 8,
+          "salamence heatran": 10,
+          "salamence primarina": 9,
+          "salamence sneasler": 0,
+          "incineroar rillaboom": 10,
+          "incineroar heatran": 13,
+          "incineroar primarina": 2,
+          "incineroar sneasler": 10,
+          "rillaboom heatran": 13,
+          "rillaboom primarina": 0,
+          "rillaboom sneasler": 16,
+          "heatran primarina": 8,
+          "heatran sneasler": 3,
+          "primarina sneasler": 0,
+          "default": 8
+        },
+        "pelipper archaludon|archaludon/basculegionf/floetteeternal/overqwil/pelipper/sableye": {
+          "salamence incineroar": 1,
+          "salamence rillaboom": 7,
+          "salamence heatran": 4,
+          "salamence primarina": 1,
+          "salamence sneasler": 0,
+          "incineroar rillaboom": 1,
+          "incineroar heatran": 0,
+          "incineroar primarina": 0,
+          "incineroar sneasler": 4,
+          "rillaboom heatran": 2,
+          "rillaboom primarina": 0,
+          "rillaboom sneasler": 7,
+          "heatran primarina": 2,
+          "heatran sneasler": 0,
+          "primarina sneasler": 0,
+          "default": 7
+        }
+      },
+      "leads": {},
+      "n": 16,
+      "games": 768,
+      "seed": 801991,
+      "stress": false,
+      "invalid": [],
+      "dropped": {},
+      "ties": 0
+    },
+    "fixed": {
+      "wins": {
+        "pelipper archaludon|archaludon/gholdengo/pelipper/sinistcha/staraptor/swampert": {
+          "default": 15,
+          "rillaboom sneasler": 21
+        },
+        "pelipper archaludon|archaludon/basculegion/garchomp/grimmsnarl/metagross/pelipper": {
+          "default": 16,
+          "rillaboom sneasler": 29
+        },
+        "pelipper archaludon|archaludon/basculegion/golisopod/grimmsnarl/pelipper/raichu": {
+          "default": 12,
+          "rillaboom sneasler": 32
+        }
+      },
+      "leads": {},
+      "n": 32,
+      "games": 192,
+      "seed": 801992,
+      "stress": false,
+      "invalid": [],
+      "dropped": {},
+      "ties": 0
+    },
+    "normal": {
+      "wins": {
+        "pelipper archaludon|archaludon/gholdengo/pelipper/sinistcha/staraptor/swampert": {
+          "default": 25,
+          "rillaboom sneasler": 25
+        },
+        "pelipper archaludon|archaludon/basculegion/garchomp/grimmsnarl/metagross/pelipper": {
+          "default": 30,
+          "rillaboom sneasler": 21
+        },
+        "pelipper archaludon|archaludon/basculegion/golisopod/grimmsnarl/pelipper/raichu": {
+          "default": 11,
+          "rillaboom sneasler": 32
+        }
+      },
+      "leads": {},
+      "n": 32,
+      "games": 192,
+      "seed": 801993,
+      "stress": false,
+      "invalid": [],
+      "dropped": {},
+      "ties": 0
+    }
+  },
+  "whimsicott regidrago": {
+    "best": "heatran primarina",
+    "fit": {
+      "wins": {
+        "whimsicott regidrago|charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": {
+          "salamence incineroar": 0,
+          "salamence rillaboom": 5,
+          "salamence heatran": 3,
+          "salamence primarina": 8,
+          "salamence sneasler": 1,
+          "incineroar rillaboom": 4,
+          "incineroar heatran": 0,
+          "incineroar primarina": 9,
+          "incineroar sneasler": 1,
+          "rillaboom heatran": 13,
+          "rillaboom primarina": 14,
+          "rillaboom sneasler": 3,
+          "heatran primarina": 13,
+          "heatran sneasler": 8,
+          "primarina sneasler": 13,
+          "default": 3
+        },
+        "whimsicott regidrago|floetteeternal/kingambit/regidrago/rillaboom/sneasler/whimsicott": {
+          "salamence incineroar": 7,
+          "salamence rillaboom": 6,
+          "salamence heatran": 9,
+          "salamence primarina": 7,
+          "salamence sneasler": 5,
+          "incineroar rillaboom": 0,
+          "incineroar heatran": 0,
+          "incineroar primarina": 6,
+          "incineroar sneasler": 9,
+          "rillaboom heatran": 11,
+          "rillaboom primarina": 5,
+          "rillaboom sneasler": 5,
+          "heatran primarina": 9,
+          "heatran sneasler": 12,
+          "primarina sneasler": 6,
+          "default": 5
+        },
+        "whimsicott regidrago|indeedeef/meganium/metagross/regidrago/sneasler/whimsicott": {
+          "salamence incineroar": 2,
+          "salamence rillaboom": 2,
+          "salamence heatran": 7,
+          "salamence primarina": 15,
+          "salamence sneasler": 1,
+          "incineroar rillaboom": 4,
+          "incineroar heatran": 8,
+          "incineroar primarina": 14,
+          "incineroar sneasler": 6,
+          "rillaboom heatran": 11,
+          "rillaboom primarina": 14,
+          "rillaboom sneasler": 4,
+          "heatran primarina": 16,
+          "heatran sneasler": 14,
+          "primarina sneasler": 12,
+          "default": 7
+        }
+      },
+      "leads": {},
+      "n": 16,
+      "games": 768,
+      "seed": 801991,
+      "stress": false,
+      "invalid": [],
+      "dropped": {},
+      "ties": 0
+    },
+    "fixed": {
+      "wins": {
+        "whimsicott regidrago|basculegion/gholdengo/incineroar/raichu/regidrago/whimsicott": {
+          "default": 26,
+          "heatran primarina": 32
+        },
+        "whimsicott regidrago|charizard/regidrago/registeel/rillaboom/terrakion/whimsicott": {
+          "default": 17,
+          "heatran primarina": 28
+        },
+        "whimsicott regidrago|gardevoir/heatran/indeedeef/regidrago/staraptor/whimsicott": {
+          "default": 17,
+          "heatran primarina": 19
+        }
+      },
+      "leads": {},
+      "n": 32,
+      "games": 192,
+      "seed": 801992,
+      "stress": false,
+      "invalid": [],
+      "dropped": {},
+      "ties": 0
+    },
+    "normal": {
+      "wins": {
+        "whimsicott regidrago|basculegion/gholdengo/incineroar/raichu/regidrago/whimsicott": {
+          "default": 25,
+          "heatran primarina": 25
+        },
+        "whimsicott regidrago|charizard/regidrago/registeel/rillaboom/terrakion/whimsicott": {
+          "default": 31,
+          "heatran primarina": 31
+        },
+        "whimsicott regidrago|gardevoir/heatran/indeedeef/regidrago/staraptor/whimsicott": {
+          "default": 20,
+          "heatran primarina": 14
+        }
+      },
+      "leads": {},
+      "n": 32,
+      "games": 192,
+      "seed": 801993,
+      "stress": false,
+      "invalid": [],
+      "dropped": {},
+      "ties": 0
+    }
+  }
+}

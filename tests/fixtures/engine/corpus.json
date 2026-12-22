@@ -1,0 +1,578 @@
+{
+  "schema": 1,
+  "population": "synthetic_contract",
+  "rules": {
+    "regulation": "M-D",
+    "patch": "1.3.0",
+    "format": "doubles",
+    "sheet_mode": "closed"
+  },
+  "cutoffs_utc": {
+    "eligibility": "2026-12-02T07:00:00Z",
+    "development": "2026-12-02T12:00:00Z",
+    "calibration": "2026-12-02T18:00:00Z",
+    "test": "2026-12-03T00:00:00Z"
+  },
+  "sealed": false,
+  "records": [
+    {
+      "id": "train1",
+      "group": "train1",
+      "played_at": "2026-12-02T08:00:00Z",
+      "source": "authored_fixture",
+      "sheet_mode": "closed",
+      "decisions": [
+        {
+          "input": {
+            "turn": 4,
+            "active": [
+              "left",
+              "right"
+            ],
+            "visible": [
+              "opening",
+              "left hp 100%",
+              "right hp 1%"
+            ],
+            "private_sheet": false
+          },
+          "joint_training": {
+            "features": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ]
+            ],
+            "compatible": [
+              0,
+              1,
+              2
+            ]
+          },
+          "submitted_set": {
+            "id": "chomp",
+            "species": "garchomp",
+            "ability": "roughskin",
+            "item": "softsand",
+            "moves": [
+              "stompingtantrum",
+              "dragonclaw",
+              "rockslide",
+              "protect"
+            ],
+            "points": {
+              "atk": 32,
+              "spe": 32,
+              "hp": 2
+            },
+            "nature": "jolly"
+          }
+        }
+      ]
+    },
+    {
+      "id": "train2",
+      "group": "train2",
+      "played_at": "2026-12-02T09:00:00Z",
+      "source": "authored_fixture",
+      "sheet_mode": "closed",
+      "decisions": [
+        {
+          "input": {
+            "turn": 4,
+            "active": [
+              "left",
+              "right"
+            ],
+            "visible": [
+              "opening",
+              "left hp 100%",
+              "right hp 1%"
+            ],
+            "private_sheet": false
+          },
+          "joint_training": {
+            "features": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ]
+            ],
+            "compatible": [
+              0
+            ]
+          },
+          "submitted_set": {
+            "id": "p",
+            "species": "primarina",
+            "ability": "liquidvoice",
+            "item": "sitrusberry",
+            "moves": [
+              "moonblast",
+              "hypervoice",
+              "protect",
+              "helpinghand"
+            ],
+            "points": {
+              "hp": 32,
+              "spa": 32,
+              "spe": 2
+            },
+            "nature": "modest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dev1",
+      "group": "dev1",
+      "played_at": "2026-12-02T14:00:00Z",
+      "source": "authored_fixture",
+      "sheet_mode": "closed",
+      "decisions": [
+        {
+          "input": {
+            "turn": 4,
+            "active": [
+              "left",
+              "right"
+            ],
+            "visible": [
+              "opening",
+              "left hp 100%",
+              "right hp 1%"
+            ],
+            "private_sheet": false
+          },
+          "joint_training": {
+            "features": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ]
+            ],
+            "compatible": [
+              0,
+              1,
+              2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cal1",
+      "group": "cal1",
+      "played_at": "2026-12-02T19:00:00Z",
+      "source": "authored_fixture",
+      "sheet_mode": "closed",
+      "decisions": [
+        {
+          "input": {
+            "turn": 4,
+            "active": [
+              "left",
+              "right"
+            ],
+            "visible": [
+              "opening",
+              "left hp 100%",
+              "right hp 1%"
+            ],
+            "private_sheet": false
+          },
+          "joint_training": {
+            "features": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ]
+            ],
+            "compatible": [
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "test1",
+      "group": "test1",
+      "played_at": "2026-12-03T01:00:00Z",
+      "source": "authored_fixture",
+      "sheet_mode": "closed",
+      "decisions": [
+        {
+          "input": {
+            "turn": 4,
+            "active": [
+              "left",
+              "right"
+            ],
+            "visible": [
+              "opening",
+              "left hp 100%",
+              "right hp 1%"
+            ],
+            "private_sheet": false
+          },
+          "joint_training": {
+            "features": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ]
+            ],
+            "compatible": [
+              0,
+              1,
+              2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "test2",
+      "group": "test2",
+      "played_at": "2026-12-03T02:00:00Z",
+      "source": "authored_fixture",
+      "sheet_mode": "closed",
+      "decisions": [
+        {
+          "input": {
+            "turn": 4,
+            "active": [
+              "left",
+              "right"
+            ],
+            "visible": [
+              "opening",
+              "left hp 100%",
+              "right hp 1%"
+            ],
+            "private_sheet": false
+          },
+          "joint_training": {
+            "features": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ]
+            ],
+            "compatible": [
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": "Authored fixture feature rows. First, Protect is observed and the other choice is censored. The three Protect-compatible pairs are indices 0–2. One case has an exact synthetic label. Positions are engineered for interfaces and independent mechanical assertions, not strategic test labels."
+}

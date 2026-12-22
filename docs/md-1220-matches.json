@@ -1,0 +1,49 @@
+{
+  "preview_sha256": "46fe4f7cafa5b04fd9cff991fbb894e327d12554d9610ecff836f529e5575f34",
+  "actor_sha256": "0266b438af56159c8c0dbdd09202860bc3f38c0a9ebbc6eb52201593dcebcacb",
+  "base_sha256": "4d29662fbdb9404e0645ade195a95d0cea5f9fbda476b058810e3c4695363cd0",
+  "prior": {
+    "changed_four": 2648,
+    "changed_leads": 2779,
+    "seed": 922004,
+    "pairs": 1536,
+    "games": 3072,
+    "attempted": 3072,
+    "excluded": [],
+    "wins": 1526,
+    "ties": 0,
+    "paired_interval": [
+      0.484375,
+      0.5094401041666666
+    ],
+    "sweeps": 187,
+    "splits": 1152,
+    "losses_both": 197,
+    "decisions": 16018,
+    "non_heuristic": 6157,
+    "turns": 16018,
+    "trap_reselections": 0
+  },
+  "prior_defensive": {
+    "changed_four": 2653,
+    "changed_leads": 2805,
+    "seed": 922005,
+    "pairs": 1536,
+    "games": 3072,
+    "attempted": 3072,
+    "excluded": [],
+    "wins": 1532,
+    "ties": 0,
+    "paired_interval": [
+      0.486328125,
+      0.5110677083333334
+    ],
+    "sweeps": 186,
+    "splits": 1160,
+    "losses_both": 190,
+    "decisions": 17579,
+    "non_heuristic": 6025,
+    "turns": 17578,
+    "trap_reselections": 1
+  }
+}

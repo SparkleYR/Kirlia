@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-10-29",
+  "current_regulation": "M-C",
+  "regulation_start": "2026-09-09T02:00:00+00:00",
+  "current_patch": "1.2.2",
+  "current_patch_date": "2026-10-07",
+  "sources": [
+    "https://www.nintendo.com/de-de/Support/Kaufe-und-Mitgliedschaften/Spiele/Aktualisierung-von-Pokemon-Champions-3079895.html",
+    "https://champions-news.pokemon-home.com/en/page/816.html",
+    "https://news.pokemon-home.com/en/page/776.html"
+  ],
+  "patches": [
+    {"version":"1.2.2","date":"2026-10-07","changes":"Unspecified bug fixes; do not assume all older action outcomes are identical."},
+    {"version":"1.2.0","date":"2026-09-09","regulation":"M-C","removed_moves":{"politoed":["pound"],"archaludon":["mirrorcoat","metalburst"]},"enabled_moves":["slash"],"battle_pp":{"wish":{"old":12,"new":8},"strengthsap":{"old":12,"new":8}},"new_mega_forms":["absolmegaz","salamencemega","garchompmegaz","lucariomegaz","golisopodmega","baxcaliburmega"]},
+    {"version":"1.1.0","date":"2026-06-17","regulation":"M-B","changes":"Roster/item expansion; older regulation is a separate domain, not relabeled current action data."}
+  ],
+  "policy":"Current M-C standard-event sets train current priors after legality checks. Pre-1.2.2 M-C sets are downweighted; their action outcomes require patch review. M-B/M-A and custom formats are archived transfer candidates, never automatically treated as current M-C actions. Patch dates inferred from event dates do not prove the exact software revision."
+}

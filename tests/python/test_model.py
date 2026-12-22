@@ -1,4 +1,7 @@
 import unittest
+import importlib.util
+if importlib.util.find_spec("torch") is None:
+    raise unittest.SkipTest("Optional neural prototype requires PyTorch; core VGC training is tested separately")
 import torch
 from kirlia.model import TransformerActorCritic
 

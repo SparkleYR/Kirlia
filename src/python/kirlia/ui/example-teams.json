@@ -1,0 +1,18 @@
+[
+  [
+    {"species":"Charizard","ability":"Blaze","item":"Charizardite Y","nature":"Timid","evs":{"spa":32,"spe":32,"hp":2},"moves":["Heat Wave","Air Slash","Solar Beam","Protect"]},
+    {"species":"Garchomp","ability":"Rough Skin","item":"Life Orb","nature":"Jolly","evs":{"atk":32,"spe":32,"hp":2},"moves":["Earthquake","Dragon Claw","Rock Slide","Protect"]},
+    {"species":"Incineroar","ability":"Intimidate","item":"Sitrus Berry","nature":"Careful","evs":{"hp":32,"spd":32,"def":2},"moves":["Fake Out","Flare Blitz","Darkest Lariat","Parting Shot"]},
+    {"species":"Whimsicott","ability":"Prankster","item":"Focus Sash","nature":"Timid","evs":{"hp":32,"spe":32,"spa":2},"moves":["Tailwind","Moonblast","Taunt","Protect"]},
+    {"species":"Gholdengo","ability":"Good as Gold","item":"Choice Scarf","nature":"Modest","evs":{"spa":32,"spe":32,"hp":2},"moves":["Make It Rain","Shadow Ball","Thunderbolt","Trick"]},
+    {"species":"Rillaboom","ability":"Grassy Surge","item":"Miracle Seed","nature":"Adamant","evs":{"hp":32,"atk":32,"spd":2},"moves":["Fake Out","Grassy Glide","Wood Hammer","U-turn"]}
+  ],
+  [
+    {"species":"Tyranitar","ability":"Sand Stream","item":"Tyranitarite","nature":"Adamant","evs":{"hp":32,"atk":32,"spd":2},"moves":["Rock Slide","Crunch","Low Kick","Protect"]},
+    {"species":"Excadrill","ability":"Sand Rush","item":"Focus Sash","nature":"Jolly","evs":{"atk":32,"spe":32,"hp":2},"moves":["Earthquake","Iron Head","Rock Slide","Protect"]},
+    {"species":"Gyarados","ability":"Intimidate","item":"Sitrus Berry","nature":"Adamant","evs":{"atk":32,"spe":32,"hp":2},"moves":["Waterfall","Taunt","Dragon Dance","Protect"]},
+    {"species":"Rotom-Wash","ability":"Levitate","item":"Leftovers","nature":"Modest","evs":{"hp":32,"spa":32,"def":2},"moves":["Hydro Pump","Thunderbolt","Will-O-Wisp","Protect"]},
+    {"species":"Sinistcha","ability":"Hospitality","item":"Rocky Helmet","nature":"Sassy","evs":{"hp":32,"spd":32,"def":2},"moves":["Matcha Gotcha","Rage Powder","Life Dew","Protect"]},
+    {"species":"Sylveon","ability":"Pixilate","item":"Fairy Feather","nature":"Modest","evs":{"hp":32,"spa":32,"def":2},"moves":["Hyper Voice","Moonblast","Quick Attack","Protect"]}
+  ]
+]

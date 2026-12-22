@@ -1,0 +1,14 @@
+{
+  "reviewed_on":"2026-10-29",
+  "source":"https://www.serebii.net/pokemonchampions/items.shtml",
+  "shop_source":"https://bulbapedia.bulbagarden.net/wiki/Shop_(Champions)",
+  "starting_items":["choicescarf","focussash","sitrusberry","leftovers"],
+  "shop_prices":{
+    "lifeorb":1000,"expertbelt":1000,"wiseglasses":700,"muscleband":700,
+    "fairyfeather":700,"mysticwater":700,"miracleseed":700,"charcoal":700,"magnet":700,"lightclay":1000,
+    "mentalherb":1000,"ejectbutton":700,"airballoon":1000,"widelens":700,
+    "chopleberry":400,"habanberry":400,"colburberry":400,"babiriberry":400,"roseliberry":400,
+    "dragoninite":2000,"gardevoirite":2000,"scizorite":2000,"skarmorite":2000,"starminite":2000,
+    "drampanite":2000,"abomasite":2000
+  }
+}

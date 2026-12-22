@@ -30,3 +30,11 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+
+# SQLite runtime sidecars (the database itself remains versioned)
+*.db-shm
+*.db-wal
+
+# JavaScript runtime/build dependencies
+node_modules/
+npm-debug.log*

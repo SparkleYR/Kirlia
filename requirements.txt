@@ -1,12 +1,3 @@
-torch>=2.0
-ray[rllib]>=2.6
-pybind11>=2.11
-scipy>=1.10
-numpy>=1.24
-fastapi>=0.100
-gymnasium
-redis
-beautifulsoup4
-requests
-uvicorn
-websockets
+# Core simulator, study app and linear training baseline use Python stdlib.
+# Optional research dependencies: pip install -e '.[neural,distributed,native,dev]'
+-e .

@@ -1,0 +1,55 @@
+{
+  "id":"mc-sun-balance-2026-10",
+  "format":"gen9championsvgc2026regmc",
+  "reviewed_on":"2026-10-29",
+  "name":"Build this: Mega Charizard Y Sun balance",
+  "rationale":"A coherent six that won Louisville on October 11, with repeated support in the current-regulation community tournament corpus. Sun offense, Intimidate positioning and a selective Trick Room option give two ways to play.",
+  "set_basis":"Moves, items and abilities come from one complete, correlated community tournament template. Nature/stat-point choices are recommended usage-based adaptations, not Joseph Ugarte's unpublished exact spreads.",
+  "team":[
+    {"species":"charizard","item":"charizarditey","ability":"blaze","nature":"Modest","evs":{"hp":2,"spa":32,"spe":32},"moves":["ancientpower","heatwave","protect","weatherball"],"role":"Mega evolve for Drought; spread Fire pressure and single-target Weather Ball. Ancient Power covers opposing Charizard.","mega_ability":"Drought"},
+    {"species":"garchomp","item":"choicescarf","ability":"roughskin","nature":"Adamant","evs":{"hp":2,"atk":32,"spe":32},"moves":["dragonclaw","earthquake","rockslide","stompingtantrum"],"role":"Fast physical pressure. Choose the locked move carefully; Stomping Tantrum avoids hitting a grounded partner."},
+    {"species":"incineroar","item":"chopleberry","ability":"intimidate","nature":"Adamant","evs":{"hp":32,"atk":32,"spd":2},"moves":["darkestlariat","fakeout","flareblitz","partingshot"],"role":"Intimidate and Fake Out create positioning turns; Parting Shot cycles pressure. Chople softens a super-effective Fighting hit."},
+    {"species":"farigiraf","item":"sitrusberry","ability":"armortail","nature":"Bold","evs":{"hp":27,"def":20,"spd":19},"moves":["helpinghand","psychic","thunderbolt","trickroom"],"role":"Armor Tail protects your side from opposing priority while active. Helping Hand supports damage; Trick Room reverses unfavorable speed order."},
+    {"species":"sylveon","item":"fairyfeather","ability":"pixilate","nature":"Modest","evs":{"hp":32,"def":2,"spa":32},"moves":["detect","hypervoice","moonblast","yawn"],"role":"Bulky Fairy spread pressure and a slower damage option. Yawn pressures switches; Detect stalls dangerous field turns."},
+    {"species":"venusaur","item":"focussash","ability":"chlorophyll","nature":"Modest","evs":{"hp":2,"spa":32,"spe":32},"moves":["leafstorm","protect","sleeppowder","sludgebomb"],"role":"Chlorophyll supplies speed in Sun; threaten Water/Fairy targets and use Sleep Powder selectively."}
+  ],
+  "item_sources":{
+    "charizarditey":{"acquisition":"Frontier Shop","price_vp":2000,"source":"https://bulbapedia.bulbagarden.net/wiki/Shop_(Champions)"},
+    "chopleberry":{"acquisition":"Frontier Shop","price_vp":400,"source":"https://bulbapedia.bulbagarden.net/wiki/Shop_(Champions)"},
+    "fairyfeather":{"acquisition":"Frontier Shop","price_vp":700,"source":"https://bulbapedia.bulbagarden.net/wiki/Shop_(Champions)"},
+    "choicescarf":{"acquisition":"Available from the beginning","price_vp":null,"source":"https://www.serebii.net/pokemonchampions/items.shtml"},
+    "sitrusberry":{"acquisition":"Available from the beginning","price_vp":null,"source":"https://www.serebii.net/pokemonchampions/items.shtml"},
+    "focussash":{"acquisition":"Available from the beginning","price_vp":null,"source":"https://www.serebii.net/pokemonchampions/items.shtml"}
+  },
+  "selection_modes":[
+    {"name":"Default Sun pressure","lead":["charizard","venusaur"],"back":["incineroar","garchomp"],"when":"Start here when the opposing preview does not demand the slower mode. Preserve Charizard to reset Sun after opposing weather."},
+    {"name":"Priority protection / slower positioning","lead":["incineroar","farigiraf"],"back":["charizard","sylveon"],"when":"Consider against priority-heavy offense or faster opposing speed control. Set Trick Room only when your selected four benefit; it can hurt Charizard."}
+  ],
+  "game_plan":[
+    "Choose four at preview. Start with Charizard + Venusaur and Incineroar + Garchomp behind, then adapt to weather, Rock pressure and opposing speed control.",
+    "Mega evolve Charizard to establish Sun. Venusaur gains speed; use Protect, Fake Out and Parting Shot to create safe attacking turns.",
+    "Against priority pressure or an unfavorable speed matchup, consider Farigiraf + Sylveon instead of the fast pair. Armor Tail only works while Farigiraf remains active."
+  ],
+  "warnings":[
+    "Earthquake hits grounded allies. Charizard is immune through Flying typing; otherwise choose Stomping Tantrum or a safe partner action.",
+    "Choice Scarf locks Garchomp into its selected move until it switches. It has no Protect on this set.",
+    "Opposing weather removes Chlorophyll's Sun boost and changes Weather Ball. Do not assume a speed advantage after rain or snow enters.",
+    "Sleep Powder can miss and fails against Grass types, Overcoat and Safety Goggles; grounded targets in Electric Terrain cannot be put to sleep, and Misty Terrain blocks their major status conditions.",
+    "Rock pressure is dangerous for Charizard. Wide Guard can stop Heat Wave, Hyper Voice, Earthquake and Rock Slide; single-target attacks remain options.",
+    "This is a recommended competitive baseline, not a measured best team or an expert-level guarantee. Open-team events and closed-sheet ranked matches differ."
+  ],
+  "sources":[
+    {"title":"Louisville: Joseph Ugarte's winning six, 10–11 October 2026","url":"https://victoryroad.pro/2027-louisville/","kind":"major_event_result"},
+    {"title":"Champions M-C September 2026 usage, 1630 cutoff","url":"https://www.smogon.com/stats/2026-09/chaos/gen9championsvgc2026regmc-1630.json","kind":"stat_point_baseline"},
+    {"title":"Frontier Shop catalog and prices","url":"https://bulbapedia.bulbagarden.net/wiki/Shop_(Champions)","kind":"public_item_catalog"},
+    {"title":"Champions item acquisition","url":"https://www.serebii.net/pokemonchampions/items.shtml","kind":"public_item_catalog"}
+  ],
+  "replica_alternative":{
+    "name":"Kyle Livinghouse — Puebla winner, 25 October 2026",
+    "species":["charizard","froslass","sneasler","kingambit","whimsicott","garchomp"],
+    "codes":["0QK4A","B237U"],
+    "source":"https://victoryroad.pro/2027-puebla/",
+    "instructions":"Use a published Replica code in Training for the exact champion build. You need the Pokémon and items, and VP for training. Codes were published with the result; in-game validity has not been checked. This is a different six from the default Sun balance team.",
+    "mechanics_source":"https://www.serebii.net/pokemonchampions/replicateams.shtml"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "actor_sha256": "0266b438af56159c8c0dbdd09202860bc3f38c0a9ebbc6eb52201593dcebcacb",
+  "round": 6,
+  "original": {
+    "seed": 199101,
+    "pairs": 1536,
+    "games": 3072,
+    "attempted": 3072,
+    "excluded": [],
+    "wins": 1651,
+    "ties": 0,
+    "paired_interval": [
+      0.5237630208333334,
+      0.5514404296874998
+    ],
+    "sweeps": 298,
+    "splits": 1055,
+    "losses_both": 183,
+    "decisions": 16446,
+    "non_heuristic": 6683,
+    "turns": 16445,
+    "trap_reselections": 3
+  },
+  "untrained": {
+    "seed": 199101,
+    "pairs": 1536,
+    "games": 3072,
+    "attempted": 3072,
+    "excluded": [],
+    "wins": 1622,
+    "ties": 0,
+    "paired_interval": [
+      0.5152994791666666,
+      0.541015625
+    ],
+    "sweeps": 256,
+    "splits": 1110,
+    "losses_both": 170,
+    "decisions": 16424,
+    "non_heuristic": 6644,
+    "turns": 16423,
+    "trap_reselections": 3
+  }
+}

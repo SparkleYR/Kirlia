@@ -1,6 +1,8 @@
 #include "battle.h"
 #include <sqlite3.h>
 #include <cstring>
+#include <cstdio>
+#include <cstdlib>
 #include <stdexcept>
 #include <algorithm>
 

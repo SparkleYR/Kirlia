@@ -1,0 +1,334 @@
+{
+  "schema": 1,
+  "rules": {
+    "regulation": "M-D",
+    "patch": "1.3.0",
+    "format": "doubles",
+    "sheet_mode": "open"
+  },
+  "perspective": "p1",
+  "own_sheet": [
+    {
+      "id": "chomp",
+      "species": "garchomp",
+      "ability": "roughskin",
+      "item": "softsand",
+      "moves": [
+        "stompingtantrum",
+        "dragonclaw",
+        "rockslide",
+        "protect"
+      ],
+      "points": {
+        "atk": 32,
+        "spe": 32,
+        "hp": 2
+      },
+      "nature": "jolly"
+    },
+    {
+      "id": "p",
+      "species": "primarina",
+      "ability": "liquidvoice",
+      "item": "sitrusberry",
+      "moves": [
+        "moonblast",
+        "hypervoice",
+        "protect",
+        "helpinghand"
+      ],
+      "points": {
+        "hp": 32,
+        "spa": 32,
+        "spe": 2
+      },
+      "nature": "modest"
+    },
+    {
+      "id": "s",
+      "species": "scizor",
+      "ability": "technician",
+      "item": "lifeorb",
+      "moves": [
+        "xscissor",
+        "uturn",
+        "bulletpunch",
+        "protect"
+      ],
+      "points": {
+        "atk": 32,
+        "hp": 32,
+        "spe": 2
+      },
+      "nature": "adamant"
+    },
+    {
+      "id": "e",
+      "species": "emolga",
+      "ability": "motordrive",
+      "item": "focussash",
+      "moves": [
+        "tailwind",
+        "nuzzle",
+        "voltswitch",
+        "protect"
+      ],
+      "points": {
+        "hp": 32,
+        "spe": 32,
+        "spd": 2
+      },
+      "nature": "timid"
+    },
+    {
+      "id": "u",
+      "species": "umbreon",
+      "ability": "innerfocus",
+      "item": "leftovers",
+      "moves": [
+        "foulplay",
+        "wonderroom",
+        "helpinghand",
+        "protect"
+      ],
+      "points": {
+        "hp": 32,
+        "def": 17,
+        "spd": 17
+      },
+      "nature": "calm"
+    },
+    {
+      "id": "g",
+      "species": "greninjabond",
+      "ability": "battlebond",
+      "item": "mentalherb",
+      "moves": [
+        "hydropump",
+        "darkpulse",
+        "protect",
+        "uturn"
+      ],
+      "points": {
+        "hp": 32,
+        "spa": 32,
+        "spe": 2
+      },
+      "nature": "modest"
+    }
+  ],
+  "preview": {
+    "p1": [
+      {
+        "id": "chomp",
+        "species": "garchomp"
+      },
+      {
+        "id": "p",
+        "species": "primarina"
+      },
+      {
+        "id": "s",
+        "species": "scizor"
+      },
+      {
+        "id": "e",
+        "species": "emolga"
+      },
+      {
+        "id": "u",
+        "species": "umbreon"
+      },
+      {
+        "id": "g",
+        "species": "greninjabond"
+      }
+    ],
+    "p2": [
+      {
+        "id": "h",
+        "species": "heatran",
+        "shared": {
+          "ability": "flashfire",
+          "moves": [
+            "heatwave",
+            "earthpower",
+            "protect",
+            "flashcannon"
+          ]
+        }
+      },
+      {
+        "id": "l",
+        "species": "latias",
+        "shared": {
+          "ability": "levitate",
+          "moves": [
+            "psychic",
+            "dragonpulse",
+            "protect",
+            "tailwind"
+          ],
+          "item": "colburberry"
+        }
+      },
+      {
+        "id": "sin",
+        "species": "sinistcha",
+        "shared": {
+          "ability": "hospitality",
+          "moves": [
+            "ragepowder",
+            "matchagotcha",
+            "protect",
+            "trickroom"
+          ],
+          "item": "rockyhelmet"
+        }
+      },
+      {
+        "id": "r",
+        "species": "rillaboom",
+        "shared": {
+          "ability": "grassysurge",
+          "moves": [
+            "fakeout",
+            "woodhammer",
+            "grassyglide",
+            "uturn"
+          ],
+          "item": "miracleseed"
+        }
+      },
+      {
+        "id": "f",
+        "species": "farigiraf",
+        "shared": {
+          "ability": "armortail",
+          "moves": [
+            "psychic",
+            "hypervoice",
+            "trickroom",
+            "protect"
+          ],
+          "item": "sitrusberry"
+        }
+      },
+      {
+        "id": "d",
+        "species": "dondozo",
+        "shared": {
+          "ability": "unaware",
+          "moves": [
+            "orderup",
+            "wavecrash",
+            "protect",
+            "earthquake"
+          ],
+          "item": "leftovers"
+        }
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "e1",
+      "at": "2026-12-03T06:00:01Z",
+      "kind": "enter",
+      "side": "p1",
+      "slot": 0,
+      "roster": "chomp",
+      "facts": {
+        "hp": [
+          1,
+          1
+        ],
+        "protect_streak": 0,
+        "fresh": true
+      }
+    },
+    {
+      "id": "e2",
+      "at": "2026-12-03T06:00:02Z",
+      "kind": "enter",
+      "side": "p1",
+      "slot": 1,
+      "roster": "p",
+      "facts": {
+        "hp": [
+          1,
+          1
+        ],
+        "protect_streak": 0,
+        "fresh": true
+      }
+    },
+    {
+      "id": "e3",
+      "at": "2026-12-03T06:00:03Z",
+      "kind": "enter",
+      "side": "p2",
+      "slot": 0,
+      "roster": "h",
+      "facts": {
+        "hp": [
+          0.99,
+          1
+        ]
+      }
+    },
+    {
+      "id": "e4",
+      "at": "2026-12-03T06:00:04Z",
+      "kind": "enter",
+      "side": "p2",
+      "slot": 1,
+      "roster": "l",
+      "facts": {
+        "hp": [
+          0.99,
+          1
+        ]
+      }
+    },
+    {
+      "id": "e5",
+      "at": "2026-12-03T06:00:05Z",
+      "kind": "mega_budget",
+      "side": "p1",
+      "used": false
+    },
+    {
+      "id": "e6",
+      "at": "2026-12-03T06:00:06Z",
+      "kind": "request",
+      "side": "p1",
+      "audience": "p1",
+      "request": {
+        "kind": "turn",
+        "selected": [
+          "chomp",
+          "p",
+          "s",
+          "e"
+        ],
+        "state_complete": true
+      }
+    },
+    {
+      "id": "e7",
+      "at": "2026-12-03T06:00:07Z",
+      "kind": "reveal",
+      "side": "p2",
+      "slot": 0,
+      "roster": "h",
+      "field": "item",
+      "value": "airballoon",
+      "original": true,
+      "audience": "p2"
+    }
+  ],
+  "budget": {
+    "advice_replies": 128
+  }
+}

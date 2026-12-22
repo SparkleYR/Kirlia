@@ -1,5 +1,12 @@
 # POKÉMON CHAMPIONS 1v1 RANKED AI ASSISTANT — IMPLEMENTATION PLAN
 
+> **Historical Singles design.** As of 28 October 2026, the implementation
+> priority is **VGC Doubles**. See [the current audit](docs/PROJECT_AUDIT_2026-10-28.md)
+> and [VGC roadmap](docs/VGC_ROADMAP.md). The completion percentages and test
+> claims below have not been revalidated as current game compatibility.
+> Subsequent VGC implementation is tracked in
+> [IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md).
+
 > **Codename:** Kirlia  
 > **Document Version:** 1.0  
 > **Date:** 2026-06-18  

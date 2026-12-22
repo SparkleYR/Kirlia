@@ -1,0 +1,616 @@
+{
+  "height": 1272,
+  "lines": [
+    {
+      "text": "Done",
+      "words": [
+        {
+          "y": 1107.0,
+          "height": 22.77777777777778,
+          "width": 68.33333333333333,
+          "text": "Done",
+          "x": 730.1111111111111
+        }
+      ]
+    },
+    {
+      "text": "00:37",
+      "words": [
+        {
+          "y": 47,
+          "height": 35,
+          "width": 109,
+          "text": "00:37",
+          "x": 656
+        }
+      ]
+    },
+    {
+      "text": "Ranked Battles",
+      "words": [
+        {
+          "y": 32,
+          "height": 35,
+          "width": 106,
+          "text": "Ranked",
+          "x": 1163
+        },
+        {
+          "y": 32,
+          "height": 35,
+          "width": 97,
+          "text": "Battles",
+          "x": 1279
+        }
+      ]
+    },
+    {
+      "text": "Select 4 Po",
+      "words": [
+        {
+          "y": 264,
+          "height": 37,
+          "width": 94,
+          "text": "Select",
+          "x": 1094
+        },
+        {
+          "y": 266,
+          "height": 33,
+          "width": 20,
+          "text": "4",
+          "x": 1200
+        },
+        {
+          "y": 266,
+          "height": 35,
+          "width": 36,
+          "text": "Po",
+          "x": 1234
+        }
+      ]
+    },
+    {
+      "text": "to send into battle.",
+      "words": [
+        {
+          "y": 323,
+          "height": 31,
+          "width": 32,
+          "text": "to",
+          "x": 1092
+        },
+        {
+          "y": 318,
+          "height": 36,
+          "width": 72,
+          "text": "send",
+          "x": 1136
+        },
+        {
+          "y": 318,
+          "height": 36,
+          "width": 59,
+          "text": "into",
+          "x": 1221
+        },
+        {
+          "y": 318,
+          "height": 36,
+          "width": 99,
+          "text": "battle.",
+          "x": 1294
+        }
+      ]
+    },
+    {
+      "text": "Double Battle",
+      "words": [
+        {
+          "y": 32,
+          "height": 35,
+          "width": 105,
+          "text": "Double",
+          "x": 1439
+        },
+        {
+          "y": 32,
+          "height": 35,
+          "width": 86,
+          "text": "Battle",
+          "x": 1554
+        }
+      ]
+    },
+    {
+      "text": "Kleavor",
+      "words": [
+        {
+          "y": 206,
+          "height": 29,
+          "width": 96,
+          "text": "Kleavor",
+          "x": 442
+        }
+      ]
+    },
+    {
+      "text": "Focus Sash",
+      "words": [
+        {
+          "y": 262,
+          "height": 26,
+          "width": 62,
+          "text": "Focus",
+          "x": 495
+        },
+        {
+          "y": 261,
+          "height": 27,
+          "width": 50,
+          "text": "Sash",
+          "x": 566
+        }
+      ]
+    },
+    {
+      "text": "Scizor",
+      "words": [
+        {
+          "y": 355,
+          "height": 29,
+          "width": 76,
+          "text": "Scizor",
+          "x": 441
+        }
+      ]
+    },
+    {
+      "text": "O Scizorite",
+      "words": [
+        {
+          "y": 404,
+          "height": 34,
+          "width": 35,
+          "text": "O",
+          "x": 444
+        },
+        {
+          "y": 410,
+          "height": 26,
+          "width": 97,
+          "text": "Scizorite",
+          "x": 494
+        }
+      ]
+    },
+    {
+      "text": "Corviknight",
+      "words": [
+        {
+          "y": 503,
+          "height": 40,
+          "width": 146,
+          "text": "Corviknight",
+          "x": 441
+        }
+      ]
+    },
+    {
+      "text": "Leftovers",
+      "words": [
+        {
+          "y": 558,
+          "height": 26,
+          "width": 104,
+          "text": "Leftovers",
+          "x": 494
+        }
+      ]
+    },
+    {
+      "text": "Meowscarada",
+      "words": [
+        {
+          "y": 651,
+          "height": 29,
+          "width": 175,
+          "text": "Meowscarada",
+          "x": 440
+        }
+      ]
+    },
+    {
+      "text": "Life orb",
+      "words": [
+        {
+          "y": 706,
+          "height": 26,
+          "width": 41,
+          "text": "Life",
+          "x": 495
+        },
+        {
+          "y": 706,
+          "height": 26,
+          "width": 45,
+          "text": "orb",
+          "x": 544
+        }
+      ]
+    },
+    {
+      "text": "Dragonite",
+      "words": [
+        {
+          "y": 800,
+          "height": 40,
+          "width": 127,
+          "text": "Dragonite",
+          "x": 442
+        }
+      ]
+    },
+    {
+      "text": "Expert Belt",
+      "words": [
+        {
+          "y": 855,
+          "height": 34,
+          "width": 71,
+          "text": "Expert",
+          "x": 495
+        },
+        {
+          "y": 855,
+          "height": 26,
+          "width": 43,
+          "text": "Belt",
+          "x": 576
+        }
+      ]
+    },
+    {
+      "text": "Primarina",
+      "words": [
+        {
+          "y": 949,
+          "height": 28,
+          "width": 116,
+          "text": "Primarina",
+          "x": 442
+        }
+      ]
+    },
+    {
+      "text": "Wise Glasses",
+      "words": [
+        {
+          "y": 1003,
+          "height": 26,
+          "width": 56,
+          "text": "Wise",
+          "x": 493
+        },
+        {
+          "y": 1003,
+          "height": 27,
+          "width": 85,
+          "text": "Glasses",
+          "x": 557
+        }
+      ]
+    },
+    {
+      "text": "@ 0/4",
+      "words": [
+        {
+          "y": 1095,
+          "height": 38,
+          "width": 37,
+          "text": "@",
+          "x": 433
+        },
+        {
+          "y": 1102,
+          "height": 28,
+          "width": 46,
+          "text": "0/4",
+          "x": 507
+        }
+      ]
+    },
+    {
+      "text": "Done",
+      "words": [
+        {
+          "y": 1102,
+          "height": 27,
+          "width": 68,
+          "text": "Done",
+          "x": 730
+        }
+      ]
+    },
+    {
+      "text": "Your Pokémon has an advantage over this",
+      "words": [
+        {
+          "y": 494,
+          "height": 29,
+          "width": 57,
+          "text": "Your",
+          "x": 1236
+        },
+        {
+          "y": 493,
+          "height": 30,
+          "width": 114,
+          "text": "Pokémon",
+          "x": 1304
+        },
+        {
+          "y": 493,
+          "height": 30,
+          "width": 40,
+          "text": "has",
+          "x": 1430
+        },
+        {
+          "y": 503,
+          "height": 20,
+          "width": 29,
+          "text": "an",
+          "x": 1479
+        },
+        {
+          "y": 493,
+          "height": 40,
+          "width": 133,
+          "text": "advantage",
+          "x": 1519
+        },
+        {
+          "y": 503,
+          "height": 20,
+          "width": 56,
+          "text": "over",
+          "x": 1661
+        },
+        {
+          "y": 493,
+          "height": 30,
+          "width": 44,
+          "text": "this",
+          "x": 1726
+        }
+      ]
+    },
+    {
+      "text": "opponent.",
+      "words": [
+        {
+          "y": 545,
+          "height": 35,
+          "width": 132,
+          "text": "opponent.",
+          "x": 1236
+        }
+      ]
+    },
+    {
+      "text": "Your Pokémon is at a disadvantage against this",
+      "words": [
+        {
+          "y": 611,
+          "height": 29,
+          "width": 57,
+          "text": "Your",
+          "x": 1236
+        },
+        {
+          "y": 609,
+          "height": 30,
+          "width": 114,
+          "text": "Pokémon",
+          "x": 1304
+        },
+        {
+          "y": 610,
+          "height": 30,
+          "width": 18,
+          "text": "is",
+          "x": 1429
+        },
+        {
+          "y": 614,
+          "height": 25,
+          "width": 24,
+          "text": "at",
+          "x": 1456
+        },
+        {
+          "y": 620,
+          "height": 19,
+          "width": 13,
+          "text": "a",
+          "x": 1490
+        },
+        {
+          "y": 609,
+          "height": 40,
+          "width": 170,
+          "text": "disadvantage",
+          "x": 1514
+        },
+        {
+          "y": 611,
+          "height": 38,
+          "width": 90,
+          "text": "against",
+          "x": 1693
+        },
+        {
+          "y": 609,
+          "height": 31,
+          "width": 45,
+          "text": "this",
+          "x": 1792
+        }
+      ]
+    },
+    {
+      "text": "opponent.",
+      "words": [
+        {
+          "y": 662,
+          "height": 34,
+          "width": 132,
+          "text": "opponent.",
+          "x": 1236
+        }
+      ]
+    },
+    {
+      "text": "rning: The Pokémon you have selected are",
+      "words": [
+        {
+          "y": 727,
+          "height": 39,
+          "width": 71,
+          "text": "rning:",
+          "x": 1279
+        },
+        {
+          "y": 726,
+          "height": 29,
+          "width": 48,
+          "text": "The",
+          "x": 1361
+        },
+        {
+          "y": 726,
+          "height": 30,
+          "width": 115,
+          "text": "Pokémon",
+          "x": 1419
+        },
+        {
+          "y": 736,
+          "height": 30,
+          "width": 45,
+          "text": "you",
+          "x": 1544
+        },
+        {
+          "y": 726,
+          "height": 29,
+          "width": 59,
+          "text": "have",
+          "x": 1600
+        },
+        {
+          "y": 726,
+          "height": 30,
+          "width": 107,
+          "text": "selected",
+          "x": 1668
+        },
+        {
+          "y": 736,
+          "height": 20,
+          "width": 40,
+          "text": "are",
+          "x": 1785
+        }
+      ]
+    },
+    {
+      "text": "at a disadvantage against this opponent.",
+      "words": [
+        {
+          "y": 779,
+          "height": 24,
+          "width": 24,
+          "text": "at",
+          "x": 1236
+        },
+        {
+          "y": 784,
+          "height": 20,
+          "width": 13,
+          "text": "a",
+          "x": 1270
+        },
+        {
+          "y": 774,
+          "height": 40,
+          "width": 170,
+          "text": "disadvantage",
+          "x": 1294
+        },
+        {
+          "y": 775,
+          "height": 38,
+          "width": 90,
+          "text": "against",
+          "x": 1473
+        },
+        {
+          "y": 774,
+          "height": 30,
+          "width": 44,
+          "text": "this",
+          "x": 1572
+        },
+        {
+          "y": 779,
+          "height": 34,
+          "width": 131,
+          "text": "opponent.",
+          "x": 1626
+        }
+      ]
+    },
+    {
+      "text": "Show Summary",
+      "words": [
+        {
+          "y": 1178,
+          "height": 30,
+          "width": 67,
+          "text": "Show",
+          "x": 1699
+        },
+        {
+          "y": 1179,
+          "height": 38,
+          "width": 114,
+          "text": "Summary",
+          "x": 1776
+        }
+      ]
+    },
+    {
+      "text": "Stätlång BY",
+      "words": [
+        {
+          "y": 1084,
+          "height": 56,
+          "width": 112,
+          "text": "Stätlång",
+          "x": 2202
+        },
+        {
+          "y": 1102,
+          "height": 38,
+          "width": 39,
+          "text": "BY",
+          "x": 2324
+        }
+      ]
+    }
+  ],
+  "width": 2800,
+  "text": "Done 00:37 Ranked Battles Select 4 Po to send into battle. Double Battle Kleavor Focus Sash Scizor O Scizorite Corviknight Leftovers Meowscarada Life orb Dragonite Expert Belt Primarina Wise Glasses @ 0/4 Done Your Pokémon has an advantage over this opponent. Your Pokémon is at a disadvantage against this opponent. rning: The Pokémon you have selected are at a disadvantage against this opponent. Show Summary Stätlång BY"
+}

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kirlia · Live match assistant</title>
+<style>
+:root{color-scheme:dark;--bg:#10141d;--panel:#191f2c;--border:#2c3548;--text:#edf0fa;--muted:#a6afc4;--accent:#b6a4ff;--green:#71dfb1;--red:#ff9aab}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.55 system-ui,Segoe UI,sans-serif}button,input,textarea{font:inherit}button{border:1px solid var(--border);background:#252c3e;color:var(--text);padding:9px 14px;border-radius:9px;cursor:pointer}button.primary{background:var(--accent);color:#19152c;border:0;font-weight:700}button:hover{filter:brightness(1.12)}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:3px}header{padding:19px 28px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:14px}h1{font-size:20px;margin:0;letter-spacing:-.6px}h1 span{font-weight:400;color:var(--muted);margin-left:12px;font-size:13px}.actions{display:flex;gap:9px;align-items:center}.pill{font-size:11px;border:1px solid var(--border);border-radius:20px;padding:5px 10px;color:var(--muted)}.live{color:var(--green);border-color:#315a4c}.layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(360px,1fr);gap:22px;max-width:1580px;margin:auto;padding:24px}section{background:var(--panel);border:1px solid var(--border);border-radius:13px;overflow:hidden}.panel-head{padding:14px 18px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border)}h2{font-size:13px;margin:0}h3{font-size:12px;margin:18px 0 9px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}.screen{aspect-ratio:2.2;background:#090d14;display:flex;align-items:center;justify-content:center;position:relative}.screen img{width:100%;height:100%;object-fit:contain}.placeholder{position:absolute;padding:28px;color:var(--muted);text-align:center;max-width:520px}.screen img[hidden]{display:none}.capture-meta{padding:11px 17px;color:var(--muted);font-size:11px;border-top:1px solid var(--border)}.content{padding:16px 18px}.status{color:var(--muted);font-size:12px;margin-bottom:15px}.suggestion{border-left:3px solid var(--accent);padding:12px 14px;background:#22273a;margin:9px 0;border-radius:0 9px 9px 0}.suggestion strong{display:block;font-size:14px}.suggestion p{color:#c6ccdd;font-size:12px;margin:6px 0}.basis{color:var(--accent);font-size:10px}.notice{border:1px solid var(--border);border-radius:9px;padding:10px 12px;margin:7px 0;font-size:12px;color:#c6ccdd}.notice.danger{border-color:#744552;background:#30212b;color:#ffd2db}.warning.notice{border-color:#675735;background:#2b2822;color:#f9db9f}.empty{color:var(--muted);padding:19px 0;font-size:13px}.roster{display:flex;flex-wrap:wrap;gap:6px}.mon{padding:7px 10px;border:1px solid var(--border);border-radius:8px;font-size:12px}.mon small{display:block;font-size:10px;color:var(--muted)}.active{display:grid;grid-template-columns:1fr 1fr;gap:12px}.health{height:4px;background:#343c50;border-radius:5px;margin-top:6px}.health i{height:100%;background:var(--green);display:block;border-radius:5px}details{margin-top:18px;border-top:1px solid var(--border);padding-top:13px}summary{cursor:pointer;font-size:12px;color:var(--muted)}textarea{width:100%;min-height:135px;margin:12px 0;border:1px solid var(--border);background:#101521;color:var(--text);padding:11px;border-radius:8px;font-family:ui-monospace,monospace;font-size:11px}pre{white-space:pre-wrap;word-break:break-word;font-size:11px;color:var(--muted);max-height:260px;overflow:auto}.events{list-style:none;padding:0;font-size:12px;color:var(--muted)}.events li{padding:4px 0;border-bottom:1px solid #252e40}.error{color:var(--red);padding:0 28px}.limits{color:var(--muted);font-size:11px;margin-top:18px}.right{align-self:start}.compact .layout{display:block;max-width:650px}.compact .feed{display:none}.compact header{padding:12px 18px}.compact h1 span{display:none}.compact .layout{padding:12px}.compact .pill{display:none}footer{padding:0 28px 20px;color:var(--muted);font-size:11px}@media(max-width:950px){.layout{grid-template-columns:1fr;padding:16px}header{padding:15px 18px}h1 span{display:none}}@media(max-width:520px){.actions .pill{display:none}.layout{padding:10px;gap:12px}.active{grid-template-columns:1fr}button{padding:8px 10px}}
+
+.autoplay{border-top:1px solid var(--border);padding:15px 17px}.autoplay-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.autoplay-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0}.autoplay-message{color:var(--muted);margin:8px 0;font-size:12px}.autoplay .halt{background:#3a2632;color:#ffd2db;border-color:#744552}.autoplay button:disabled{opacity:.55;cursor:default;filter:none}.autoplay a{color:var(--accent);font-size:12px}.autoplay .files{display:flex;flex-wrap:wrap;gap:14px}.autoplay code{font-size:10px;overflow-wrap:anywhere}.autoplay[hidden]{display:none}
+</style></head><body>
+<header><h1>Kirlia <span>Live match assistant · Champions Doubles</span></h1><div class="actions"><span class="pill" id="connection">Disconnected</span><button id="download-log" type="button" title="Download the latest completed battle">Download log</button><button id="popout">Suggestions window ↗</button><button class="primary" id="connect">Connect phone</button></div></header><p role="alert" class="error" id="error"></p>
+<p class="error" role="status" id="download-log-status" hidden></p>
+<main class="layout"><div class="feed"><section><div class="panel-head"><h2>Phone screen</h2><span class="pill" id="phone-mode">USB · read only</span></div><div class="screen"><img id="frame" alt="Live Pokémon Champions screen from your Android phone" hidden><div class="placeholder" id="placeholder">Connect an Android phone with USB debugging enabled. Open Pokémon Champions to start reading the game.</div></div><div class="capture-meta" id="capture-meta">No game frame received</div>
+<div class="autoplay" id="autoplay" hidden>
+  <div class="autoplay-head"><h2>Ranked Doubles autoplay</h2><span class="pill" id="autoplay-state">Idle</span></div>
+  <p class="autoplay-message" id="autoplay-message" role="status">Open the Ranked Doubles lobby on your phone.</p>
+  <div class="autoplay-actions"><button class="primary" id="autoplay-start" disabled>Start one ranked match</button><button class="halt" id="autoplay-stop" disabled>Stop autoplay</button><button id="autoplay-team">Load Salamence + Sneasler sets</button></div>
+  <p class="autoplay-message" id="autoplay-team-status"></p>
+  <p class="autoplay-message"><code id="autoplay-path"></code></p>
+</div></section>
+<section style="margin-top:18px"><div class="panel-head"><h2>Observed match</h2><button id="reset">New match / clear readings</button></div><div class="content"><div class="active"><div><h3>Your active Pokémon</h3><div id="own-active" class="roster"></div></div><div><h3>Opponent’s active Pokémon</h3><div id="opponent-active" class="roster"></div></div></div><h3>Your six</h3><div id="own-team" class="roster"></div><h3>Opponent preview</h3><div id="opponent-team" class="roster"></div><h3>Recent messages read</h3><ul class="events" id="events"></ul>
+<details><summary>Correct readings / supply your team</summary><p class="limits">Use JSON for your team and optional corrections to the visible opponent roster. Unknown opposing moves, items and abilities stay unknown.</p><textarea id="configuration" aria-label="Team and reading corrections" spellcheck="false" placeholder='{"own_team":[{"species":"Kleavor","item":"Focus Sash","moves":["Stone Axe","Protect"]}],"opponent_team":["Altaria"]}'></textarea><button id="save">Apply corrections</button></details><details><summary>Raw OCR and recognition limits</summary><pre id="ocr"></pre><p class="limits">OCR uses a calibrated English landscape layout. Unreadable nameplates, nicknames, animation, other languages and very short messages can interrupt tracking. This is a screen reader, with no access to hidden game state.</p></details></div></section></div>
+<section class="right"><div class="panel-head"><h2>Suggestions & warnings</h2><span class="pill" id="phase">Waiting for phone</span></div><div class="content"><div class="status" id="status" aria-live="polite">Connect your phone to begin.</div><div id="suggestions"><p class="empty">Waiting for a recognized match screen.</p></div><h3>Watch for</h3><div id="warnings"></div><div id="limits" class="limits">Suggestions explain their basis. Hidden sets are unconfirmed; type pressure is not a damage calculation or a prediction of the opponent’s action.</div></div></section></main><footer>Capture and OCR run locally. Autoplay sends phone inputs only during a ranked match you start from this dashboard.</footer>
+<script>
+const $=id=>document.getElementById(id);let connected=false,busy=false,frameUrl=null;const compact=new URLSearchParams(location.search).has('compact');if(compact){document.body.classList.add('compact');$('popout').hidden=true}
+async function api(path,body){const response=await fetch(path,{method:body===undefined?'GET':'POST',headers:body===undefined?{}:{'Content-Type':'application/json'},body:body===undefined?undefined:JSON.stringify(body),cache:'no-store'});const result=await response.json();if(!response.ok)throw Error(result.error||response.statusText);return result}
+function element(tag,text,cls){const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(cls)node.className=cls;return node}
+function roster(id,rows){const root=$(id);root.replaceChildren();if(!rows?.length){root.append(element('span','Not read yet','empty'));return}for(const row of rows){const box=element('div',row.name,'mon');box.append(element('small',(row.types||[]).join(' / ')+(row.item?' · '+row.item:'')));if(row.health){box.append(element('small','HP '+row.health));const bar=element('div',undefined,'health'),fill=element('i');fill.style.width=Math.max(0,Math.min(100,row.hp*100))+'%';bar.append(fill);box.append(bar)}root.append(box)}}
+function renderSuggestions(view){
+  const root=$('suggestions');
+  const turn=view?.battle_state?.turn;
+  const identity=JSON.stringify([turn,view?.suggestions,view?.decision_reference,
+    view?.analysis?.status,view?.warnings?.[0]?.text]);
+  if(root.childNodes.length && root.planIdentity===identity && !root.querySelector('[data-autoplay]'))return;
+  root.planIdentity=identity;
+  const opened=new Set(Array.from(root.querySelectorAll('article details[open]'),d=>d.dataset.identity));
+  root.replaceChildren();
+  const reference=!view?.suggestions?.length && view?.decision_reference?.length;
+  const rows=reference?view.decision_reference:(view?.suggestions||[]);
+  if(reference)root.append(element('p','Last evaluated plan for this turn · menu reference','status'));
+  for(const row of rows.slice(0,1)){
+    const box=element('article',undefined,'suggestion');
+    box.append(element('strong',row.title),element('p',row.why),element('span',row.basis,'basis'));
+    if(Number.isFinite(row.first_turn_mean)&&Number.isFinite(row.first_turn_worst)){
+      const detail=element('details');
+      detail.dataset.identity=JSON.stringify([turn,row.title]);
+      detail.open=opened.has(detail.dataset.identity);
+      detail.append(element('summary','Score breakdown'),element('p',
+        'First-turn position change: weighted mean '+row.first_turn_mean.toFixed(2)+
+        ', worst sampled reply '+row.first_turn_worst.toFixed(2)+'. '+
+        (Number.isFinite(row.search_score)?'Search '+row.search_score.toFixed(2)+' + self-play bonus '+
+          (row.score-row.search_score-(row.preservation_bonus||0)-(row.rollout_bonus||0)).toFixed(2)+
+          (row.preservation_bonus?' + reserve value '+row.preservation_bonus.toFixed(2):'')+
+          (Number.isFinite(row.rollout_bonus)?' + continuation ('+row.rollout_bonus.toFixed(2)+')':'')+' = '+row.score.toFixed(2):'Final search score '+row.score.toFixed(2))+
+        '.'));
+      box.append(detail);
+    }
+    root.append(box);
+  }
+  if(!rows.length)root.append(element('p',view?.analysis?.status==='searching'?'Comparing legal moves, targets and replies…':
+    view?.warnings?.[0]?.text||'Waiting for a current decision screen.','empty'));
+}
+function render(state){
+  connected=state.connected;
+  $('connect').textContent=connected?'Disconnect':'Connect phone';
+  $('connection').textContent=state.status==='live'?'● USB live':state.status;
+  $('connection').className='pill'+(state.status==='live'?' live':'');
+  const age=stamp=>stamp?(Date.now()-Date.parse(stamp))/1000:Infinity;
+  const fresh=state.status==='live'&&age(state.captured_at)<8;
+  const frameFresh=state.connected && ['reading','live'].includes(state.status) && age(state.frame_captured_at)<8;
+  const view=fresh?state.observation:null;
+  const match=state.manual_match;
+  $('status').textContent=!fresh&&frameFresh?'Phone connected · updating the position':state.message;
+  const phase=match&&(!view||['outside_match','collection','item_inventory','shop'].includes(view.phase))
+    ? (match.playing?'Battle · reading screen':'Team preview') : view?.phase||'Waiting';
+  $('phase').textContent=phase.replaceAll('_',' ');
+  if(match)$('status').textContent=match.mode+' · match locked · '+(fresh?'tracking this game':state.message||'waiting for a fresh frame');
+  $('capture-meta').textContent=frameFresh?state.width+' × '+state.height+' · latest USB frame '+new Date(state.frame_captured_at).toLocaleTimeString()+
+    (state.capture_to_advice_seconds!=null?' · USB capture '+state.capture_seconds+'s · analysis '+state.processing_seconds+
+      's · total '+state.capture_to_advice_seconds+'s':''):'Waiting for a phone frame';
+  $('frame').hidden=!frameFresh;
+  $('placeholder').hidden=frameFresh;
+  $('placeholder').textContent=state.message||'Waiting for game';
+  for(const side of ['own','opponent']){
+    roster(side+'-active',view?.active?.[side]);
+    const team=view?.[side+'_team'];
+    const members=team?.length ? team : match?.[side+'_team'];
+    roster(side+'-team',members);
+    if(side==='own')for(const [i,row] of (members||[]).entries()){
+      const card=$('own-team').children[i];
+      if(row.ability||row.nature)card.append(element('small',[row.ability,row.nature].filter(Boolean).join(' · ')));
+      if(row.moves?.length)card.append(element('small',row.moves.join(' · ')));
+      if(row.evs)card.append(element('small','SP · '+Object.entries(row.evs).filter(([,n])=>n).map(([k,n])=>n+' '+k.toUpperCase()).join(' / ')));
+    }
+  }
+  const committed=state.autoplay?.committed;
+  if(view && state.autoplay?.state==='playing' && committed?.rows?.length &&
+      committed.turn===view.battle_state?.turn &&
+      ['fight_or_switch','move_selection','target_selection'].includes(view.ranked_controls?.kind)){
+    renderSuggestions({...view,suggestions:committed.rows});
+    const notice=element('p','Autoplay is entering plan #1 for this turn.','status');
+    notice.dataset.autoplay='true';
+    $('suggestions').prepend(notice);
+  }else renderSuggestions(view);
+  $('warnings').replaceChildren();
+  for(const warning of view?.warnings||[])$('warnings').append(element('div',warning.text,'notice '+warning.level));
+  $('events').replaceChildren();
+  for(const event of view?.events||[])$('events').append(element('li',event));
+  $('ocr').textContent=state.ocr?.text||'';
+  if(view?.limits)$('limits').textContent=view.limits.join(' ');
+  if(frameFresh&&!compact)refreshFrame(state.frame_captured_at);
+}
+let frameStamp=null,framePending=false;
+async function refreshFrame(stamp){
+  if(stamp===frameStamp||framePending)return;
+  framePending=true;
+  try{
+    const response=await fetch('/api/live/frame',{cache:'no-store'});
+    if(!response.ok)return;
+    const next=URL.createObjectURL(await response.blob());
+    $('frame').src=next;
+    if(frameUrl)URL.revokeObjectURL(frameUrl);
+    frameUrl=next;
+    frameStamp=stamp;
+  }catch(error){$('capture-meta').textContent='Frame read failed · retrying'}finally{framePending=false}
+}
+async function poll(){if(busy)return;busy=true;try{render(await api('/api/live'));$('error').textContent=''}catch(error){$('error').textContent=error.message;$('status').textContent='Connection lost — advice paused.';$('suggestions').replaceChildren();$('warnings').replaceChildren()}finally{busy=false}}
+async function action(path,body={}){$('error').textContent='';try{await api(path,body);await poll()}catch(error){$('error').textContent=error.message}}
+$('connect').onclick=()=>action('/api/live/'+(connected?'disconnect':'connect'));$('reset').onclick=()=>action('/api/live/reset');$('save').onclick=()=>{try{action('/api/live/configure',JSON.parse($('configuration').value))}catch(error){$('error').textContent=error.message}};$('popout').onclick=()=>action('/api/live/window');setInterval(poll,500);poll();
+</script></body></html>

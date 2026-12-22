@@ -1,0 +1,1047 @@
+{
+  "preview": "4d29662fbdb9404e0645ade195a95d0cea5f9fbda476b058810e3c4695363cd0",
+  "actor": "0266b438af56159c8c0dbdd09202860bc3f38c0a9ebbc6eb52201593dcebcacb",
+  "fresh": {
+    "wins": {
+      "basculegion/gholdengo/incineroar/raichu/regidrago/whimsicott": {
+        "reference": 30,
+        "mence_power": 27,
+        "rilla_bulk": 28,
+        "incin_phys": 30
+      },
+      "basculegion/charizard/floetteeternal/garchomp/incineroar/whimsicott": {
+        "reference": 22,
+        "mence_power": 22,
+        "rilla_bulk": 24,
+        "incin_phys": 22
+      },
+      "basculegion/floetteeternal/incineroar/raichu/rillaboom/volcarona": {
+        "reference": 32,
+        "mence_power": 32,
+        "rilla_bulk": 16,
+        "incin_phys": 32
+      },
+      "basculegion/floetteeternal/incineroar/kingambit/rillaboom/sneasler": {
+        "reference": 11,
+        "mence_power": 9,
+        "rilla_bulk": 11,
+        "incin_phys": 11
+      },
+      "charizard/farigiraf/rhyperior/rillaboom/sylveon/venusaur": {
+        "reference": 18,
+        "mence_power": 21,
+        "rilla_bulk": 18,
+        "incin_phys": 19
+      },
+      "dondozo/floetteeternal/incineroar/raichu/rillaboom/tatsugiri": {
+        "reference": 18,
+        "mence_power": 19,
+        "rilla_bulk": 19,
+        "incin_phys": 18
+      },
+      "basculegion/floetteeternal/incineroar/regieleki/rillaboom/sneasler": {
+        "reference": 9,
+        "mence_power": 32,
+        "rilla_bulk": 9,
+        "incin_phys": 9
+      },
+      "heatran/kingambit/primarina/rillaboom/salamence/sneasler": {
+        "reference": 24,
+        "mence_power": 19,
+        "rilla_bulk": 24,
+        "incin_phys": 24
+      },
+      "froslass/heatran/primarina/regieleki/rillaboom/sneasler": {
+        "reference": 1,
+        "mence_power": 3,
+        "rilla_bulk": 4,
+        "incin_phys": 1
+      },
+      "armarouge/dragapult/indeedeef/metagross/milotic/raichu": {
+        "reference": 11,
+        "mence_power": 9,
+        "rilla_bulk": 10,
+        "incin_phys": 11
+      },
+      "basculegion/floetteeternal/incineroar/kingambit/sinistcha/sneasler": {
+        "reference": 29,
+        "mence_power": 30,
+        "rilla_bulk": 30,
+        "incin_phys": 29
+      },
+      "basculegion/dragonite/kingambit/raichu/rillaboom/scovillain": {
+        "reference": 20,
+        "mence_power": 19,
+        "rilla_bulk": 19,
+        "incin_phys": 20
+      },
+      "camerupt/farigiraf/incineroar/primarina/raichu/rillaboom": {
+        "reference": 11,
+        "mence_power": 17,
+        "rilla_bulk": 11,
+        "incin_phys": 11
+      },
+      "charizard/froslass/garchomp/kingambit/sneasler/whimsicott": {
+        "reference": 7,
+        "mence_power": 1,
+        "rilla_bulk": 7,
+        "incin_phys": 8
+      },
+      "basculegion/heatran/ninetalesalola/raichu/rillaboom/staraptor": {
+        "reference": 12,
+        "mence_power": 6,
+        "rilla_bulk": 12,
+        "incin_phys": 12
+      },
+      "archaludon/charizard/grimmsnarl/metagross/pelipper/venusaur": {
+        "reference": 19,
+        "mence_power": 23,
+        "rilla_bulk": 19,
+        "incin_phys": 18
+      },
+      "gardevoir/gengar/indeedeef/regidrago/sneasler/whimsicott": {
+        "reference": 10,
+        "mence_power": 5,
+        "rilla_bulk": 10,
+        "incin_phys": 9
+      },
+      "froslass/garchomp/kingambit/rillaboom/sneasler/talonflame": {
+        "reference": 27,
+        "mence_power": 22,
+        "rilla_bulk": 27,
+        "incin_phys": 29
+      },
+      "gholdengo/raichu/regidrago/rillaboom/staraptor/whimsicott": {
+        "reference": 21,
+        "mence_power": 21,
+        "rilla_bulk": 21,
+        "incin_phys": 22
+      },
+      "floetteeternal/garchomp/incineroar/metagross/rillaboom/sneasler": {
+        "reference": 16,
+        "mence_power": 14,
+        "rilla_bulk": 16,
+        "incin_phys": 16
+      },
+      "delphox/kingambit/mamoswine/primarina/sinistcha/sneasler": {
+        "reference": 12,
+        "mence_power": 21,
+        "rilla_bulk": 12,
+        "incin_phys": 12
+      },
+      "dragapult/froslass/heatran/regieleki/rillaboom/sneasler": {
+        "reference": 20,
+        "mence_power": 13,
+        "rilla_bulk": 20,
+        "incin_phys": 21
+      },
+      "incineroar/metagross/primarina/raichu/regidrago/whimsicott": {
+        "reference": 25,
+        "mence_power": 27,
+        "rilla_bulk": 26,
+        "incin_phys": 25
+      },
+      "basculegion/heatran/kingambit/latias/raichu/rillaboom": {
+        "reference": 30,
+        "mence_power": 17,
+        "rilla_bulk": 27,
+        "incin_phys": 30
+      },
+      "charizard/farigiraf/glimmora/kingambit/regidrago/whimsicott": {
+        "reference": 31,
+        "mence_power": 31,
+        "rilla_bulk": 31,
+        "incin_phys": 31
+      },
+      "archaludon/basculegion/grimmsnarl/pelipper/regieleki/scovillain": {
+        "reference": 22,
+        "mence_power": 18,
+        "rilla_bulk": 22,
+        "incin_phys": 22
+      },
+      "heatran/primarina/rillaboom/skarmory/sneasler/tyranitar": {
+        "reference": 29,
+        "mence_power": 24,
+        "rilla_bulk": 29,
+        "incin_phys": 29
+      },
+      "basculegion/heatran/maushold/salamence/sneasler/whimsicott": {
+        "reference": 23,
+        "mence_power": 2,
+        "rilla_bulk": 21,
+        "incin_phys": 23
+      }
+    },
+    "leads": {
+      "basculegion/gholdengo/incineroar/raichu/regidrago/whimsicott": [
+        "Gholdengo",
+        "Raichu"
+      ],
+      "basculegion/charizard/floetteeternal/garchomp/incineroar/whimsicott": [
+        "Charizard",
+        "Garchomp"
+      ],
+      "basculegion/floetteeternal/incineroar/raichu/rillaboom/volcarona": [
+        "Floette-Eternal",
+        "Rillaboom"
+      ],
+      "basculegion/floetteeternal/incineroar/kingambit/rillaboom/sneasler": [
+        "Floette-Eternal",
+        "Sneasler"
+      ],
+      "charizard/farigiraf/rhyperior/rillaboom/sylveon/venusaur": [
+        "Charizard",
+        "Farigiraf"
+      ],
+      "dondozo/floetteeternal/incineroar/raichu/rillaboom/tatsugiri": [
+        "Dondozo",
+        "Tatsugiri"
+      ],
+      "basculegion/floetteeternal/incineroar/regieleki/rillaboom/sneasler": [
+        "Floette-Eternal",
+        "Sneasler"
+      ],
+      "heatran/kingambit/primarina/rillaboom/salamence/sneasler": [
+        "Salamence",
+        "Heatran"
+      ],
+      "froslass/heatran/primarina/regieleki/rillaboom/sneasler": [
+        "Froslass",
+        "Sneasler"
+      ],
+      "armarouge/dragapult/indeedeef/metagross/milotic/raichu": [
+        "Dragapult",
+        "Armarouge"
+      ],
+      "basculegion/floetteeternal/incineroar/kingambit/sinistcha/sneasler": [
+        "Floette-Eternal",
+        "Sneasler"
+      ],
+      "basculegion/dragonite/kingambit/raichu/rillaboom/scovillain": [
+        "Raichu",
+        "Rillaboom"
+      ],
+      "camerupt/farigiraf/incineroar/primarina/raichu/rillaboom": [
+        "Camerupt",
+        "Farigiraf"
+      ],
+      "charizard/froslass/garchomp/kingambit/sneasler/whimsicott": [
+        "Garchomp",
+        "Froslass"
+      ],
+      "basculegion/heatran/ninetalesalola/raichu/rillaboom/staraptor": [
+        "Staraptor",
+        "Ninetales-Alola"
+      ],
+      "archaludon/charizard/grimmsnarl/metagross/pelipper/venusaur": [
+        "Pelipper",
+        "Venusaur"
+      ],
+      "gardevoir/gengar/indeedeef/regidrago/sneasler/whimsicott": [
+        "Indeedee-F",
+        "Gengar"
+      ],
+      "froslass/garchomp/kingambit/rillaboom/sneasler/talonflame": [
+        "Sneasler",
+        "Garchomp"
+      ],
+      "gholdengo/raichu/regidrago/rillaboom/staraptor/whimsicott": [
+        "Regidrago",
+        "Staraptor"
+      ],
+      "floetteeternal/garchomp/incineroar/metagross/rillaboom/sneasler": [
+        "Sneasler",
+        "Garchomp"
+      ],
+      "delphox/kingambit/mamoswine/primarina/sinistcha/sneasler": [
+        "Sneasler",
+        "Delphox"
+      ],
+      "dragapult/froslass/heatran/regieleki/rillaboom/sneasler": [
+        "Froslass",
+        "Sneasler"
+      ],
+      "incineroar/metagross/primarina/raichu/regidrago/whimsicott": [
+        "Regidrago",
+        "Whimsicott"
+      ],
+      "basculegion/heatran/kingambit/latias/raichu/rillaboom": [
+        "Latias",
+        "Rillaboom"
+      ],
+      "charizard/farigiraf/glimmora/kingambit/regidrago/whimsicott": [
+        "Glimmora",
+        "Farigiraf"
+      ],
+      "archaludon/basculegion/grimmsnarl/pelipper/regieleki/scovillain": [
+        "Archaludon",
+        "Pelipper"
+      ],
+      "heatran/primarina/rillaboom/skarmory/sneasler/tyranitar": [
+        "Sneasler",
+        "Skarmory"
+      ],
+      "basculegion/heatran/maushold/salamence/sneasler/whimsicott": [
+        "Salamence",
+        "Sneasler"
+      ]
+    },
+    "n": 32,
+    "games": 3584,
+    "seed": 201223,
+    "stress": false,
+    "invalid": [],
+    "dropped": {},
+    "ties": 0
+  },
+  "deltas": {
+    "mence_power": {
+      "delta": -0.04017857142857143,
+      "interval": [
+        -0.12276785714285714,
+        0.04799107142857143
+      ],
+      "ahead": 9,
+      "behind": 15
+    },
+    "rilla_bulk": {
+      "delta": -0.018973214285714284,
+      "interval": [
+        -0.060267857142857144,
+        0.008928571428571428
+      ],
+      "ahead": 5,
+      "behind": 6
+    },
+    "incin_phys": {
+      "delta": 0.004464285714285714,
+      "interval": [
+        -0.002232142857142857,
+        0.011160714285714286
+      ],
+      "ahead": 5,
+      "behind": 2
+    }
+  },
+  "sources": {
+    "rillaboom sneasler|froslass/heatran/latias/regieleki/rillaboom/sneasler": {
+      "event": "6b0a89e0e0b5cca158bbf696",
+      "place": 1
+    },
+    "rillaboom sneasler|heatran/primarina/raichu/rillaboom/salamence/sneasler": {
+      "event": "6b0b8345e0b5cca158bbfe37",
+      "place": 1
+    },
+    "rillaboom sneasler|froslass/garchomp/heatran/regieleki/rillaboom/sneasler": {
+      "event": "6aff0e979c256f7bbd23ff05",
+      "place": 1
+    },
+    "rillaboom sneasler|basculegion/floetteeternal/garchomp/incineroar/rillaboom/sneasler": {
+      "event": "6b1fdab4d3a8bbad6366971b",
+      "place": 1
+    },
+    "rillaboom sneasler|arcaninehisui/kingambit/raichu/rillaboom/salamence/sneasler": {
+      "event": "6b0d27f1e0b5cca158bc099a",
+      "place": 1
+    },
+    "rillaboom sneasler|floetteeternal/kingambit/regidrago/rillaboom/sneasler/whimsicott": {
+      "event": "6ad8ecc3115c12b73a5a905e",
+      "place": 1
+    },
+    "whimsicott regidrago|charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": {
+      "event": "6b13bbc875e96b8a5f61fa96",
+      "place": 1
+    },
+    "whimsicott regidrago|basculegion/gholdengo/incineroar/raichu/regidrago/whimsicott": {
+      "event": "6b1d054ad3a8bbad63667e92",
+      "place": 1
+    },
+    "whimsicott regidrago|floetteeternal/kingambit/regidrago/rillaboom/sneasler/whimsicott": {
+      "event": "6ad8ecc3115c12b73a5a905e",
+      "place": 1
+    },
+    "whimsicott regidrago|charizard/regidrago/registeel/rillaboom/terrakion/whimsicott": {
+      "event": "6b12e9f7e0b5cca158bc3b1d",
+      "place": 1
+    },
+    "whimsicott regidrago|indeedeef/meganium/metagross/regidrago/sneasler/whimsicott": {
+      "event": "6b10b1b2ada8eea1c94d7d1d",
+      "place": 1
+    },
+    "whimsicott regidrago|gardevoir/heatran/indeedeef/regidrago/staraptor/whimsicott": {
+      "event": "6b0ee268e0b5cca158bc19b8",
+      "place": 1
+    },
+    "pelipper golisopod|archaludon/basculegion/golisopod/pelipper/raichu/sneasler": {
+      "event": "6b060f48ada8eea1c94d1fd8",
+      "place": 1
+    },
+    "pelipper golisopod|archaludon/basculegion/golisopod/grimmsnarl/pelipper/raichu": {
+      "event": "6b087754e0b5cca158bbe0ce",
+      "place": 1
+    },
+    "pelipper golisopod|archaludon/golisopod/pelipper/regieleki/sinistcha/terrakion": {
+      "event": "6b11ca00e0b5cca158bc3006",
+      "place": 2
+    },
+    "pelipper golisopod|archaludon/basculegion/dragonite/golisopod/pelipper/rillaboom": {
+      "event": "6b0c07d0e0b5cca158bc0185",
+      "place": 2
+    },
+    "pelipper golisopod|archaludon/basculegionf/golisopod/pelipper/raichu/sneasler": {
+      "event": "6b1fdab4d3a8bbad6366971b",
+      "place": 3
+    },
+    "pelipper golisopod|archaludon/basculegion/golisopod/pelipper/regieleki/sneasler": {
+      "event": "6b060f48ada8eea1c94d1fd8",
+      "place": 4
+    },
+    "pelipper archaludon|archaludon/basculegion/golisopod/pelipper/raichu/sneasler": {
+      "event": "6b060f48ada8eea1c94d1fd8",
+      "place": 1
+    },
+    "pelipper archaludon|archaludon/gholdengo/pelipper/sinistcha/staraptor/swampert": {
+      "event": "6ad8edbe8a8383117e3f0baf",
+      "place": 1
+    },
+    "pelipper archaludon|archaludon/charizard/grimmsnarl/pelipper/swampert/venusaur": {
+      "event": "6b12bf94e0b5cca158bc3873",
+      "place": 1
+    },
+    "pelipper archaludon|archaludon/basculegion/garchomp/grimmsnarl/metagross/pelipper": {
+      "event": "6b16d3cb10f9412be58b7d25",
+      "place": 1
+    },
+    "pelipper archaludon|archaludon/basculegionf/floetteeternal/overqwil/pelipper/sableye": {
+      "event": "6b0c07d0e0b5cca158bc0185",
+      "place": 1
+    },
+    "pelipper archaludon|archaludon/basculegion/golisopod/grimmsnarl/pelipper/raichu": {
+      "event": "6b087754e0b5cca158bbe0ce",
+      "place": 1
+    },
+    "dondozo tatsugiri|dondozo/glimmora/heatran/raichu/staraptor/tatsugiri": {
+      "event": "6b1e86bc0b0fde77631dcec7",
+      "place": 1
+    },
+    "dondozo tatsugiri|dondozo/floetteeternal/incineroar/raichu/rillaboom/tatsugiri": {
+      "event": "6ac969448a8383117e3e816c",
+      "place": 2
+    },
+    "dondozo tatsugiri|camerupt/dondozo/farigiraf/rillaboom/sableye/tatsugiri": {
+      "event": "6b187dda10f9412be58b8ced",
+      "place": 2
+    },
+    "dondozo tatsugiri|dondozo/dragapult/kingambit/scovillain/sneasler/tatsugiri": {
+      "event": "6b0cd4e8e0b5cca158bc07f1",
+      "place": 4
+    },
+    "dondozo tatsugiri|dondozo/froslass/regieleki/rillaboom/sneasler/tatsugiri": {
+      "event": "6b0666d0e0b5cca158bbd01d",
+      "place": 4
+    },
+    "dondozo tatsugiri|dondozo/kingambit/ninetalesalola/scovillain/sneasler/tatsugiri": {
+      "event": "6b08770fada8eea1c94d32dd",
+      "place": 4
+    },
+    "charizard whimsicott|charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": {
+      "event": "6b13bbc875e96b8a5f61fa96",
+      "place": 1
+    },
+    "charizard whimsicott|basculegion/charizard/floetteeternal/garchomp/incineroar/whimsicott": {
+      "event": "6ac969448a8383117e3e816c",
+      "place": 1
+    },
+    "charizard whimsicott|basculegion/charizard/floetteeternal/garchomp/kingambit/whimsicott": {
+      "event": "6ac969038a8383117e3e8160",
+      "place": 1
+    },
+    "charizard whimsicott|charizard/regidrago/registeel/rillaboom/terrakion/whimsicott": {
+      "event": "6b12e9f7e0b5cca158bc3b1d",
+      "place": 1
+    },
+    "charizard whimsicott|charizard/gholdengo/incineroar/regidrago/sneasler/whimsicott": {
+      "event": "6b0dcc4bada8eea1c94d6505",
+      "place": 1
+    },
+    "charizard whimsicott|charizard/gholdengo/regidrago/rillaboom/sneasler/whimsicott": {
+      "event": "6b1b373810f9412be58ba23a",
+      "place": 1
+    },
+    "indeedeef sneasler|charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": {
+      "event": "6b13bbc875e96b8a5f61fa96",
+      "place": 1
+    },
+    "indeedeef sneasler|indeedeef/meganium/metagross/regidrago/sneasler/whimsicott": {
+      "event": "6b10b1b2ada8eea1c94d7d1d",
+      "place": 1
+    },
+    "indeedeef sneasler|corviknight/excadrill/gardevoir/indeedeef/sneasler/tyranitar": {
+      "event": "6ad8ed9a8a8383117e3f0bae",
+      "place": 2
+    },
+    "indeedeef sneasler|armarouge/garchomp/gardevoir/indeedeef/primarina/sneasler": {
+      "event": "6b08770fada8eea1c94d32dd",
+      "place": 2
+    },
+    "indeedeef sneasler|basculegionf/indeedeef/metagross/regidrago/sneasler/whimsicott": {
+      "event": "6b13bbc875e96b8a5f61fa96",
+      "place": 3
+    },
+    "indeedeef sneasler|dragapult/gardevoir/golisopod/indeedeef/milotic/sneasler": {
+      "event": "6ad8ecc3115c12b73a5a905e",
+      "place": 3
+    },
+    "incineroar rillaboom|basculegion/floetteeternal/incineroar/raichu/rillaboom/volcarona": {
+      "event": "6b1c22d30b0fde77631db5f4",
+      "place": 1
+    },
+    "incineroar rillaboom|heatran/incineroar/primarina/raichu/rillaboom/salamence": {
+      "event": "6b16086010f9412be58b77ef",
+      "place": 1
+    },
+    "incineroar rillaboom|basculegion/floetteeternal/garchomp/incineroar/rillaboom/sneasler": {
+      "event": "6b1fdab4d3a8bbad6366971b",
+      "place": 1
+    },
+    "incineroar rillaboom|basculegion/incineroar/metagross/primarina/raichu/rillaboom": {
+      "event": "6b1786df10f9412be58b870a",
+      "place": 1
+    },
+    "incineroar rillaboom|basculegion/floetteeternal/incineroar/raichu/regirock/rillaboom": {
+      "event": "6b175aa410f9412be58b8553",
+      "place": 1
+    },
+    "incineroar rillaboom|floetteeternal/gholdengo/incineroar/latias/rillaboom/terrakion": {
+      "event": "6afd9c84ee43ef7891477ea1",
+      "place": 1
+    },
+    "heatran rillaboom|froslass/heatran/latias/regieleki/rillaboom/sneasler": {
+      "event": "6b0a89e0e0b5cca158bbf696",
+      "place": 1
+    },
+    "heatran rillaboom|heatran/primarina/raichu/rillaboom/salamence/sneasler": {
+      "event": "6b0b8345e0b5cca158bbfe37",
+      "place": 1
+    },
+    "heatran rillaboom|froslass/garchomp/heatran/regieleki/rillaboom/sneasler": {
+      "event": "6aff0e979c256f7bbd23ff05",
+      "place": 1
+    },
+    "heatran rillaboom|heatran/incineroar/primarina/raichu/rillaboom/salamence": {
+      "event": "6b16086010f9412be58b77ef",
+      "place": 1
+    },
+    "heatran rillaboom|froslass/garchomp/heatran/rillaboom/sneasler/toxapex": {
+      "event": "6b08bec1e0b5cca158bbe43f",
+      "place": 1
+    },
+    "heatran rillaboom|clefable/froslass/heatran/regieleki/rillaboom/sneasler": {
+      "event": "6b0c21f5e0b5cca158bc0217",
+      "place": 1
+    },
+    "salamence sneasler|heatran/primarina/raichu/rillaboom/salamence/sneasler": {
+      "event": "6b0b8345e0b5cca158bbfe37",
+      "place": 1
+    },
+    "salamence sneasler|arcaninehisui/kingambit/raichu/rillaboom/salamence/sneasler": {
+      "event": "6b0d27f1e0b5cca158bc099a",
+      "place": 1
+    },
+    "salamence sneasler|basculegion/heatran/kingambit/rillaboom/salamence/sneasler": {
+      "event": "6b1ec13fd3a8bbad63668e84",
+      "place": 1
+    },
+    "salamence sneasler|basculegion/heatran/raichu/rillaboom/salamence/sneasler": {
+      "event": "6b16224813afd1a674545cf1",
+      "place": 1
+    },
+    "salamence sneasler|basculegion/froslass/heatran/rillaboom/salamence/sneasler": {
+      "event": "6b0dcc4bada8eea1c94d6505",
+      "place": 2
+    },
+    "salamence sneasler|heatran/kingambit/primarina/rillaboom/salamence/sneasler": {
+      "event": "6b185c4213afd1a674546e28",
+      "place": 2
+    }
+  },
+  "forced": {
+    "wins": {
+      "rillaboom sneasler|froslass/heatran/latias/regieleki/rillaboom/sneasler": {
+        "reference": 28
+      },
+      "rillaboom sneasler|heatran/primarina/raichu/rillaboom/salamence/sneasler": {
+        "reference": 32
+      },
+      "rillaboom sneasler|froslass/garchomp/heatran/regieleki/rillaboom/sneasler": {
+        "reference": 21
+      },
+      "rillaboom sneasler|basculegion/floetteeternal/garchomp/incineroar/rillaboom/sneasler": {
+        "reference": 19
+      },
+      "rillaboom sneasler|arcaninehisui/kingambit/raichu/rillaboom/salamence/sneasler": {
+        "reference": 31
+      },
+      "rillaboom sneasler|floetteeternal/kingambit/regidrago/rillaboom/sneasler/whimsicott": {
+        "reference": 31
+      },
+      "whimsicott regidrago|charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": {
+        "reference": 5
+      },
+      "whimsicott regidrago|basculegion/gholdengo/incineroar/raichu/regidrago/whimsicott": {
+        "reference": 23
+      },
+      "whimsicott regidrago|floetteeternal/kingambit/regidrago/rillaboom/sneasler/whimsicott": {
+        "reference": 8
+      },
+      "whimsicott regidrago|charizard/regidrago/registeel/rillaboom/terrakion/whimsicott": {
+        "reference": 21
+      },
+      "whimsicott regidrago|indeedeef/meganium/metagross/regidrago/sneasler/whimsicott": {
+        "reference": 13
+      },
+      "whimsicott regidrago|gardevoir/heatran/indeedeef/regidrago/staraptor/whimsicott": {
+        "reference": 19
+      },
+      "pelipper golisopod|archaludon/basculegion/golisopod/pelipper/raichu/sneasler": {
+        "reference": 29
+      },
+      "pelipper golisopod|archaludon/basculegion/golisopod/grimmsnarl/pelipper/raichu": {
+        "reference": 12
+      },
+      "pelipper golisopod|archaludon/golisopod/pelipper/regieleki/sinistcha/terrakion": {
+        "reference": 14
+      },
+      "pelipper golisopod|archaludon/basculegion/dragonite/golisopod/pelipper/rillaboom": {
+        "reference": 10
+      },
+      "pelipper golisopod|archaludon/basculegionf/golisopod/pelipper/raichu/sneasler": {
+        "reference": 27
+      },
+      "pelipper golisopod|archaludon/basculegion/golisopod/pelipper/regieleki/sneasler": {
+        "reference": 30
+      },
+      "pelipper archaludon|archaludon/basculegion/golisopod/pelipper/raichu/sneasler": {
+        "reference": 3
+      },
+      "pelipper archaludon|archaludon/gholdengo/pelipper/sinistcha/staraptor/swampert": {
+        "reference": 13
+      },
+      "pelipper archaludon|archaludon/charizard/grimmsnarl/pelipper/swampert/venusaur": {
+        "reference": 21
+      },
+      "pelipper archaludon|archaludon/basculegion/garchomp/grimmsnarl/metagross/pelipper": {
+        "reference": 19
+      },
+      "pelipper archaludon|archaludon/basculegionf/floetteeternal/overqwil/pelipper/sableye": {
+        "reference": 11
+      },
+      "pelipper archaludon|archaludon/basculegion/golisopod/grimmsnarl/pelipper/raichu": {
+        "reference": 8
+      },
+      "dondozo tatsugiri|dondozo/glimmora/heatran/raichu/staraptor/tatsugiri": {
+        "reference": 15
+      },
+      "dondozo tatsugiri|dondozo/floetteeternal/incineroar/raichu/rillaboom/tatsugiri": {
+        "reference": 18
+      },
+      "dondozo tatsugiri|camerupt/dondozo/farigiraf/rillaboom/sableye/tatsugiri": {
+        "reference": 32
+      },
+      "dondozo tatsugiri|dondozo/dragapult/kingambit/scovillain/sneasler/tatsugiri": {
+        "reference": 20
+      },
+      "dondozo tatsugiri|dondozo/froslass/regieleki/rillaboom/sneasler/tatsugiri": {
+        "reference": 11
+      },
+      "dondozo tatsugiri|dondozo/kingambit/ninetalesalola/scovillain/sneasler/tatsugiri": {
+        "reference": 9
+      },
+      "charizard whimsicott|charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": {
+        "reference": 26
+      },
+      "charizard whimsicott|basculegion/charizard/floetteeternal/garchomp/incineroar/whimsicott": {
+        "reference": 20
+      },
+      "charizard whimsicott|basculegion/charizard/floetteeternal/garchomp/kingambit/whimsicott": {
+        "reference": 19
+      },
+      "charizard whimsicott|charizard/regidrago/registeel/rillaboom/terrakion/whimsicott": {
+        "reference": 14
+      },
+      "charizard whimsicott|charizard/gholdengo/incineroar/regidrago/sneasler/whimsicott": {
+        "reference": 27
+      },
+      "charizard whimsicott|charizard/gholdengo/regidrago/rillaboom/sneasler/whimsicott": {
+        "reference": 24
+      },
+      "indeedeef sneasler|charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": {
+        "reference": 25
+      },
+      "indeedeef sneasler|indeedeef/meganium/metagross/regidrago/sneasler/whimsicott": {
+        "reference": 30
+      },
+      "indeedeef sneasler|corviknight/excadrill/gardevoir/indeedeef/sneasler/tyranitar": {
+        "reference": 16
+      },
+      "indeedeef sneasler|armarouge/garchomp/gardevoir/indeedeef/primarina/sneasler": {
+        "reference": 25
+      },
+      "indeedeef sneasler|basculegionf/indeedeef/metagross/regidrago/sneasler/whimsicott": {
+        "reference": 6
+      },
+      "indeedeef sneasler|dragapult/gardevoir/golisopod/indeedeef/milotic/sneasler": {
+        "reference": 26
+      },
+      "incineroar rillaboom|basculegion/floetteeternal/incineroar/raichu/rillaboom/volcarona": {
+        "reference": 30
+      },
+      "incineroar rillaboom|heatran/incineroar/primarina/raichu/rillaboom/salamence": {
+        "reference": 28
+      },
+      "incineroar rillaboom|basculegion/floetteeternal/garchomp/incineroar/rillaboom/sneasler": {
+        "reference": 11
+      },
+      "incineroar rillaboom|basculegion/incineroar/metagross/primarina/raichu/rillaboom": {
+        "reference": 30
+      },
+      "incineroar rillaboom|basculegion/floetteeternal/incineroar/raichu/regirock/rillaboom": {
+        "reference": 13
+      },
+      "incineroar rillaboom|floetteeternal/gholdengo/incineroar/latias/rillaboom/terrakion": {
+        "reference": 20
+      },
+      "heatran rillaboom|froslass/heatran/latias/regieleki/rillaboom/sneasler": {
+        "reference": 19
+      },
+      "heatran rillaboom|heatran/primarina/raichu/rillaboom/salamence/sneasler": {
+        "reference": 25
+      },
+      "heatran rillaboom|froslass/garchomp/heatran/regieleki/rillaboom/sneasler": {
+        "reference": 30
+      },
+      "heatran rillaboom|heatran/incineroar/primarina/raichu/rillaboom/salamence": {
+        "reference": 32
+      },
+      "heatran rillaboom|froslass/garchomp/heatran/rillaboom/sneasler/toxapex": {
+        "reference": 29
+      },
+      "heatran rillaboom|clefable/froslass/heatran/regieleki/rillaboom/sneasler": {
+        "reference": 28
+      },
+      "salamence sneasler|heatran/primarina/raichu/rillaboom/salamence/sneasler": {
+        "reference": 18
+      },
+      "salamence sneasler|arcaninehisui/kingambit/raichu/rillaboom/salamence/sneasler": {
+        "reference": 21
+      },
+      "salamence sneasler|basculegion/heatran/kingambit/rillaboom/salamence/sneasler": {
+        "reference": 17
+      },
+      "salamence sneasler|basculegion/heatran/raichu/rillaboom/salamence/sneasler": {
+        "reference": 11
+      },
+      "salamence sneasler|basculegion/froslass/heatran/rillaboom/salamence/sneasler": {
+        "reference": 21
+      },
+      "salamence sneasler|heatran/kingambit/primarina/rillaboom/salamence/sneasler": {
+        "reference": 14
+      }
+    },
+    "leads": {
+      "rillaboom sneasler|froslass/heatran/latias/regieleki/rillaboom/sneasler": [
+        "Sneasler",
+        "Rillaboom"
+      ],
+      "rillaboom sneasler|heatran/primarina/raichu/rillaboom/salamence/sneasler": [
+        "Sneasler",
+        "Rillaboom"
+      ],
+      "rillaboom sneasler|froslass/garchomp/heatran/regieleki/rillaboom/sneasler": [
+        "Sneasler",
+        "Rillaboom"
+      ],
+      "rillaboom sneasler|basculegion/floetteeternal/garchomp/incineroar/rillaboom/sneasler": [
+        "Rillaboom",
+        "Sneasler"
+      ],
+      "rillaboom sneasler|arcaninehisui/kingambit/raichu/rillaboom/salamence/sneasler": [
+        "Sneasler",
+        "Rillaboom"
+      ],
+      "rillaboom sneasler|floetteeternal/kingambit/regidrago/rillaboom/sneasler/whimsicott": [
+        "Sneasler",
+        "Rillaboom"
+      ],
+      "whimsicott regidrago|charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": [
+        "Regidrago",
+        "Whimsicott"
+      ],
+      "whimsicott regidrago|basculegion/gholdengo/incineroar/raichu/regidrago/whimsicott": [
+        "Whimsicott",
+        "Regidrago"
+      ],
+      "whimsicott regidrago|floetteeternal/kingambit/regidrago/rillaboom/sneasler/whimsicott": [
+        "Regidrago",
+        "Whimsicott"
+      ],
+      "whimsicott regidrago|charizard/regidrago/registeel/rillaboom/terrakion/whimsicott": [
+        "Whimsicott",
+        "Regidrago"
+      ],
+      "whimsicott regidrago|indeedeef/meganium/metagross/regidrago/sneasler/whimsicott": [
+        "Whimsicott",
+        "Regidrago"
+      ],
+      "whimsicott regidrago|gardevoir/heatran/indeedeef/regidrago/staraptor/whimsicott": [
+        "Regidrago",
+        "Whimsicott"
+      ],
+      "pelipper golisopod|archaludon/basculegion/golisopod/pelipper/raichu/sneasler": [
+        "Pelipper",
+        "Golisopod"
+      ],
+      "pelipper golisopod|archaludon/basculegion/golisopod/grimmsnarl/pelipper/raichu": [
+        "Golisopod",
+        "Pelipper"
+      ],
+      "pelipper golisopod|archaludon/golisopod/pelipper/regieleki/sinistcha/terrakion": [
+        "Golisopod",
+        "Pelipper"
+      ],
+      "pelipper golisopod|archaludon/basculegion/dragonite/golisopod/pelipper/rillaboom": [
+        "Golisopod",
+        "Pelipper"
+      ],
+      "pelipper golisopod|archaludon/basculegionf/golisopod/pelipper/raichu/sneasler": [
+        "Pelipper",
+        "Golisopod"
+      ],
+      "pelipper golisopod|archaludon/basculegion/golisopod/pelipper/regieleki/sneasler": [
+        "Golisopod",
+        "Pelipper"
+      ],
+      "pelipper archaludon|archaludon/basculegion/golisopod/pelipper/raichu/sneasler": [
+        "Pelipper",
+        "Archaludon"
+      ],
+      "pelipper archaludon|archaludon/gholdengo/pelipper/sinistcha/staraptor/swampert": [
+        "Pelipper",
+        "Archaludon"
+      ],
+      "pelipper archaludon|archaludon/charizard/grimmsnarl/pelipper/swampert/venusaur": [
+        "Pelipper",
+        "Archaludon"
+      ],
+      "pelipper archaludon|archaludon/basculegion/garchomp/grimmsnarl/metagross/pelipper": [
+        "Pelipper",
+        "Archaludon"
+      ],
+      "pelipper archaludon|archaludon/basculegionf/floetteeternal/overqwil/pelipper/sableye": [
+        "Pelipper",
+        "Archaludon"
+      ],
+      "pelipper archaludon|archaludon/basculegion/golisopod/grimmsnarl/pelipper/raichu": [
+        "Archaludon",
+        "Pelipper"
+      ],
+      "dondozo tatsugiri|dondozo/glimmora/heatran/raichu/staraptor/tatsugiri": [
+        "Dondozo",
+        "Tatsugiri"
+      ],
+      "dondozo tatsugiri|dondozo/floetteeternal/incineroar/raichu/rillaboom/tatsugiri": [
+        "Dondozo",
+        "Tatsugiri"
+      ],
+      "dondozo tatsugiri|camerupt/dondozo/farigiraf/rillaboom/sableye/tatsugiri": [
+        "Dondozo",
+        "Tatsugiri"
+      ],
+      "dondozo tatsugiri|dondozo/dragapult/kingambit/scovillain/sneasler/tatsugiri": [
+        "Dondozo",
+        "Tatsugiri"
+      ],
+      "dondozo tatsugiri|dondozo/froslass/regieleki/rillaboom/sneasler/tatsugiri": [
+        "Tatsugiri",
+        "Dondozo"
+      ],
+      "dondozo tatsugiri|dondozo/kingambit/ninetalesalola/scovillain/sneasler/tatsugiri": [
+        "Dondozo",
+        "Tatsugiri"
+      ],
+      "charizard whimsicott|charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": [
+        "Charizard",
+        "Whimsicott"
+      ],
+      "charizard whimsicott|basculegion/charizard/floetteeternal/garchomp/incineroar/whimsicott": [
+        "Whimsicott",
+        "Charizard"
+      ],
+      "charizard whimsicott|basculegion/charizard/floetteeternal/garchomp/kingambit/whimsicott": [
+        "Whimsicott",
+        "Charizard"
+      ],
+      "charizard whimsicott|charizard/regidrago/registeel/rillaboom/terrakion/whimsicott": [
+        "Whimsicott",
+        "Charizard"
+      ],
+      "charizard whimsicott|charizard/gholdengo/incineroar/regidrago/sneasler/whimsicott": [
+        "Whimsicott",
+        "Charizard"
+      ],
+      "charizard whimsicott|charizard/gholdengo/regidrago/rillaboom/sneasler/whimsicott": [
+        "Charizard",
+        "Whimsicott"
+      ],
+      "indeedeef sneasler|charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": [
+        "Sneasler",
+        "Indeedee-F"
+      ],
+      "indeedeef sneasler|indeedeef/meganium/metagross/regidrago/sneasler/whimsicott": [
+        "Sneasler",
+        "Indeedee-F"
+      ],
+      "indeedeef sneasler|corviknight/excadrill/gardevoir/indeedeef/sneasler/tyranitar": [
+        "Sneasler",
+        "Indeedee-F"
+      ],
+      "indeedeef sneasler|armarouge/garchomp/gardevoir/indeedeef/primarina/sneasler": [
+        "Indeedee-F",
+        "Sneasler"
+      ],
+      "indeedeef sneasler|basculegionf/indeedeef/metagross/regidrago/sneasler/whimsicott": [
+        "Sneasler",
+        "Indeedee-F"
+      ],
+      "indeedeef sneasler|dragapult/gardevoir/golisopod/indeedeef/milotic/sneasler": [
+        "Sneasler",
+        "Indeedee-F"
+      ],
+      "incineroar rillaboom|basculegion/floetteeternal/incineroar/raichu/rillaboom/volcarona": [
+        "Rillaboom",
+        "Incineroar"
+      ],
+      "incineroar rillaboom|heatran/incineroar/primarina/raichu/rillaboom/salamence": [
+        "Rillaboom",
+        "Incineroar"
+      ],
+      "incineroar rillaboom|basculegion/floetteeternal/garchomp/incineroar/rillaboom/sneasler": [
+        "Incineroar",
+        "Rillaboom"
+      ],
+      "incineroar rillaboom|basculegion/incineroar/metagross/primarina/raichu/rillaboom": [
+        "Rillaboom",
+        "Incineroar"
+      ],
+      "incineroar rillaboom|basculegion/floetteeternal/incineroar/raichu/regirock/rillaboom": [
+        "Rillaboom",
+        "Incineroar"
+      ],
+      "incineroar rillaboom|floetteeternal/gholdengo/incineroar/latias/rillaboom/terrakion": [
+        "Rillaboom",
+        "Incineroar"
+      ],
+      "heatran rillaboom|froslass/heatran/latias/regieleki/rillaboom/sneasler": [
+        "Heatran",
+        "Rillaboom"
+      ],
+      "heatran rillaboom|heatran/primarina/raichu/rillaboom/salamence/sneasler": [
+        "Rillaboom",
+        "Heatran"
+      ],
+      "heatran rillaboom|froslass/garchomp/heatran/regieleki/rillaboom/sneasler": [
+        "Rillaboom",
+        "Heatran"
+      ],
+      "heatran rillaboom|heatran/incineroar/primarina/raichu/rillaboom/salamence": [
+        "Rillaboom",
+        "Heatran"
+      ],
+      "heatran rillaboom|froslass/garchomp/heatran/rillaboom/sneasler/toxapex": [
+        "Rillaboom",
+        "Heatran"
+      ],
+      "heatran rillaboom|clefable/froslass/heatran/regieleki/rillaboom/sneasler": [
+        "Heatran",
+        "Rillaboom"
+      ],
+      "salamence sneasler|heatran/primarina/raichu/rillaboom/salamence/sneasler": [
+        "Sneasler",
+        "Salamence"
+      ],
+      "salamence sneasler|arcaninehisui/kingambit/raichu/rillaboom/salamence/sneasler": [
+        "Salamence",
+        "Sneasler"
+      ],
+      "salamence sneasler|basculegion/heatran/kingambit/rillaboom/salamence/sneasler": [
+        "Sneasler",
+        "Salamence"
+      ],
+      "salamence sneasler|basculegion/heatran/raichu/rillaboom/salamence/sneasler": [
+        "Salamence",
+        "Sneasler"
+      ],
+      "salamence sneasler|basculegion/froslass/heatran/rillaboom/salamence/sneasler": [
+        "Salamence",
+        "Sneasler"
+      ],
+      "salamence sneasler|heatran/kingambit/primarina/rillaboom/salamence/sneasler": [
+        "Salamence",
+        "Sneasler"
+      ]
+    },
+    "n": 32,
+    "games": 1920,
+    "seed": 451229,
+    "stress": false,
+    "invalid": [],
+    "dropped": {},
+    "ties": 0
+  },
+  "summary": {
+    "rillaboom sneasler": [
+      162,
+      192
+    ],
+    "whimsicott regidrago": [
+      89,
+      192
+    ],
+    "pelipper golisopod": [
+      122,
+      192
+    ],
+    "pelipper archaludon": [
+      75,
+      192
+    ],
+    "dondozo tatsugiri": [
+      105,
+      192
+    ],
+    "charizard whimsicott": [
+      130,
+      192
+    ],
+    "indeedeef sneasler": [
+      128,
+      192
+    ],
+    "incineroar rillaboom": [
+      132,
+      192
+    ],
+    "heatran rillaboom": [
+      163,
+      192
+    ],
+    "salamence sneasler": [
+      102,
+      192
+    ],
+    "garchomp rotomwash": [
+      0,
+      0
+    ]
+  }
+}

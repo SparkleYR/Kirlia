@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "kind": "legacy-generic",
+  "repository": "smogon/pokemon-showdown",
+  "revision": null,
+  "retrieved_at": null,
+  "matching_snapshot_revision": "665f507b482364296086b8558b1454522d8341e8",
+  "matching_snapshot_date": "2026-06-17T23:10:22Z",
+  "audited_on": "2026-10-28",
+  "note": "Legacy generic sources; download date and original snapshot revision were not recorded. Historical blob matches establish content identity, not collection time. Champions overrides are absent.",
+  "game_compatibility": "unverified",
+  "upstream_reference": {
+    "revision": "1242c1e2d9763ba5b85d33f13aecb89bae19ae3d",
+    "revision_date": "2026-10-27T15:59:21Z"
+  },
+  "files": {
+    "data/showdown_data/abilities.ts": {
+      "upstream_path": "data/abilities.ts",
+      "git_blob_sha1": "72f6e3f090f4cc04b576eda0752c2a63cdad8a94",
+      "matching_historical_commit": "665f507b482364296086b8558b1454522d8341e8",
+      "matching_historical_file_change": "2026-06-17T23:10:22Z"
+    },
+    "data/showdown_data/items.ts": {
+      "upstream_path": "data/items.ts",
+      "git_blob_sha1": "024f5bda0a0fbf184c3f306e2632f2ca230c444f",
+      "matching_historical_commit": "b76b0499cd943164c200168b9362fdde062e1d6e",
+      "matching_historical_file_change": "2026-04-15T23:36:28Z"
+    },
+    "data/showdown_data/learnsets.ts": {
+      "upstream_path": "data/learnsets.ts",
+      "git_blob_sha1": "4beed5d48ce6237f26b6cc441089e3719c334ea8",
+      "matching_historical_commit": "4219ad31bf9198323c1ee25517fbb713ca247208",
+      "matching_historical_file_change": "2026-05-24T08:19:52Z"
+    },
+    "data/showdown_data/moves.ts": {
+      "upstream_path": "data/moves.ts",
+      "git_blob_sha1": "82c1b62acc2b1753f4527652f50a72d9d1044468",
+      "matching_historical_commit": "665f507b482364296086b8558b1454522d8341e8",
+      "matching_historical_file_change": "2026-06-17T23:10:22Z"
+    },
+    "data/showdown_data/pokedex.ts": {
+      "upstream_path": "data/pokedex.ts",
+      "git_blob_sha1": "a57da865bb58ac5e5020d83bda1884fc7bd3ba64",
+      "matching_historical_commit": "665f507b482364296086b8558b1454522d8341e8",
+      "matching_historical_file_change": "2026-06-17T23:10:22Z"
+    },
+    "data/showdown_data/typechart.ts": {
+      "upstream_path": "data/typechart.ts",
+      "git_blob_sha1": "52f648260531520387b85ed376d52f3c7bd4d1ee",
+      "matching_historical_commit": "78439b4a02ea0fa09dd8de61d640451938a5a709",
+      "matching_historical_file_change": "2025-02-26T04:03:46Z"
+    }
+  }
+}

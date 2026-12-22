@@ -1,38 +1,25 @@
+import json
+from pathlib import Path
 import unittest
-import numpy as np
-import gymnasium as gym
 from kirlia.env import KirliaEnv
 
+ROOT = Path(__file__).resolve().parents[2]
+
+
+@unittest.skipUnless((ROOT / "out/showdown/simulator/kirlia-runtime.json").exists(), "Set up the simulator first")
 class TestKirliaEnv(unittest.TestCase):
-    def test_env_initialization(self):
-        env = KirliaEnv()
-        self.assertIsNotNone(env.action_space)
-        self.assertIsNotNone(env.observation_space)
-        self.assertEqual(env.action_space.n, 10)
-        self.assertIsInstance(env.observation_space, gym.spaces.Dict)
-        self.assertEqual(env.observation_space["obs"].shape, (190,))
+    def test_public_environment_uses_real_doubles_choices(self):
+        teams=json.loads((ROOT / "tests/fixtures/vgc_teams.json").read_text(encoding="utf-8-sig"))
+        with KirliaEnv(teams,max_decisions=10) as env:
+            observation,info=env.reset(seed=1)
+            self.assertEqual(observation["phase"],"teampreview")
+            self.assertEqual(len(observation["choices"]),360)
+            observation,reward,terminated,truncated,info=env.step(0)
+            self.assertEqual(len(observation["own_active"]),2)
+            self.assertEqual(len(observation["request"]["side"]["pokemon"]),4)
+            self.assertEqual(reward,0)
+            self.assertFalse(terminated or truncated)
 
-    def test_reset(self):
-        env = KirliaEnv()
-        obs, info = env.reset()
-        self.assertIsInstance(obs, dict)
-        self.assertEqual(obs["obs"].shape, (190,))
-        self.assertIsInstance(obs["obs"], np.ndarray)
-        self.assertIsInstance(info, dict)
 
-    def test_step(self):
-        env = KirliaEnv()
-        env.reset()
-        
-        # Take a move action
-        obs, reward, terminated, truncated, info = env.step(0)
-        
-        self.assertIsInstance(obs, dict)
-        self.assertEqual(obs["obs"].shape, (190,))
-        self.assertIsInstance(reward, float)
-        self.assertIsInstance(terminated, bool)
-        self.assertIsInstance(truncated, bool)
-        self.assertIsInstance(info, dict)
-
-if __name__ == '__main__':
+if __name__=="__main__":
     unittest.main()

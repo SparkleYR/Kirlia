@@ -1,0 +1,77 @@
+"""Patch-screen an immutable VGC-Bench sample and test a quarantined transfer model."""
+from collections import Counter
+from copy import deepcopy
+from datetime import datetime, timezone
+import hashlib
+import json
+import math
+from pathlib import Path
+import re
+import subprocess
+import sys
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'src/python'))
+from kirlia.advisor import LiveAdvisor,identifier
+from kirlia.replay_learning import examples,ReplayMoveModel
+
+REVISION='74f260510b1dbcaf4c42c8bf653f726b51d476ef'
+DOMAIN='gen9championsvgc2026regmb'
+URL=f'https://huggingface.co/datasets/cameronangliss/vgc-battle-logs/resolve/{REVISION}/logs_{DOMAIN}.json'
+
+def main():
+    directory=ROOT/'out/tournaments/legacy';directory.mkdir(parents=True,exist_ok=True)
+    path=directory/'vgc-bench-mb.json'
+    if not path.is_file():
+        result=subprocess.run(['curl.exe','--fail','--silent','--show-error','--location','--max-time','60',
+            '--max-filesize','8388608',URL],capture_output=True,timeout=65,check=True)
+        json.loads(result.stdout);path.write_bytes(result.stdout)
+    raw=json.loads(path.read_text(encoding='utf-8'));advisor=LiveAdvisor(ROOT/'out/champions.db')
+    rules=json.loads((ROOT/'src/python/kirlia/resources/rules-history.json').read_text())
+    changed_moves=set(rules['patches'][1]['battle_pp'])|{move for moves in rules['patches'][1]['removed_moves'].values() for move in moves}
+    retained=[];reasons=Counter();games=0
+    for game_id,(stamp,log) in raw.items():
+        # A changed legal move can alter future PP, action availability and value.
+        if any(identifier(move) in changed_moves for move in re.findall(r'\|move\|[^|]+\|([^|\n]+)',log)):
+            reasons['patch_changed_move_or_pp_in_game']+=1;continue
+        details=re.findall(r'\|(?:switch|drag|detailschange|-formechange)\|[^|]+\|([^|\n]+)',log)
+        if any(identifier(detail.split(',')[0]) not in advisor.data['species'] or
+            not advisor.data['species'][identifier(detail.split(',')[0])]['format_legal'] for detail in details):
+            reasons['species_or_form_not_in_current_regulation']+=1;continue
+        replay={'id':game_id,'uploadtime':stamp,'log':log,'private':0}
+        try:rows=examples(replay,advisor.data['species'],format_id=DOMAIN)
+        except (ValueError,KeyError,TypeError):reasons['wrong_domain_or_unusable_log']+=1;continue
+        if not rows:reasons['no_current_legal_action_examples']+=1;continue
+        games+=1;retained.extend(rows)
+    base=json.loads((ROOT/'src/python/kirlia/resources/replay-model.json').read_text())
+    candidate=deepcopy(base)
+    # One preregistered low transfer weight; this is an ablation, never deployed.
+    for row in retained:
+        for field,key in (('species_counts',row['species']),('context_counts',row['context'])):
+            counts=candidate[field].setdefault(key,{})
+            counts[row['move']]=counts.get(row['move'],0)+.1
+    manifest=json.loads((ROOT/'out/meta/replay-model.json').read_text())['source_manifest']
+    scores={name:{'nll':0.,'top1':0,'top3':0} for name in ('current_only','legacy_transfer_0_1')};n=0
+    for entry in manifest:
+        if entry['split']!='test':continue
+        replay=json.loads((ROOT/'out/meta/replays'/(entry['id']+'.json')).read_text(encoding='utf-8'))
+        for row in examples(replay,advisor.data['species']):
+            pool=[move for move in advisor.data['species'][row['species']]['learnset'] if move in advisor.data['moves']]
+            for name,model in (('current_only',base),('legacy_transfer_0_1',candidate)):
+                probs=ReplayMoveModel(model).distribution(row['species'],row['context'],pool,advisor.meta.profile(row['species']).get('moves',{}))
+                ranked=sorted(probs,key=probs.get,reverse=True)
+                scores[name]['nll']-=math.log(max(1e-12,probs.get(row['move'],0)))
+                scores[name]['top1']+=row['move'] in ranked[:1];scores[name]['top3']+=row['move'] in ranked[:3]
+            n+=1
+    report={'created_at':datetime.now(timezone.utc).isoformat(),'source':URL,'source_revision':REVISION,
+        'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'license':'MIT (provider dataset card)',
+        'source_format':DOMAIN,'source_games':len(raw),'screened_games':games,'screened_move_examples':len(retained),
+        'excluded_games':dict(reasons),'current_test_actions':n,
+        'metrics':{name:{key:value/n for key,value in values.items()} for name,values in scores.items()} if n else {},
+        'deployed':False,'limits':['Older public Showdown uploads, not verified tournament matches.',
+            'Legality and known PP-change screening cannot reconstruct every changed mechanic or hidden history.',
+            'This reuses the existing test partition for a research ablation; it is not a fresh release test.',
+            'No current-regulation action outcomes are generated by rewriting old logs. No live model is replaced.']}
+    (directory/'transfer-evaluation.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
+    print(json.dumps(report,indent=2))
+
+if __name__=='__main__':main()

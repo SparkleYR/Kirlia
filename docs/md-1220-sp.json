@@ -1,0 +1,2266 @@
+{
+  "actor": "0266b438af56159c8c0dbdd09202860bc3f38c0a9ebbc6eb52201593dcebcacb",
+  "preview": "4d29662fbdb9404e0645ade195a95d0cea5f9fbda476b058810e3c4695363cd0",
+  "sources": [
+    {
+      "id": "6b205c64d3a8bbad63669c99",
+      "name": "ApexVGC MD-TOUR  3 Prize- Shiny Heatran",
+      "date": "2026-12-19T20:00:00.000Z",
+      "standings": 29,
+      "sha256": "41a0c099356c6fc7976359d390c6efadc70df7847831986eaa34374a6cbc6a2c"
+    },
+    {
+      "id": "6aec7b2b0c463890f304bd09",
+      "name": "Christmas Charity Tour|M-D|\u00a3132 Prize Pot|\u00a35 Entry",
+      "date": "2026-12-19T16:00:00.000Z",
+      "standings": 18,
+      "sha256": "9057c90303479c6af54d8e8ce1bd35197d90a8462220bf479ca8cd79c44df73b"
+    },
+    {
+      "id": "6b1d054ad3a8bbad63667e92",
+      "name": "Friday Fight Night 86! $50 Prize & Team Report M-D",
+      "date": "2026-12-18T23:00:00.000Z",
+      "standings": 127,
+      "sha256": "372af50ed75e48ebcee0cecb8cb40893f142e6a1c6175193ef5340ca86106e7b"
+    },
+    {
+      "id": "6ac969448a8383117e3e816c",
+      "name": "REG. M-D|\ud83d\udc51CROWN FIGHT Bo3 TOUR #95\ud83d\udc51",
+      "date": "2026-12-18T17:30:00.000Z",
+      "standings": 77,
+      "sha256": "1ac56c63ab3b1664a518f577d9509960d0485b3e3dda3fed5fe25618a368ea95"
+    },
+    {
+      "id": "6ad8edbe8a8383117e3f0baf",
+      "name": "Talon's FIGHT CLUB #114 POKEMON CHAMPIONS REG M-D",
+      "date": "2026-12-18T00:00:00.000Z",
+      "standings": 108,
+      "sha256": "cd3b7424d90281a0fea9788cb951b06f7ef03712dd0dcccf3c27ac7cc26b99ac"
+    },
+    {
+      "id": "6b1c22d30b0fde77631db5f4",
+      "name": "Tenki's Cart Weekly #131 - Reg M-D",
+      "date": "2026-12-17T17:00:00.000Z",
+      "standings": 84,
+      "sha256": "685f9e0b52091e949c2cf491103896061df37c508786c8c9051b348f8e45d6af"
+    }
+  ],
+  "training_cores": {
+    "rillaboom sneasler": 59,
+    "whimsicott regidrago": 31,
+    "pelipper golisopod": 6,
+    "pelipper archaludon": 14,
+    "dondozo tatsugiri": 10,
+    "charizard whimsicott": 19,
+    "indeedeef sneasler": 10,
+    "incineroar rillaboom": 35,
+    "heatran rillaboom": 83,
+    "salamence sneasler": 12,
+    "garchomp rotomwash": 0
+  },
+  "pastes": {
+    "reference": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 21 HP / 32 SpA / 13 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+    "mence_bulky": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 20 HP / 14 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 21 HP / 32 SpA / 13 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+    "mence_power": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 21 HP / 32 SpA / 13 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+    "incin_phys": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 29 Def / 5 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 21 HP / 32 SpA / 13 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+    "incin_speed": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 29 HP / 12 Def / 15 SpD / 10 Spe\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 21 HP / 32 SpA / 13 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+    "rilla_fast": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 14 HP / 32 Atk / 20 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 21 HP / 32 SpA / 13 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+    "rilla_bulk": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 32 HP / 20 Atk / 14 SpD\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 21 HP / 32 SpA / 13 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+    "tran_fast": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+    "tran_bulky": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 32 HP / 32 SpA / 2 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+    "prima_power": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 21 HP / 32 SpA / 13 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 2 Def / 32 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+    "prima_speed": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 21 HP / 32 SpA / 13 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 18 HP / 32 SpA / 16 Spe\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+    "sneasler_bulk": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 21 HP / 32 SpA / 13 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 14 HP / 20 Atk / 32 Spe\nJolly Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect",
+    "sneasler_power": "Salamence @ Salamencite\nAbility: Intimidate\nLevel: 50\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Draco Meteor\n- Hyper Voice\n- Tailwind\n- Protect\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Darkest Lariat\n- Parting Shot\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nLevel: 50\nEVs: 29 HP / 32 Atk / 5 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- High Horsepower\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nLevel: 50\nEVs: 21 HP / 32 SpA / 13 Spe\nModest Nature\n- Heat Wave\n- Earth Power\n- Flash Cannon\n- Protect\n\nPrimarina @ Leftovers\nAbility: Liquid Voice\nLevel: 50\nEVs: 32 HP / 14 Def / 20 SpA\nModest Nature\n- Hyper Voice\n- Moonblast\n- Haze\n- Protect\n\nSneasler @ White Herb\nAbility: Unburden\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nAdamant Nature\n- Close Combat\n- Dire Claw\n- Fake Out\n- Protect"
+  },
+  "winner_cores": {
+    "rillaboom sneasler": 11,
+    "whimsicott regidrago": 6,
+    "pelipper golisopod": 1,
+    "pelipper archaludon": 3,
+    "dondozo tatsugiri": 1,
+    "charizard whimsicott": 4,
+    "indeedeef sneasler": 2,
+    "incineroar rillaboom": 4,
+    "heatran rillaboom": 14,
+    "salamence sneasler": 4,
+    "garchomp rotomwash": 0
+  },
+  "standard": {
+    "wins": {
+      "gardevoir/gengar/indeedeef/regidrago/talonflame/terrakion": {
+        "reference": 12,
+        "mence_bulky": 11,
+        "mence_power": 12,
+        "incin_phys": 12,
+        "incin_speed": 12,
+        "rilla_fast": 9,
+        "rilla_bulk": 12,
+        "tran_fast": 0,
+        "tran_bulky": 12,
+        "prima_power": 11,
+        "prima_speed": 10,
+        "sneasler_bulk": 12,
+        "sneasler_power": 4
+      },
+      "froslass/heatran/latias/regieleki/rillaboom/sneasler": {
+        "reference": 9,
+        "mence_bulky": 8,
+        "mence_power": 4,
+        "incin_phys": 9,
+        "incin_speed": 10,
+        "rilla_fast": 9,
+        "rilla_bulk": 9,
+        "tran_fast": 9,
+        "tran_bulky": 9,
+        "prima_power": 9,
+        "prima_speed": 9,
+        "sneasler_bulk": 9,
+        "sneasler_power": 9
+      },
+      "charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": {
+        "reference": 1,
+        "mence_bulky": 1,
+        "mence_power": 3,
+        "incin_phys": 1,
+        "incin_speed": 1,
+        "rilla_fast": 1,
+        "rilla_bulk": 1,
+        "tran_fast": 1,
+        "tran_bulky": 1,
+        "prima_power": 1,
+        "prima_speed": 6,
+        "sneasler_bulk": 1,
+        "sneasler_power": 1
+      },
+      "heatran/primarina/raichu/rillaboom/salamence/sneasler": {
+        "reference": 8,
+        "mence_bulky": 8,
+        "mence_power": 12,
+        "incin_phys": 8,
+        "incin_speed": 8,
+        "rilla_fast": 8,
+        "rilla_bulk": 8,
+        "tran_fast": 8,
+        "tran_bulky": 8,
+        "prima_power": 8,
+        "prima_speed": 8,
+        "sneasler_bulk": 8,
+        "sneasler_power": 8
+      },
+      "froslass/garchomp/heatran/regieleki/rillaboom/sneasler": {
+        "reference": 10,
+        "mence_bulky": 10,
+        "mence_power": 10,
+        "incin_phys": 10,
+        "incin_speed": 11,
+        "rilla_fast": 3,
+        "rilla_bulk": 10,
+        "tran_fast": 9,
+        "tran_bulky": 10,
+        "prima_power": 10,
+        "prima_speed": 9,
+        "sneasler_bulk": 10,
+        "sneasler_power": 10
+      },
+      "archaludon/basculegion/golisopod/pelipper/raichu/sneasler": {
+        "reference": 5,
+        "mence_bulky": 4,
+        "mence_power": 2,
+        "incin_phys": 5,
+        "incin_speed": 5,
+        "rilla_fast": 5,
+        "rilla_bulk": 6,
+        "tran_fast": 5,
+        "tran_bulky": 5,
+        "prima_power": 4,
+        "prima_speed": 4,
+        "sneasler_bulk": 5,
+        "sneasler_power": 5
+      },
+      "audino/incineroar/regice/regidrago/regieleki/registeel": {
+        "reference": 9,
+        "mence_bulky": 9,
+        "mence_power": 6,
+        "incin_phys": 9,
+        "incin_speed": 9,
+        "rilla_fast": 9,
+        "rilla_bulk": 9,
+        "tran_fast": 9,
+        "tran_bulky": 9,
+        "prima_power": 10,
+        "prima_speed": 9,
+        "sneasler_bulk": 11,
+        "sneasler_power": 8
+      },
+      "archaludon/charizard/grimmsnarl/pelipper/swampert/venusaur": {
+        "reference": 7,
+        "mence_bulky": 8,
+        "mence_power": 10,
+        "incin_phys": 7,
+        "incin_speed": 7,
+        "rilla_fast": 7,
+        "rilla_bulk": 11,
+        "tran_fast": 8,
+        "tran_bulky": 7,
+        "prima_power": 10,
+        "prima_speed": 8,
+        "sneasler_bulk": 7,
+        "sneasler_power": 7
+      },
+      "arcanine/farigiraf/golisopod/primarina/raichu/sneasler": {
+        "reference": 5,
+        "mence_bulky": 4,
+        "mence_power": 5,
+        "incin_phys": 5,
+        "incin_speed": 5,
+        "rilla_fast": 5,
+        "rilla_bulk": 4,
+        "tran_fast": 5,
+        "tran_bulky": 5,
+        "prima_power": 6,
+        "prima_speed": 5,
+        "sneasler_bulk": 5,
+        "sneasler_power": 5
+      },
+      "heatran/incineroar/primarina/raichu/rillaboom/salamence": {
+        "reference": 12,
+        "mence_bulky": 12,
+        "mence_power": 10,
+        "incin_phys": 12,
+        "incin_speed": 12,
+        "rilla_fast": 12,
+        "rilla_bulk": 12,
+        "tran_fast": 12,
+        "tran_bulky": 12,
+        "prima_power": 12,
+        "prima_speed": 12,
+        "sneasler_bulk": 11,
+        "sneasler_power": 12
+      },
+      "basculegion/floetteeternal/garchomp/incineroar/rillaboom/sneasler": {
+        "reference": 0,
+        "mence_bulky": 0,
+        "mence_power": 0,
+        "incin_phys": 0,
+        "incin_speed": 0,
+        "rilla_fast": 0,
+        "rilla_bulk": 0,
+        "tran_fast": 0,
+        "tran_bulky": 0,
+        "prima_power": 0,
+        "prima_speed": 0,
+        "sneasler_bulk": 0,
+        "sneasler_power": 1
+      },
+      "arcaninehisui/kingambit/raichu/rillaboom/salamence/sneasler": {
+        "reference": 6,
+        "mence_bulky": 4,
+        "mence_power": 12,
+        "incin_phys": 6,
+        "incin_speed": 6,
+        "rilla_fast": 6,
+        "rilla_bulk": 6,
+        "tran_fast": 6,
+        "tran_bulky": 8,
+        "prima_power": 7,
+        "prima_speed": 7,
+        "sneasler_bulk": 5,
+        "sneasler_power": 6
+      },
+      "floetteeternal/kingambit/regidrago/rillaboom/sneasler/whimsicott": {
+        "reference": 10,
+        "mence_bulky": 11,
+        "mence_power": 11,
+        "incin_phys": 8,
+        "incin_speed": 10,
+        "rilla_fast": 10,
+        "rilla_bulk": 10,
+        "tran_fast": 11,
+        "tran_bulky": 10,
+        "prima_power": 10,
+        "prima_speed": 10,
+        "sneasler_bulk": 11,
+        "sneasler_power": 9
+      },
+      "basculegion/incineroar/metagross/primarina/raichu/rillaboom": {
+        "reference": 11,
+        "mence_bulky": 11,
+        "mence_power": 12,
+        "incin_phys": 11,
+        "incin_speed": 11,
+        "rilla_fast": 11,
+        "rilla_bulk": 10,
+        "tran_fast": 10,
+        "tran_bulky": 10,
+        "prima_power": 11,
+        "prima_speed": 11,
+        "sneasler_bulk": 11,
+        "sneasler_power": 11
+      },
+      "froslass/garchomp/heatran/rillaboom/sneasler/toxapex": {
+        "reference": 0,
+        "mence_bulky": 0,
+        "mence_power": 0,
+        "incin_phys": 0,
+        "incin_speed": 0,
+        "rilla_fast": 0,
+        "rilla_bulk": 0,
+        "tran_fast": 0,
+        "tran_bulky": 0,
+        "prima_power": 0,
+        "prima_speed": 0,
+        "sneasler_bulk": 0,
+        "sneasler_power": 0
+      },
+      "basculegion/charizard/floetteeternal/garchomp/kingambit/whimsicott": {
+        "reference": 8,
+        "mence_bulky": 9,
+        "mence_power": 11,
+        "incin_phys": 8,
+        "incin_speed": 8,
+        "rilla_fast": 7,
+        "rilla_bulk": 10,
+        "tran_fast": 9,
+        "tran_bulky": 9,
+        "prima_power": 7,
+        "prima_speed": 7,
+        "sneasler_bulk": 8,
+        "sneasler_power": 8
+      },
+      "clefable/froslass/heatran/regieleki/rillaboom/sneasler": {
+        "reference": 10,
+        "mence_bulky": 9,
+        "mence_power": 9,
+        "incin_phys": 10,
+        "incin_speed": 10,
+        "rilla_fast": 12,
+        "rilla_bulk": 10,
+        "tran_fast": 11,
+        "tran_bulky": 10,
+        "prima_power": 10,
+        "prima_speed": 10,
+        "sneasler_bulk": 10,
+        "sneasler_power": 12
+      },
+      "basculegion/heatran/raichu/rillaboom/staraptor/sylveon": {
+        "reference": 11,
+        "mence_bulky": 8,
+        "mence_power": 7,
+        "incin_phys": 11,
+        "incin_speed": 11,
+        "rilla_fast": 7,
+        "rilla_bulk": 12,
+        "tran_fast": 8,
+        "tran_bulky": 11,
+        "prima_power": 11,
+        "prima_speed": 11,
+        "sneasler_bulk": 11,
+        "sneasler_power": 11
+      },
+      "charizard/regidrago/registeel/rillaboom/terrakion/whimsicott": {
+        "reference": 10,
+        "mence_bulky": 10,
+        "mence_power": 12,
+        "incin_phys": 10,
+        "incin_speed": 10,
+        "rilla_fast": 10,
+        "rilla_bulk": 10,
+        "tran_fast": 10,
+        "tran_bulky": 10,
+        "prima_power": 10,
+        "prima_speed": 10,
+        "sneasler_bulk": 10,
+        "sneasler_power": 9
+      },
+      "gholdengo/heatran/primarina/raichu/rillaboom/staraptor": {
+        "reference": 12,
+        "mence_bulky": 7,
+        "mence_power": 10,
+        "incin_phys": 12,
+        "incin_speed": 12,
+        "rilla_fast": 9,
+        "rilla_bulk": 10,
+        "tran_fast": 12,
+        "tran_bulky": 9,
+        "prima_power": 12,
+        "prima_speed": 12,
+        "sneasler_bulk": 12,
+        "sneasler_power": 11
+      },
+      "heatran/kingambit/latias/regidrago/rillaboom/sneasler": {
+        "reference": 11,
+        "mence_bulky": 8,
+        "mence_power": 11,
+        "incin_phys": 11,
+        "incin_speed": 11,
+        "rilla_fast": 11,
+        "rilla_bulk": 11,
+        "tran_fast": 10,
+        "tran_bulky": 11,
+        "prima_power": 11,
+        "prima_speed": 11,
+        "sneasler_bulk": 11,
+        "sneasler_power": 10
+      },
+      "basculegion/garchomp/heatran/ninetalesalola/regieleki/rillaboom": {
+        "reference": 10,
+        "mence_bulky": 10,
+        "mence_power": 10,
+        "incin_phys": 11,
+        "incin_speed": 10,
+        "rilla_fast": 11,
+        "rilla_bulk": 11,
+        "tran_fast": 11,
+        "tran_bulky": 10,
+        "prima_power": 9,
+        "prima_speed": 9,
+        "sneasler_bulk": 10,
+        "sneasler_power": 10
+      },
+      "basculegion/floetteeternal/incineroar/raichu/regirock/rillaboom": {
+        "reference": 1,
+        "mence_bulky": 1,
+        "mence_power": 1,
+        "incin_phys": 1,
+        "incin_speed": 1,
+        "rilla_fast": 1,
+        "rilla_bulk": 1,
+        "tran_fast": 1,
+        "tran_bulky": 2,
+        "prima_power": 1,
+        "prima_speed": 1,
+        "sneasler_bulk": 0,
+        "sneasler_power": 2
+      },
+      "indeedeef/meganium/metagross/regidrago/sneasler/whimsicott": {
+        "reference": 4,
+        "mence_bulky": 1,
+        "mence_power": 3,
+        "incin_phys": 5,
+        "incin_speed": 4,
+        "rilla_fast": 4,
+        "rilla_bulk": 4,
+        "tran_fast": 5,
+        "tran_bulky": 2,
+        "prima_power": 2,
+        "prima_speed": 2,
+        "sneasler_bulk": 4,
+        "sneasler_power": 2
+      },
+      "excadrill/gholdengo/primarina/rillaboom/staraptor/tyranitar": {
+        "reference": 12,
+        "mence_bulky": 9,
+        "mence_power": 12,
+        "incin_phys": 12,
+        "incin_speed": 12,
+        "rilla_fast": 12,
+        "rilla_bulk": 12,
+        "tran_fast": 12,
+        "tran_bulky": 12,
+        "prima_power": 12,
+        "prima_speed": 12,
+        "sneasler_bulk": 12,
+        "sneasler_power": 12
+      },
+      "archaludon/basculegion/garchomp/grimmsnarl/metagross/pelipper": {
+        "reference": 11,
+        "mence_bulky": 11,
+        "mence_power": 10,
+        "incin_phys": 11,
+        "incin_speed": 11,
+        "rilla_fast": 9,
+        "rilla_bulk": 11,
+        "tran_fast": 12,
+        "tran_bulky": 10,
+        "prima_power": 11,
+        "prima_speed": 11,
+        "sneasler_bulk": 11,
+        "sneasler_power": 11
+      },
+      "froslass/garchomp/heatran/primarina/regieleki/rillaboom": {
+        "reference": 5,
+        "mence_bulky": 5,
+        "mence_power": 2,
+        "incin_phys": 5,
+        "incin_speed": 5,
+        "rilla_fast": 0,
+        "rilla_bulk": 4,
+        "tran_fast": 7,
+        "tran_bulky": 3,
+        "prima_power": 5,
+        "prima_speed": 3,
+        "sneasler_bulk": 5,
+        "sneasler_power": 5
+      },
+      "excadrill/heatran/milotic/pawmot/salamence/tyranitar": {
+        "reference": 9,
+        "mence_bulky": 9,
+        "mence_power": 10,
+        "incin_phys": 9,
+        "incin_speed": 9,
+        "rilla_fast": 7,
+        "rilla_bulk": 12,
+        "tran_fast": 9,
+        "tran_bulky": 9,
+        "prima_power": 9,
+        "prima_speed": 9,
+        "sneasler_bulk": 8,
+        "sneasler_power": 7
+      },
+      "basculegion/heatran/kingambit/rillaboom/salamence/sneasler": {
+        "reference": 7,
+        "mence_bulky": 7,
+        "mence_power": 12,
+        "incin_phys": 7,
+        "incin_speed": 7,
+        "rilla_fast": 3,
+        "rilla_bulk": 7,
+        "tran_fast": 7,
+        "tran_bulky": 7,
+        "prima_power": 7,
+        "prima_speed": 7,
+        "sneasler_bulk": 6,
+        "sneasler_power": 2
+      },
+      "gardevoir/heatran/indeedeef/regidrago/staraptor/whimsicott": {
+        "reference": 8,
+        "mence_bulky": 8,
+        "mence_power": 8,
+        "incin_phys": 8,
+        "incin_speed": 8,
+        "rilla_fast": 8,
+        "rilla_bulk": 8,
+        "tran_fast": 2,
+        "tran_bulky": 8,
+        "prima_power": 8,
+        "prima_speed": 8,
+        "sneasler_bulk": 7,
+        "sneasler_power": 7
+      },
+      "excadrill/gholdengo/milotic/sinistcha/staraptor/tyranitar": {
+        "reference": 7,
+        "mence_bulky": 7,
+        "mence_power": 6,
+        "incin_phys": 7,
+        "incin_speed": 7,
+        "rilla_fast": 7,
+        "rilla_bulk": 8,
+        "tran_fast": 6,
+        "tran_bulky": 7,
+        "prima_power": 6,
+        "prima_speed": 6,
+        "sneasler_bulk": 7,
+        "sneasler_power": 7
+      },
+      "dondozo/glimmora/heatran/raichu/staraptor/tatsugiri": {
+        "reference": 7,
+        "mence_bulky": 7,
+        "mence_power": 5,
+        "incin_phys": 7,
+        "incin_speed": 7,
+        "rilla_fast": 11,
+        "rilla_bulk": 11,
+        "tran_fast": 8,
+        "tran_bulky": 8,
+        "prima_power": 7,
+        "prima_speed": 7,
+        "sneasler_bulk": 7,
+        "sneasler_power": 7
+      },
+      "arcaninehisui/gholdengo/primarina/raichu/rillaboom/staraptor": {
+        "reference": 9,
+        "mence_bulky": 7,
+        "mence_power": 9,
+        "incin_phys": 9,
+        "incin_speed": 9,
+        "rilla_fast": 8,
+        "rilla_bulk": 9,
+        "tran_fast": 9,
+        "tran_bulky": 9,
+        "prima_power": 11,
+        "prima_speed": 11,
+        "sneasler_bulk": 9,
+        "sneasler_power": 11
+      },
+      "basculegion/heatran/raichu/rillaboom/salamence/sneasler": {
+        "reference": 4,
+        "mence_bulky": 4,
+        "mence_power": 4,
+        "incin_phys": 4,
+        "incin_speed": 4,
+        "rilla_fast": 0,
+        "rilla_bulk": 5,
+        "tran_fast": 4,
+        "tran_bulky": 4,
+        "prima_power": 0,
+        "prima_speed": 0,
+        "sneasler_bulk": 4,
+        "sneasler_power": 0
+      },
+      "excadrill/heatran/milotic/salamence/sinistcha/tyranitar": {
+        "reference": 8,
+        "mence_bulky": 8,
+        "mence_power": 9,
+        "incin_phys": 8,
+        "incin_speed": 8,
+        "rilla_fast": 9,
+        "rilla_bulk": 9,
+        "tran_fast": 6,
+        "tran_bulky": 8,
+        "prima_power": 8,
+        "prima_speed": 8,
+        "sneasler_bulk": 11,
+        "sneasler_power": 10
+      },
+      "annihilape/golisopod/maushold/terrakion/typhlosionhisui/whimsicott": {
+        "reference": 9,
+        "mence_bulky": 8,
+        "mence_power": 9,
+        "incin_phys": 9,
+        "incin_speed": 9,
+        "rilla_fast": 9,
+        "rilla_bulk": 9,
+        "tran_fast": 10,
+        "tran_bulky": 9,
+        "prima_power": 12,
+        "prima_speed": 12,
+        "sneasler_bulk": 9,
+        "sneasler_power": 9
+      },
+      "charizard/gholdengo/incineroar/regidrago/sneasler/whimsicott": {
+        "reference": 9,
+        "mence_bulky": 8,
+        "mence_power": 9,
+        "incin_phys": 9,
+        "incin_speed": 8,
+        "rilla_fast": 9,
+        "rilla_bulk": 9,
+        "tran_fast": 9,
+        "tran_bulky": 9,
+        "prima_power": 9,
+        "prima_speed": 10,
+        "sneasler_bulk": 9,
+        "sneasler_power": 9
+      },
+      "basculegion/heatran/ninetalesalola/raichu/regidrago/staraptor": {
+        "reference": 10,
+        "mence_bulky": 10,
+        "mence_power": 6,
+        "incin_phys": 10,
+        "incin_speed": 10,
+        "rilla_fast": 9,
+        "rilla_bulk": 8,
+        "tran_fast": 7,
+        "tran_bulky": 10,
+        "prima_power": 11,
+        "prima_speed": 10,
+        "sneasler_bulk": 10,
+        "sneasler_power": 10
+      },
+      "garchomp/gholdengo/heatran/raichu/rillaboom/whimsicott": {
+        "reference": 7,
+        "mence_bulky": 9,
+        "mence_power": 7,
+        "incin_phys": 8,
+        "incin_speed": 7,
+        "rilla_fast": 11,
+        "rilla_bulk": 7,
+        "tran_fast": 7,
+        "tran_bulky": 7,
+        "prima_power": 7,
+        "prima_speed": 7,
+        "sneasler_bulk": 7,
+        "sneasler_power": 7
+      },
+      "cobalion/delphox/garchomp/indeedeef/rillaboom/torkoal": {
+        "reference": 6,
+        "mence_bulky": 8,
+        "mence_power": 6,
+        "incin_phys": 6,
+        "incin_speed": 6,
+        "rilla_fast": 6,
+        "rilla_bulk": 6,
+        "tran_fast": 5,
+        "tran_bulky": 6,
+        "prima_power": 6,
+        "prima_speed": 5,
+        "sneasler_bulk": 6,
+        "sneasler_power": 6
+      }
+    },
+    "leads": {
+      "gardevoir/gengar/indeedeef/regidrago/talonflame/terrakion": [
+        "Regidrago",
+        "Talonflame"
+      ],
+      "froslass/heatran/latias/regieleki/rillaboom/sneasler": [
+        "Latias",
+        "Sneasler"
+      ],
+      "charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": [
+        "Regidrago",
+        "Whimsicott"
+      ],
+      "heatran/primarina/raichu/rillaboom/salamence/sneasler": [
+        "Sneasler",
+        "Salamence"
+      ],
+      "froslass/garchomp/heatran/regieleki/rillaboom/sneasler": [
+        "Froslass",
+        "Sneasler"
+      ],
+      "archaludon/basculegion/golisopod/pelipper/raichu/sneasler": [
+        "Raichu",
+        "Sneasler"
+      ],
+      "audino/incineroar/regice/regidrago/regieleki/registeel": [
+        "Audino",
+        "Incineroar"
+      ],
+      "archaludon/charizard/grimmsnarl/pelipper/swampert/venusaur": [
+        "Pelipper",
+        "Archaludon"
+      ],
+      "arcanine/farigiraf/golisopod/primarina/raichu/sneasler": [
+        "Sneasler",
+        "Farigiraf"
+      ],
+      "heatran/incineroar/primarina/raichu/rillaboom/salamence": [
+        "Salamence",
+        "Heatran"
+      ],
+      "basculegion/floetteeternal/garchomp/incineroar/rillaboom/sneasler": [
+        "Garchomp",
+        "Sneasler"
+      ],
+      "arcaninehisui/kingambit/raichu/rillaboom/salamence/sneasler": [
+        "Salamence",
+        "Rillaboom"
+      ],
+      "floetteeternal/kingambit/regidrago/rillaboom/sneasler/whimsicott": [
+        "Sneasler",
+        "Rillaboom"
+      ],
+      "basculegion/incineroar/metagross/primarina/raichu/rillaboom": [
+        "Primarina",
+        "Raichu"
+      ],
+      "froslass/garchomp/heatran/rillaboom/sneasler/toxapex": [
+        "Sneasler",
+        "Garchomp"
+      ],
+      "basculegion/charizard/floetteeternal/garchomp/kingambit/whimsicott": [
+        "Charizard",
+        "Garchomp"
+      ],
+      "clefable/froslass/heatran/regieleki/rillaboom/sneasler": [
+        "Sneasler",
+        "Froslass"
+      ],
+      "basculegion/heatran/raichu/rillaboom/staraptor/sylveon": [
+        "Rillaboom",
+        "Staraptor"
+      ],
+      "charizard/regidrago/registeel/rillaboom/terrakion/whimsicott": [
+        "Regidrago",
+        "Terrakion"
+      ],
+      "gholdengo/heatran/primarina/raichu/rillaboom/staraptor": [
+        "Gholdengo",
+        "Staraptor"
+      ],
+      "heatran/kingambit/latias/regidrago/rillaboom/sneasler": [
+        "Latias",
+        "Sneasler"
+      ],
+      "basculegion/garchomp/heatran/ninetalesalola/regieleki/rillaboom": [
+        "Garchomp",
+        "Regieleki"
+      ],
+      "basculegion/floetteeternal/incineroar/raichu/regirock/rillaboom": [
+        "Floette-Eternal",
+        "Incineroar"
+      ],
+      "indeedeef/meganium/metagross/regidrago/sneasler/whimsicott": [
+        "Whimsicott",
+        "Regidrago"
+      ],
+      "excadrill/gholdengo/primarina/rillaboom/staraptor/tyranitar": [
+        "Staraptor",
+        "Gholdengo"
+      ],
+      "archaludon/basculegion/garchomp/grimmsnarl/metagross/pelipper": [
+        "Archaludon",
+        "Metagross"
+      ],
+      "froslass/garchomp/heatran/primarina/regieleki/rillaboom": [
+        "Garchomp",
+        "Froslass"
+      ],
+      "excadrill/heatran/milotic/pawmot/salamence/tyranitar": [
+        "Salamence",
+        "Pawmot"
+      ],
+      "basculegion/heatran/kingambit/rillaboom/salamence/sneasler": [
+        "Sneasler",
+        "Salamence"
+      ],
+      "gardevoir/heatran/indeedeef/regidrago/staraptor/whimsicott": [
+        "Regidrago",
+        "Whimsicott"
+      ],
+      "excadrill/gholdengo/milotic/sinistcha/staraptor/tyranitar": [
+        "Milotic",
+        "Staraptor"
+      ],
+      "dondozo/glimmora/heatran/raichu/staraptor/tatsugiri": [
+        "Staraptor",
+        "Tatsugiri"
+      ],
+      "arcaninehisui/gholdengo/primarina/raichu/rillaboom/staraptor": [
+        "Gholdengo",
+        "Staraptor"
+      ],
+      "basculegion/heatran/raichu/rillaboom/salamence/sneasler": [
+        "Salamence",
+        "Sneasler"
+      ],
+      "excadrill/heatran/milotic/salamence/sinistcha/tyranitar": [
+        "Salamence",
+        "Milotic"
+      ],
+      "annihilape/golisopod/maushold/terrakion/typhlosionhisui/whimsicott": [
+        "Terrakion",
+        "Typhlosion-Hisui"
+      ],
+      "charizard/gholdengo/incineroar/regidrago/sneasler/whimsicott": [
+        "Sneasler",
+        "Charizard"
+      ],
+      "basculegion/heatran/ninetalesalola/raichu/regidrago/staraptor": [
+        "Regidrago",
+        "Staraptor"
+      ],
+      "garchomp/gholdengo/heatran/raichu/rillaboom/whimsicott": [
+        "Whimsicott",
+        "Gholdengo"
+      ],
+      "cobalion/delphox/garchomp/indeedeef/rillaboom/torkoal": [
+        "Indeedee-F",
+        "Garchomp"
+      ]
+    },
+    "n": 12,
+    "games": 6240,
+    "seed": 201221,
+    "stress": false,
+    "invalid": [],
+    "dropped": {},
+    "ties": 0
+  },
+  "bulky": {
+    "wins": {
+      "gardevoir/gengar/indeedeef/regidrago/talonflame/terrakion": {
+        "reference": 12,
+        "mence_bulky": 12,
+        "mence_power": 12,
+        "incin_phys": 12,
+        "incin_speed": 12,
+        "rilla_fast": 11,
+        "rilla_bulk": 11,
+        "tran_fast": 0,
+        "tran_bulky": 12,
+        "prima_power": 12,
+        "prima_speed": 11,
+        "sneasler_bulk": 12,
+        "sneasler_power": 7
+      },
+      "froslass/heatran/latias/regieleki/rillaboom/sneasler": {
+        "reference": 9,
+        "mence_bulky": 6,
+        "mence_power": 6,
+        "incin_phys": 9,
+        "incin_speed": 9,
+        "rilla_fast": 9,
+        "rilla_bulk": 9,
+        "tran_fast": 8,
+        "tran_bulky": 8,
+        "prima_power": 9,
+        "prima_speed": 9,
+        "sneasler_bulk": 9,
+        "sneasler_power": 9
+      },
+      "charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": {
+        "reference": 1,
+        "mence_bulky": 1,
+        "mence_power": 1,
+        "incin_phys": 1,
+        "incin_speed": 1,
+        "rilla_fast": 1,
+        "rilla_bulk": 1,
+        "tran_fast": 1,
+        "tran_bulky": 1,
+        "prima_power": 1,
+        "prima_speed": 4,
+        "sneasler_bulk": 1,
+        "sneasler_power": 1
+      },
+      "heatran/primarina/raichu/rillaboom/salamence/sneasler": {
+        "reference": 6,
+        "mence_bulky": 6,
+        "mence_power": 12,
+        "incin_phys": 6,
+        "incin_speed": 6,
+        "rilla_fast": 6,
+        "rilla_bulk": 6,
+        "tran_fast": 6,
+        "tran_bulky": 6,
+        "prima_power": 6,
+        "prima_speed": 6,
+        "sneasler_bulk": 6,
+        "sneasler_power": 6
+      },
+      "froslass/garchomp/heatran/regieleki/rillaboom/sneasler": {
+        "reference": 11,
+        "mence_bulky": 11,
+        "mence_power": 11,
+        "incin_phys": 11,
+        "incin_speed": 11,
+        "rilla_fast": 2,
+        "rilla_bulk": 11,
+        "tran_fast": 11,
+        "tran_bulky": 11,
+        "prima_power": 10,
+        "prima_speed": 10,
+        "sneasler_bulk": 11,
+        "sneasler_power": 11
+      },
+      "archaludon/basculegion/golisopod/pelipper/raichu/sneasler": {
+        "reference": 4,
+        "mence_bulky": 4,
+        "mence_power": 7,
+        "incin_phys": 4,
+        "incin_speed": 4,
+        "rilla_fast": 3,
+        "rilla_bulk": 4,
+        "tran_fast": 4,
+        "tran_bulky": 4,
+        "prima_power": 1,
+        "prima_speed": 1,
+        "sneasler_bulk": 4,
+        "sneasler_power": 4
+      },
+      "audino/incineroar/regice/regidrago/regieleki/registeel": {
+        "reference": 9,
+        "mence_bulky": 11,
+        "mence_power": 11,
+        "incin_phys": 9,
+        "incin_speed": 9,
+        "rilla_fast": 9,
+        "rilla_bulk": 9,
+        "tran_fast": 7,
+        "tran_bulky": 8,
+        "prima_power": 10,
+        "prima_speed": 11,
+        "sneasler_bulk": 9,
+        "sneasler_power": 10
+      },
+      "archaludon/charizard/grimmsnarl/pelipper/swampert/venusaur": {
+        "reference": 8,
+        "mence_bulky": 9,
+        "mence_power": 7,
+        "incin_phys": 8,
+        "incin_speed": 8,
+        "rilla_fast": 5,
+        "rilla_bulk": 7,
+        "tran_fast": 8,
+        "tran_bulky": 7,
+        "prima_power": 7,
+        "prima_speed": 7,
+        "sneasler_bulk": 8,
+        "sneasler_power": 8
+      },
+      "arcanine/farigiraf/golisopod/primarina/raichu/sneasler": {
+        "reference": 6,
+        "mence_bulky": 4,
+        "mence_power": 3,
+        "incin_phys": 6,
+        "incin_speed": 6,
+        "rilla_fast": 4,
+        "rilla_bulk": 6,
+        "tran_fast": 3,
+        "tran_bulky": 5,
+        "prima_power": 6,
+        "prima_speed": 6,
+        "sneasler_bulk": 6,
+        "sneasler_power": 6
+      },
+      "heatran/incineroar/primarina/raichu/rillaboom/salamence": {
+        "reference": 8,
+        "mence_bulky": 9,
+        "mence_power": 7,
+        "incin_phys": 8,
+        "incin_speed": 8,
+        "rilla_fast": 9,
+        "rilla_bulk": 8,
+        "tran_fast": 8,
+        "tran_bulky": 8,
+        "prima_power": 9,
+        "prima_speed": 11,
+        "sneasler_bulk": 6,
+        "sneasler_power": 9
+      },
+      "basculegion/floetteeternal/garchomp/incineroar/rillaboom/sneasler": {
+        "reference": 3,
+        "mence_bulky": 2,
+        "mence_power": 10,
+        "incin_phys": 3,
+        "incin_speed": 3,
+        "rilla_fast": 3,
+        "rilla_bulk": 1,
+        "tran_fast": 3,
+        "tran_bulky": 2,
+        "prima_power": 3,
+        "prima_speed": 3,
+        "sneasler_bulk": 2,
+        "sneasler_power": 5
+      },
+      "arcaninehisui/kingambit/raichu/rillaboom/salamence/sneasler": {
+        "reference": 6,
+        "mence_bulky": 7,
+        "mence_power": 11,
+        "incin_phys": 6,
+        "incin_speed": 6,
+        "rilla_fast": 6,
+        "rilla_bulk": 6,
+        "tran_fast": 6,
+        "tran_bulky": 7,
+        "prima_power": 7,
+        "prima_speed": 7,
+        "sneasler_bulk": 6,
+        "sneasler_power": 7
+      },
+      "floetteeternal/kingambit/regidrago/rillaboom/sneasler/whimsicott": {
+        "reference": 7,
+        "mence_bulky": 7,
+        "mence_power": 7,
+        "incin_phys": 6,
+        "incin_speed": 6,
+        "rilla_fast": 7,
+        "rilla_bulk": 7,
+        "tran_fast": 9,
+        "tran_bulky": 4,
+        "prima_power": 7,
+        "prima_speed": 7,
+        "sneasler_bulk": 8,
+        "sneasler_power": 5
+      },
+      "basculegion/incineroar/metagross/primarina/raichu/rillaboom": {
+        "reference": 12,
+        "mence_bulky": 12,
+        "mence_power": 12,
+        "incin_phys": 12,
+        "incin_speed": 12,
+        "rilla_fast": 12,
+        "rilla_bulk": 11,
+        "tran_fast": 12,
+        "tran_bulky": 11,
+        "prima_power": 12,
+        "prima_speed": 12,
+        "sneasler_bulk": 12,
+        "sneasler_power": 12
+      },
+      "froslass/garchomp/heatran/rillaboom/sneasler/toxapex": {
+        "reference": 5,
+        "mence_bulky": 5,
+        "mence_power": 12,
+        "incin_phys": 6,
+        "incin_speed": 5,
+        "rilla_fast": 5,
+        "rilla_bulk": 5,
+        "tran_fast": 5,
+        "tran_bulky": 5,
+        "prima_power": 4,
+        "prima_speed": 4,
+        "sneasler_bulk": 5,
+        "sneasler_power": 5
+      },
+      "basculegion/charizard/floetteeternal/garchomp/kingambit/whimsicott": {
+        "reference": 8,
+        "mence_bulky": 7,
+        "mence_power": 7,
+        "incin_phys": 8,
+        "incin_speed": 8,
+        "rilla_fast": 8,
+        "rilla_bulk": 9,
+        "tran_fast": 4,
+        "tran_bulky": 8,
+        "prima_power": 7,
+        "prima_speed": 7,
+        "sneasler_bulk": 8,
+        "sneasler_power": 8
+      },
+      "clefable/froslass/heatran/regieleki/rillaboom/sneasler": {
+        "reference": 11,
+        "mence_bulky": 11,
+        "mence_power": 12,
+        "incin_phys": 11,
+        "incin_speed": 11,
+        "rilla_fast": 12,
+        "rilla_bulk": 11,
+        "tran_fast": 8,
+        "tran_bulky": 10,
+        "prima_power": 11,
+        "prima_speed": 11,
+        "sneasler_bulk": 10,
+        "sneasler_power": 11
+      },
+      "basculegion/heatran/raichu/rillaboom/staraptor/sylveon": {
+        "reference": 9,
+        "mence_bulky": 11,
+        "mence_power": 6,
+        "incin_phys": 9,
+        "incin_speed": 9,
+        "rilla_fast": 7,
+        "rilla_bulk": 8,
+        "tran_fast": 12,
+        "tran_bulky": 9,
+        "prima_power": 9,
+        "prima_speed": 9,
+        "sneasler_bulk": 8,
+        "sneasler_power": 9
+      },
+      "charizard/regidrago/registeel/rillaboom/terrakion/whimsicott": {
+        "reference": 9,
+        "mence_bulky": 9,
+        "mence_power": 12,
+        "incin_phys": 9,
+        "incin_speed": 9,
+        "rilla_fast": 9,
+        "rilla_bulk": 9,
+        "tran_fast": 9,
+        "tran_bulky": 9,
+        "prima_power": 9,
+        "prima_speed": 9,
+        "sneasler_bulk": 9,
+        "sneasler_power": 9
+      },
+      "gholdengo/heatran/primarina/raichu/rillaboom/staraptor": {
+        "reference": 12,
+        "mence_bulky": 6,
+        "mence_power": 9,
+        "incin_phys": 12,
+        "incin_speed": 12,
+        "rilla_fast": 8,
+        "rilla_bulk": 10,
+        "tran_fast": 12,
+        "tran_bulky": 10,
+        "prima_power": 12,
+        "prima_speed": 12,
+        "sneasler_bulk": 12,
+        "sneasler_power": 11
+      },
+      "heatran/kingambit/latias/regidrago/rillaboom/sneasler": {
+        "reference": 10,
+        "mence_bulky": 8,
+        "mence_power": 10,
+        "incin_phys": 10,
+        "incin_speed": 10,
+        "rilla_fast": 10,
+        "rilla_bulk": 10,
+        "tran_fast": 10,
+        "tran_bulky": 10,
+        "prima_power": 10,
+        "prima_speed": 11,
+        "sneasler_bulk": 9,
+        "sneasler_power": 8
+      },
+      "basculegion/garchomp/heatran/ninetalesalola/regieleki/rillaboom": {
+        "reference": 12,
+        "mence_bulky": 10,
+        "mence_power": 12,
+        "incin_phys": 12,
+        "incin_speed": 12,
+        "rilla_fast": 12,
+        "rilla_bulk": 12,
+        "tran_fast": 10,
+        "tran_bulky": 12,
+        "prima_power": 12,
+        "prima_speed": 12,
+        "sneasler_bulk": 12,
+        "sneasler_power": 12
+      },
+      "basculegion/floetteeternal/incineroar/raichu/regirock/rillaboom": {
+        "reference": 5,
+        "mence_bulky": 6,
+        "mence_power": 4,
+        "incin_phys": 5,
+        "incin_speed": 5,
+        "rilla_fast": 6,
+        "rilla_bulk": 4,
+        "tran_fast": 4,
+        "tran_bulky": 4,
+        "prima_power": 5,
+        "prima_speed": 5,
+        "sneasler_bulk": 4,
+        "sneasler_power": 3
+      },
+      "indeedeef/meganium/metagross/regidrago/sneasler/whimsicott": {
+        "reference": 6,
+        "mence_bulky": 1,
+        "mence_power": 7,
+        "incin_phys": 6,
+        "incin_speed": 7,
+        "rilla_fast": 6,
+        "rilla_bulk": 6,
+        "tran_fast": 7,
+        "tran_bulky": 3,
+        "prima_power": 3,
+        "prima_speed": 3,
+        "sneasler_bulk": 6,
+        "sneasler_power": 2
+      },
+      "excadrill/gholdengo/primarina/rillaboom/staraptor/tyranitar": {
+        "reference": 12,
+        "mence_bulky": 9,
+        "mence_power": 12,
+        "incin_phys": 12,
+        "incin_speed": 12,
+        "rilla_fast": 11,
+        "rilla_bulk": 12,
+        "tran_fast": 12,
+        "tran_bulky": 12,
+        "prima_power": 12,
+        "prima_speed": 12,
+        "sneasler_bulk": 11,
+        "sneasler_power": 12
+      },
+      "archaludon/basculegion/garchomp/grimmsnarl/metagross/pelipper": {
+        "reference": 11,
+        "mence_bulky": 11,
+        "mence_power": 10,
+        "incin_phys": 11,
+        "incin_speed": 11,
+        "rilla_fast": 11,
+        "rilla_bulk": 10,
+        "tran_fast": 4,
+        "tran_bulky": 11,
+        "prima_power": 11,
+        "prima_speed": 11,
+        "sneasler_bulk": 11,
+        "sneasler_power": 11
+      },
+      "froslass/garchomp/heatran/primarina/regieleki/rillaboom": {
+        "reference": 3,
+        "mence_bulky": 3,
+        "mence_power": 1,
+        "incin_phys": 3,
+        "incin_speed": 3,
+        "rilla_fast": 3,
+        "rilla_bulk": 5,
+        "tran_fast": 11,
+        "tran_bulky": 3,
+        "prima_power": 3,
+        "prima_speed": 3,
+        "sneasler_bulk": 3,
+        "sneasler_power": 3
+      },
+      "excadrill/heatran/milotic/pawmot/salamence/tyranitar": {
+        "reference": 11,
+        "mence_bulky": 11,
+        "mence_power": 10,
+        "incin_phys": 11,
+        "incin_speed": 11,
+        "rilla_fast": 5,
+        "rilla_bulk": 11,
+        "tran_fast": 11,
+        "tran_bulky": 11,
+        "prima_power": 11,
+        "prima_speed": 11,
+        "sneasler_bulk": 11,
+        "sneasler_power": 6
+      },
+      "basculegion/heatran/kingambit/rillaboom/salamence/sneasler": {
+        "reference": 7,
+        "mence_bulky": 7,
+        "mence_power": 12,
+        "incin_phys": 7,
+        "incin_speed": 7,
+        "rilla_fast": 9,
+        "rilla_bulk": 7,
+        "tran_fast": 7,
+        "tran_bulky": 7,
+        "prima_power": 7,
+        "prima_speed": 7,
+        "sneasler_bulk": 7,
+        "sneasler_power": 4
+      },
+      "gardevoir/heatran/indeedeef/regidrago/staraptor/whimsicott": {
+        "reference": 7,
+        "mence_bulky": 7,
+        "mence_power": 6,
+        "incin_phys": 7,
+        "incin_speed": 7,
+        "rilla_fast": 7,
+        "rilla_bulk": 7,
+        "tran_fast": 0,
+        "tran_bulky": 7,
+        "prima_power": 6,
+        "prima_speed": 6,
+        "sneasler_bulk": 7,
+        "sneasler_power": 5
+      },
+      "excadrill/gholdengo/milotic/sinistcha/staraptor/tyranitar": {
+        "reference": 11,
+        "mence_bulky": 11,
+        "mence_power": 7,
+        "incin_phys": 11,
+        "incin_speed": 11,
+        "rilla_fast": 9,
+        "rilla_bulk": 10,
+        "tran_fast": 11,
+        "tran_bulky": 9,
+        "prima_power": 10,
+        "prima_speed": 10,
+        "sneasler_bulk": 11,
+        "sneasler_power": 11
+      },
+      "dondozo/glimmora/heatran/raichu/staraptor/tatsugiri": {
+        "reference": 7,
+        "mence_bulky": 7,
+        "mence_power": 9,
+        "incin_phys": 7,
+        "incin_speed": 7,
+        "rilla_fast": 7,
+        "rilla_bulk": 7,
+        "tran_fast": 6,
+        "tran_bulky": 7,
+        "prima_power": 8,
+        "prima_speed": 8,
+        "sneasler_bulk": 7,
+        "sneasler_power": 7
+      },
+      "arcaninehisui/gholdengo/primarina/raichu/rillaboom/staraptor": {
+        "reference": 10,
+        "mence_bulky": 6,
+        "mence_power": 10,
+        "incin_phys": 10,
+        "incin_speed": 10,
+        "rilla_fast": 11,
+        "rilla_bulk": 9,
+        "tran_fast": 9,
+        "tran_bulky": 9,
+        "prima_power": 8,
+        "prima_speed": 8,
+        "sneasler_bulk": 10,
+        "sneasler_power": 8
+      },
+      "basculegion/heatran/raichu/rillaboom/salamence/sneasler": {
+        "reference": 0,
+        "mence_bulky": 0,
+        "mence_power": 3,
+        "incin_phys": 0,
+        "incin_speed": 0,
+        "rilla_fast": 0,
+        "rilla_bulk": 2,
+        "tran_fast": 0,
+        "tran_bulky": 0,
+        "prima_power": 0,
+        "prima_speed": 0,
+        "sneasler_bulk": 0,
+        "sneasler_power": 0
+      },
+      "excadrill/heatran/milotic/salamence/sinistcha/tyranitar": {
+        "reference": 11,
+        "mence_bulky": 10,
+        "mence_power": 10,
+        "incin_phys": 11,
+        "incin_speed": 11,
+        "rilla_fast": 9,
+        "rilla_bulk": 10,
+        "tran_fast": 10,
+        "tran_bulky": 10,
+        "prima_power": 11,
+        "prima_speed": 11,
+        "sneasler_bulk": 11,
+        "sneasler_power": 10
+      },
+      "annihilape/golisopod/maushold/terrakion/typhlosionhisui/whimsicott": {
+        "reference": 11,
+        "mence_bulky": 12,
+        "mence_power": 12,
+        "incin_phys": 11,
+        "incin_speed": 11,
+        "rilla_fast": 11,
+        "rilla_bulk": 11,
+        "tran_fast": 12,
+        "tran_bulky": 12,
+        "prima_power": 11,
+        "prima_speed": 11,
+        "sneasler_bulk": 12,
+        "sneasler_power": 12
+      },
+      "charizard/gholdengo/incineroar/regidrago/sneasler/whimsicott": {
+        "reference": 4,
+        "mence_bulky": 5,
+        "mence_power": 4,
+        "incin_phys": 4,
+        "incin_speed": 4,
+        "rilla_fast": 4,
+        "rilla_bulk": 4,
+        "tran_fast": 4,
+        "tran_bulky": 4,
+        "prima_power": 4,
+        "prima_speed": 5,
+        "sneasler_bulk": 4,
+        "sneasler_power": 4
+      },
+      "basculegion/heatran/ninetalesalola/raichu/regidrago/staraptor": {
+        "reference": 7,
+        "mence_bulky": 7,
+        "mence_power": 9,
+        "incin_phys": 7,
+        "incin_speed": 7,
+        "rilla_fast": 6,
+        "rilla_bulk": 6,
+        "tran_fast": 10,
+        "tran_bulky": 7,
+        "prima_power": 7,
+        "prima_speed": 7,
+        "sneasler_bulk": 7,
+        "sneasler_power": 7
+      },
+      "garchomp/gholdengo/heatran/raichu/rillaboom/whimsicott": {
+        "reference": 7,
+        "mence_bulky": 9,
+        "mence_power": 7,
+        "incin_phys": 5,
+        "incin_speed": 5,
+        "rilla_fast": 11,
+        "rilla_bulk": 7,
+        "tran_fast": 5,
+        "tran_bulky": 7,
+        "prima_power": 7,
+        "prima_speed": 7,
+        "sneasler_bulk": 7,
+        "sneasler_power": 6
+      },
+      "cobalion/delphox/garchomp/indeedeef/rillaboom/torkoal": {
+        "reference": 9,
+        "mence_bulky": 10,
+        "mence_power": 9,
+        "incin_phys": 9,
+        "incin_speed": 8,
+        "rilla_fast": 9,
+        "rilla_bulk": 9,
+        "tran_fast": 9,
+        "tran_bulky": 9,
+        "prima_power": 8,
+        "prima_speed": 3,
+        "sneasler_bulk": 9,
+        "sneasler_power": 9
+      }
+    },
+    "leads": {
+      "gardevoir/gengar/indeedeef/regidrago/talonflame/terrakion": [
+        "Regidrago",
+        "Talonflame"
+      ],
+      "froslass/heatran/latias/regieleki/rillaboom/sneasler": [
+        "Latias",
+        "Sneasler"
+      ],
+      "charizard/indeedeef/metagross/regidrago/sneasler/whimsicott": [
+        "Regidrago",
+        "Whimsicott"
+      ],
+      "heatran/primarina/raichu/rillaboom/salamence/sneasler": [
+        "Sneasler",
+        "Salamence"
+      ],
+      "froslass/garchomp/heatran/regieleki/rillaboom/sneasler": [
+        "Froslass",
+        "Sneasler"
+      ],
+      "archaludon/basculegion/golisopod/pelipper/raichu/sneasler": [
+        "Pelipper",
+        "Raichu"
+      ],
+      "audino/incineroar/regice/regidrago/regieleki/registeel": [
+        "Audino",
+        "Incineroar"
+      ],
+      "archaludon/charizard/grimmsnarl/pelipper/swampert/venusaur": [
+        "Pelipper",
+        "Archaludon"
+      ],
+      "arcanine/farigiraf/golisopod/primarina/raichu/sneasler": [
+        "Sneasler",
+        "Farigiraf"
+      ],
+      "heatran/incineroar/primarina/raichu/rillaboom/salamence": [
+        "Salamence",
+        "Heatran"
+      ],
+      "basculegion/floetteeternal/garchomp/incineroar/rillaboom/sneasler": [
+        "Garchomp",
+        "Sneasler"
+      ],
+      "arcaninehisui/kingambit/raichu/rillaboom/salamence/sneasler": [
+        "Salamence",
+        "Sneasler"
+      ],
+      "floetteeternal/kingambit/regidrago/rillaboom/sneasler/whimsicott": [
+        "Sneasler",
+        "Whimsicott"
+      ],
+      "basculegion/incineroar/metagross/primarina/raichu/rillaboom": [
+        "Primarina",
+        "Raichu"
+      ],
+      "froslass/garchomp/heatran/rillaboom/sneasler/toxapex": [
+        "Sneasler",
+        "Garchomp"
+      ],
+      "basculegion/charizard/floetteeternal/garchomp/kingambit/whimsicott": [
+        "Charizard",
+        "Garchomp"
+      ],
+      "clefable/froslass/heatran/regieleki/rillaboom/sneasler": [
+        "Sneasler",
+        "Froslass"
+      ],
+      "basculegion/heatran/raichu/rillaboom/staraptor/sylveon": [
+        "Heatran",
+        "Staraptor"
+      ],
+      "charizard/regidrago/registeel/rillaboom/terrakion/whimsicott": [
+        "Regidrago",
+        "Terrakion"
+      ],
+      "gholdengo/heatran/primarina/raichu/rillaboom/staraptor": [
+        "Gholdengo",
+        "Staraptor"
+      ],
+      "heatran/kingambit/latias/regidrago/rillaboom/sneasler": [
+        "Latias",
+        "Sneasler"
+      ],
+      "basculegion/garchomp/heatran/ninetalesalola/regieleki/rillaboom": [
+        "Garchomp",
+        "Regieleki"
+      ],
+      "basculegion/floetteeternal/incineroar/raichu/regirock/rillaboom": [
+        "Incineroar",
+        "Raichu"
+      ],
+      "indeedeef/meganium/metagross/regidrago/sneasler/whimsicott": [
+        "Whimsicott",
+        "Regidrago"
+      ],
+      "excadrill/gholdengo/primarina/rillaboom/staraptor/tyranitar": [
+        "Staraptor",
+        "Gholdengo"
+      ],
+      "archaludon/basculegion/garchomp/grimmsnarl/metagross/pelipper": [
+        "Pelipper",
+        "Garchomp"
+      ],
+      "froslass/garchomp/heatran/primarina/regieleki/rillaboom": [
+        "Garchomp",
+        "Froslass"
+      ],
+      "excadrill/heatran/milotic/pawmot/salamence/tyranitar": [
+        "Salamence",
+        "Pawmot"
+      ],
+      "basculegion/heatran/kingambit/rillaboom/salamence/sneasler": [
+        "Sneasler",
+        "Salamence"
+      ],
+      "gardevoir/heatran/indeedeef/regidrago/staraptor/whimsicott": [
+        "Regidrago",
+        "Whimsicott"
+      ],
+      "excadrill/gholdengo/milotic/sinistcha/staraptor/tyranitar": [
+        "Milotic",
+        "Staraptor"
+      ],
+      "dondozo/glimmora/heatran/raichu/staraptor/tatsugiri": [
+        "Staraptor",
+        "Tatsugiri"
+      ],
+      "arcaninehisui/gholdengo/primarina/raichu/rillaboom/staraptor": [
+        "Gholdengo",
+        "Staraptor"
+      ],
+      "basculegion/heatran/raichu/rillaboom/salamence/sneasler": [
+        "Salamence",
+        "Sneasler"
+      ],
+      "excadrill/heatran/milotic/salamence/sinistcha/tyranitar": [
+        "Salamence",
+        "Milotic"
+      ],
+      "annihilape/golisopod/maushold/terrakion/typhlosionhisui/whimsicott": [
+        "Terrakion",
+        "Typhlosion-Hisui"
+      ],
+      "charizard/gholdengo/incineroar/regidrago/sneasler/whimsicott": [
+        "Whimsicott",
+        "Sneasler"
+      ],
+      "basculegion/heatran/ninetalesalola/raichu/regidrago/staraptor": [
+        "Regidrago",
+        "Staraptor"
+      ],
+      "garchomp/gholdengo/heatran/raichu/rillaboom/whimsicott": [
+        "Whimsicott",
+        "Gholdengo"
+      ],
+      "cobalion/delphox/garchomp/indeedeef/rillaboom/torkoal": [
+        "Indeedee-F",
+        "Garchomp"
+      ]
+    },
+    "n": 12,
+    "games": 6240,
+    "seed": 201222,
+    "stress": true,
+    "invalid": [],
+    "dropped": {},
+    "ties": 0
+  },
+  "deltas": {
+    "mence_bulky": {
+      "delta": -0.03958333333333333,
+      "interval": [
+        -0.078125,
+        -0.00625
+      ],
+      "ahead": 7,
+      "behind": 15
+    },
+    "mence_power": {
+      "delta": 0.019791666666666666,
+      "interval": [
+        -0.03229166666666667,
+        0.07395833333333333
+      ],
+      "ahead": 13,
+      "behind": 12
+    },
+    "incin_phys": {
+      "delta": -0.0010416666666666669,
+      "interval": [
+        -0.009375,
+        0.005208333333333333
+      ],
+      "ahead": 3,
+      "behind": 2
+    },
+    "incin_speed": {
+      "delta": -0.0020833333333333337,
+      "interval": [
+        -0.008333333333333335,
+        0.004166666666666667
+      ],
+      "ahead": 3,
+      "behind": 4
+    },
+    "rilla_fast": {
+      "delta": -0.05104166666666667,
+      "interval": [
+        -0.10208333333333333,
+        -0.007291666666666667
+      ],
+      "ahead": 6,
+      "behind": 17
+    },
+    "rilla_bulk": {
+      "delta": 0.0031249999999999993,
+      "interval": [
+        -0.016666666666666663,
+        0.022916666666666665
+      ],
+      "ahead": 8,
+      "behind": 9
+    },
+    "tran_fast": {
+      "delta": -0.05104166666666667,
+      "interval": [
+        -0.11875,
+        0.0031250000000000028
+      ],
+      "ahead": 5,
+      "behind": 18
+    },
+    "tran_bulky": {
+      "delta": -0.022916666666666665,
+      "interval": [
+        -0.042708333333333334,
+        -0.006249999999999999
+      ],
+      "ahead": 4,
+      "behind": 15
+    },
+    "prima_power": {
+      "delta": -0.010416666666666668,
+      "interval": [
+        -0.03125,
+        0.008333333333333335
+      ],
+      "ahead": 8,
+      "behind": 11
+    },
+    "prima_speed": {
+      "delta": -0.012500000000000002,
+      "interval": [
+        -0.042708333333333334,
+        0.01875
+      ],
+      "ahead": 8,
+      "behind": 12
+    },
+    "sneasler_bulk": {
+      "delta": -0.0062499999999999995,
+      "interval": [
+        -0.01875,
+        0.006250000000000001
+      ],
+      "ahead": 4,
+      "behind": 11
+    },
+    "sneasler_power": {
+      "delta": -0.04479166666666666,
+      "interval": [
+        -0.08541666666666667,
+        -0.010416666666666666
+      ],
+      "ahead": 6,
+      "behind": 12
+    }
+  },
+  "fresh_events": {
+    "6b205c64d3a8bbad63669c99": 8,
+    "6aec7b2b0c463890f304bd09": 8,
+    "6b1d054ad3a8bbad63667e92": 8,
+    "6ac969448a8383117e3e816c": 8,
+    "6ad8edbe8a8383117e3f0baf": 8,
+    "6b1c22d30b0fde77631db5f4": 8
+  },
+  "new_cores": {
+    "rillaboom sneasler": 8,
+    "whimsicott regidrago": 5,
+    "pelipper golisopod": 0,
+    "pelipper archaludon": 2,
+    "dondozo tatsugiri": 1,
+    "charizard whimsicott": 3,
+    "indeedeef sneasler": 1,
+    "incineroar rillaboom": 6,
+    "heatran rillaboom": 6,
+    "salamence sneasler": 2,
+    "garchomp rotomwash": 0
+  },
+  "fresh": {
+    "wins": {
+      "basculegion/gholdengo/incineroar/raichu/regidrago/whimsicott": {
+        "reference": 30,
+        "mence_power": 27,
+        "rilla_bulk": 28,
+        "incin_phys": 30
+      },
+      "basculegion/charizard/floetteeternal/garchomp/incineroar/whimsicott": {
+        "reference": 22,
+        "mence_power": 22,
+        "rilla_bulk": 24,
+        "incin_phys": 22
+      },
+      "basculegion/floetteeternal/incineroar/raichu/rillaboom/volcarona": {
+        "reference": 32,
+        "mence_power": 32,
+        "rilla_bulk": 16,
+        "incin_phys": 32
+      },
+      "basculegion/floetteeternal/incineroar/kingambit/rillaboom/sneasler": {
+        "reference": 11,
+        "mence_power": 9,
+        "rilla_bulk": 11,
+        "incin_phys": 11
+      },
+      "charizard/farigiraf/rhyperior/rillaboom/sylveon/venusaur": {
+        "reference": 18,
+        "mence_power": 21,
+        "rilla_bulk": 18,
+        "incin_phys": 19
+      },
+      "dondozo/floetteeternal/incineroar/raichu/rillaboom/tatsugiri": {
+        "reference": 18,
+        "mence_power": 19,
+        "rilla_bulk": 19,
+        "incin_phys": 18
+      },
+      "basculegion/floetteeternal/incineroar/regieleki/rillaboom/sneasler": {
+        "reference": 9,
+        "mence_power": 32,
+        "rilla_bulk": 9,
+        "incin_phys": 9
+      },
+      "heatran/kingambit/primarina/rillaboom/salamence/sneasler": {
+        "reference": 24,
+        "mence_power": 19,
+        "rilla_bulk": 24,
+        "incin_phys": 24
+      },
+      "froslass/heatran/primarina/regieleki/rillaboom/sneasler": {
+        "reference": 1,
+        "mence_power": 3,
+        "rilla_bulk": 4,
+        "incin_phys": 1
+      },
+      "armarouge/dragapult/indeedeef/metagross/milotic/raichu": {
+        "reference": 9,
+        "mence_power": 7,
+        "rilla_bulk": 8,
+        "incin_phys": 9
+      },
+      "basculegion/floetteeternal/incineroar/kingambit/sinistcha/sneasler": {
+        "reference": 29,
+        "mence_power": 30,
+        "rilla_bulk": 30,
+        "incin_phys": 29
+      },
+      "basculegion/dragonite/kingambit/raichu/rillaboom/scovillain": {
+        "reference": 20,
+        "mence_power": 19,
+        "rilla_bulk": 19,
+        "incin_phys": 20
+      },
+      "camerupt/farigiraf/incineroar/primarina/raichu/rillaboom": {
+        "reference": 11,
+        "mence_power": 17,
+        "rilla_bulk": 11,
+        "incin_phys": 11
+      },
+      "charizard/froslass/garchomp/kingambit/sneasler/whimsicott": {
+        "reference": 7,
+        "mence_power": 1,
+        "rilla_bulk": 7,
+        "incin_phys": 8
+      },
+      "basculegion/heatran/ninetalesalola/raichu/rillaboom/staraptor": {
+        "reference": 12,
+        "mence_power": 6,
+        "rilla_bulk": 12,
+        "incin_phys": 12
+      },
+      "archaludon/charizard/grimmsnarl/metagross/pelipper/venusaur": {
+        "reference": 19,
+        "mence_power": 23,
+        "rilla_bulk": 19,
+        "incin_phys": 18
+      },
+      "gardevoir/gengar/indeedeef/regidrago/sneasler/whimsicott": {
+        "reference": 10,
+        "mence_power": 5,
+        "rilla_bulk": 10,
+        "incin_phys": 9
+      },
+      "froslass/garchomp/kingambit/rillaboom/sneasler/talonflame": {
+        "reference": 27,
+        "mence_power": 22,
+        "rilla_bulk": 27,
+        "incin_phys": 29
+      },
+      "gholdengo/raichu/regidrago/rillaboom/staraptor/whimsicott": {
+        "reference": 21,
+        "mence_power": 21,
+        "rilla_bulk": 21,
+        "incin_phys": 22
+      },
+      "floetteeternal/garchomp/incineroar/metagross/rillaboom/sneasler": {
+        "reference": 16,
+        "mence_power": 14,
+        "rilla_bulk": 16,
+        "incin_phys": 16
+      },
+      "delphox/kingambit/mamoswine/primarina/sinistcha/sneasler": {
+        "reference": 12,
+        "mence_power": 21,
+        "rilla_bulk": 12,
+        "incin_phys": 12
+      },
+      "dragapult/froslass/heatran/regieleki/rillaboom/sneasler": {
+        "reference": 20,
+        "mence_power": 13,
+        "rilla_bulk": 20,
+        "incin_phys": 21
+      },
+      "incineroar/metagross/primarina/raichu/regidrago/whimsicott": {
+        "reference": 25,
+        "mence_power": 27,
+        "rilla_bulk": 26,
+        "incin_phys": 25
+      },
+      "basculegion/heatran/kingambit/latias/raichu/rillaboom": {
+        "reference": 30,
+        "mence_power": 17,
+        "rilla_bulk": 27,
+        "incin_phys": 30
+      },
+      "charizard/farigiraf/glimmora/kingambit/regidrago/whimsicott": {
+        "reference": 31,
+        "mence_power": 31,
+        "rilla_bulk": 31,
+        "incin_phys": 31
+      },
+      "archaludon/basculegion/grimmsnarl/pelipper/regieleki/scovillain": {
+        "reference": 22,
+        "mence_power": 18,
+        "rilla_bulk": 22,
+        "incin_phys": 22
+      },
+      "heatran/primarina/rillaboom/skarmory/sneasler/tyranitar": {
+        "reference": 29,
+        "mence_power": 24,
+        "rilla_bulk": 29,
+        "incin_phys": 29
+      },
+      "basculegion/heatran/maushold/salamence/sneasler/whimsicott": {
+        "reference": 23,
+        "mence_power": 2,
+        "rilla_bulk": 21,
+        "incin_phys": 23
+      }
+    },
+    "leads": {
+      "basculegion/gholdengo/incineroar/raichu/regidrago/whimsicott": [
+        "Gholdengo",
+        "Raichu"
+      ],
+      "basculegion/charizard/floetteeternal/garchomp/incineroar/whimsicott": [
+        "Charizard",
+        "Garchomp"
+      ],
+      "basculegion/floetteeternal/incineroar/raichu/rillaboom/volcarona": [
+        "Floette-Eternal",
+        "Rillaboom"
+      ],
+      "basculegion/floetteeternal/incineroar/kingambit/rillaboom/sneasler": [
+        "Floette-Eternal",
+        "Sneasler"
+      ],
+      "charizard/farigiraf/rhyperior/rillaboom/sylveon/venusaur": [
+        "Charizard",
+        "Farigiraf"
+      ],
+      "dondozo/floetteeternal/incineroar/raichu/rillaboom/tatsugiri": [
+        "Dondozo",
+        "Tatsugiri"
+      ],
+      "basculegion/floetteeternal/incineroar/regieleki/rillaboom/sneasler": [
+        "Floette-Eternal",
+        "Sneasler"
+      ],
+      "heatran/kingambit/primarina/rillaboom/salamence/sneasler": [
+        "Salamence",
+        "Heatran"
+      ],
+      "froslass/heatran/primarina/regieleki/rillaboom/sneasler": [
+        "Froslass",
+        "Sneasler"
+      ],
+      "armarouge/dragapult/indeedeef/metagross/milotic/raichu": [
+        "Dragapult",
+        "Armarouge"
+      ],
+      "basculegion/floetteeternal/incineroar/kingambit/sinistcha/sneasler": [
+        "Floette-Eternal",
+        "Sneasler"
+      ],
+      "basculegion/dragonite/kingambit/raichu/rillaboom/scovillain": [
+        "Raichu",
+        "Rillaboom"
+      ],
+      "camerupt/farigiraf/incineroar/primarina/raichu/rillaboom": [
+        "Camerupt",
+        "Farigiraf"
+      ],
+      "charizard/froslass/garchomp/kingambit/sneasler/whimsicott": [
+        "Garchomp",
+        "Froslass"
+      ],
+      "basculegion/heatran/ninetalesalola/raichu/rillaboom/staraptor": [
+        "Staraptor",
+        "Ninetales-Alola"
+      ],
+      "archaludon/charizard/grimmsnarl/metagross/pelipper/venusaur": [
+        "Pelipper",
+        "Venusaur"
+      ],
+      "gardevoir/gengar/indeedeef/regidrago/sneasler/whimsicott": [
+        "Indeedee-F",
+        "Gengar"
+      ],
+      "froslass/garchomp/kingambit/rillaboom/sneasler/talonflame": [
+        "Sneasler",
+        "Garchomp"
+      ],
+      "gholdengo/raichu/regidrago/rillaboom/staraptor/whimsicott": [
+        "Regidrago",
+        "Staraptor"
+      ],
+      "floetteeternal/garchomp/incineroar/metagross/rillaboom/sneasler": [
+        "Sneasler",
+        "Garchomp"
+      ],
+      "delphox/kingambit/mamoswine/primarina/sinistcha/sneasler": [
+        "Sneasler",
+        "Delphox"
+      ],
+      "dragapult/froslass/heatran/regieleki/rillaboom/sneasler": [
+        "Froslass",
+        "Sneasler"
+      ],
+      "incineroar/metagross/primarina/raichu/regidrago/whimsicott": [
+        "Regidrago",
+        "Whimsicott"
+      ],
+      "basculegion/heatran/kingambit/latias/raichu/rillaboom": [
+        "Latias",
+        "Rillaboom"
+      ],
+      "charizard/farigiraf/glimmora/kingambit/regidrago/whimsicott": [
+        "Glimmora",
+        "Farigiraf"
+      ],
+      "archaludon/basculegion/grimmsnarl/pelipper/regieleki/scovillain": [
+        "Archaludon",
+        "Pelipper"
+      ],
+      "heatran/primarina/rillaboom/skarmory/sneasler/tyranitar": [
+        "Sneasler",
+        "Skarmory"
+      ],
+      "basculegion/heatran/maushold/salamence/sneasler/whimsicott": [
+        "Salamence",
+        "Sneasler"
+      ]
+    },
+    "n": 32,
+    "games": 3572,
+    "seed": 201223,
+    "stress": false,
+    "invalid": [
+      {
+        "job": [
+          "sp",
+          "reference",
+          "armarouge/dragapult/indeedeef/metagross/milotic/raichu",
+          337886982,
+          0
+        ],
+        "order": [
+          "1345",
+          "1345"
+        ],
+        "turns": 61,
+        "retries": 0,
+        "disclosedTraps": 0,
+        "ended": false,
+        "winner": "",
+        "stats": [
+          [
+            60,
+            3,
+            null
+          ],
+          [
+            60,
+            11,
+            null
+          ]
+        ],
+        "prior": [
+          "2413",
+          "5621"
+        ],
+        "traces": []
+      },
+      {
+        "job": [
+          "sp",
+          "mence_power",
+          "armarouge/dragapult/indeedeef/metagross/milotic/raichu",
+          337886982,
+          0
+        ],
+        "order": [
+          "1345",
+          "1345"
+        ],
+        "turns": 61,
+        "retries": 0,
+        "disclosedTraps": 0,
+        "ended": false,
+        "winner": "",
+        "stats": [
+          [
+            60,
+            3,
+            null
+          ],
+          [
+            60,
+            11,
+            null
+          ]
+        ],
+        "prior": [
+          "2413",
+          "5621"
+        ],
+        "traces": []
+      },
+      {
+        "job": [
+          "sp",
+          "rilla_bulk",
+          "armarouge/dragapult/indeedeef/metagross/milotic/raichu",
+          563834816,
+          0
+        ],
+        "order": [
+          "1345",
+          "1345"
+        ],
+        "turns": 61,
+        "retries": 0,
+        "disclosedTraps": 0,
+        "ended": false,
+        "winner": "",
+        "stats": [
+          [
+            60,
+            4,
+            null
+          ],
+          [
+            60,
+            17,
+            null
+          ]
+        ],
+        "prior": [
+          "3214",
+          "4561"
+        ],
+        "traces": []
+      },
+      {
+        "job": [
+          "sp",
+          "rilla_bulk",
+          "armarouge/dragapult/indeedeef/metagross/milotic/raichu",
+          195163004,
+          1
+        ],
+        "order": [
+          "1345",
+          "1345"
+        ],
+        "turns": 61,
+        "retries": 0,
+        "disclosedTraps": 0,
+        "ended": false,
+        "winner": "",
+        "stats": [
+          [
+            60,
+            10,
+            null
+          ],
+          [
+            60,
+            2,
+            null
+          ]
+        ],
+        "prior": [
+          "5623",
+          "2134"
+        ],
+        "traces": []
+      },
+      {
+        "job": [
+          "sp",
+          "incin_phys",
+          "armarouge/dragapult/indeedeef/metagross/milotic/raichu",
+          337886982,
+          0
+        ],
+        "order": [
+          "1345",
+          "1345"
+        ],
+        "turns": 61,
+        "retries": 0,
+        "disclosedTraps": 0,
+        "ended": false,
+        "winner": "",
+        "stats": [
+          [
+            60,
+            3,
+            null
+          ],
+          [
+            60,
+            11,
+            null
+          ]
+        ],
+        "prior": [
+          "2413",
+          "5621"
+        ],
+        "traces": []
+      }
+    ],
+    "dropped": {
+      "armarouge/dragapult/indeedeef/metagross/milotic/raichu": 3
+    },
+    "ties": 0
+  },
+  "fresh_deltas": {
+    "mence_power": {
+      "delta": -0.0404094827586207,
+      "interval": [
+        -0.12299876847290639,
+        0.04799107142857143
+      ],
+      "ahead": 9,
+      "behind": 15
+    },
+    "rilla_bulk": {
+      "delta": -0.019088669950738917,
+      "interval": [
+        -0.06049876847290641,
+        0.008813115763546797
+      ],
+      "ahead": 5,
+      "behind": 6
+    },
+    "incin_phys": {
+      "delta": 0.004464285714285714,
+      "interval": [
+        -0.002232142857142857,
+        0.011160714285714286
+      ],
+      "ahead": 5,
+      "behind": 2
+    }
+  }
+}

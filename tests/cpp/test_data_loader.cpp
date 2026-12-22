@@ -3,12 +3,16 @@
 #include <iostream>
 #include <cstdio>
 
+#ifndef KIRLIA_TEST_DB
+#define KIRLIA_TEST_DB "../data/kirlia.db"
+#endif
+
 #define RUN_TEST(fn) do { std::printf("Running %s... ", #fn); fn(); std::printf("PASS\n"); } while(0)
 
 // Quick smoke test that load_data actually loads from the real DB
 void test_load_data_species_count() {
     kirlia::BattleEngine engine;
-    engine.load_data("../data/kirlia.db");
+    engine.load_data(KIRLIA_TEST_DB);
     // We know from the Python tests there are 1289 pokemon.
     // species_table is id-indexed, so size > 1289
     assert(engine.species_table.size() > 1000);
@@ -16,21 +20,21 @@ void test_load_data_species_count() {
 
 void test_load_data_moves_count() {
     kirlia::BattleEngine engine;
-    engine.load_data("../data/kirlia.db");
+    engine.load_data(KIRLIA_TEST_DB);
     // 864 moves in the DB
     assert(engine.move_table.size() > 800);
 }
 
 void test_load_data_items_count() {
     kirlia::BattleEngine engine;
-    engine.load_data("../data/kirlia.db");
+    engine.load_data(KIRLIA_TEST_DB);
     // 497 items
     assert(engine.item_table.size() > 400);
 }
 
 void test_load_data_type_chart() {
     kirlia::BattleEngine engine;
-    engine.load_data("../data/kirlia.db");
+    engine.load_data(KIRLIA_TEST_DB);
     // Fire vs Grass should be 2.0
     float fire_vs_grass = engine.type_chart
         [static_cast<int>(kirlia::Type::Fire)]
@@ -50,7 +54,7 @@ void test_load_data_type_chart() {
 
 void test_load_data_garchomp() {
     kirlia::BattleEngine engine;
-    engine.load_data("../data/kirlia.db");
+    engine.load_data(KIRLIA_TEST_DB);
     // Find Garchomp by checking known base stats (base_hp=108, base_atk=130, base_spe=102)
     // Garchomp is Dragon/Ground
     bool found = false;

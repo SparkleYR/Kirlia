@@ -1,0 +1,274 @@
+{
+  "replies": {
+    "bothGuard": "move 2, move 4",
+    "speed": "move 4, move 4",
+    "sunSwitch": "switch 4, move 1 1",
+    "groundSwitch": "switch 3, move 1 1"
+  },
+  "summary": {
+    "standard-bothGuard": {
+      "spread": {
+        "wins": 15,
+        "count": 32,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 20,
+        "count": 32,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 31,
+        "count": 32,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 20,
+        "count": 32,
+        "unfinished": 0
+      }
+    },
+    "standard-speed": {
+      "spread": {
+        "wins": 17,
+        "count": 32,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 6,
+        "count": 32,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 30,
+        "count": 32,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 27,
+        "count": 32,
+        "unfinished": 0
+      }
+    },
+    "standard-sunSwitch": {
+      "spread": {
+        "wins": 7,
+        "count": 32,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 32,
+        "count": 32,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 26,
+        "count": 32,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 29,
+        "count": 32,
+        "unfinished": 0
+      }
+    },
+    "standard-groundSwitch": {
+      "spread": {
+        "wins": 29,
+        "count": 32,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 17,
+        "count": 32,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 11,
+        "count": 32,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 8,
+        "count": 32,
+        "unfinished": 0
+      }
+    },
+    "bulk-bothGuard": {
+      "spread": {
+        "wins": 22,
+        "count": 32,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 26,
+        "count": 32,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 32,
+        "count": 32,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 20,
+        "count": 32,
+        "unfinished": 0
+      }
+    },
+    "bulk-speed": {
+      "spread": {
+        "wins": 23,
+        "count": 32,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 23,
+        "count": 32,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 32,
+        "count": 32,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 27,
+        "count": 32,
+        "unfinished": 0
+      }
+    },
+    "bulk-sunSwitch": {
+      "spread": {
+        "wins": 8,
+        "count": 32,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 24,
+        "count": 32,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 27,
+        "count": 32,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 26,
+        "count": 32,
+        "unfinished": 0
+      }
+    },
+    "bulk-groundSwitch": {
+      "spread": {
+        "wins": 29,
+        "count": 32,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 12,
+        "count": 32,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 9,
+        "count": 32,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 10,
+        "count": 32,
+        "unfinished": 0
+      }
+    },
+    "speed-bothGuard": {
+      "spread": {
+        "wins": 19,
+        "count": 32,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 21,
+        "count": 32,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 32,
+        "count": 32,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 17,
+        "count": 32,
+        "unfinished": 0
+      }
+    },
+    "speed-speed": {
+      "spread": {
+        "wins": 20,
+        "count": 32,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 19,
+        "count": 32,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 31,
+        "count": 32,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 28,
+        "count": 32,
+        "unfinished": 0
+      }
+    },
+    "speed-sunSwitch": {
+      "spread": {
+        "wins": 12,
+        "count": 32,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 28,
+        "count": 32,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 28,
+        "count": 32,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 31,
+        "count": 32,
+        "unfinished": 0
+      }
+    },
+    "speed-groundSwitch": {
+      "spread": {
+        "wins": 27,
+        "count": 32,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 25,
+        "count": 32,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 7,
+        "count": 32,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 11,
+        "count": 32,
+        "unfinished": 0
+      }
+    }
+  }
+}

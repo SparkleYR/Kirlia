@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "format": "gen9championsvgc2026regmc",
+  "created_at": "2026-10-28T19:55:52.262268+00:00",
+  "population": "Recent public uploaded Showdown Champions M-C replays; not verified tournaments",
+  "split": "Chronological 80/20 by replay; duplicate logs removed; all turns from a battle stay in one split.",
+  "training_replays": 398,
+  "test_replays": 100,
+  "training_actions": 8052,
+  "test_actions": 2121,
+  "metrics": {
+    "model": {
+      "log_loss": 2.093561057799017,
+      "top1": 0.29938708156529936,
+      "top3": 0.6803394625176803
+    },
+    "set_frequency_baseline": {
+      "log_loss": 2.236730434740276,
+      "top1": 0.26355492692126353,
+      "top3": 0.6355492692126355
+    }
+  },
+  "deployment_eligible": true,
+  "log_loss_improvement_ci95": [
+    0.09252778841666276,
+    0.19775963902537563
+  ],
+  "gate": "At least 100 train games, 2000 train actions, 40 held-out games, 500 held-out actions; log loss improves at least 2%, top3 does not regress, and a game-cluster bootstrap 95% improvement interval excludes zero.",
+  "limitations": [
+    "Executed moves are censored by sleep, flinch, KO and forfeit; switches are not modeled.",
+    "Small hierarchical count baseline, not a neural VGC policy or calibrated win predictor.",
+    "Public upload bias; opposing species, actor status and early/late turn only; not complete battle context.",
+    "Same players/teams may occur across the temporal split; this is not a tournament generalization test."
+  ],
+  "rejected_replays": 0,
+  "deployed": true,
+  "source": "https://replay.pokemonshowdown.com/search.json?format=gen9championsvgc2026regmc",
+  "artifact_sha256": "66447118139f1c05ba1f6ddc6d644f29d6809d0a8ef5c7f268b251203d0c6b69"
+}

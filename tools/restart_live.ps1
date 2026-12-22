@@ -1,0 +1,63 @@
+param([int]$Port = 8765, [switch]$NoCapture, [switch]$LegacyMC, [switch]$IfNotRunning)
+$ErrorActionPreference = 'Stop'
+$kirliaRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
+$kirliaDirectory = Join-Path $kirliaRoot 'out/live'
+$kirliaModels = 'out/engine/md/audit-v2/validated/models'
+if (-not $LegacyMC -and -not (Test-Path -LiteralPath (Join-Path $kirliaRoot "$kirliaModels/manifest.json"))) {
+    throw 'The frozen M-D model bundle is missing. Build it or pass -LegacyMC for the previous format.'
+}
+$kirliaPidFile = Join-Path $kirliaDirectory 'server.pid'
+New-Item -ItemType Directory -Force -Path $kirliaDirectory | Out-Null
+if (Test-Path -LiteralPath $kirliaPidFile) {
+    $kirliaOldId = 0
+    if ([int]::TryParse((Get-Content -LiteralPath $kirliaPidFile -Raw).Trim(), [ref]$kirliaOldId)) {
+        $kirliaOld = Get-CimInstance Win32_Process -Filter "ProcessId=$kirliaOldId"
+        if ($kirliaOld) {
+            if ($kirliaOld.CommandLine -notmatch "-m\s+kirlia\s+serve\b" -or $kirliaOld.CommandLine -notmatch "--port\s+$Port\b") {
+                throw 'The recorded PID does not identify this Kirlia service. Refusing to stop it.'
+            }
+            $kirliaPreviousState = $null
+            try { $kirliaPreviousState = Invoke-RestMethod "http://127.0.0.1:$Port/api/live" -TimeoutSec 2 } catch {}
+            if ($IfNotRunning) {
+                if ($null -eq $kirliaPreviousState) { throw 'The existing Kirlia process has not answered. Check out/live/server-errors.log or restart it explicitly.' }
+                [ordered]@{pid=$kirliaOldId;status=$kirliaPreviousState.status;message=$kirliaPreviousState.message} | ConvertTo-Json
+                exit 0
+            }
+            if ($kirliaPreviousState.autoplay.active) { throw 'Stop autoplay in the dashboard before restarting Kirlia.' }
+            if ($kirliaPreviousState.manual_recording) { throw 'A manual ranked match is being recorded. Finish it before restarting Kirlia.' }
+            $kirliaChildren = Get-CimInstance Win32_Process -Filter "ParentProcessId=$kirliaOldId"
+            foreach ($kirliaChild in $kirliaChildren) {
+                if ($kirliaChild.CommandLine -and ($kirliaChild.CommandLine.Contains($kirliaRoot) -or $kirliaChild.CommandLine.Contains($kirliaRoot.Replace('\','/')))) {
+                    Stop-Process -Id $kirliaChild.ProcessId -ErrorAction SilentlyContinue
+                }
+            }
+            Stop-Process -Id $kirliaOldId
+        }
+    }
+}
+$env:PYTHONPATH = Join-Path $kirliaRoot 'src/python'
+$env:NODE_PATH = Join-Path $kirliaRoot 'node_modules'
+if (Test-Path -LiteralPath 'C:/platform-tools/adb.exe') { $env:KIRLIA_ADB = 'C:/platform-tools/adb.exe' }
+$kirliaPython = (Get-Command python).Source
+$kirliaWindowed = Join-Path (Split-Path $kirliaPython) 'pythonw.exe'
+if (!(Test-Path -LiteralPath $kirliaWindowed)) { $kirliaWindowed = $kirliaPython }
+$kirliaArgs = @('-u','-m','kirlia','serve','--port',"$Port")
+if (-not $LegacyMC) { $kirliaArgs += @('--md-models',$kirliaModels) }
+if (-not $NoCapture) { $kirliaArgs += '--connect' }
+$kirliaProcess = Start-Process -FilePath $kirliaWindowed -ArgumentList $kirliaArgs `
+    -WorkingDirectory $kirliaRoot -WindowStyle Hidden -PassThru `
+    -RedirectStandardOutput (Join-Path $kirliaDirectory 'server.log') -RedirectStandardError (Join-Path $kirliaDirectory 'server-errors.log')
+Set-Content -LiteralPath $kirliaPidFile -Value $kirliaProcess.Id
+for ($kirliaAttempt=0; $kirliaAttempt -lt 15; $kirliaAttempt++) {
+    Start-Sleep -Milliseconds 500
+    try {
+        $kirliaModel = Invoke-RestMethod "http://127.0.0.1:$Port/api/live/model" -TimeoutSec 2
+        $kirliaLive = Invoke-RestMethod "http://127.0.0.1:$Port/api/live" -TimeoutSec 2
+        [ordered]@{pid=$kirliaProcess.Id;backend=$kirliaModel.backend;replay_loaded=$kirliaModel.loaded_replay_model;
+            tournament_loaded=$kirliaModel.loaded_tournament_model;train_events=$kirliaModel.tournament_model.train_events;
+            test_events=$kirliaModel.tournament_model.test_events;execution_model=$kirliaModel.execution_model_id;
+            autoplay_available=$null -ne $kirliaLive.autoplay;status=$kirliaLive.status;message=$kirliaLive.message} | ConvertTo-Json
+        exit 0
+    } catch { if ($kirliaProcess.HasExited) { throw 'Kirlia exited; inspect out/live/server-errors.log' } }
+}
+throw 'Kirlia did not answer its readiness endpoint in time; inspect the service logs.'

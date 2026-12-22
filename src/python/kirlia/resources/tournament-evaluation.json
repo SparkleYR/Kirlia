@@ -1,0 +1,726 @@
+{
+  "schema_version": 1,
+  "format": "gen9championsvgc2026regmc",
+  "created_at": "2026-10-28T21:49:55.262782+00:00",
+  "target": "submitted four-move set inclusion, not next-action prediction",
+  "deployed": true,
+  "train_events": 20,
+  "test_events": 6,
+  "train_teams": 556,
+  "test_teams": 176,
+  "test_pokemon_sets": 1056,
+  "purged_overlapping_players_or_teams": 164,
+  "metrics": {
+    "model_recall4": 0.7544447140353626,
+    "baseline_recall4": 0.6798825655512936,
+    "model_nll": 0.6317222604265388,
+    "baseline_nll": 1.0389480571289502
+  },
+  "nll_improvement_event_bootstrap_ci95": [
+    0.34011555841733493,
+    0.4975286683707029
+  ],
+  "split": "Chronological event split; remove training teams and players present in any test event.",
+  "gate": "10 train events, 3 test events, 200 test Pokemon sets; event-cluster NLL improvement interval positive; Recall@4 no regression.",
+  "train_event_ids": [
+    "6ad85ab3115c12b73a5a8dc3",
+    "6ad586588a8383117e3eefb7",
+    "6ad894d78a8383117e3f0971",
+    "6ab54228f127b1b52c2811ed",
+    "6ac0fe6185920e4d25362ce2",
+    "6add173f91617679e84a023a",
+    "6adb6a5097e21d82e5c6d3c9",
+    "6aba1781783097f8dcb725fd",
+    "6ad8ee598a8383117e3f0bb4",
+    "6ad75a2d8a8383117e3eff78",
+    "6ac16cc2245696afb35158fd",
+    "6adac00497e21d82e5c6cfa8",
+    "6adf3a9180a8f79408d1e7e8",
+    "6adf580080a8f79408d1e893",
+    "6adea1f297e21d82e5c6f371",
+    "6ad8fcc5115c12b73a5a90ed",
+    "6adfdd1c22fd412b92a4dbde",
+    "6ada09eb115c12b73a5a9904",
+    "6ad54b56115c12b73a5a74c6",
+    "6ad92d9f115c12b73a5a9476"
+  ],
+  "test_event_ids": [
+    "6ad8e3398a8383117e3f0b5b",
+    "6adeae4497e21d82e5c6f40a",
+    "6ae1134f22fd412b92a4e42d",
+    "6adfe9c922fd412b92a4dce8",
+    "6add569291617679e84a04c8",
+    "6ae1ddff80a8f79408d1ffde"
+  ],
+  "limits": [
+    "Submitted team sheets do not reveal the four brought, selected actions, targets or switches.",
+    "No exact stat points learned when absent from sheets. Patch version is date-inferred.",
+    "Players/identical teams are separated; organizers and similar cores can overlap.",
+    "Current-regulation prior-patch team sets are downweighted; older regulation actions are never relabeled current."
+  ],
+  "excluded_events": {
+    "legacy_regulation_transfer_only": 27,
+    "custom_rules_review_required": 7,
+    "no_valid_full_team_sheets": 2
+  },
+  "rejected_sheets": {
+    "duplicate_held_items": 7,
+    "unavailable_ability": 9,
+    "incomplete_or_illegal_current_moves": 16,
+    "unavailable_current_item": 4,
+    "unavailable_species": 8,
+    "missing_team_sheet": 93
+  },
+  "source_events": [
+    {
+      "id": "6ad85ab3115c12b73a5a8dc3",
+      "name": "-1 Defense Series",
+      "date": "2026-10-24T22:10:00.000Z",
+      "players": 7,
+      "organizer": 2833,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad85ab3115c12b73a5a8dc3/details",
+          "sha256": "d25800f62b2e4d439a8aac05cd272aab31fea43b90908967ccd759667a05fbd4"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad85ab3115c12b73a5a8dc3/standings",
+          "sha256": "4d13d0e692a31cc021814fa1c9ae2c42f0ba771793bf831140642dec2c5565ab"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad85ab3115c12b73a5a8dc3/pairings",
+          "sha256": "01d6502b00c75a8ef490c8326302e40b6bbe7f5d345895040e180d709558d23a"
+        }
+      ],
+      "matches": 6
+    },
+    {
+      "id": "6ad586588a8383117e3eefb7",
+      "name": "Sunday Sabong #5",
+      "date": "2026-10-25T04:00:00.000Z",
+      "players": 10,
+      "organizer": 2576,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad586588a8383117e3eefb7/details",
+          "sha256": "8ec8ec5f3e9b7a4141cbb344c8c354aa5f365aaa0985a9ddabdddc535bb2c833"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad586588a8383117e3eefb7/standings",
+          "sha256": "497f33278ed8c267cba0dd0d293ae8e0e04f6deed132a8ee0e4cd4037b728e52"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad586588a8383117e3eefb7/pairings",
+          "sha256": "7185ddf836e5ee744e1c7f04027f07a4855545fad8f1613caf188cf0d9063931"
+        }
+      ],
+      "matches": 19
+    },
+    {
+      "id": "6ad894d78a8383117e3f0971",
+      "name": "Ultra Beast Cup 2 - by Bakaiti Villa",
+      "date": "2026-10-25T10:45:00.000Z",
+      "players": 26,
+      "organizer": 2710,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad894d78a8383117e3f0971/details",
+          "sha256": "625f7f83a631e6c33c97fa377e49222a51b72f128976b8971895789540478a23"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad894d78a8383117e3f0971/standings",
+          "sha256": "53cc84a3660677e7eb8fdebf424c0cbfe60cce42f7f0f1a21aa2fcceea45cb87"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad894d78a8383117e3f0971/pairings",
+          "sha256": "c246907994ba75ccad29d4fee5d596375bbe1704bd71e5bea94b3a4bca4e95d5"
+        }
+      ],
+      "matches": 25
+    },
+    {
+      "id": "6ab54228f127b1b52c2811ed",
+      "name": "ValkrixVGC Pokemon Champions League #07",
+      "date": "2026-10-25T14:00:00.000Z",
+      "players": 115,
+      "organizer": 2778,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ab54228f127b1b52c2811ed/details",
+          "sha256": "5dafea544868f4c949fe1847830cbbb002ee482966f1bfb9c1a49d4189efc9f5"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ab54228f127b1b52c2811ed/standings",
+          "sha256": "b97ee3703fa5071aea6c886cb54d7ac5eb191ad8c05d57087942c1553092d55f"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ab54228f127b1b52c2811ed/pairings",
+          "sha256": "23018f34892967bb8e725149926fbc5969bf16c960b3281222c90ed3b26ae713"
+        }
+      ],
+      "matches": 304
+    },
+    {
+      "id": "6ac0fe6185920e4d25362ce2",
+      "name": "Hatterene Series Weekly #8 2027 - 7PM UTC - M-C",
+      "date": "2026-10-25T19:00:00.000Z",
+      "players": 16,
+      "organizer": 493,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ac0fe6185920e4d25362ce2/details",
+          "sha256": "867bad407a89f738a193653d5bf124fbfd5500cc98d15415d4c1f1883354a69d"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ac0fe6185920e4d25362ce2/standings",
+          "sha256": "9cef3665683978d882f766bd73dd6d8f36aae76504b96d27769d71a464e026d2"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ac0fe6185920e4d25362ce2/pairings",
+          "sha256": "11c6680ad3ea40057e2ec7bb8ea0bce088bd5e972d25a692e28654a9fa9023bf"
+        }
+      ],
+      "matches": 29
+    },
+    {
+      "id": "6add173f91617679e84a023a",
+      "name": "Chaos League Sunday Slam #118",
+      "date": "2026-10-25T21:00:00.000Z",
+      "players": 36,
+      "organizer": 1254,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6add173f91617679e84a023a/details",
+          "sha256": "003e9ddb5f299c03cbcbbb5ccf3cf01f147d0c085d381d83c430c9eda598647e"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6add173f91617679e84a023a/standings",
+          "sha256": "4a0cc220940e8390b5ce307332be31e2fecd825ef9d2ae056a60df2c85232137"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6add173f91617679e84a023a/pairings",
+          "sha256": "4ab224032e83f386626cb0d569cd7b2ac94f7e2a568577e0fbd85d174c55caf7"
+        }
+      ],
+      "matches": 68
+    },
+    {
+      "id": "6adb6a5097e21d82e5c6d3c9",
+      "name": "Sunday Nightmare Invitational 07",
+      "date": "2026-10-25T23:00:00.000Z",
+      "players": 8,
+      "organizer": 1582,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adb6a5097e21d82e5c6d3c9/details",
+          "sha256": "b2dc377df74afd15c5621810fdd356047a43c0b8380ab85d6cb6e4433bf3b22b"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adb6a5097e21d82e5c6d3c9/standings",
+          "sha256": "9ce7d0f36f8bd5fd7db7a5789b91048fd4ca2247cdefff45eab868819fb7144b"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adb6a5097e21d82e5c6d3c9/pairings",
+          "sha256": "380995d23b7c2417ee7417c07a317ba6cc6c083edf610597e32a1302525a2b2b"
+        }
+      ],
+      "matches": 16
+    },
+    {
+      "id": "6aba1781783097f8dcb725fd",
+      "name": "Sketch Academy Sunday Regulation M-C Tournament",
+      "date": "2026-10-26T01:00:00.000Z",
+      "players": 44,
+      "organizer": 1651,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6aba1781783097f8dcb725fd/details",
+          "sha256": "46cad47ed489dc2b1017104194a525f00644491dcd311aba9a8c5677a1545e71"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6aba1781783097f8dcb725fd/standings",
+          "sha256": "11d81e4d540154cc9f1efa9563b0e15474e308c9cdd5b8172b6557e552604ae0"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6aba1781783097f8dcb725fd/pairings",
+          "sha256": "80229373f1cd86d8b42f019bf715de9d0907ebedc8633326832205c90987ab75"
+        }
+      ],
+      "matches": 98
+    },
+    {
+      "id": "6ad8ee598a8383117e3f0bb4",
+      "name": "Battle Cruise VGC",
+      "date": "2026-10-26T07:00:00.000Z",
+      "players": 59,
+      "organizer": 1520,
+      "platform": null,
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad8ee598a8383117e3f0bb4/details",
+          "sha256": "d1fa95d50c427dbc6bb460610956da279cce75b7683b028655bc823b8cbdf8e7"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad8ee598a8383117e3f0bb4/standings",
+          "sha256": "858572265772440c5b56e9efc2d5a4d18ee04781c19239bffbd41471de04da77"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad8ee598a8383117e3f0bb4/pairings",
+          "sha256": "6c131d0f36fd89352fd0714783ff9c09868daa799ad4d1780688b078806a508d"
+        }
+      ],
+      "matches": 171
+    },
+    {
+      "id": "6ad75a2d8a8383117e3eff78",
+      "name": "Amyverse VGC Champions Arena #16 \u2764\ufe0f Cash Prize!",
+      "date": "2026-10-26T18:00:00.000Z",
+      "players": 109,
+      "organizer": 2679,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad75a2d8a8383117e3eff78/details",
+          "sha256": "e0fe306604e15c1f1e6448fc4feaf83aa22abd0a60f965117fd8f32d34c2a3d6"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad75a2d8a8383117e3eff78/standings",
+          "sha256": "c45406e4557b63ab0f01cc61deffa788d3c4fb981ba51e70fce363cb925c16e0"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad75a2d8a8383117e3eff78/pairings",
+          "sha256": "ed5833111aa90fda8df2ae6f6583dc8b420f19bc0da7e7bd1e5f9a8b2d509237"
+        }
+      ],
+      "matches": 251
+    },
+    {
+      "id": "6ac16cc2245696afb35158fd",
+      "name": "RookideeVGC Qualifier| Prize Shiny Vivillon",
+      "date": "2026-10-26T21:00:00.000Z",
+      "players": 34,
+      "organizer": 2513,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ac16cc2245696afb35158fd/details",
+          "sha256": "d7f72f1156df5cb7d7a414fe4b06b1b238e2ac5f4fd08738b2777f0c6e35a118"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ac16cc2245696afb35158fd/standings",
+          "sha256": "6251915b94d7232b11b534bb7d69483ec863b031135c34f7a42979923461a96f"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ac16cc2245696afb35158fd/pairings",
+          "sha256": "ef4f41203edfae98bddfb849b8f854a19a030d5f30238bed5fdb2a1f9f38100e"
+        }
+      ],
+      "matches": 80
+    },
+    {
+      "id": "6adac00497e21d82e5c6cfa8",
+      "name": "The Drywalls Series #24",
+      "date": "2026-10-26T22:30:00.000Z",
+      "players": 28,
+      "organizer": 1437,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adac00497e21d82e5c6cfa8/details",
+          "sha256": "f62ed942a7436a89eba678e77149cfaf08ebe80489afd57768f8f1a50c888ecf"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adac00497e21d82e5c6cfa8/standings",
+          "sha256": "24586f8840802d0c418e48068143abe5f38b3161cab12cac458969667e3b26c1"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adac00497e21d82e5c6cfa8/pairings",
+          "sha256": "aed3abee514367a770fa273cb9e79689a742efc40b2a36f9ca0ab27a464b1240"
+        }
+      ],
+      "matches": 58
+    },
+    {
+      "id": "6adf3a9180a8f79408d1e7e8",
+      "name": "Intimidators Champions Challenge #52 REG M-C",
+      "date": "2026-10-26T23:00:00.000Z",
+      "players": 55,
+      "organizer": 2823,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adf3a9180a8f79408d1e7e8/details",
+          "sha256": "856ee7f5d5ce18820ec97b4babc5a513d2c42c46a68dcf7a25b6c062a6b582c3"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adf3a9180a8f79408d1e7e8/standings",
+          "sha256": "07c35a8e14bf74d381c57993234926878a05db9a257cf9d81401279b8fefa77f"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adf3a9180a8f79408d1e7e8/pairings",
+          "sha256": "cd9150e5c11c586848f905ee6c3e111cc5eaff31c602be7123dec3fe64ffc286"
+        }
+      ],
+      "matches": 134
+    },
+    {
+      "id": "6adf580080a8f79408d1e893",
+      "name": "Pokepal Smackdown #164 (Champions) (Reg M-C)",
+      "date": "2026-10-26T23:30:00.000Z",
+      "players": 12,
+      "organizer": 893,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adf580080a8f79408d1e893/details",
+          "sha256": "0247fe36e61032f847248cdb6eed21558ed715fdd0e326695cfbd4db0bc19260"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adf580080a8f79408d1e893/standings",
+          "sha256": "21e6c1e175ca724e0206e81b07967a1069c69c5b0f72b26a4691d4975a15a94e"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adf580080a8f79408d1e893/pairings",
+          "sha256": "17ec79a718bd68bac170fa75cda374eb18c5b43d2c4d37ea88f52bcf1197a020"
+        }
+      ],
+      "matches": 20
+    },
+    {
+      "id": "6adea1f297e21d82e5c6f371",
+      "name": "HOTG Online Series - Champions - S102",
+      "date": "2026-10-27T00:00:00.000Z",
+      "players": 7,
+      "organizer": 2667,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adea1f297e21d82e5c6f371/details",
+          "sha256": "058e54ae7496a2c09ebc04c85876d5cbf035added2a189007954f41dae6dd45c"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adea1f297e21d82e5c6f371/standings",
+          "sha256": "2e8c51a5e89e4812e8343d6f526e58e7fb909217595ae16f4ff82e8012581db9"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adea1f297e21d82e5c6f371/pairings",
+          "sha256": "905a6c558e95ce9c948e5a0b528098945f01bcfab77da0bfb273ce702c398c53"
+        }
+      ],
+      "matches": 9
+    },
+    {
+      "id": "6ad8fcc5115c12b73a5a90ed",
+      "name": "Battle Cruise VGC Side",
+      "date": "2026-10-27T07:00:00.000Z",
+      "players": 33,
+      "organizer": 1520,
+      "platform": null,
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad8fcc5115c12b73a5a90ed/details",
+          "sha256": "a00bf5c828e3028f79bb88059f4c552c10bb09d92fe744a18b56a61e6732c730"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad8fcc5115c12b73a5a90ed/standings",
+          "sha256": "7ac6d108a6c5534c14da5c60c01e307c09d8d574bef7f7107ec20db13b1ca300"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad8fcc5115c12b73a5a90ed/pairings",
+          "sha256": "03267d3b4757192df47c0628c23e48abb867c1a520bed1b9f22e2825dc0a5b29"
+        }
+      ],
+      "matches": 91
+    },
+    {
+      "id": "6adfdd1c22fd412b92a4dbde",
+      "name": "ValkrixVGC Rising Champions League #01",
+      "date": "2026-10-27T09:00:00.000Z",
+      "players": 9,
+      "organizer": 2778,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adfdd1c22fd412b92a4dbde/details",
+          "sha256": "fda7fbb03fc81d66c7eade2be38fba129bdf5ae860ecc2945b2a8d563f37bff6"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adfdd1c22fd412b92a4dbde/standings",
+          "sha256": "252ab6d1b0cb52fe82f16a53432fa1bfac4507a83fe11e84ac054c3894b15c16"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adfdd1c22fd412b92a4dbde/pairings",
+          "sha256": "50bea97a0023b7014993b62e2aaa6a1d430a476a14a9c45ae4a4dcb51bace41d"
+        }
+      ],
+      "matches": 15
+    },
+    {
+      "id": "6ada09eb115c12b73a5a9904",
+      "name": "VGC UmbreNews 27.10.2026 #37 - Champion",
+      "date": "2026-10-27T16:30:00.000Z",
+      "players": 73,
+      "organizer": 2471,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ada09eb115c12b73a5a9904/details",
+          "sha256": "dbbab6c14b9ed68227fb8e001c395c74353c3915f4df0c2d5b67530908194d90"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ada09eb115c12b73a5a9904/standings",
+          "sha256": "9010aa19c2a4c0a123f8381b8b37ec9e91144743f682dcf14b87d773fda4c0c8"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ada09eb115c12b73a5a9904/pairings",
+          "sha256": "7fb16a79e36cb38e52e4ee5ebe1202fe29a461798798469ca0f13b98d28c7076"
+        }
+      ],
+      "matches": 176
+    },
+    {
+      "id": "6ad54b56115c12b73a5a74c6",
+      "name": "TARTAN'S ROAD TO GDANSK #43 - [REG M-C]",
+      "date": "2026-10-27T18:00:00.000Z",
+      "players": 48,
+      "organizer": 2398,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad54b56115c12b73a5a74c6/details",
+          "sha256": "87eeab3a28aad8016f50a4f46c8470ed7bb84de10ce8e6adfd8ce2c2bef3e3be"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad54b56115c12b73a5a74c6/standings",
+          "sha256": "f6e25ddd7f613a1dd3e0443e258f0a17a55c72ca8166c4c6362c8dc0777d2d70"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad54b56115c12b73a5a74c6/pairings",
+          "sha256": "2b98e1a7402047b56da483638bb127f7f25570e4ee41704e6d5b21b4c8c9beee"
+        }
+      ],
+      "matches": 106
+    },
+    {
+      "id": "6ad92d9f115c12b73a5a9476",
+      "name": "Beaniest Battle of the Beans #1 M-C Shiny Prizing",
+      "date": "2026-10-27T18:00:00.000Z",
+      "players": 18,
+      "organizer": 808,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad92d9f115c12b73a5a9476/details",
+          "sha256": "cb0a66273f1b6834aff54e4875d96a435d3bd7a2d8e431560f4a7f659236b644"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad92d9f115c12b73a5a9476/standings",
+          "sha256": "dbed9921300621c0565e5e3d4dd5468baa3ccb13b810be3d28673c5d9432aa36"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad92d9f115c12b73a5a9476/pairings",
+          "sha256": "d91b006693922ec7daafc16aeebba0e5481b3a74a0ed65d58b98b2759eac6201"
+        }
+      ],
+      "matches": 41
+    },
+    {
+      "id": "6ad8e3398a8383117e3f0b5b",
+      "name": "Tuesday Throwdowns #2 ($50 for the Winner!)",
+      "date": "2026-10-27T23:30:00.000Z",
+      "players": 119,
+      "organizer": 2251,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad8e3398a8383117e3f0b5b/details",
+          "sha256": "48329c3c64016fad426403d6d128a366304219e2d834ddc5846c045f0884e7f3"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad8e3398a8383117e3f0b5b/standings",
+          "sha256": "3541c98d8f9b3c4069861119225aca39439f897c80e2b2fdaff400e2f8029946"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ad8e3398a8383117e3f0b5b/pairings",
+          "sha256": "44509deb90d75f03da26625e9fc3241c199826e0e00361292565380b1e9a553e"
+        }
+      ],
+      "matches": 225
+    },
+    {
+      "id": "6adeae4497e21d82e5c6f40a",
+      "name": "HeroicTitan\u2019s VGC Battle Arena",
+      "date": "2026-10-28T00:00:00.000Z",
+      "players": 18,
+      "organizer": 2397,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adeae4497e21d82e5c6f40a/details",
+          "sha256": "4e5022ee05ecc36c6e06ee289f649bba96c267855949d5cf243a2bcbdd739596"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adeae4497e21d82e5c6f40a/standings",
+          "sha256": "093ccbb9e62e6525acbf9b824420cba64176ec409cf233d226608a0ab8b838ea"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adeae4497e21d82e5c6f40a/pairings",
+          "sha256": "1a259e2541ce441b4fd9d09bf3e326bc294e782ef82ea59fcf32f1ab5307002e"
+        }
+      ],
+      "matches": 29
+    },
+    {
+      "id": "6ae1134f22fd412b92a4e42d",
+      "name": "\u02d7\u02cb\u02cf\u2764\ufe0e\u02ce\u02ca\u02d7 Pomelo Late Night Tour",
+      "date": "2026-10-28T03:00:00.000Z",
+      "players": 14,
+      "organizer": 1138,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ae1134f22fd412b92a4e42d/details",
+          "sha256": "3c4b84ee38f0c062a509c723f15f4496003884db6165bd8f982def1ab795e04f"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ae1134f22fd412b92a4e42d/standings",
+          "sha256": "ee01dcfbf32aa61f64d56319300a9b3d7e8c9d69c15b62320e38b60a81088785"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ae1134f22fd412b92a4e42d/pairings",
+          "sha256": "140ae373d13ba63ff27d435d004d4232defcac2e4e96f0230a593a6ddb9f15b3"
+        }
+      ],
+      "matches": 30
+    },
+    {
+      "id": "6adfe9c922fd412b92a4dce8",
+      "name": "ValkrixVGC Rising Champions League #02",
+      "date": "2026-10-28T10:00:00.000Z",
+      "players": 6,
+      "organizer": 2778,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adfe9c922fd412b92a4dce8/details",
+          "sha256": "bccfad94641054264fcde0bc40694d08922789f7eed950aa275ddecc714f2ca5"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adfe9c922fd412b92a4dce8/standings",
+          "sha256": "727f6bda862a531b86eb41099c89c6d730daf3e26a532defd05f48a73e6d3630"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6adfe9c922fd412b92a4dce8/pairings",
+          "sha256": "e60ac44a87e0c8af9558c7ae8e3227edf5f729265880ed103faa460df5376f44"
+        }
+      ],
+      "matches": 11
+    },
+    {
+      "id": "6add569291617679e84a04c8",
+      "name": "Mid-Week Smoke #12 1/2",
+      "date": "2026-10-28T11:00:00.000Z",
+      "players": 37,
+      "organizer": 2576,
+      "platform": "SWITCH",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6add569291617679e84a04c8/details",
+          "sha256": "1b13d4ee68716a48d98d4bff408681255ff3dcfa9e9e4437c412fb7f5f0bcbc3"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6add569291617679e84a04c8/standings",
+          "sha256": "2014282c84c8e3cb35493229c6cd446fc70af8e03e02980df86cfc74a1a47041"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6add569291617679e84a04c8/pairings",
+          "sha256": "00846c4ed896d4e9fa373e0bd72c4ae49e954b1ba4a1182e6af4b8f1e01622bb"
+        }
+      ],
+      "matches": 78
+    },
+    {
+      "id": "6ae1ddff80a8f79408d1ffde",
+      "name": "Shaymin Fight Club for GC",
+      "date": "2026-10-28T13:30:00.000Z",
+      "players": 25,
+      "organizer": 2710,
+      "platform": "SIM",
+      "classification": "current_regulation_date_inferred_patch",
+      "patch_weight": 1.0,
+      "sources": [
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ae1ddff80a8f79408d1ffde/details",
+          "sha256": "22932acb07f37b7f2011eb3f86ce1f4a3c3fabc4121d54d10f14a509e989b93a"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ae1ddff80a8f79408d1ffde/standings",
+          "sha256": "b5c9760c9bb82c2ffb30307c938aad5714de959c539100a84457b72281d5730a"
+        },
+        {
+          "url": "https://play.limitlesstcg.com/api/tournaments/6ae1ddff80a8f79408d1ffde/pairings",
+          "sha256": "0cebf703c06a9de80f2ae4423d731151ae273791cd36304f2dc2722480302bdf"
+        }
+      ],
+      "matches": 48
+    }
+  ]
+}

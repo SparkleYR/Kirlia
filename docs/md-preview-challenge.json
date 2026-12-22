@@ -1,0 +1,857 @@
+{
+  "actor_sha256": "0266b438af56159c8c0dbdd09202860bc3f38c0a9ebbc6eb52201593dcebcacb",
+  "preview_sha256": "4d29662fbdb9404e0645ade195a95d0cea5f9fbda476b058810e3c4695363cd0",
+  "seed": 825514,
+  "opponents": 109,
+  "per_opponent": 16,
+  "games": 8720,
+  "wins": {
+    "mence-jolly-herb": 1261,
+    "mence-seed-for-incineroar": 1297,
+    "mence-seed-acrobatics": 1283,
+    "salamence": 1329,
+    "dragonite": 1250
+  },
+  "selected": "mence-jolly-herb",
+  "box_difference": {
+    "mence-seed-for-incineroar": {
+      "delta": 0.006640625,
+      "interval": [
+        -0.059375,
+        0.0765625
+      ],
+      "ahead": 15,
+      "behind": 23
+    },
+    "mence-seed-acrobatics": {
+      "delta": 0.05859375,
+      "interval": [
+        0.00625,
+        0.112890625
+      ],
+      "ahead": 20,
+      "behind": 13
+    },
+    "salamence": {
+      "delta": 0.019140625,
+      "interval": [
+        -0.06133789062499999,
+        0.102734375
+      ],
+      "ahead": 19,
+      "behind": 19
+    },
+    "dragonite": {
+      "delta": 0.134765625,
+      "interval": [
+        0.039453125,
+        0.230859375
+      ],
+      "ahead": 28,
+      "behind": 12
+    }
+  },
+  "challenge_difference": {
+    "mence-seed-for-incineroar": {
+      "delta": -0.020642201834862386,
+      "interval": [
+        -0.05217889908256881,
+        0.00974770642201835
+      ],
+      "ahead": 46,
+      "behind": 51
+    },
+    "mence-seed-acrobatics": {
+      "delta": -0.01261467889908257,
+      "interval": [
+        -0.045871559633027525,
+        0.0194954128440367
+      ],
+      "ahead": 35,
+      "behind": 42
+    },
+    "salamence": {
+      "delta": -0.0389908256880734,
+      "interval": [
+        -0.07224770642201835,
+        -0.006307339449541285
+      ],
+      "ahead": 35,
+      "behind": 54
+    },
+    "dragonite": {
+      "delta": 0.006307339449541285,
+      "interval": [
+        -0.03096330275229358,
+        0.0430045871559633
+      ],
+      "ahead": 48,
+      "behind": 49
+    }
+  },
+  "by_roster": {
+    "dondozo/flamigo/gengar/incineroar/rillaboom/tatsugiridroopy": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 11,
+      "salamence": 10,
+      "dragonite": 7
+    },
+    "dragapult/farigiraf/kingambit/primarina/scovillain/sneasler": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 12,
+      "salamence": 13,
+      "dragonite": 10
+    },
+    "arcaninehisui/gholdengo/kingambit/regidrago/staraptor/whimsicott": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 14,
+      "salamence": 12,
+      "dragonite": 13
+    },
+    "basculegion/froslass/heatran/kingambit/rillaboom/sneasler": {
+      "mence-jolly-herb": 8,
+      "mence-seed-for-incineroar": 6,
+      "mence-seed-acrobatics": 12,
+      "salamence": 12,
+      "dragonite": 11
+    },
+    "archaludon/basculegion/golisopod/grimmsnarl/pelipper/raichu": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 13,
+      "salamence": 14,
+      "dragonite": 16
+    },
+    "camerupt/farigiraf/kingambit/regidrago/rillaboom/sylveon": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 8,
+      "mence-seed-acrobatics": 13,
+      "salamence": 13,
+      "dragonite": 10
+    },
+    "aerodactyl/basculegion/heatran/latios/meganium/raichu": {
+      "mence-jolly-herb": 11,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 11,
+      "salamence": 13,
+      "dragonite": 12
+    },
+    "basculegion/floetteeternal/incineroar/kingambit/sinistcha/sneasler": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 15,
+      "mence-seed-acrobatics": 16,
+      "salamence": 9,
+      "dragonite": 9
+    },
+    "archaludon/floetteeternal/incineroar/pelipper/raichu/sinistcha": {
+      "mence-jolly-herb": 10,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 12,
+      "salamence": 8,
+      "dragonite": 11
+    },
+    "cobalion/excadrill/milotic/rillaboom/salamence/tyranitar": {
+      "mence-jolly-herb": 10,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 13,
+      "salamence": 13,
+      "dragonite": 13
+    },
+    "delphox/excadrill/sinistcha/sneasler/tatsugiri/tyranitar": {
+      "mence-jolly-herb": 6,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 12,
+      "salamence": 14,
+      "dragonite": 12
+    },
+    "excadrill/heatran/primarina/rillaboom/salamence/tyranitar": {
+      "mence-jolly-herb": 9,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 9,
+      "salamence": 13,
+      "dragonite": 11
+    },
+    "basculegion/charizard/garchomp/kingambit/sneasler/whimsicott": {
+      "mence-jolly-herb": 10,
+      "mence-seed-for-incineroar": 16,
+      "mence-seed-acrobatics": 11,
+      "salamence": 16,
+      "dragonite": 14
+    },
+    "camerupt/dondozo/farigiraf/rillaboom/sableye/tatsugiri": {
+      "mence-jolly-herb": 15,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 15,
+      "salamence": 13,
+      "dragonite": 12
+    },
+    "archaludon/golisopod/pelipper/regieleki/sinistcha/terrakion": {
+      "mence-jolly-herb": 9,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 13,
+      "salamence": 15,
+      "dragonite": 15
+    },
+    "camerupt/farigiraf/incineroar/primarina/raichu/rillaboom": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 12,
+      "salamence": 14,
+      "dragonite": 13
+    },
+    "delphox/dragonite/kingambit/primarina/regieleki/sneasler": {
+      "mence-jolly-herb": 5,
+      "mence-seed-for-incineroar": 5,
+      "mence-seed-acrobatics": 1,
+      "salamence": 7,
+      "dragonite": 12
+    },
+    "annihilape/froslass/regieleki/rillaboom/salamence/snorlax": {
+      "mence-jolly-herb": 8,
+      "mence-seed-for-incineroar": 7,
+      "mence-seed-acrobatics": 10,
+      "salamence": 8,
+      "dragonite": 9
+    },
+    "arcanine/gholdengo/latias/palafin/regigigas/terrakion": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 16,
+      "mence-seed-acrobatics": 11,
+      "salamence": 16,
+      "dragonite": 16
+    },
+    "basculegion/dragonite/incineroar/lopunny/registeel/rillaboom": {
+      "mence-jolly-herb": 6,
+      "mence-seed-for-incineroar": 9,
+      "mence-seed-acrobatics": 7,
+      "salamence": 7,
+      "dragonite": 3
+    },
+    "heatran/kingambit/primarina/rillaboom/salamence/sneasler": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 15,
+      "salamence": 13,
+      "dragonite": 10
+    },
+    "gholdengo/glimmora/hydreigon/primarina/staraptor/whimsicott": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 16,
+      "mence-seed-acrobatics": 14,
+      "salamence": 14,
+      "dragonite": 16
+    },
+    "basculegion/floetteeternal/incineroar/raichu/rillaboom/volcarona": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 15,
+      "mence-seed-acrobatics": 15,
+      "salamence": 14,
+      "dragonite": 15
+    },
+    "archaludon/basculegionf/golisopod/pelipper/raichu/sneasler": {
+      "mence-jolly-herb": 9,
+      "mence-seed-for-incineroar": 10,
+      "mence-seed-acrobatics": 9,
+      "salamence": 13,
+      "dragonite": 8
+    },
+    "annihilape/arcaninehisui/grimmsnarl/raichu/rillaboom/sinistcha": {
+      "mence-jolly-herb": 16,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 15,
+      "salamence": 13,
+      "dragonite": 12
+    },
+    "basculegion/heatran/regieleki/rillaboom/salamence/zangoose": {
+      "mence-jolly-herb": 11,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 12,
+      "salamence": 14,
+      "dragonite": 15
+    },
+    "basculegion/charizard/incineroar/regidrago/sneasler/whimsicott": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 16,
+      "mence-seed-acrobatics": 10,
+      "salamence": 15,
+      "dragonite": 12
+    },
+    "basculegion/heatran/kingambit/ninetalesalola/raichu/rillaboom": {
+      "mence-jolly-herb": 15,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 12,
+      "salamence": 13,
+      "dragonite": 13
+    },
+    "charizard/gengar/heatran/maushold/regidrago/whimsicott": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 15,
+      "mence-seed-acrobatics": 14,
+      "salamence": 15,
+      "dragonite": 12
+    },
+    "floetteeternal/garchomp/gholdengo/incineroar/rillaboom/sneasler": {
+      "mence-jolly-herb": 5,
+      "mence-seed-for-incineroar": 7,
+      "mence-seed-acrobatics": 8,
+      "salamence": 10,
+      "dragonite": 9
+    },
+    "heatran/kingambit/kommoo/primarina/raichu/rillaboom": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 13,
+      "salamence": 7,
+      "dragonite": 14
+    },
+    "basculegion/froslass/heatran/regice/regieleki/scrafty": {
+      "mence-jolly-herb": 11,
+      "mence-seed-for-incineroar": 10,
+      "mence-seed-acrobatics": 8,
+      "salamence": 12,
+      "dragonite": 11
+    },
+    "basculegion/heatran/kingambit/raichu/salamence/sylveon": {
+      "mence-jolly-herb": 15,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 15,
+      "salamence": 11,
+      "dragonite": 12
+    },
+    "froslass/heatran/primarina/raichu/rillaboom/sneasler": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 13,
+      "salamence": 12,
+      "dragonite": 8
+    },
+    "basculegion/heatran/ninetalesalola/rillaboom/salamence/sneasler": {
+      "mence-jolly-herb": 10,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 11,
+      "salamence": 10,
+      "dragonite": 6
+    },
+    "dragapult/greninja/kingambit/scovillain/sneasler/zoroarkhisui": {
+      "mence-jolly-herb": 11,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 10,
+      "salamence": 10,
+      "dragonite": 8
+    },
+    "ceruledge/garchomp/kingambit/ninetalesalola/rillaboom/sneasler": {
+      "mence-jolly-herb": 9,
+      "mence-seed-for-incineroar": 8,
+      "mence-seed-acrobatics": 11,
+      "salamence": 9,
+      "dragonite": 10
+    },
+    "floetteeternal/gholdengo/incineroar/latias/rillaboom/terrakion": {
+      "mence-jolly-herb": 9,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 12,
+      "salamence": 11,
+      "dragonite": 6
+    },
+    "charizard/indeedee/metagross/regidrago/sneasler/whimsicott": {
+      "mence-jolly-herb": 9,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 9,
+      "salamence": 15,
+      "dragonite": 9
+    },
+    "basculegionf/indeedeef/metagross/regidrago/sneasler/whimsicott": {
+      "mence-jolly-herb": 15,
+      "mence-seed-for-incineroar": 6,
+      "mence-seed-acrobatics": 11,
+      "salamence": 12,
+      "dragonite": 14
+    },
+    "abomasnow/farigiraf/heatran/primarina/salamence/sneasler": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 16,
+      "mence-seed-acrobatics": 13,
+      "salamence": 16,
+      "dragonite": 16
+    },
+    "annihilape/basculegion/heatran/ninetalesalola/rillaboom/salamence": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 11,
+      "salamence": 13,
+      "dragonite": 11
+    },
+    "basculegion/froslass/heatran/rillaboom/sneasler/sylveon": {
+      "mence-jolly-herb": 4,
+      "mence-seed-for-incineroar": 7,
+      "mence-seed-acrobatics": 10,
+      "salamence": 8,
+      "dragonite": 4
+    },
+    "delphox/floetteeternal/incineroar/kingambit/sinistcha/sneasler": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 10,
+      "salamence": 15,
+      "dragonite": 14
+    },
+    "gengar/incineroar/kommoo/primarina/raichu/rillaboom": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 10,
+      "salamence": 14,
+      "dragonite": 16
+    },
+    "baxcalibur/gholdengo/incineroar/raichu/staraptor/whimsicott": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 16,
+      "salamence": 12,
+      "dragonite": 8
+    },
+    "basculegion/kingambit/latias/lycanrocdusk/meganium/sneasler": {
+      "mence-jolly-herb": 9,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 15,
+      "salamence": 15,
+      "dragonite": 14
+    },
+    "alakazam/blaziken/garchomp/indeedeef/kingambit/whimsicott": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 14,
+      "salamence": 15,
+      "dragonite": 15
+    },
+    "farigiraf/froslass/heatran/rillaboom/sneasler/sylveon": {
+      "mence-jolly-herb": 11,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 14,
+      "salamence": 13,
+      "dragonite": 12
+    },
+    "blaziken/farigiraf/gholdengo/mamoswine/primarina/raichu": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 13,
+      "salamence": 12,
+      "dragonite": 12
+    },
+    "froslass/garchomp/heatran/regieleki/rillaboom/samurotthisui": {
+      "mence-jolly-herb": 10,
+      "mence-seed-for-incineroar": 10,
+      "mence-seed-acrobatics": 11,
+      "salamence": 12,
+      "dragonite": 10
+    },
+    "charizard/metagross/primarina/regidrago/sneasler/whimsicott": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 13,
+      "salamence": 14,
+      "dragonite": 12
+    },
+    "dragapult/floetteeternal/heatran/regieleki/rillaboom/sneasler": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 10,
+      "mence-seed-acrobatics": 11,
+      "salamence": 12,
+      "dragonite": 7
+    },
+    "basculegionf/maushold/pelipper/raichu/swampert/tsareena": {
+      "mence-jolly-herb": 10,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 10,
+      "salamence": 14,
+      "dragonite": 15
+    },
+    "archaludon/grimmsnarl/hawlucha/klefki/latias/swampert": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 13,
+      "salamence": 13,
+      "dragonite": 14
+    },
+    "farigiraf/heatran/primarina/regidrago/rillaboom/sneasler": {
+      "mence-jolly-herb": 7,
+      "mence-seed-for-incineroar": 8,
+      "mence-seed-acrobatics": 4,
+      "salamence": 5,
+      "dragonite": 11
+    },
+    "delphox/maushold/rotomheat/sceptile/sneasler/whimsicott": {
+      "mence-jolly-herb": 11,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 15,
+      "salamence": 13,
+      "dragonite": 12
+    },
+    "froslass/heatran/regidrago/regieleki/rillaboom/sneasler": {
+      "mence-jolly-herb": 9,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 8,
+      "salamence": 13,
+      "dragonite": 12
+    },
+    "heatran/indeedeef/regieleki/salamence/terrakion/whimsicott": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 15,
+      "mence-seed-acrobatics": 15,
+      "salamence": 15,
+      "dragonite": 15
+    },
+    "golisopod/pelipper/primarina/raichu/regieleki/sneasler": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 13,
+      "salamence": 10,
+      "dragonite": 13
+    },
+    "froslass/heatran/primarina/regieleki/rillaboom/sneasler": {
+      "mence-jolly-herb": 3,
+      "mence-seed-for-incineroar": 7,
+      "mence-seed-acrobatics": 6,
+      "salamence": 6,
+      "dragonite": 7
+    },
+    "dondozo/gholdengo/glimmora/rillaboom/talonflame/tatsugiri": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 13,
+      "salamence": 13,
+      "dragonite": 13
+    },
+    "charizard/farigiraf/garchomp/primarina/registeel/rillaboom": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 9,
+      "mence-seed-acrobatics": 4,
+      "salamence": 13,
+      "dragonite": 12
+    },
+    "blaziken/froslass/kingambit/primarina/rillaboom/sneasler": {
+      "mence-jolly-herb": 4,
+      "mence-seed-for-incineroar": 9,
+      "mence-seed-acrobatics": 14,
+      "salamence": 13,
+      "dragonite": 14
+    },
+    "dragapult/grimmsnarl/kingambit/palafin/scovillain/sneasler": {
+      "mence-jolly-herb": 10,
+      "mence-seed-for-incineroar": 8,
+      "mence-seed-acrobatics": 13,
+      "salamence": 13,
+      "dragonite": 11
+    },
+    "charizard/gholdengo/regidrago/rillaboom/sneasler/whimsicott": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 12,
+      "salamence": 11,
+      "dragonite": 14
+    },
+    "dondozo/gengar/incineroar/pawmot/sinistcha/tatsugiri": {
+      "mence-jolly-herb": 10,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 14,
+      "salamence": 13,
+      "dragonite": 14
+    },
+    "froslass/heatran/regieleki/rillaboom/sneasler/zangoose": {
+      "mence-jolly-herb": 9,
+      "mence-seed-for-incineroar": 9,
+      "mence-seed-acrobatics": 9,
+      "salamence": 10,
+      "dragonite": 13
+    },
+    "gardevoir/hawlucha/incineroar/indeedeef/sinistcha/snorlax": {
+      "mence-jolly-herb": 15,
+      "mence-seed-for-incineroar": 15,
+      "mence-seed-acrobatics": 15,
+      "salamence": 11,
+      "dragonite": 14
+    },
+    "dragapult/metagross/primarina/raichu/rillaboom/sneasler": {
+      "mence-jolly-herb": 10,
+      "mence-seed-for-incineroar": 8,
+      "mence-seed-acrobatics": 10,
+      "salamence": 8,
+      "dragonite": 7
+    },
+    "dragapult/glimmora/heatran/primarina/rillaboom/staraptor": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 15,
+      "mence-seed-acrobatics": 14,
+      "salamence": 14,
+      "dragonite": 13
+    },
+    "absol/archaludon/gardevoir/indeedeef/pelipper/sneasler": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 12,
+      "salamence": 12,
+      "dragonite": 14
+    },
+    "camerupt/farigiraf/golisopod/hatterene/incineroar/indeedeef": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 14,
+      "salamence": 13,
+      "dragonite": 12
+    },
+    "camerupt/farigiraf/primarina/regieleki/rillaboom/staraptor": {
+      "mence-jolly-herb": 15,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 15,
+      "salamence": 13,
+      "dragonite": 11
+    },
+    "heatran/milotic/ninetalesalola/raichu/rillaboom/salamence": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 13,
+      "salamence": 11,
+      "dragonite": 15
+    },
+    "arcanine/archaludon/delphox/kingambit/sinistcha/sneasler": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 15,
+      "mence-seed-acrobatics": 9,
+      "salamence": 16,
+      "dragonite": 9
+    },
+    "garchomp/heatran/kingambit/ninetalesalola/rillaboom/sneasler": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 13,
+      "salamence": 11,
+      "dragonite": 12
+    },
+    "camerupt/farigiraf/maushold/primarina/rillaboom/zangoose": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 14,
+      "salamence": 15,
+      "dragonite": 11
+    },
+    "floetteeternal/gengar/incineroar/primarina/regidrago/rillaboom": {
+      "mence-jolly-herb": 10,
+      "mence-seed-for-incineroar": 9,
+      "mence-seed-acrobatics": 5,
+      "salamence": 4,
+      "dragonite": 5
+    },
+    "camerupt/dondozo/farigiraf/regieleki/rillaboom/tatsugiri": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 13,
+      "salamence": 13,
+      "dragonite": 14
+    },
+    "audino/farigiraf/gyarados/registeel/talonflame/virizion": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 12,
+      "salamence": 12,
+      "dragonite": 7
+    },
+    "gengar/kingambit/ninetalesalola/regidrago/rillaboom/sneasler": {
+      "mence-jolly-herb": 6,
+      "mence-seed-for-incineroar": 9,
+      "mence-seed-acrobatics": 11,
+      "salamence": 7,
+      "dragonite": 6
+    },
+    "basculegion/garchomp/gengar/heatran/ninetalesalola/rillaboom": {
+      "mence-jolly-herb": 16,
+      "mence-seed-for-incineroar": 15,
+      "mence-seed-acrobatics": 15,
+      "salamence": 15,
+      "dragonite": 13
+    },
+    "archaludon/gengar/incineroar/ninetalesalola/politoed/rillaboom": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 16,
+      "salamence": 14,
+      "dragonite": 16
+    },
+    "dragapult/metagross/primarina/regieleki/rillaboom/sneasler": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 7,
+      "salamence": 10,
+      "dragonite": 11
+    },
+    "archaludon/gardevoir/indeedeef/pelipper/regidrago/sneasler": {
+      "mence-jolly-herb": 15,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 8,
+      "salamence": 15,
+      "dragonite": 13
+    },
+    "farigiraf/heatran/pawmot/regidrago/rillaboom/sylveon": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 13,
+      "salamence": 15,
+      "dragonite": 14
+    },
+    "heatran/primarina/raichu/rillaboom/sneasler/talonflame": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 15,
+      "mence-seed-acrobatics": 13,
+      "salamence": 14,
+      "dragonite": 12
+    },
+    "froslass/heatran/milotic/regieleki/rillaboom/sneasler": {
+      "mence-jolly-herb": 8,
+      "mence-seed-for-incineroar": 7,
+      "mence-seed-acrobatics": 13,
+      "salamence": 10,
+      "dragonite": 7
+    },
+    "charizard/farigiraf/garchomp/incineroar/sylveon/venusaur": {
+      "mence-jolly-herb": 15,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 14,
+      "salamence": 12,
+      "dragonite": 13
+    },
+    "archaludon/floetteeternal/incineroar/pelipper/raichu/toxapex": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 11,
+      "salamence": 10,
+      "dragonite": 14
+    },
+    "blaziken/farigiraf/froslass/primarina/regieleki/rillaboom": {
+      "mence-jolly-herb": 8,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 10,
+      "salamence": 9,
+      "dragonite": 10
+    },
+    "floetteeternal/gholdengo/incineroar/rillaboom/sneasler/tatsugiri": {
+      "mence-jolly-herb": 11,
+      "mence-seed-for-incineroar": 9,
+      "mence-seed-acrobatics": 8,
+      "salamence": 13,
+      "dragonite": 10
+    },
+    "farigiraf/heatran/primarina/raichu/rillaboom/staraptor": {
+      "mence-jolly-herb": 15,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 13,
+      "salamence": 15,
+      "dragonite": 13
+    },
+    "archaludon/grimmsnarl/latios/pelipper/registeel/sinistcha": {
+      "mence-jolly-herb": 8,
+      "mence-seed-for-incineroar": 16,
+      "mence-seed-acrobatics": 8,
+      "salamence": 14,
+      "dragonite": 7
+    },
+    "archaludon/basculegion/glimmora/pelipper/sinistcha/staraptor": {
+      "mence-jolly-herb": 14,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 13,
+      "salamence": 14,
+      "dragonite": 13
+    },
+    "charizard/gholdengo/regieleki/salamence/sneasler/zoroark": {
+      "mence-jolly-herb": 10,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 10,
+      "salamence": 12,
+      "dragonite": 6
+    },
+    "garchomp/gholdengo/incineroar/raichu/rillaboom/volcarona": {
+      "mence-jolly-herb": 16,
+      "mence-seed-for-incineroar": 12,
+      "mence-seed-acrobatics": 13,
+      "salamence": 9,
+      "dragonite": 8
+    },
+    "floetteeternal/garchomp/heatran/ninetalesalola/rillaboom/sneasler": {
+      "mence-jolly-herb": 16,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 15,
+      "salamence": 15,
+      "dragonite": 14
+    },
+    "annihilape/excadrill/primarina/rillaboom/salamence/tyranitar": {
+      "mence-jolly-herb": 5,
+      "mence-seed-for-incineroar": 6,
+      "mence-seed-acrobatics": 7,
+      "salamence": 7,
+      "dragonite": 8
+    },
+    "farigiraf/grimmsnarl/latios/sinistcha/skeledirge/tinkaton": {
+      "mence-jolly-herb": 16,
+      "mence-seed-for-incineroar": 16,
+      "mence-seed-acrobatics": 16,
+      "salamence": 16,
+      "dragonite": 15
+    },
+    "charizard/farigiraf/kangaskhan/regidrago/torkoal/venusaur": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 14,
+      "mence-seed-acrobatics": 14,
+      "salamence": 14,
+      "dragonite": 14
+    },
+    "archaludon/farigiraf/pelipper/sinistcha/sneasler/swampert": {
+      "mence-jolly-herb": 8,
+      "mence-seed-for-incineroar": 5,
+      "mence-seed-acrobatics": 8,
+      "salamence": 7,
+      "dragonite": 9
+    },
+    "aromatisse/charizard/floetteeternal/garchomp/rillaboom/sneasler": {
+      "mence-jolly-herb": 15,
+      "mence-seed-for-incineroar": 16,
+      "mence-seed-acrobatics": 11,
+      "salamence": 14,
+      "dragonite": 9
+    },
+    "cobalion/floetteeternal/gyarados/latias/rillaboom/volcarona": {
+      "mence-jolly-herb": 16,
+      "mence-seed-for-incineroar": 15,
+      "mence-seed-acrobatics": 16,
+      "salamence": 14,
+      "dragonite": 11
+    },
+    "garchomp/gholdengo/primarina/raichu/regieleki/staraptor": {
+      "mence-jolly-herb": 12,
+      "mence-seed-for-incineroar": 13,
+      "mence-seed-acrobatics": 14,
+      "salamence": 14,
+      "dragonite": 9
+    },
+    "gholdengo/primarina/raichu/salamence/sneasler/volcarona": {
+      "mence-jolly-herb": 9,
+      "mence-seed-for-incineroar": 8,
+      "mence-seed-acrobatics": 12,
+      "salamence": 7,
+      "dragonite": 12
+    },
+    "dragapult/garganacl/maushold/scovillain/slowkinggalar/virizion": {
+      "mence-jolly-herb": 15,
+      "mence-seed-for-incineroar": 16,
+      "mence-seed-acrobatics": 15,
+      "salamence": 16,
+      "dragonite": 16
+    },
+    "archaludon/farigiraf/golisopod/pelipper/rillaboom/swampert": {
+      "mence-jolly-herb": 13,
+      "mence-seed-for-incineroar": 11,
+      "mence-seed-acrobatics": 11,
+      "salamence": 15,
+      "dragonite": 13
+    }
+  }
+}

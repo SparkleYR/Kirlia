@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "provenance": "The hand-audited item interaction and command ownership fixtures establish these regression commands for the frozen RC1 candidate.",
+  "recommendation": {
+    "turn": "p1a:1:chomp/move/stompingtantrum/p2a:1:h+p1b:1:p/move/moonblast/p2b:1:l",
+    "turn-open": "p1a:1:chomp/move/stompingtantrum/p2a:1:h+p1b:1:p/move/moonblast/p2b:1:l",
+    "turn-item": "p1a:1:chomp/move/dragonclaw/p2b:1:l+p1b:1:p/move/moonblast/p2b:1:l",
+    "turn-private-item": "p1a:1:chomp/move/stompingtantrum/p2a:1:h+p1b:1:p/move/moonblast/p2b:1:l",
+    "turn-gap": "p1a:1:chomp/move/dragonclaw/p2b:1:l+p1b:1:p/move/moonblast/p2b:1:l"
+  },
+  "coverage": {"turn": 78, "turn-open": 78, "turn-item": 78, "turn-private-item": 78, "turn-gap": 40},
+  "expected_conditional": {"turn-gap": 38}
+}

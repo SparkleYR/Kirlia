@@ -1,0 +1,799 @@
+{
+  "cutoff": "2026-12-17T12:30:00Z",
+  "validation_from": "2026-12-10",
+  "test_from": "2026-12-14",
+  "validation": {
+    "training": 809,
+    "evaluation": 624,
+    "purged": 250,
+    "sets": 3744,
+    "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "top4": {
+      "original": 0,
+      "1": 2038,
+      "2": 2132,
+      "3": 2125,
+      "4": 2100,
+      "6": 2092,
+      "8": 2071,
+      "12": 2053,
+      "16": 2049
+    }
+  },
+  "test": {
+    "training": 1683,
+    "evaluation": 765,
+    "purged": 778,
+    "sets": 4590,
+    "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "top4": {
+      "original": 0,
+      "1": 2472,
+      "2": 2666
+    }
+  },
+  "factor": 2,
+  "accepted": 3226,
+  "registered": {
+    "six": 3510,
+    "salamence": 339,
+    "salamencite": 337,
+    "dragonite": 69,
+    "dragoninite": 27
+  },
+  "rejected": {
+    "registration.ineligible_form": 67,
+    "registration.ability_edge": 130,
+    "registration.team_missing": 52,
+    "registration.move_edge": 23,
+    "registration.item_clause": 8,
+    "registration.move_count": 1,
+    "registration.species_clause": 1,
+    "registration.item_eligibility": 2
+  },
+  "catalog": "53c44fdb452eb477e16ee832c21b708c4fd57da7ad0efdf41f66321dba077af3",
+  "events": 74,
+  "used_events": 74,
+  "sources": [
+    {
+      "id": "6b0666d0e0b5cca158bbd01d",
+      "date": "2026-12-02T16:00:00.000Z",
+      "name": "ApexVGC REG MD TOUR-1 (Prize-Shiny Tatsugiri)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "b4c577c4433f3cf93b86e09fe5006de5c7bef4efd073354efca8d6539d1995df",
+      "standings": 52,
+      "accepted": 49
+    },
+    {
+      "id": "6afd9c84ee43ef7891477ea1",
+      "date": "2026-12-02T18:00:00.000Z",
+      "name": "Chilled Beans - M-D VGC Testfire 4x Heatran Prizes",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "189199443a34ed663cef3b87e5ed4466fa071849450963db514af0f3fac04f0b",
+      "standings": 20,
+      "accepted": 20
+    },
+    {
+      "id": "6b08764ee0b5cca158bbe0ca",
+      "date": "2026-12-02T19:20:00.000Z",
+      "name": "Hatterene Series Weekly #14 2027 - 7PM UTC - M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "268f34ba9637026402d6c051ea07fa7cc4b691cd89e98606d04588fb023ff245",
+      "standings": 6,
+      "accepted": 6
+    },
+    {
+      "id": "6aff0e979c256f7bbd23ff05",
+      "date": "2026-12-02T23:00:00.000Z",
+      "name": "\ud83c\udf4bSitrus-Series\ud83c\udf4b|Champions-MD|#85",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "9f07a2a42e900123b7d7be32832d062f98db98291c15d091954be82556f87b50",
+      "standings": 150,
+      "accepted": 135
+    },
+    {
+      "id": "6b0dcc4bada8eea1c94d6505",
+      "date": "2026-12-02T23:30:00.000Z",
+      "name": "VGC: 1er Torneo Express Reg M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "26b43326cfa21d407ef8a992f1df6036fa8b5405f55500ce0993cde519ca70bb",
+      "standings": 23,
+      "accepted": 21
+    },
+    {
+      "id": "6b10ca55ada8eea1c94d7e86",
+      "date": "2026-12-03T13:00:00.000Z",
+      "name": "Meta Test Unlocked \ud83d\udd13 \u0e04\u0e23\u0e31\u0e49\u0e07\u0e17\u0e35\u0e48 1 M-D",
+      "api_format": "",
+      "evidence": "format_or_title",
+      "sha256": "7c765de9fd7a7bba29cd2918d287043aa65017116485e1032bbd5693a29699d3",
+      "standings": 17,
+      "accepted": 16
+    },
+    {
+      "id": "6b08bec1e0b5cca158bbe43f",
+      "date": "2026-12-03T16:10:00.000Z",
+      "name": "Tenki's Cart Weekly #129 - Reg M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "f2562070994d1feb4dd4452ed31378bb4a19c3e87946d9a9c792a4588a6b83bf",
+      "standings": 66,
+      "accepted": 64
+    },
+    {
+      "id": "6b05e996ada8eea1c94d1e1e",
+      "date": "2026-12-03T19:00:00.000Z",
+      "name": "Amyverse VGC Arena Reg. M-D Special \u2b50",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "f6b6fe616d2a21cd1890f8cf607d529e9845f9cbc3d5c52c147879521fd27ac2",
+      "standings": 26,
+      "accepted": 25
+    },
+    {
+      "id": "6ad8ecc3115c12b73a5a905e",
+      "date": "2026-12-04T00:00:00.000Z",
+      "name": "Talon's FIGHT CLUB #112 POKEMON CHAMPIONS REG M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "00e5d92f16702e7d843fa5ab0735ece6003c33161e7e8b6eee00d7ccde23e05d",
+      "standings": 68,
+      "accepted": 61
+    },
+    {
+      "id": "6b0b8345e0b5cca158bbfe37",
+      "date": "2026-12-04T15:30:00.000Z",
+      "name": "Covert Cloak Champions #1",
+      "api_format": "",
+      "evidence": "pokemon-zone",
+      "sha256": "6b049bbf77b6d0a9f97a6af47604a5ffb49110e42882ed6483080ee22283e3b1",
+      "standings": 151,
+      "accepted": 142
+    },
+    {
+      "id": "6ac968ba115c12b73a5a00f5",
+      "date": "2026-12-04T17:35:00.000Z",
+      "name": "REG. M-D|\ud83d\udc51CROWN FIGHT Bo3 TOUR #93\ud83d\udc51",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "d78c47218b46b61b461fe41de40c38bc826095b644b4c6676284f46915be8b2d",
+      "standings": 77,
+      "accepted": 73
+    },
+    {
+      "id": "6b0c07d0e0b5cca158bc0185",
+      "date": "2026-12-04T18:00:00.000Z",
+      "name": "Reg M-D CTS Tournament",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "68416e7f1c5026bde8c0f39f9a95af8c8fa9dc50d9188edec515d284a3e18875",
+      "standings": 14,
+      "accepted": 13
+    },
+    {
+      "id": "6b1075e2ada8eea1c94d799a",
+      "date": "2026-12-04T20:00:00.000Z",
+      "name": "Meeklosh's Fight Night Friday | REG M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "167bcf463acebdfd4fdef768a908d246fbf58b6d65f318a25c6ed3d335dbb81f",
+      "standings": 37,
+      "accepted": 32
+    },
+    {
+      "id": "6b0a89e0e0b5cca158bbf696",
+      "date": "2026-12-04T23:00:00.000Z",
+      "name": "Friday Fight Night 84! $50 Prize & Team Report M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "44608b55252e8d127bda3a89ebbf7a88cfb37cfa2b2ca0b6160f5ad1552b08b6",
+      "standings": 176,
+      "accepted": 162
+    },
+    {
+      "id": "6b0d85f4ada8eea1c94d5ff7",
+      "date": "2026-12-04T23:00:00.000Z",
+      "name": "Floette Champions Cheese #03 - Regulation M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "b51ff717a6a4549fb2c63a059e78388110f9cca50ec2a6f6f1ce567178d6cdca",
+      "standings": 9,
+      "accepted": 9
+    },
+    {
+      "id": "6b0ee268e0b5cca158bc19b8",
+      "date": "2026-12-05T00:00:00.000Z",
+      "name": "Metal's Meteor Mash-Up #10 (REG M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "9c7e0e45950df9213991791539228363102a1d9f4ce5752ae631be9379bc3b5f",
+      "standings": 34,
+      "accepted": 32
+    },
+    {
+      "id": "6b0c21f5e0b5cca158bc0217",
+      "date": "2026-12-05T10:00:00.000Z",
+      "name": "\ud83c\udff0Fort Tournaments\ud83c\udff0REGULATION M-D $20+ SHINY",
+      "api_format": "",
+      "evidence": "format_or_title",
+      "sha256": "bb314cb60e89efe231bd12cf7a6f8ff7e50c7fab7244820cbc534f5cd50dedee",
+      "standings": 62,
+      "accepted": 57
+    },
+    {
+      "id": "6b1183c0ada8eea1c94d81da",
+      "date": "2026-12-05T21:00:00.000Z",
+      "name": "Thavorian Trials 15 (M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "595fcc453f3db1c1ab259cf2d6a80cd051f5ad3fa96faa421e0f4874a570db45",
+      "standings": 28,
+      "accepted": 26
+    },
+    {
+      "id": "6b0e33fbe0b5cca158bc166e",
+      "date": "2026-12-06T11:00:00.000Z",
+      "name": "Outlanders: Encampment #2 M-D KICKOFF",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "9efc6fa02820fc61b373a07e6c047eb86b676915d780cb9d4c1a0a948ca6898a",
+      "standings": 50,
+      "accepted": 45
+    },
+    {
+      "id": "6b0c905dada8eea1c94d5a58",
+      "date": "2026-12-06T21:00:00.000Z",
+      "name": "biffpipp\u2019s Battle Frontier - CHAMPS M-D TOUR #1",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "7a1cf2ba95ffa19f42917656e9a07719f99f03c511f0656fe17dc7815228ead4",
+      "standings": 21,
+      "accepted": 20
+    },
+    {
+      "id": "6b0fa9bfe0b5cca158bc2065",
+      "date": "2026-12-06T21:00:00.000Z",
+      "name": "BPL M-D Week 1 Tourney",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "3072feb1049bf5ee66b13b7e8bd1a51b341d211568c5affb6f0d9c790e37a7b9",
+      "standings": 8,
+      "accepted": 8
+    },
+    {
+      "id": "6b11b142e0b5cca158bc2e93",
+      "date": "2026-12-06T23:00:00.000Z",
+      "name": "Sunday Nightmare Invitational 09- MD",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "6c5888a1c44fe3e0e25a09561052e63c0f66b48877e0c546c6cf52b890bfdbfb",
+      "standings": 15,
+      "accepted": 11
+    },
+    {
+      "id": "6b0d27f1e0b5cca158bc099a",
+      "date": "2026-12-07T02:00:00.000Z",
+      "name": "Sketch Academy Sunday Regulation M-D Tournament",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "98e23438e98eed023ddb20cf955720399775c8fc3a1b1b1f2de1d27d0a5bdc70",
+      "standings": 69,
+      "accepted": 64
+    },
+    {
+      "id": "6b16086010f9412be58b77ef",
+      "date": "2026-12-07T23:00:00.000Z",
+      "name": "Intimidators Champions Challenge #58 REG M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "6db44f97256535277bc6373b683592b5f8048aa944bc13ab24d88d905a24272b",
+      "standings": 75,
+      "accepted": 70
+    },
+    {
+      "id": "6b16224813afd1a674545cf1",
+      "date": "2026-12-08T04:00:00.000Z",
+      "name": "\u02d7\u02cb\u02cf\u2764\ufe0e\u02ce\u02ca\u02d7 Pomelo Late Night Practice (M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "62bc1aa4afaaf87e3eadd9e41b4ba7ee88e99597e9d00fe56e9409460155811b",
+      "standings": 28,
+      "accepted": 25
+    },
+    {
+      "id": "6b0fd34ae0b5cca158bc208b",
+      "date": "2026-12-08T16:30:00.000Z",
+      "name": "VGC UmbreNews 08.12.2026 #43 - Champion M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "de7ae3db7eeba14979b64b8294d53d8310be1d92b77a9269efae55b2d614e035",
+      "standings": 37,
+      "accepted": 34
+    },
+    {
+      "id": "6b060f48ada8eea1c94d1fd8",
+      "date": "2026-12-08T18:00:00.000Z",
+      "name": "Beans VGC! #7 M-D 2x Shiny 2x Legendary Prizes",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "7d55ee290b2efade9e6149d568ba1446d8370340a59c07abc32d8aba93ddfabd",
+      "standings": 117,
+      "accepted": 109
+    },
+    {
+      "id": "6b10b1b2ada8eea1c94d7d1d",
+      "date": "2026-12-08T18:30:00.000Z",
+      "name": "Tartan Takedown 46 - [Champions - Reg M-D]",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "bade92808987c8e839f1d323f9eccedc78abe4ae0c383618e6d9ec431efc00ab",
+      "standings": 47,
+      "accepted": 44
+    },
+    {
+      "id": "6b189a7113afd1a67454700b",
+      "date": "2026-12-09T04:00:00.000Z",
+      "name": "\u02d7\u02cb\u02cf\u2764\ufe0e\u02ce\u02ca\u02d7 Pomelo Late Night Practice (M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "13b8cb1567c9dc62adf119e67278b11c58144a491311244156e662e7a7c6b51b",
+      "standings": 14,
+      "accepted": 13
+    },
+    {
+      "id": "6b0cd4e8e0b5cca158bc07f1",
+      "date": "2026-12-09T23:00:00.000Z",
+      "name": "\ud83c\udf4bSitrus-Series\ud83c\udf4bx USPA 2027|MD|#86|Showdown",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "b1196495ad0cf20a5e16769e6cc47c3cb291d5ccaec05254467be61b8d5dd256",
+      "standings": 104,
+      "accepted": 95
+    },
+    {
+      "id": "6b193fb413afd1a6745473df",
+      "date": "2026-12-09T23:40:00.000Z",
+      "name": "VGC: 2do Torneo Express Reg M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "ff002b11616a22dc789d43cc85a2a25e4c8519bb3a8452ec76417c89ee535946",
+      "standings": 40,
+      "accepted": 37
+    },
+    {
+      "id": "6b08770fada8eea1c94d32dd",
+      "date": "2026-12-10T00:00:00.000Z",
+      "name": "Hatterene Series Weekly #15 2027 - 7PM EST - M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "12b1201c6aa3195ac3ce6288e8bfc90e3bae5a616fdaffdd7e2b6f81301dd8b0",
+      "standings": 9,
+      "accepted": 9
+    },
+    {
+      "id": "6b19e14213afd1a674547971",
+      "date": "2026-12-10T04:00:00.000Z",
+      "name": "\u02d7\u02cb\u02cf\u2764\ufe0e\u02ce\u02ca\u02d7 Pomelo Late Night Practice (M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "b4b450f6be515dc1586bc7e589a657d4315196b584ca08ff8734cd6f79f43145",
+      "standings": 15,
+      "accepted": 13
+    },
+    {
+      "id": "6b12bf94e0b5cca158bc3873",
+      "date": "2026-12-10T16:00:00.000Z",
+      "name": "Tenki's Cart Weekly #130 - Reg M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "c5b61d54e495d5cc0a57b4e27c21242558b8271ff8ae544672ca9c072d17678d",
+      "standings": 78,
+      "accepted": 74
+    },
+    {
+      "id": "6b17d58a10f9412be58b87cc",
+      "date": "2026-12-10T17:00:00.000Z",
+      "name": "Hydra TCG Serbia VGC REG M-D Tournament",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "f39fadba0f50b7b14b91955a9968618a4eb355859b666d93bbc8f7c1e410642e",
+      "standings": 7,
+      "accepted": 6
+    },
+    {
+      "id": "6ad8ed9a8a8383117e3f0bae",
+      "date": "2026-12-11T00:00:00.000Z",
+      "name": "Talon's FIGHT CLUB #113 POKEMON CHAMPIONS REG M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "d7a24d4066cba3f948c3557784848868d75c2bce189301e0897c24f482e541c8",
+      "standings": 111,
+      "accepted": 106
+    },
+    {
+      "id": "6b1ae6d510f9412be58b9e4c",
+      "date": "2026-12-11T04:00:00.000Z",
+      "name": "\u02d7\u02cb\u02cf\u2764\ufe0e\u02ce\u02ca\u02d7 Pomelo Late Night Practice (M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "a7d8645f72f212651010180c82acb0bbbc481397dfd2a18a5cf7e28c08071986",
+      "standings": 12,
+      "accepted": 9
+    },
+    {
+      "id": "6b14cfb775e96b8a5f6205b9",
+      "date": "2026-12-11T12:00:00.000Z",
+      "name": "Malaysia Poke Ball League #14 (Regulation M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "60d2827ddba0f7300557fbd7f1e9a21c9b393ff1fa27fdcf25a16781f3e74095",
+      "standings": 23,
+      "accepted": 21
+    },
+    {
+      "id": "6ac969038a8383117e3e8160",
+      "date": "2026-12-11T17:30:00.000Z",
+      "name": "REG. M-D|\ud83d\udc51CROWN FIGHT Bo3 TOUR #94\ud83d\udc51",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "28ded1c0aee73024b75eff2629909b7d8b4990df7a416796c246146bab377161",
+      "standings": 66,
+      "accepted": 59
+    },
+    {
+      "id": "6b19afd910f9412be58b94d1",
+      "date": "2026-12-11T20:00:00.000Z",
+      "name": "Meeklosh's Fight Night Friday | REG M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "baa6156b81823094148e1042c89e0522bc9baf939f528ffc44c6b077d7f39bb0",
+      "standings": 24,
+      "accepted": 19
+    },
+    {
+      "id": "6b13bbc875e96b8a5f61fa96",
+      "date": "2026-12-11T23:00:00.000Z",
+      "name": "Friday Fight Night 85! $50 Prize & Team Report M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "31e98fa885aba5cac1024aafb7e3473590ca9b1ff632faceaa67b3aae92fc0a5",
+      "standings": 168,
+      "accepted": 142
+    },
+    {
+      "id": "6b1c3d4e0b0fde77631db691",
+      "date": "2026-12-12T04:00:00.000Z",
+      "name": "\u02d7\u02cb\u02cf\u2764\ufe0e\u02ce\u02ca\u02d7 Pomelo Late Night Practice (M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "16fd2e85476fd31c28bb39753ff7d163901a0256352443479e624ecb30a858bc",
+      "standings": 22,
+      "accepted": 20
+    },
+    {
+      "id": "6af9f938b2fccaf0272d3610",
+      "date": "2026-12-12T09:00:00.000Z",
+      "name": "Maddo's Cup #14 | 100\u20ac for the Winner | Reg M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "c2d9eec223e2c7abef3dbd5f5b1c106cdadb2a1c12fd1d7122257f1deb909135",
+      "standings": 282,
+      "accepted": 253
+    },
+    {
+      "id": "6b12e9f7e0b5cca158bc3b1d",
+      "date": "2026-12-12T20:00:00.000Z",
+      "name": "ApexVGC Tour M-D #2 (1st Place Shiny Dondozo)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "3afb3b1c448dd8c80bc3fe11a6c2ab074af42df037144488a69be2c20b7d851b",
+      "standings": 58,
+      "accepted": 52
+    },
+    {
+      "id": "6b133bfee0b5cca158bc3fbc",
+      "date": "2026-12-12T21:00:00.000Z",
+      "name": "Thavorian Trials 16 M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "94f01258f177e3009ee52f0dcc4a89ed09ac03cdf47c1cfcff8690a8a2c7c830",
+      "standings": 16,
+      "accepted": 15
+    },
+    {
+      "id": "6b1b373810f9412be58ba23a",
+      "date": "2026-12-12T23:30:00.000Z",
+      "name": "Road to Area 229 #8 (Reg M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "76d3d741b3495dac3ddf42648344c409d01fd7e52339e03b6af8fde827180960",
+      "standings": 20,
+      "accepted": 20
+    },
+    {
+      "id": "6b03b24de0b5cca158bbb8d6",
+      "date": "2026-12-13T01:00:00.000Z",
+      "name": "Cusca Champions Weekly \u26a1 M-D #22 (PCVGC)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "970f0475e158885f2aca099211263f0f6797b02c470c403c11103d7d1037290c",
+      "standings": 11,
+      "accepted": 9
+    },
+    {
+      "id": "6b157d0a7af758ea4ced1b3f",
+      "date": "2026-12-13T11:00:00.000Z",
+      "name": "Delites Champions Cup #6 (Reg M-D+Shinies to T4)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "939d85e6f4066570ba6573206e40579e6641de0448b79cb5f86c664c0389f0b9",
+      "standings": 62,
+      "accepted": 60
+    },
+    {
+      "id": "6b16d3cb10f9412be58b7d25",
+      "date": "2026-12-13T14:00:00.000Z",
+      "name": "\u2728\ud83d\udc51 King's Gambit #14 | Reg M-D | Shiny Prize \ud83d\udc51\u2728",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "b0e63c22e665ec9c3b29d759bcba3d4ab986e6d4467755dae2935ed3f63d5641",
+      "standings": 43,
+      "accepted": 42
+    },
+    {
+      "id": "6b193af310f9412be58b9054",
+      "date": "2026-12-13T21:00:00.000Z",
+      "name": "biffpipp\u2019s Battle Frontier - CHAMPS M-D TOUR #2",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "9995a04032e678cef241977bf3edd207507a87a2fb07398c85e3032d0cbf46f1",
+      "standings": 9,
+      "accepted": 9
+    },
+    {
+      "id": "6b1eae370b0fde77631dd0a9",
+      "date": "2026-12-13T23:00:00.000Z",
+      "name": "Sunday Nightmare Invitational 10- MD",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "25d608f6b9212563909b56a94eba2acbe991d1292ea97462396dbc7a5c16fa3d",
+      "standings": 6,
+      "accepted": 5
+    },
+    {
+      "id": "6b1e1660d3a8bbad636689ed",
+      "date": "2026-12-14T00:00:00.000Z",
+      "name": "Texas Tossup #1 [NTX + STX USPA Tryout]",
+      "api_format": "CUSTOM",
+      "evidence": "pokemon-zone",
+      "sha256": "1ad7be14df3d06a3f0f0295d2524014d13bad26c89233544544624e21a117a11",
+      "standings": 22,
+      "accepted": 21
+    },
+    {
+      "id": "6b175aa410f9412be58b8553",
+      "date": "2026-12-14T01:00:00.000Z",
+      "name": "\ud83c\udf6c CARAMELO RARO #9 - Prize Shiny Heatran & Latias",
+      "api_format": "CUSTOM",
+      "evidence": "pokemon-zone",
+      "sha256": "b726ef60ef03813c698def839ef97c558427da070823bd2abed084e9d547aa27",
+      "standings": 50,
+      "accepted": 46
+    },
+    {
+      "id": "6b15c83b13afd1a674545adb",
+      "date": "2026-12-14T02:00:00.000Z",
+      "name": "Sketch Academy Sunday Regulation M-D Tournament",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "e7fbafff76f2c070ca78b93efcfb30cd930bd0c879a07f1d80247def97983bc3",
+      "standings": 39,
+      "accepted": 38
+    },
+    {
+      "id": "6ae3326080a8f79408d20bc2",
+      "date": "2026-12-14T17:00:00.000Z",
+      "name": "\ud83c\udf82Prof. Kai\u2019s 4 Year Anniversary \ud83c\udf82",
+      "api_format": "CUSTOM",
+      "evidence": "pokemon-zone",
+      "sha256": "5099ac8d5ca9cf7be97bae6448b73c8449c769cc57ff15f98b1cb5a7c9fedf2a",
+      "standings": 53,
+      "accepted": 45
+    },
+    {
+      "id": "6b1786df10f9412be58b870a",
+      "date": "2026-12-14T19:00:00.000Z",
+      "name": "Amyverse VGC Champions Arena #23 \u2764\ufe0f Cash Prize!",
+      "api_format": "CUSTOM",
+      "evidence": "pokemon-zone",
+      "sha256": "bb0fe5c91eb4ee4ac5bd1abaaea99388eff6e94cc4bce2f2495aebda18cd51ce",
+      "standings": 67,
+      "accepted": 58
+    },
+    {
+      "id": "6ac16ebf85920e4d25363472",
+      "date": "2026-12-14T22:00:00.000Z",
+      "name": "RookideeVGC Qualifier| Prize Shiny Annihilape",
+      "api_format": "CUSTOM",
+      "evidence": "pokemon-zone",
+      "sha256": "f596169ec8598012a811da95985a3f46e92279f4e568302efb87f95e047892a3",
+      "standings": 33,
+      "accepted": 32
+    },
+    {
+      "id": "6b1fdab4d3a8bbad6366971b",
+      "date": "2026-12-14T23:00:00.000Z",
+      "name": "Intimidators Champions Challenge #59 REG M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "201df877d5c0e84e9a74fcb51560612d5741448cb4fa5f3785b79a68da5f284d",
+      "standings": 71,
+      "accepted": 67
+    },
+    {
+      "id": "6b1ec13fd3a8bbad63668e84",
+      "date": "2026-12-14T23:30:00.000Z",
+      "name": "The Drywall Series #30",
+      "api_format": "CUSTOM",
+      "evidence": "pokemon-zone",
+      "sha256": "77d03fedc59cc4fe902986ed125180a2ed5c4290ecc2972b3796a033423f9196",
+      "standings": 36,
+      "accepted": 35
+    },
+    {
+      "id": "6b11ca00e0b5cca158bc3006",
+      "date": "2026-12-15T00:30:00.000Z",
+      "name": "Pokepal Smackdown #165 (Champions) (Reg M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "dc539d264ae602929a6a0fe1e774ec59a3089b7b7999f244edc11d4c2b1642be",
+      "standings": 24,
+      "accepted": 23
+    },
+    {
+      "id": "6b205821d3a8bbad63669c45",
+      "date": "2026-12-15T04:00:00.000Z",
+      "name": "\u02d7\u02cb\u02cf\u2764\ufe0e\u02ce\u02ca\u02d7 Pomelo Late Night Practice (M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "d97fbd416432ba4315914ae96dda658f95e7a8aa996e80bb5369759ac49b63a7",
+      "standings": 19,
+      "accepted": 17
+    },
+    {
+      "id": "6b1e86bc0b0fde77631dcec7",
+      "date": "2026-12-15T13:30:00.000Z",
+      "name": "Shaymin's 300 Special-Shiny Regidrago Prize\ud83c\udf81",
+      "api_format": "CUSTOM",
+      "evidence": "pokemon-zone",
+      "sha256": "e8eef2b449dfa3588f5a08fa548e049777adb2c555828574f7801b992e14e2d4",
+      "standings": 33,
+      "accepted": 32
+    },
+    {
+      "id": "6b147bd87af758ea4ced1278",
+      "date": "2026-12-15T16:30:00.000Z",
+      "name": "SNT Reg M-D Tour #1",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "c4f050b45320543cc20d13abc2ae60984e888dfbcd3110e20b6ed6cdfd89339a",
+      "standings": 9,
+      "accepted": 9
+    },
+    {
+      "id": "6b187dda10f9412be58b8ced",
+      "date": "2026-12-15T16:45:00.000Z",
+      "name": "VGC UmbreNews 15.12.2026 #44 - Champion",
+      "api_format": "CUSTOM",
+      "evidence": "pokemon-zone",
+      "sha256": "e8877123f0f088333334511fe29d4614a192623cea9455770f3443f079a96214",
+      "standings": 27,
+      "accepted": 26
+    },
+    {
+      "id": "6b185c4213afd1a674546e28",
+      "date": "2026-12-15T18:00:00.000Z",
+      "name": "Beans! #7 M-D Shiny Prizes PAIRINGS PAUSE FOR EUIC",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "7c2b560642023ed504f12b96b6fb09fa6c3e5dd968493b9de61391a5982319ef",
+      "standings": 14,
+      "accepted": 13
+    },
+    {
+      "id": "6b1eb65bd3a8bbad63668e30",
+      "date": "2026-12-15T18:00:00.000Z",
+      "name": "Mons at Noon - #2 - $20 Prize!",
+      "api_format": "CUSTOM",
+      "evidence": "pokemon-zone",
+      "sha256": "ae6c7bbd72a5955001ba95ede664b4a53b486468238b1c5e2248432e4ab3fbaf",
+      "standings": 87,
+      "accepted": 83
+    },
+    {
+      "id": "6b1fd5880b0fde77631ddbf9",
+      "date": "2026-12-15T20:00:00.000Z",
+      "name": "Tartan Takedown 47 - [Champions - Reg M-D]",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "a47a454539e4444fe7fae3b216d348597ea7a027de8e2a3a5d3c4d0f206113d9",
+      "standings": 46,
+      "accepted": 42
+    },
+    {
+      "id": "6b18f54d13afd1a674547345",
+      "date": "2026-12-16T00:30:00.000Z",
+      "name": "Tuesday Throwdowns #5",
+      "api_format": "CUSTOM",
+      "evidence": "pokemon-zone",
+      "sha256": "10eb7ed8667ed777cb593d96cf14bd856cb684e1fe56223649ba66cd5e1b5c76",
+      "standings": 57,
+      "accepted": 52
+    },
+    {
+      "id": "6b21f014d3a8bbad6366ad97",
+      "date": "2026-12-16T04:00:00.000Z",
+      "name": "\u02d7\u02cb\u02cf\u2764\ufe0e\u02ce\u02ca\u02d7 Pomelo Late Night Practice (M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "1c0632a5c452532719a55cbb73a02434cbacb75c53cfa5675960ff2e675dd9b0",
+      "standings": 21,
+      "accepted": 18
+    },
+    {
+      "id": "6b087754e0b5cca158bbe0ce",
+      "date": "2026-12-16T19:00:00.000Z",
+      "name": "Hatterene Series Weekly #16 2027 - 7PM UTC - M-D",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "126bc036ebcc6c4295f59bc63687b4d45d78d01e0add2382bd0acdeceb81f026",
+      "standings": 11,
+      "accepted": 11
+    },
+    {
+      "id": "6b1aa07613afd1a674547e00",
+      "date": "2026-12-16T23:00:00.000Z",
+      "name": "\ud83c\udf4bSitrus-Series\ud83c\udf4bx USPA 2027|MD|#87|Showdown",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "a92ba258d32b5c7ab5d1c68a1bcbdb9412c215dd4c9194d54e3d55eff8b4d801",
+      "standings": 63,
+      "accepted": 56
+    },
+    {
+      "id": "6b215a8ed3a8bbad6366a5e1",
+      "date": "2026-12-16T23:00:00.000Z",
+      "name": "Curry Champions VGC #4",
+      "api_format": "CUSTOM",
+      "evidence": "pokemon-zone",
+      "sha256": "36feb93381c200999225cc74ac0e01b26e4fd26aecb87e989563f0180bd8f1b7",
+      "standings": 16,
+      "accepted": 16
+    },
+    {
+      "id": "6b1c7eb70b0fde77631db9ef",
+      "date": "2026-12-16T23:40:00.000Z",
+      "name": "Copa Ranciarda IV",
+      "api_format": "CUSTOM",
+      "evidence": "pokemon-zone",
+      "sha256": "9a25606a666640beace427baae7d3cf1efc8cc3679dd20c9a2ff63862a82c276",
+      "standings": 18,
+      "accepted": 16
+    },
+    {
+      "id": "6b234c46d3a8bbad6366ba61",
+      "date": "2026-12-17T04:00:00.000Z",
+      "name": "\u02d7\u02cb\u02cf\u2764\ufe0e\u02ce\u02ca\u02d7 Pomelo Late Night Practice (M-D)",
+      "api_format": "CUSTOM",
+      "evidence": "format_or_title",
+      "sha256": "aa999cc1416a61024ffeb2749efe9b60359f38cf89d71a4bd5ff4a97139228e0",
+      "standings": 11,
+      "accepted": 9
+    }
+  ]
+}

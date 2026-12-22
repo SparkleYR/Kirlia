@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "rules": {
+    "regulation": "M-D",
+    "patch": "1.3.0",
+    "format": "doubles",
+    "sheet_mode": "closed"
+  },
+  "archetypes": [
+    {
+      "name": "Heatran balance",
+      "weight": 0.5,
+      "species": [
+        "heatran",
+        "latias",
+        "sinistcha",
+        "rillaboom",
+        "farigiraf",
+        "dondozo"
+      ]
+    },
+    {
+      "name": "Rain and speed control",
+      "weight": 0.3,
+      "species": [
+        "pelipper",
+        "basculegion",
+        "archaludon",
+        "whimsicott",
+        "sneasler",
+        "kingambit"
+      ]
+    },
+    {
+      "name": "Bulky Trick Room",
+      "weight": 0.2,
+      "species": [
+        "torkoal",
+        "hatterene",
+        "indeedeef",
+        "reuniclus",
+        "mawile",
+        "porygonz"
+      ]
+    }
+  ]
+}

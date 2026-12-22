@@ -1,0 +1,319 @@
+[
+  {
+    "training": [
+      {
+        "seed": 481220,
+        "requested": 768,
+        "games": 768,
+        "decisions": 7969,
+        "dropped": 0,
+        "turns": 4024,
+        "max_gradient_error": 5.513334446760609e-06,
+        "steps": 8,
+        "kl": 0.006099631829486682,
+        "clip_fraction": 0.07692307692307693,
+        "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "change": 1.2097517251968384
+      },
+      {
+        "seed": 481221,
+        "requested": 768,
+        "games": 768,
+        "decisions": 8089,
+        "dropped": 0,
+        "turns": 4070,
+        "max_gradient_error": 4.96400312055556e-06,
+        "steps": 8,
+        "kl": 0.0047897446767116774,
+        "clip_fraction": 0.05711460007417481,
+        "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "change": 1.0959420204162598
+      },
+      {
+        "seed": 481222,
+        "requested": 768,
+        "games": 768,
+        "decisions": 7998,
+        "dropped": 0,
+        "turns": 4024,
+        "max_gradient_error": 3.381267591695547e-06,
+        "steps": 8,
+        "kl": 0.0036617626797789283,
+        "clip_fraction": 0.04413603400850213,
+        "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "change": 1.1021912097930908
+      },
+      {
+        "seed": 481223,
+        "requested": 768,
+        "games": 768,
+        "decisions": 8055,
+        "dropped": 0,
+        "turns": 4059,
+        "max_gradient_error": 3.64099832905751e-06,
+        "steps": 8,
+        "kl": 0.003508287068916524,
+        "clip_fraction": 0.04357541899441341,
+        "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "change": 0.9527509212493896
+      }
+    ],
+    "paired-eval": {
+      "candidate": "bb232926029a8cb09d4d68dc11a7aab57061396f5872cefdb77f35d1fe7110ca",
+      "original": "0266b438af56159c8c0dbdd09202860bc3f38c0a9ebbc6eb52201593dcebcacb",
+      "preview": "4d29662fbdb9404e0645ade195a95d0cea5f9fbda476b058810e3c4695363cd0",
+      "normal": {
+        "changed_four": 2705,
+        "changed_leads": 2772,
+        "seed": 793121,
+        "pairs": 1536,
+        "games": 3072,
+        "attempted": 3072,
+        "excluded": [],
+        "wins": 1534,
+        "ties": 0,
+        "paired_interval": [
+          0.4899088541666667,
+          0.5084635416666666
+        ],
+        "sweeps": 107,
+        "splits": 1320,
+        "losses_both": 109,
+        "decisions": 16112,
+        "non_heuristic": 6216,
+        "turns": 16112,
+        "trap_reselections": 0
+      },
+      "bulky": {
+        "changed_four": 2659,
+        "changed_leads": 2794,
+        "seed": 793122,
+        "pairs": 1535,
+        "games": 3070,
+        "attempted": 3072,
+        "excluded": [
+          {
+            "job": [
+              "match",
+              "a65ad743b8f6341f",
+              "5399664e6494f956",
+              295277824,
+              0
+            ],
+            "turns": 7,
+            "ended": true,
+            "winner": "A",
+            "retries": 1
+          }
+        ],
+        "wins": 1549,
+        "ties": 0,
+        "paired_interval": [
+          0.49576547231270357,
+          0.5133550488599349
+        ],
+        "sweeps": 104,
+        "splits": 1341,
+        "losses_both": 90,
+        "decisions": 17430,
+        "non_heuristic": 6067,
+        "turns": 17426,
+        "trap_reselections": 8
+      }
+    }
+  },
+  {
+    "actor-config": {
+      "seed": 491220,
+      "games": 768,
+      "workers": 5,
+      "preview": "4d29662fbdb9404e0645ade195a95d0cea5f9fbda476b058810e3c4695363cd0",
+      "actions": "aa0c2e7ab558f1d54b2c4d5a82f8111c25cd27713e2a4a495882230b9b9e7ef7"
+    },
+    "training": [
+      {
+        "seed": 491220,
+        "requested": 768,
+        "games": 767,
+        "decisions": 8273,
+        "dropped": 1,
+        "turns": 4195,
+        "defensive": false,
+        "max_gradient_error": 3.022006906272523e-06,
+        "steps": 8,
+        "kl": 0.0033230357540993726,
+        "clip_fraction": 0.03880091865103348,
+        "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "change": 1.1376004219055176
+      },
+      {
+        "seed": 491221,
+        "requested": 768,
+        "games": 768,
+        "decisions": 8739,
+        "dropped": 0,
+        "turns": 4401,
+        "defensive": true,
+        "max_gradient_error": 3.4438762521737942e-06,
+        "steps": 8,
+        "kl": 0.003087214083587787,
+        "clip_fraction": 0.03410001144295686,
+        "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "change": 0.97013258934021
+      },
+      {
+        "seed": 491222,
+        "requested": 768,
+        "games": 768,
+        "decisions": 8090,
+        "dropped": 0,
+        "turns": 4091,
+        "defensive": false,
+        "max_gradient_error": 6.545821806813734e-06,
+        "steps": 8,
+        "kl": 0.0040868265618197435,
+        "clip_fraction": 0.05080346106304079,
+        "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "change": 1.131531000137329
+      },
+      {
+        "seed": 491223,
+        "requested": 768,
+        "games": 767,
+        "decisions": 8966,
+        "dropped": 1,
+        "turns": 4517,
+        "defensive": true,
+        "max_gradient_error": 6.046905779211187e-06,
+        "steps": 8,
+        "kl": 0.004887643758589283,
+        "clip_fraction": 0.06669640865491858,
+        "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "change": 0.9937414526939392
+      },
+      {
+        "seed": 491224,
+        "requested": 768,
+        "games": 768,
+        "decisions": 8070,
+        "dropped": 0,
+        "turns": 4079,
+        "defensive": false,
+        "max_gradient_error": 6.338630419655544e-06,
+        "steps": 8,
+        "kl": 0.003234723794345277,
+        "clip_fraction": 0.03804213135068154,
+        "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "change": 0.9903676509857178
+      },
+      {
+        "seed": 491225,
+        "requested": 768,
+        "games": 767,
+        "decisions": 8913,
+        "dropped": 1,
+        "turns": 4507,
+        "defensive": true,
+        "max_gradient_error": 3.857267036888601e-06,
+        "steps": 8,
+        "kl": 0.002970611165962505,
+        "clip_fraction": 0.03522944014361046,
+        "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "change": 0.864480197429657
+      },
+      {
+        "seed": 491226,
+        "requested": 768,
+        "games": 768,
+        "decisions": 7936,
+        "dropped": 0,
+        "turns": 4000,
+        "defensive": false,
+        "max_gradient_error": 4.415448001005018e-06,
+        "steps": 8,
+        "kl": 0.003969471965416046,
+        "clip_fraction": 0.05103326612903226,
+        "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "change": 1.004320502281189
+      },
+      {
+        "seed": 491227,
+        "requested": 768,
+        "games": 768,
+        "decisions": 8819,
+        "dropped": 0,
+        "turns": 4448,
+        "defensive": true,
+        "max_gradient_error": 7.3777565525734445e-06,
+        "steps": 8,
+        "kl": 0.0035315030697573606,
+        "clip_fraction": 0.04467626715047057,
+        "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "change": 0.9160369634628296
+      }
+    ],
+    "paired-eval": {
+      "candidate": "f245e1c4f550f609612a30d8ebeb342b161163ea690a73db8c729ce1f606440b",
+      "original": "0266b438af56159c8c0dbdd09202860bc3f38c0a9ebbc6eb52201593dcebcacb",
+      "preview": "4d29662fbdb9404e0645ade195a95d0cea5f9fbda476b058810e3c4695363cd0",
+      "normal": {
+        "changed_four": 2671,
+        "changed_leads": 2775,
+        "seed": 893121,
+        "pairs": 1536,
+        "games": 3072,
+        "attempted": 3072,
+        "excluded": [],
+        "wins": 1545,
+        "ties": 0,
+        "paired_interval": [
+          0.4938151041666667,
+          0.51171875
+        ],
+        "sweeps": 103,
+        "splits": 1339,
+        "losses_both": 94,
+        "decisions": 16211,
+        "non_heuristic": 6482,
+        "turns": 16211,
+        "trap_reselections": 0
+      },
+      "bulky": {
+        "changed_four": 2681,
+        "changed_leads": 2793,
+        "seed": 893122,
+        "pairs": 1535,
+        "games": 3070,
+        "attempted": 3072,
+        "excluded": [
+          {
+            "job": [
+              "match",
+              "97bc7efe014a04f0",
+              "7e6be820d5669e4c",
+              1758973887,
+              0
+            ],
+            "turns": 61,
+            "ended": false,
+            "winner": "",
+            "retries": 0
+          }
+        ],
+        "wins": 1529,
+        "ties": 0,
+        "paired_interval": [
+          0.48859934853420195,
+          0.5074918566775244
+        ],
+        "sweeps": 106,
+        "splits": 1317,
+        "losses_both": 112,
+        "decisions": 17891,
+        "non_heuristic": 6756,
+        "turns": 17890,
+        "trap_reselections": 4
+      }
+    }
+  }
+]

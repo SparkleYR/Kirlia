@@ -1,0 +1,903 @@
+{
+  "games": 15360,
+  "mean_turns": 5.544661458333334,
+  "default_commands": 0,
+  "config": {
+    "mode": "box",
+    "count": 32,
+    "foes": 40,
+    "extra": true,
+    "workers": 5,
+    "seed": 81226
+  },
+  "opponents": 40,
+  "teams": {
+    "dragonite": {
+      "wins": 787,
+      "games": 1280,
+      "brought": {
+        "Incineroar": 841,
+        "Dragonite": 988,
+        "Terrakion": 851,
+        "Rillaboom": 1046,
+        "Heatran": 1011,
+        "Primarina": 383
+      }
+    },
+    "salamence-herb-for-terrakion": {
+      "wins": 788,
+      "games": 1280,
+      "brought": {
+        "Incineroar": 847,
+        "Salamence": 842,
+        "Sneasler": 930,
+        "Rillaboom": 1065,
+        "Heatran": 1023,
+        "Primarina": 413
+      }
+    },
+    "mence-herb-raichu": {
+      "wins": 646,
+      "games": 1280,
+      "brought": {
+        "Raichu": 1168,
+        "Salamence": 754,
+        "Sneasler": 876,
+        "Rillaboom": 1025,
+        "Heatran": 965,
+        "Primarina": 332
+      }
+    },
+    "dragonite-seed-for-terrakion": {
+      "wins": 719,
+      "games": 1280,
+      "brought": {
+        "Incineroar": 815,
+        "Heatran": 1002,
+        "Rillaboom": 1039,
+        "Dragonite": 982,
+        "Primarina": 377,
+        "Sneasler": 905
+      }
+    },
+    "mence-jolly-herb": {
+      "wins": 802,
+      "games": 1280,
+      "brought": {
+        "Incineroar": 847,
+        "Heatran": 1023,
+        "Rillaboom": 1065,
+        "Salamence": 842,
+        "Primarina": 413,
+        "Sneasler": 930
+      }
+    },
+    "dragonite-herb-for-terrakion": {
+      "wins": 729,
+      "games": 1280,
+      "brought": {
+        "Dragonite": 982,
+        "Incineroar": 815,
+        "Rillaboom": 1039,
+        "Heatran": 1002,
+        "Sneasler": 905,
+        "Primarina": 377
+      }
+    },
+    "salamence-herb-for-incineroar": {
+      "wins": 829,
+      "games": 1280,
+      "brought": {
+        "Salamence": 821,
+        "Sneasler": 930,
+        "Rillaboom": 1070,
+        "Heatran": 1021,
+        "Terrakion": 867,
+        "Primarina": 411
+      }
+    },
+    "mence-gholdengo": {
+      "wins": 795,
+      "games": 1280,
+      "brought": {
+        "Salamence": 935,
+        "Incineroar": 959,
+        "Gholdengo": 660,
+        "Rillaboom": 1120,
+        "Terrakion": 943,
+        "Primarina": 503
+      }
+    },
+    "salamence": {
+      "wins": 834,
+      "games": 1280,
+      "brought": {
+        "Primarina": 421,
+        "Terrakion": 883,
+        "Salamence": 848,
+        "Rillaboom": 1073,
+        "Incineroar": 868,
+        "Heatran": 1027
+      }
+    },
+    "mence-seed-acrobatics": {
+      "wins": 801,
+      "games": 1280,
+      "brought": {
+        "Primarina": 423,
+        "Salamence": 853,
+        "Rillaboom": 1071,
+        "Sneasler": 882,
+        "Incineroar": 863,
+        "Heatran": 1028
+      }
+    },
+    "dragonite-herb-for-incineroar": {
+      "wins": 767,
+      "games": 1280,
+      "brought": {
+        "Terrakion": 837,
+        "Heatran": 999,
+        "Primarina": 378,
+        "Rillaboom": 1039,
+        "Dragonite": 960,
+        "Sneasler": 907
+      }
+    },
+    "salamence-seed-for-terrakion": {
+      "wins": 794,
+      "games": 1280,
+      "brought": {
+        "Incineroar": 847,
+        "Sneasler": 930,
+        "Heatran": 1023,
+        "Primarina": 413,
+        "Salamence": 842,
+        "Rillaboom": 1065
+      }
+    }
+  },
+  "comparisons": {
+    "dragonite": {
+      "salamence_minus_candidate": 0.03672,
+      "interval": [
+        0.00469,
+        0.06875
+      ],
+      "higher": 23,
+      "lower": 14
+    },
+    "salamence-herb-for-terrakion": {
+      "salamence_minus_candidate": 0.03594,
+      "interval": [
+        0.00859,
+        0.06563
+      ],
+      "higher": 20,
+      "lower": 17
+    },
+    "mence-herb-raichu": {
+      "salamence_minus_candidate": 0.14688,
+      "interval": [
+        0.10938,
+        0.18672
+      ],
+      "higher": 34,
+      "lower": 3
+    },
+    "dragonite-seed-for-terrakion": {
+      "salamence_minus_candidate": 0.08984,
+      "interval": [
+        0.04766,
+        0.13359
+      ],
+      "higher": 29,
+      "lower": 8
+    },
+    "mence-jolly-herb": {
+      "salamence_minus_candidate": 0.025,
+      "interval": [
+        -0.00469,
+        0.05547
+      ],
+      "higher": 18,
+      "lower": 17
+    },
+    "dragonite-herb-for-terrakion": {
+      "salamence_minus_candidate": 0.08203,
+      "interval": [
+        0.04219,
+        0.12344
+      ],
+      "higher": 28,
+      "lower": 10
+    },
+    "salamence-herb-for-incineroar": {
+      "salamence_minus_candidate": 0.00391,
+      "interval": [
+        -0.03281,
+        0.04141
+      ],
+      "higher": 20,
+      "lower": 18
+    },
+    "mence-gholdengo": {
+      "salamence_minus_candidate": 0.03047,
+      "interval": [
+        -0.00625,
+        0.06797
+      ],
+      "higher": 22,
+      "lower": 14
+    },
+    "mence-seed-acrobatics": {
+      "salamence_minus_candidate": 0.02578,
+      "interval": [
+        -0.00078,
+        0.05549
+      ],
+      "higher": 16,
+      "lower": 11
+    },
+    "dragonite-herb-for-incineroar": {
+      "salamence_minus_candidate": 0.05234,
+      "interval": [
+        0.01172,
+        0.09531
+      ],
+      "higher": 23,
+      "lower": 13
+    },
+    "salamence-seed-for-terrakion": {
+      "salamence_minus_candidate": 0.03125,
+      "interval": [
+        0.00234,
+        0.06328
+      ],
+      "higher": 18,
+      "lower": 15
+    }
+  },
+  "by_event": {
+    "6b1786df10f9412be58b870a": {
+      "name": "Amyverse VGC Champions Arena #23 \u2764\ufe0f Cash Prize!",
+      "roster": "basculegion/incineroar/metagross/primarina/raichu/rillaboom",
+      "dragonite": 26,
+      "salamence-herb-for-terrakion": 28,
+      "mence-herb-raichu": 20,
+      "dragonite-seed-for-terrakion": 27,
+      "mence-jolly-herb": 28,
+      "dragonite-herb-for-terrakion": 28,
+      "salamence-herb-for-incineroar": 28,
+      "mence-gholdengo": 21,
+      "salamence": 27,
+      "mence-seed-acrobatics": 28,
+      "dragonite-herb-for-incineroar": 26,
+      "salamence-seed-for-terrakion": 27
+    },
+    "6ad8ed9a8a8383117e3f0bae": {
+      "name": "Talon's FIGHT CLUB #113 POKEMON CHAMPIONS REG M-D",
+      "roster": "audino/incineroar/regice/regidrago/regieleki/registeel",
+      "dragonite": 21,
+      "salamence-herb-for-terrakion": 18,
+      "mence-herb-raichu": 15,
+      "dragonite-seed-for-terrakion": 19,
+      "mence-jolly-herb": 18,
+      "dragonite-herb-for-terrakion": 18,
+      "salamence-herb-for-incineroar": 18,
+      "mence-gholdengo": 17,
+      "salamence": 16,
+      "mence-seed-acrobatics": 15,
+      "dragonite-herb-for-incineroar": 22,
+      "salamence-seed-for-terrakion": 19
+    },
+    "6b1e1660d3a8bbad636689ed": {
+      "name": "Texas Tossup #1 [NTX + STX USPA Tryout]",
+      "roster": "garchomp/gholdengo/heatran/raichu/rillaboom/whimsicott",
+      "dragonite": 28,
+      "salamence-herb-for-terrakion": 24,
+      "mence-herb-raichu": 15,
+      "dragonite-seed-for-terrakion": 28,
+      "mence-jolly-herb": 24,
+      "dragonite-herb-for-terrakion": 28,
+      "salamence-herb-for-incineroar": 18,
+      "mence-gholdengo": 24,
+      "salamence": 23,
+      "mence-seed-acrobatics": 20,
+      "dragonite-herb-for-incineroar": 25,
+      "salamence-seed-for-terrakion": 23
+    },
+    "6b0c21f5e0b5cca158bc0217": {
+      "name": "\ud83c\udff0Fort Tournaments\ud83c\udff0REGULATION M-D $20+ SHINY",
+      "roster": "clefable/froslass/heatran/regieleki/rillaboom/sneasler",
+      "dragonite": 22,
+      "salamence-herb-for-terrakion": 21,
+      "mence-herb-raichu": 11,
+      "dragonite-seed-for-terrakion": 12,
+      "mence-jolly-herb": 19,
+      "dragonite-herb-for-terrakion": 13,
+      "salamence-herb-for-incineroar": 21,
+      "mence-gholdengo": 21,
+      "salamence": 25,
+      "mence-seed-acrobatics": 19,
+      "dragonite-herb-for-incineroar": 17,
+      "salamence-seed-for-terrakion": 18
+    },
+    "6b0e33fbe0b5cca158bc166e": {
+      "name": "Outlanders: Encampment #2 M-D KICKOFF",
+      "roster": "basculegion/garchomp/heatran/ninetalesalola/regieleki/rillaboom",
+      "dragonite": 24,
+      "salamence-herb-for-terrakion": 19,
+      "mence-herb-raichu": 19,
+      "dragonite-seed-for-terrakion": 23,
+      "mence-jolly-herb": 20,
+      "dragonite-herb-for-terrakion": 23,
+      "salamence-herb-for-incineroar": 21,
+      "mence-gholdengo": 17,
+      "salamence": 26,
+      "mence-seed-acrobatics": 18,
+      "dragonite-herb-for-incineroar": 22,
+      "salamence-seed-for-terrakion": 20
+    },
+    "6b16d3cb10f9412be58b7d25": {
+      "name": "\u2728\ud83d\udc51 King's Gambit #14 | Reg M-D | Shiny Prize \ud83d\udc51\u2728",
+      "roster": "archaludon/basculegion/garchomp/grimmsnarl/metagross/pelipper",
+      "dragonite": 19,
+      "salamence-herb-for-terrakion": 15,
+      "mence-herb-raichu": 10,
+      "dragonite-seed-for-terrakion": 14,
+      "mence-jolly-herb": 17,
+      "dragonite-herb-for-terrakion": 14,
+      "salamence-herb-for-incineroar": 10,
+      "mence-gholdengo": 17,
+      "salamence": 19,
+      "mence-seed-acrobatics": 16,
+      "dragonite-herb-for-incineroar": 7,
+      "salamence-seed-for-terrakion": 16
+    },
+    "6b16086010f9412be58b77ef": {
+      "name": "Intimidators Champions Challenge #58 REG M-D",
+      "roster": "heatran/incineroar/primarina/raichu/rillaboom/salamence",
+      "dragonite": 24,
+      "salamence-herb-for-terrakion": 25,
+      "mence-herb-raichu": 20,
+      "dragonite-seed-for-terrakion": 25,
+      "mence-jolly-herb": 26,
+      "dragonite-herb-for-terrakion": 26,
+      "salamence-herb-for-incineroar": 27,
+      "mence-gholdengo": 16,
+      "salamence": 23,
+      "mence-seed-acrobatics": 25,
+      "dragonite-herb-for-incineroar": 25,
+      "salamence-seed-for-terrakion": 27
+    },
+    "6b1ec13fd3a8bbad63668e84": {
+      "name": "The Drywall Series #30",
+      "roster": "basculegion/heatran/kingambit/rillaboom/salamence/sneasler",
+      "dragonite": 12,
+      "salamence-herb-for-terrakion": 15,
+      "mence-herb-raichu": 16,
+      "dragonite-seed-for-terrakion": 18,
+      "mence-jolly-herb": 18,
+      "dragonite-herb-for-terrakion": 19,
+      "salamence-herb-for-incineroar": 16,
+      "mence-gholdengo": 18,
+      "salamence": 17,
+      "mence-seed-acrobatics": 17,
+      "dragonite-herb-for-incineroar": 16,
+      "salamence-seed-for-terrakion": 16
+    },
+    "6ac968ba115c12b73a5a00f5": {
+      "name": "REG. M-D|\ud83d\udc51CROWN FIGHT Bo3 TOUR #93\ud83d\udc51",
+      "roster": "arcanine/farigiraf/golisopod/primarina/raichu/sneasler",
+      "dragonite": 18,
+      "salamence-herb-for-terrakion": 21,
+      "mence-herb-raichu": 12,
+      "dragonite-seed-for-terrakion": 21,
+      "mence-jolly-herb": 23,
+      "dragonite-herb-for-terrakion": 20,
+      "salamence-herb-for-incineroar": 19,
+      "mence-gholdengo": 16,
+      "salamence": 20,
+      "mence-seed-acrobatics": 20,
+      "dragonite-herb-for-incineroar": 11,
+      "salamence-seed-for-terrakion": 20
+    },
+    "6b1fd5880b0fde77631ddbf9": {
+      "name": "Tartan Takedown 47 - [Champions - Reg M-D]",
+      "roster": "excadrill/gholdengo/primarina/rillaboom/staraptor/tyranitar",
+      "dragonite": 15,
+      "salamence-herb-for-terrakion": 17,
+      "mence-herb-raichu": 14,
+      "dragonite-seed-for-terrakion": 12,
+      "mence-jolly-herb": 17,
+      "dragonite-herb-for-terrakion": 17,
+      "salamence-herb-for-incineroar": 17,
+      "mence-gholdengo": 15,
+      "salamence": 16,
+      "mence-seed-acrobatics": 21,
+      "dragonite-herb-for-incineroar": 14,
+      "salamence-seed-for-terrakion": 17
+    },
+    "6b1fdab4d3a8bbad6366971b": {
+      "name": "Intimidators Champions Challenge #59 REG M-D",
+      "roster": "basculegion/floetteeternal/garchomp/incineroar/rillaboom/sneasler",
+      "dragonite": 12,
+      "salamence-herb-for-terrakion": 15,
+      "mence-herb-raichu": 14,
+      "dragonite-seed-for-terrakion": 19,
+      "mence-jolly-herb": 10,
+      "dragonite-herb-for-terrakion": 21,
+      "salamence-herb-for-incineroar": 13,
+      "mence-gholdengo": 15,
+      "salamence": 15,
+      "mence-seed-acrobatics": 15,
+      "dragonite-herb-for-incineroar": 23,
+      "salamence-seed-for-terrakion": 15
+    },
+    "6b1e86bc0b0fde77631dcec7": {
+      "name": "Shaymin's 300 Special-Shiny Regidrago Prize\ud83c\udf81",
+      "roster": "dondozo/glimmora/heatran/raichu/staraptor/tatsugiri",
+      "dragonite": 23,
+      "salamence-herb-for-terrakion": 22,
+      "mence-herb-raichu": 21,
+      "dragonite-seed-for-terrakion": 13,
+      "mence-jolly-herb": 23,
+      "dragonite-herb-for-terrakion": 15,
+      "salamence-herb-for-incineroar": 20,
+      "mence-gholdengo": 26,
+      "salamence": 24,
+      "mence-seed-acrobatics": 24,
+      "dragonite-herb-for-incineroar": 21,
+      "salamence-seed-for-terrakion": 21
+    },
+    "6b175aa410f9412be58b8553": {
+      "name": "\ud83c\udf6c CARAMELO RARO #9 - Prize Shiny Heatran & Latias",
+      "roster": "basculegion/floetteeternal/incineroar/raichu/regirock/rillaboom",
+      "dragonite": 22,
+      "salamence-herb-for-terrakion": 20,
+      "mence-herb-raichu": 23,
+      "dragonite-seed-for-terrakion": 23,
+      "mence-jolly-herb": 20,
+      "dragonite-herb-for-terrakion": 23,
+      "salamence-herb-for-incineroar": 27,
+      "mence-gholdengo": 25,
+      "salamence": 21,
+      "mence-seed-acrobatics": 21,
+      "dragonite-herb-for-incineroar": 22,
+      "salamence-seed-for-terrakion": 19
+    },
+    "6b0b8345e0b5cca158bbfe37": {
+      "name": "Covert Cloak Champions #1",
+      "roster": "heatran/primarina/raichu/rillaboom/salamence/sneasler",
+      "dragonite": 17,
+      "salamence-herb-for-terrakion": 18,
+      "mence-herb-raichu": 19,
+      "dragonite-seed-for-terrakion": 17,
+      "mence-jolly-herb": 19,
+      "dragonite-herb-for-terrakion": 22,
+      "salamence-herb-for-incineroar": 24,
+      "mence-gholdengo": 21,
+      "salamence": 24,
+      "mence-seed-acrobatics": 21,
+      "dragonite-herb-for-incineroar": 20,
+      "salamence-seed-for-terrakion": 20
+    },
+    "6ae3326080a8f79408d20bc2": {
+      "name": "\ud83c\udf82Prof. Kai\u2019s 4 Year Anniversary \ud83c\udf82",
+      "roster": "gholdengo/heatran/primarina/raichu/rillaboom/staraptor",
+      "dragonite": 15,
+      "salamence-herb-for-terrakion": 23,
+      "mence-herb-raichu": 17,
+      "dragonite-seed-for-terrakion": 15,
+      "mence-jolly-herb": 22,
+      "dragonite-herb-for-terrakion": 19,
+      "salamence-herb-for-incineroar": 20,
+      "mence-gholdengo": 21,
+      "salamence": 21,
+      "mence-seed-acrobatics": 22,
+      "dragonite-herb-for-incineroar": 15,
+      "salamence-seed-for-terrakion": 23
+    },
+    "6b0c905dada8eea1c94d5a58": {
+      "name": "biffpipp\u2019s Battle Frontier - CHAMPS M-D TOUR #1",
+      "roster": "cobalion/delphox/garchomp/indeedeef/rillaboom/torkoal",
+      "dragonite": 26,
+      "salamence-herb-for-terrakion": 23,
+      "mence-herb-raichu": 13,
+      "dragonite-seed-for-terrakion": 21,
+      "mence-jolly-herb": 23,
+      "dragonite-herb-for-terrakion": 20,
+      "salamence-herb-for-incineroar": 18,
+      "mence-gholdengo": 22,
+      "salamence": 26,
+      "mence-seed-acrobatics": 26,
+      "dragonite-herb-for-incineroar": 26,
+      "salamence-seed-for-terrakion": 21
+    },
+    "6b187dda10f9412be58b8ced": {
+      "name": "VGC UmbreNews 15.12.2026 #44 - Champion",
+      "roster": "excadrill/heatran/milotic/salamence/sinistcha/tyranitar",
+      "dragonite": 24,
+      "salamence-herb-for-terrakion": 18,
+      "mence-herb-raichu": 19,
+      "dragonite-seed-for-terrakion": 19,
+      "mence-jolly-herb": 20,
+      "dragonite-herb-for-terrakion": 22,
+      "salamence-herb-for-incineroar": 17,
+      "mence-gholdengo": 22,
+      "salamence": 20,
+      "mence-seed-acrobatics": 18,
+      "dragonite-herb-for-incineroar": 22,
+      "salamence-seed-for-terrakion": 16
+    },
+    "6aff0e979c256f7bbd23ff05": {
+      "name": "\ud83c\udf4bSitrus-Series\ud83c\udf4b|Champions-MD|#85",
+      "roster": "froslass/garchomp/heatran/regieleki/rillaboom/sneasler",
+      "dragonite": 20,
+      "salamence-herb-for-terrakion": 17,
+      "mence-herb-raichu": 11,
+      "dragonite-seed-for-terrakion": 14,
+      "mence-jolly-herb": 17,
+      "dragonite-herb-for-terrakion": 14,
+      "salamence-herb-for-incineroar": 15,
+      "mence-gholdengo": 15,
+      "salamence": 18,
+      "mence-seed-acrobatics": 18,
+      "dragonite-herb-for-incineroar": 14,
+      "salamence-seed-for-terrakion": 19
+    },
+    "6b12e9f7e0b5cca158bc3b1d": {
+      "name": "ApexVGC Tour M-D #2 (1st Place Shiny Dondozo)",
+      "roster": "charizard/regidrago/registeel/rillaboom/terrakion/whimsicott",
+      "dragonite": 21,
+      "salamence-herb-for-terrakion": 17,
+      "mence-herb-raichu": 17,
+      "dragonite-seed-for-terrakion": 12,
+      "mence-jolly-herb": 20,
+      "dragonite-herb-for-terrakion": 14,
+      "salamence-herb-for-incineroar": 28,
+      "mence-gholdengo": 19,
+      "salamence": 25,
+      "mence-seed-acrobatics": 15,
+      "dragonite-herb-for-incineroar": 27,
+      "salamence-seed-for-terrakion": 14
+    },
+    "6b16224813afd1a674545cf1": {
+      "name": "\u02d7\u02cb\u02cf\u2764\ufe0e\u02ce\u02ca\u02d7 Pomelo Late Night Practice (M-D)",
+      "roster": "basculegion/heatran/raichu/rillaboom/salamence/sneasler",
+      "dragonite": 22,
+      "salamence-herb-for-terrakion": 25,
+      "mence-herb-raichu": 22,
+      "dragonite-seed-for-terrakion": 22,
+      "mence-jolly-herb": 25,
+      "dragonite-herb-for-terrakion": 20,
+      "salamence-herb-for-incineroar": 29,
+      "mence-gholdengo": 25,
+      "salamence": 28,
+      "mence-seed-acrobatics": 29,
+      "dragonite-herb-for-incineroar": 24,
+      "salamence-seed-for-terrakion": 27
+    },
+    "6b13bbc875e96b8a5f61fa96": {
+      "name": "Friday Fight Night 85! $50 Prize & Team Report M-D",
+      "roster": "charizard/indeedeef/metagross/regidrago/sneasler/whimsicott",
+      "dragonite": 18,
+      "salamence-herb-for-terrakion": 25,
+      "mence-herb-raichu": 17,
+      "dragonite-seed-for-terrakion": 23,
+      "mence-jolly-herb": 24,
+      "dragonite-herb-for-terrakion": 23,
+      "salamence-herb-for-incineroar": 21,
+      "mence-gholdengo": 19,
+      "salamence": 24,
+      "mence-seed-acrobatics": 24,
+      "dragonite-herb-for-incineroar": 21,
+      "salamence-seed-for-terrakion": 24
+    },
+    "6b0dcc4bada8eea1c94d6505": {
+      "name": "VGC: 1er Torneo Express Reg M-D",
+      "roster": "charizard/gholdengo/incineroar/regidrago/sneasler/whimsicott",
+      "dragonite": 25,
+      "salamence-herb-for-terrakion": 19,
+      "mence-herb-raichu": 13,
+      "dragonite-seed-for-terrakion": 19,
+      "mence-jolly-herb": 17,
+      "dragonite-herb-for-terrakion": 19,
+      "salamence-herb-for-incineroar": 22,
+      "mence-gholdengo": 20,
+      "salamence": 23,
+      "mence-seed-acrobatics": 20,
+      "dragonite-herb-for-incineroar": 19,
+      "salamence-seed-for-terrakion": 18
+    },
+    "6b0d27f1e0b5cca158bc099a": {
+      "name": "Sketch Academy Sunday Regulation M-D Tournament",
+      "roster": "arcaninehisui/kingambit/raichu/rillaboom/salamence/sneasler",
+      "dragonite": 22,
+      "salamence-herb-for-terrakion": 17,
+      "mence-herb-raichu": 18,
+      "dragonite-seed-for-terrakion": 15,
+      "mence-jolly-herb": 19,
+      "dragonite-herb-for-terrakion": 14,
+      "salamence-herb-for-incineroar": 17,
+      "mence-gholdengo": 20,
+      "salamence": 22,
+      "mence-seed-acrobatics": 22,
+      "dragonite-herb-for-incineroar": 14,
+      "salamence-seed-for-terrakion": 21
+    },
+    "6b0ee268e0b5cca158bc19b8": {
+      "name": "Metal's Meteor Mash-Up #10 (REG M-D)",
+      "roster": "gardevoir/heatran/indeedeef/regidrago/staraptor/whimsicott",
+      "dragonite": 13,
+      "salamence-herb-for-terrakion": 23,
+      "mence-herb-raichu": 18,
+      "dragonite-seed-for-terrakion": 14,
+      "mence-jolly-herb": 22,
+      "dragonite-herb-for-terrakion": 13,
+      "salamence-herb-for-incineroar": 25,
+      "mence-gholdengo": 22,
+      "salamence": 18,
+      "mence-seed-acrobatics": 20,
+      "dragonite-herb-for-incineroar": 16,
+      "salamence-seed-for-terrakion": 21
+    },
+    "6ac16ebf85920e4d25363472": {
+      "name": "RookideeVGC Qualifier| Prize Shiny Annihilape",
+      "roster": "excadrill/gholdengo/milotic/sinistcha/staraptor/tyranitar",
+      "dragonite": 13,
+      "salamence-herb-for-terrakion": 16,
+      "mence-herb-raichu": 10,
+      "dragonite-seed-for-terrakion": 10,
+      "mence-jolly-herb": 15,
+      "dragonite-herb-for-terrakion": 9,
+      "salamence-herb-for-incineroar": 18,
+      "mence-gholdengo": 21,
+      "salamence": 14,
+      "mence-seed-acrobatics": 14,
+      "dragonite-herb-for-incineroar": 15,
+      "salamence-seed-for-terrakion": 15
+    },
+    "6b1075e2ada8eea1c94d799a": {
+      "name": "Meeklosh's Fight Night Friday | REG M-D",
+      "roster": "froslass/garchomp/heatran/primarina/regieleki/rillaboom",
+      "dragonite": 17,
+      "salamence-herb-for-terrakion": 17,
+      "mence-herb-raichu": 16,
+      "dragonite-seed-for-terrakion": 16,
+      "mence-jolly-herb": 18,
+      "dragonite-herb-for-terrakion": 14,
+      "salamence-herb-for-incineroar": 19,
+      "mence-gholdengo": 17,
+      "salamence": 20,
+      "mence-seed-acrobatics": 18,
+      "dragonite-herb-for-incineroar": 16,
+      "salamence-seed-for-terrakion": 19
+    },
+    "6af9f938b2fccaf0272d3610": {
+      "name": "Maddo's Cup #14 | 100\u20ac for the Winner | Reg M-D",
+      "roster": "gardevoir/gengar/indeedeef/regidrago/talonflame/terrakion",
+      "dragonite": 21,
+      "salamence-herb-for-terrakion": 23,
+      "mence-herb-raichu": 16,
+      "dragonite-seed-for-terrakion": 21,
+      "mence-jolly-herb": 23,
+      "dragonite-herb-for-terrakion": 22,
+      "salamence-herb-for-incineroar": 23,
+      "mence-gholdengo": 23,
+      "salamence": 23,
+      "mence-seed-acrobatics": 22,
+      "dragonite-herb-for-incineroar": 20,
+      "salamence-seed-for-terrakion": 22
+    },
+    "6b157d0a7af758ea4ced1b3f": {
+      "name": "Delites Champions Cup #6 (Reg M-D+Shinies to T4)",
+      "roster": "basculegion/heatran/raichu/rillaboom/staraptor/sylveon",
+      "dragonite": 20,
+      "salamence-herb-for-terrakion": 20,
+      "mence-herb-raichu": 11,
+      "dragonite-seed-for-terrakion": 18,
+      "mence-jolly-herb": 20,
+      "dragonite-herb-for-terrakion": 18,
+      "salamence-herb-for-incineroar": 22,
+      "mence-gholdengo": 15,
+      "salamence": 19,
+      "mence-seed-acrobatics": 23,
+      "dragonite-herb-for-incineroar": 19,
+      "salamence-seed-for-terrakion": 20
+    },
+    "6b12bf94e0b5cca158bc3873": {
+      "name": "Tenki's Cart Weekly #130 - Reg M-D",
+      "roster": "archaludon/charizard/grimmsnarl/pelipper/swampert/venusaur",
+      "dragonite": 26,
+      "salamence-herb-for-terrakion": 21,
+      "mence-herb-raichu": 17,
+      "dragonite-seed-for-terrakion": 22,
+      "mence-jolly-herb": 21,
+      "dragonite-herb-for-terrakion": 23,
+      "salamence-herb-for-incineroar": 22,
+      "mence-gholdengo": 17,
+      "salamence": 25,
+      "mence-seed-acrobatics": 19,
+      "dragonite-herb-for-incineroar": 26,
+      "salamence-seed-for-terrakion": 22
+    },
+    "6b14cfb775e96b8a5f6205b9": {
+      "name": "Malaysia Poke Ball League #14 (Regulation M-D)",
+      "roster": "basculegion/heatran/ninetalesalola/raichu/regidrago/staraptor",
+      "dragonite": 11,
+      "salamence-herb-for-terrakion": 13,
+      "mence-herb-raichu": 13,
+      "dragonite-seed-for-terrakion": 14,
+      "mence-jolly-herb": 15,
+      "dragonite-herb-for-terrakion": 11,
+      "salamence-herb-for-incineroar": 20,
+      "mence-gholdengo": 17,
+      "salamence": 16,
+      "mence-seed-acrobatics": 16,
+      "dragonite-herb-for-incineroar": 15,
+      "salamence-seed-for-terrakion": 15
+    },
+    "6b08bec1e0b5cca158bbe43f": {
+      "name": "Tenki's Cart Weekly #129 - Reg M-D",
+      "roster": "froslass/garchomp/heatran/rillaboom/sneasler/toxapex",
+      "dragonite": 16,
+      "salamence-herb-for-terrakion": 22,
+      "mence-herb-raichu": 19,
+      "dragonite-seed-for-terrakion": 21,
+      "mence-jolly-herb": 22,
+      "dragonite-herb-for-terrakion": 20,
+      "salamence-herb-for-incineroar": 22,
+      "mence-gholdengo": 21,
+      "salamence": 21,
+      "mence-seed-acrobatics": 23,
+      "dragonite-herb-for-incineroar": 21,
+      "salamence-seed-for-terrakion": 22
+    },
+    "6ac969038a8383117e3e8160": {
+      "name": "REG. M-D|\ud83d\udc51CROWN FIGHT Bo3 TOUR #94\ud83d\udc51",
+      "roster": "basculegion/charizard/floetteeternal/garchomp/kingambit/whimsicott",
+      "dragonite": 22,
+      "salamence-herb-for-terrakion": 17,
+      "mence-herb-raichu": 17,
+      "dragonite-seed-for-terrakion": 21,
+      "mence-jolly-herb": 15,
+      "dragonite-herb-for-terrakion": 19,
+      "salamence-herb-for-incineroar": 26,
+      "mence-gholdengo": 22,
+      "salamence": 23,
+      "mence-seed-acrobatics": 18,
+      "dragonite-herb-for-incineroar": 27,
+      "salamence-seed-for-terrakion": 16
+    },
+    "6b0fd34ae0b5cca158bc208b": {
+      "name": "VGC UmbreNews 08.12.2026 #43 - Champion M-D",
+      "roster": "excadrill/heatran/milotic/pawmot/salamence/tyranitar",
+      "dragonite": 23,
+      "salamence-herb-for-terrakion": 21,
+      "mence-herb-raichu": 20,
+      "dragonite-seed-for-terrakion": 20,
+      "mence-jolly-herb": 22,
+      "dragonite-herb-for-terrakion": 19,
+      "salamence-herb-for-incineroar": 25,
+      "mence-gholdengo": 23,
+      "salamence": 20,
+      "mence-seed-acrobatics": 19,
+      "dragonite-herb-for-incineroar": 24,
+      "salamence-seed-for-terrakion": 21
+    },
+    "6b0666d0e0b5cca158bbd01d": {
+      "name": "ApexVGC REG MD TOUR-1 (Prize-Shiny Tatsugiri)",
+      "roster": "heatran/kingambit/latias/regidrago/rillaboom/sneasler",
+      "dragonite": 23,
+      "salamence-herb-for-terrakion": 21,
+      "mence-herb-raichu": 11,
+      "dragonite-seed-for-terrakion": 16,
+      "mence-jolly-herb": 20,
+      "dragonite-herb-for-terrakion": 17,
+      "salamence-herb-for-incineroar": 16,
+      "mence-gholdengo": 23,
+      "salamence": 20,
+      "mence-seed-acrobatics": 19,
+      "dragonite-herb-for-incineroar": 14,
+      "salamence-seed-for-terrakion": 20
+    },
+    "6b1183c0ada8eea1c94d81da": {
+      "name": "Thavorian Trials 15 (M-D)",
+      "roster": "arcaninehisui/gholdengo/primarina/raichu/rillaboom/staraptor",
+      "dragonite": 17,
+      "salamence-herb-for-terrakion": 20,
+      "mence-herb-raichu": 19,
+      "dragonite-seed-for-terrakion": 11,
+      "mence-jolly-herb": 20,
+      "dragonite-herb-for-terrakion": 15,
+      "salamence-herb-for-incineroar": 22,
+      "mence-gholdengo": 22,
+      "salamence": 18,
+      "mence-seed-acrobatics": 20,
+      "dragonite-herb-for-incineroar": 18,
+      "salamence-seed-for-terrakion": 19
+    },
+    "6ad8ecc3115c12b73a5a905e": {
+      "name": "Talon's FIGHT CLUB #112 POKEMON CHAMPIONS REG M-D",
+      "roster": "floetteeternal/kingambit/regidrago/rillaboom/sneasler/whimsicott",
+      "dragonite": 21,
+      "salamence-herb-for-terrakion": 16,
+      "mence-herb-raichu": 19,
+      "dragonite-seed-for-terrakion": 15,
+      "mence-jolly-herb": 17,
+      "dragonite-herb-for-terrakion": 12,
+      "salamence-herb-for-incineroar": 18,
+      "mence-gholdengo": 18,
+      "salamence": 20,
+      "mence-seed-acrobatics": 22,
+      "dragonite-herb-for-incineroar": 18,
+      "salamence-seed-for-terrakion": 21
+    },
+    "6b0a89e0e0b5cca158bbf696": {
+      "name": "Friday Fight Night 84! $50 Prize & Team Report M-D",
+      "roster": "froslass/heatran/latias/regieleki/rillaboom/sneasler",
+      "dragonite": 13,
+      "salamence-herb-for-terrakion": 12,
+      "mence-herb-raichu": 12,
+      "dragonite-seed-for-terrakion": 19,
+      "mence-jolly-herb": 13,
+      "dragonite-herb-for-terrakion": 14,
+      "salamence-herb-for-incineroar": 18,
+      "mence-gholdengo": 15,
+      "salamence": 12,
+      "mence-seed-acrobatics": 13,
+      "dragonite-herb-for-incineroar": 14,
+      "salamence-seed-for-terrakion": 13
+    },
+    "6b19afd910f9412be58b94d1": {
+      "name": "Meeklosh's Fight Night Friday | REG M-D",
+      "roster": "annihilape/golisopod/maushold/terrakion/typhlosionhisui/whimsicott",
+      "dragonite": 18,
+      "salamence-herb-for-terrakion": 22,
+      "mence-herb-raichu": 19,
+      "dragonite-seed-for-terrakion": 20,
+      "mence-jolly-herb": 27,
+      "dragonite-herb-for-terrakion": 21,
+      "salamence-herb-for-incineroar": 23,
+      "mence-gholdengo": 20,
+      "salamence": 21,
+      "mence-seed-acrobatics": 21,
+      "dragonite-herb-for-incineroar": 15,
+      "salamence-seed-for-terrakion": 24
+    },
+    "6b060f48ada8eea1c94d1fd8": {
+      "name": "Beans VGC! #7 M-D 2x Shiny 2x Legendary Prizes",
+      "roster": "archaludon/basculegion/golisopod/pelipper/raichu/sneasler",
+      "dragonite": 15,
+      "salamence-herb-for-terrakion": 21,
+      "mence-herb-raichu": 12,
+      "dragonite-seed-for-terrakion": 12,
+      "mence-jolly-herb": 22,
+      "dragonite-herb-for-terrakion": 13,
+      "salamence-herb-for-incineroar": 21,
+      "mence-gholdengo": 19,
+      "salamence": 22,
+      "mence-seed-acrobatics": 22,
+      "dragonite-herb-for-incineroar": 14,
+      "salamence-seed-for-terrakion": 22
+    },
+    "6b10b1b2ada8eea1c94d7d1d": {
+      "name": "Tartan Takedown 46 - [Champions - Reg M-D]",
+      "roster": "indeedeef/meganium/metagross/regidrago/sneasler/whimsicott",
+      "dragonite": 22,
+      "salamence-herb-for-terrakion": 21,
+      "mence-herb-raichu": 21,
+      "dragonite-seed-for-terrakion": 18,
+      "mence-jolly-herb": 21,
+      "dragonite-herb-for-terrakion": 17,
+      "salamence-herb-for-incineroar": 23,
+      "mence-gholdengo": 28,
+      "salamence": 19,
+      "mence-seed-acrobatics": 18,
+      "dragonite-herb-for-incineroar": 22,
+      "salamence-seed-for-terrakion": 21
+    }
+  }
+}

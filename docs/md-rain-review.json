@@ -1,0 +1,1306 @@
+{
+  "lines": {
+    "spread": "move 2, move 3 1",
+    "split": "move 1 2, move 3 1",
+    "focus": "move 1 2, move 4 2",
+    "switch": "move 1 2, switch 3",
+    "water": "move 1 2, switch 4",
+    "removeRain": "move 1 1, switch 3",
+    "removeRainWater": "move 1 1, switch 4",
+    "spreadSwitch": "move 2, switch 3",
+    "spreadWater": "move 2, switch 4",
+    "wind": "move 3, move 3 1",
+    "shield": "move 4, move 3 1"
+  },
+  "responses": {
+    "guard": "move 2, move 1 2",
+    "pressure": "move 1 2, move 1 1",
+    "scout": "move 1 2, move 4",
+    "punish": "move 3 2, move 2 2"
+  },
+  "summary": {
+    "standard-guard": {
+      "spread": {
+        "wins": 12,
+        "count": 64,
+        "unfinished": 0
+      },
+      "split": {
+        "wins": 10,
+        "count": 64,
+        "unfinished": 0
+      },
+      "focus": {
+        "wins": 11,
+        "count": 64,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 57,
+        "count": 64,
+        "unfinished": 0
+      },
+      "water": {
+        "wins": 54,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 60,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRainWater": {
+        "wins": 30,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 30,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadWater": {
+        "wins": 31,
+        "count": 64,
+        "unfinished": 0
+      },
+      "wind": {
+        "wins": 23,
+        "count": 64,
+        "unfinished": 0
+      },
+      "shield": {
+        "wins": 8,
+        "count": 64,
+        "unfinished": 0
+      }
+    },
+    "standard-pressure": {
+      "spread": {
+        "wins": 43,
+        "count": 64,
+        "unfinished": 0
+      },
+      "split": {
+        "wins": 6,
+        "count": 64,
+        "unfinished": 0
+      },
+      "focus": {
+        "wins": 2,
+        "count": 64,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 29,
+        "count": 64,
+        "unfinished": 0
+      },
+      "water": {
+        "wins": 38,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 36,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRainWater": {
+        "wins": 41,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 52,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadWater": {
+        "wins": 57,
+        "count": 64,
+        "unfinished": 0
+      },
+      "wind": {
+        "wins": 6,
+        "count": 64,
+        "unfinished": 0
+      },
+      "shield": {
+        "wins": 18,
+        "count": 64,
+        "unfinished": 0
+      }
+    },
+    "standard-scout": {
+      "spread": {
+        "wins": 28,
+        "count": 64,
+        "unfinished": 0
+      },
+      "split": {
+        "wins": 19,
+        "count": 64,
+        "unfinished": 0
+      },
+      "focus": {
+        "wins": 3,
+        "count": 64,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 32,
+        "count": 64,
+        "unfinished": 0
+      },
+      "water": {
+        "wins": 43,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 57,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRainWater": {
+        "wins": 29,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 58,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadWater": {
+        "wins": 33,
+        "count": 64,
+        "unfinished": 0
+      },
+      "wind": {
+        "wins": 15,
+        "count": 64,
+        "unfinished": 0
+      },
+      "shield": {
+        "wins": 20,
+        "count": 64,
+        "unfinished": 0
+      }
+    },
+    "standard-punish": {
+      "spread": {
+        "wins": 47,
+        "count": 64,
+        "unfinished": 0
+      },
+      "split": {
+        "wins": 14,
+        "count": 64,
+        "unfinished": 0
+      },
+      "focus": {
+        "wins": 10,
+        "count": 64,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 8,
+        "count": 64,
+        "unfinished": 0
+      },
+      "water": {
+        "wins": 38,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 55,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRainWater": {
+        "wins": 11,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 45,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadWater": {
+        "wins": 32,
+        "count": 64,
+        "unfinished": 0
+      },
+      "wind": {
+        "wins": 14,
+        "count": 64,
+        "unfinished": 0
+      },
+      "shield": {
+        "wins": 15,
+        "count": 64,
+        "unfinished": 0
+      }
+    },
+    "bulk-guard": {
+      "spread": {
+        "wins": 21,
+        "count": 64,
+        "unfinished": 0
+      },
+      "split": {
+        "wins": 16,
+        "count": 64,
+        "unfinished": 0
+      },
+      "focus": {
+        "wins": 28,
+        "count": 64,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 55,
+        "count": 64,
+        "unfinished": 0
+      },
+      "water": {
+        "wins": 53,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 62,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRainWater": {
+        "wins": 46,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 43,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadWater": {
+        "wins": 45,
+        "count": 64,
+        "unfinished": 0
+      },
+      "wind": {
+        "wins": 19,
+        "count": 64,
+        "unfinished": 0
+      },
+      "shield": {
+        "wins": 22,
+        "count": 64,
+        "unfinished": 0
+      }
+    },
+    "bulk-pressure": {
+      "spread": {
+        "wins": 41,
+        "count": 64,
+        "unfinished": 0
+      },
+      "split": {
+        "wins": 32,
+        "count": 64,
+        "unfinished": 0
+      },
+      "focus": {
+        "wins": 1,
+        "count": 64,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 42,
+        "count": 64,
+        "unfinished": 0
+      },
+      "water": {
+        "wins": 11,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 57,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRainWater": {
+        "wins": 47,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 49,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadWater": {
+        "wins": 40,
+        "count": 64,
+        "unfinished": 0
+      },
+      "wind": {
+        "wins": 8,
+        "count": 64,
+        "unfinished": 0
+      },
+      "shield": {
+        "wins": 19,
+        "count": 64,
+        "unfinished": 0
+      }
+    },
+    "bulk-scout": {
+      "spread": {
+        "wins": 31,
+        "count": 64,
+        "unfinished": 0
+      },
+      "split": {
+        "wins": 21,
+        "count": 64,
+        "unfinished": 0
+      },
+      "focus": {
+        "wins": 3,
+        "count": 64,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 48,
+        "count": 64,
+        "unfinished": 0
+      },
+      "water": {
+        "wins": 18,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 59,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRainWater": {
+        "wins": 42,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 52,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadWater": {
+        "wins": 38,
+        "count": 64,
+        "unfinished": 0
+      },
+      "wind": {
+        "wins": 13,
+        "count": 64,
+        "unfinished": 0
+      },
+      "shield": {
+        "wins": 22,
+        "count": 64,
+        "unfinished": 0
+      }
+    },
+    "bulk-punish": {
+      "spread": {
+        "wins": 31,
+        "count": 64,
+        "unfinished": 0
+      },
+      "split": {
+        "wins": 26,
+        "count": 64,
+        "unfinished": 0
+      },
+      "focus": {
+        "wins": 9,
+        "count": 64,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 1,
+        "count": 64,
+        "unfinished": 0
+      },
+      "water": {
+        "wins": 19,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 56,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRainWater": {
+        "wins": 4,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 40,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadWater": {
+        "wins": 25,
+        "count": 64,
+        "unfinished": 0
+      },
+      "wind": {
+        "wins": 6,
+        "count": 64,
+        "unfinished": 0
+      },
+      "shield": {
+        "wins": 20,
+        "count": 64,
+        "unfinished": 0
+      }
+    },
+    "speed-guard": {
+      "spread": {
+        "wins": 19,
+        "count": 64,
+        "unfinished": 0
+      },
+      "split": {
+        "wins": 34,
+        "count": 64,
+        "unfinished": 0
+      },
+      "focus": {
+        "wins": 17,
+        "count": 64,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 56,
+        "count": 64,
+        "unfinished": 0
+      },
+      "water": {
+        "wins": 58,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 60,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRainWater": {
+        "wins": 58,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 39,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadWater": {
+        "wins": 49,
+        "count": 64,
+        "unfinished": 0
+      },
+      "wind": {
+        "wins": 45,
+        "count": 64,
+        "unfinished": 0
+      },
+      "shield": {
+        "wins": 12,
+        "count": 64,
+        "unfinished": 0
+      }
+    },
+    "speed-pressure": {
+      "spread": {
+        "wins": 38,
+        "count": 64,
+        "unfinished": 0
+      },
+      "split": {
+        "wins": 39,
+        "count": 64,
+        "unfinished": 0
+      },
+      "focus": {
+        "wins": 16,
+        "count": 64,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 57,
+        "count": 64,
+        "unfinished": 0
+      },
+      "water": {
+        "wins": 50,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 53,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRainWater": {
+        "wins": 48,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 42,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadWater": {
+        "wins": 42,
+        "count": 64,
+        "unfinished": 0
+      },
+      "wind": {
+        "wins": 12,
+        "count": 64,
+        "unfinished": 0
+      },
+      "shield": {
+        "wins": 22,
+        "count": 64,
+        "unfinished": 0
+      }
+    },
+    "speed-scout": {
+      "spread": {
+        "wins": 31,
+        "count": 64,
+        "unfinished": 0
+      },
+      "split": {
+        "wins": 22,
+        "count": 64,
+        "unfinished": 0
+      },
+      "focus": {
+        "wins": 3,
+        "count": 64,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 38,
+        "count": 64,
+        "unfinished": 0
+      },
+      "water": {
+        "wins": 36,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 60,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRainWater": {
+        "wins": 57,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 59,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadWater": {
+        "wins": 50,
+        "count": 64,
+        "unfinished": 0
+      },
+      "wind": {
+        "wins": 35,
+        "count": 64,
+        "unfinished": 0
+      },
+      "shield": {
+        "wins": 21,
+        "count": 64,
+        "unfinished": 0
+      }
+    },
+    "speed-punish": {
+      "spread": {
+        "wins": 46,
+        "count": 64,
+        "unfinished": 0
+      },
+      "split": {
+        "wins": 37,
+        "count": 64,
+        "unfinished": 0
+      },
+      "focus": {
+        "wins": 15,
+        "count": 64,
+        "unfinished": 0
+      },
+      "switch": {
+        "wins": 27,
+        "count": 64,
+        "unfinished": 0
+      },
+      "water": {
+        "wins": 52,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRain": {
+        "wins": 56,
+        "count": 64,
+        "unfinished": 0
+      },
+      "removeRainWater": {
+        "wins": 21,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadSwitch": {
+        "wins": 43,
+        "count": 64,
+        "unfinished": 0
+      },
+      "spreadWater": {
+        "wins": 32,
+        "count": 64,
+        "unfinished": 0
+      },
+      "wind": {
+        "wins": 30,
+        "count": 64,
+        "unfinished": 0
+      },
+      "shield": {
+        "wins": 21,
+        "count": 64,
+        "unfinished": 0
+      }
+    }
+  },
+  "examples": {
+    "spread": {
+      "seed": 91291,
+      "win": true,
+      "ended": true,
+      "turns": 8,
+      "critical": false,
+      "log": [
+        "|move|p2a: Pelipper|Wide Guard|p2a: Pelipper",
+        "|move|p1a: Salamence|Hyper Voice|p2a: Pelipper|[spread] ",
+        "|-activate|p2a: Pelipper|move: Wide Guard",
+        "|-activate|p2b: Archaludon|move: Wide Guard",
+        "|-activate|p1b: Rillaboom|confusion",
+        "|move|p1b: Rillaboom|Wood Hammer|p2a: Pelipper",
+        "|faint|p2a: Pelipper",
+        "|move|p2b: Archaludon|Dragon Pulse|p1b: Rillaboom",
+        "|faint|p1b: Rillaboom",
+        "|-weather|RainDance|[upkeep]",
+        "|switch|p1b: Heatran|Heatran, L50, F|187/187",
+        "|switch|p1b: Heatran|Heatran, L50, F|100/100",
+        "|switch|p2a: Charizard|Charizard, L50, F|155/155",
+        "|switch|p2a: Charizard|Charizard, L50, F|100/100",
+        "|turn|3",
+        "|-mega|p2a: Charizard|Charizard|Charizardite Y",
+        "|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard",
+        "|move|p1a: Salamence|Protect|p1a: Salamence",
+        "|move|p2a: Charizard|Heat Wave|p1b: Heatran|[spread] ",
+        "|-activate|p1a: Salamence|move: Protect",
+        "|move|p1b: Heatran|Earth Power|p2b: Archaludon",
+        "|move|p2b: Archaludon|Dragon Pulse|p1a: Salamence",
+        "|-activate|p1a: Salamence|move: Protect",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|4",
+        "|move|p1a: Salamence|Tailwind|p1a: Salamence",
+        "|move|p1b: Heatran|Heat Wave|p2a: Charizard|[spread] p2a,p2b",
+        "|faint|p2b: Archaludon",
+        "|move|p2a: Charizard|Heat Wave|p1b: Heatran|[spread] p1a",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p2b: Swampert|Swampert, L50, F|207/207",
+        "|switch|p2b: Swampert|Swampert, L50, F|100/100",
+        "|turn|5",
+        "|switch|p1b: Primarina|Primarina, L50, F|187/187",
+        "|switch|p1b: Primarina|Primarina, L50, F|100/100",
+        "|move|p1a: Salamence|Draco Meteor|p2a: Charizard",
+        "|faint|p2a: Charizard",
+        "|move|p2b: Swampert|Earthquake|p1a: Salamence|[spread] p1b",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|6",
+        "|move|p1a: Salamence|Protect|p1a: Salamence",
+        "|move|p1b: Primarina|Moonblast|p2b: Swampert",
+        "|move|p2b: Swampert|Ice Punch|p1a: Salamence",
+        "|-activate|p1a: Salamence|move: Protect",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|7",
+        "|move|p1a: Salamence|Hyper Voice|p2b: Swampert",
+        "|move|p1b: Primarina|Moonblast|p2b: Swampert",
+        "|move|p2b: Swampert|Ice Punch|p1a: Salamence",
+        "|faint|p1a: Salamence",
+        "|-weather|none",
+        "|switch|p1a: Heatran|Heatran, L50, F|187/187",
+        "|switch|p1a: Heatran|Heatran, L50, F|100/100",
+        "|turn|8",
+        "|move|p1a: Heatran|Flash Cannon|p2b: Swampert",
+        "|move|p1b: Primarina|Hyper Voice|p2b: Swampert",
+        "|faint|p2b: Swampert",
+        "|win|Player"
+      ]
+    },
+    "split": {
+      "seed": 43777,
+      "win": true,
+      "ended": true,
+      "turns": 6,
+      "critical": false,
+      "log": [
+        "|move|p2a: Pelipper|Wide Guard|p2a: Pelipper",
+        "|move|p1a: Salamence|Draco Meteor|p2b: Archaludon",
+        "|faint|p2b: Archaludon",
+        "|-activate|p1b: Rillaboom|confusion",
+        "|move|p1b: Rillaboom|Wood Hammer|p2a: Pelipper",
+        "|faint|p2a: Pelipper",
+        "|-weather|RainDance|[upkeep]",
+        "|switch|p2b: Swampert|Swampert, L50, F|207/207",
+        "|switch|p2b: Swampert|Swampert, L50, F|100/100",
+        "|switch|p2a: Charizard|Charizard, L50, F|155/155",
+        "|switch|p2a: Charizard|Charizard, L50, F|100/100",
+        "|turn|3",
+        "|-mega|p2a: Charizard|Charizard|Charizardite Y",
+        "|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard",
+        "|-activate|p1b: Rillaboom|confusion",
+        "|move|p1b: Rillaboom|Grassy Glide|p2b: Swampert",
+        "|faint|p2b: Swampert",
+        "|move|p1a: Salamence|Tailwind|p1a: Salamence",
+        "|move|p2a: Charizard|Heat Wave|p1b: Rillaboom|[spread] p1a,p1b",
+        "|faint|p1b: Rillaboom",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p1b: Primarina|Primarina, L50, F|187/187",
+        "|switch|p1b: Primarina|Primarina, L50, F|100/100",
+        "|turn|4",
+        "|move|p1a: Salamence|Protect|p1a: Salamence",
+        "|move|p2a: Charizard|Solar Beam||[still]",
+        "|move|p1b: Primarina|Hyper Voice|p2a: Charizard",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|5",
+        "|move|p1a: Salamence|Draco Meteor|p2a: Charizard",
+        "|move|p2a: Charizard|Air Slash|p1b: Primarina",
+        "|faint|p1b: Primarina",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p1b: Heatran|Heatran, L50, F|187/187",
+        "|switch|p1b: Heatran|Heatran, L50, F|100/100",
+        "|turn|6",
+        "|move|p1a: Salamence|Hyper Voice|p2a: Charizard",
+        "|faint|p2a: Charizard",
+        "|win|Player"
+      ]
+    },
+    "switch": {
+      "seed": 27939,
+      "win": true,
+      "ended": true,
+      "turns": 9,
+      "critical": false,
+      "log": [
+        "|switch|p1b: Heatran|Heatran, L50, F|187/187",
+        "|switch|p1b: Heatran|Heatran, L50, F|100/100",
+        "|move|p2a: Pelipper|Wide Guard|p2a: Pelipper",
+        "|move|p1a: Salamence|Draco Meteor|p2b: Archaludon",
+        "|move|p2b: Archaludon|Dragon Pulse|p1b: Heatran",
+        "|-weather|RainDance|[upkeep]",
+        "|turn|3",
+        "|move|p1a: Salamence|Protect|p1a: Salamence",
+        "|move|p1b: Heatran|Heat Wave|p2b: Archaludon|[spread] p2a,p2b",
+        "|faint|p2b: Archaludon",
+        "|move|p2a: Pelipper|Tailwind|p2a: Pelipper",
+        "|-weather|RainDance|[upkeep]",
+        "|switch|p2b: Swampert|Swampert, L50, F|207/207",
+        "|switch|p2b: Swampert|Swampert, L50, F|100/100",
+        "|turn|4",
+        "|switch|p1b: Primarina|Primarina, L50, F|187/187",
+        "|switch|p1b: Primarina|Primarina, L50, F|100/100",
+        "|move|p1a: Salamence|Tailwind|p1a: Salamence",
+        "|move|p2a: Pelipper|Hurricane|p1a: Salamence",
+        "|move|p2b: Swampert|High Horsepower|p1b: Primarina",
+        "|-weather|RainDance|[upkeep]",
+        "|turn|5",
+        "|move|p1b: Primarina|Protect|p1b: Primarina",
+        "|-activate|p1a: Salamence|confusion",
+        "|move|p2a: Pelipper|Hurricane|p1a: Salamence",
+        "|faint|p1a: Salamence",
+        "|move|p2b: Swampert|High Horsepower|p1b: Primarina",
+        "|-activate|p1b: Primarina|move: Protect",
+        "|-weather|none",
+        "|switch|p1a: Rillaboom|Rillaboom, L50, F|94/204",
+        "|switch|p1a: Rillaboom|Rillaboom, L50, F|46/100",
+        "|turn|6",
+        "|move|p1a: Rillaboom|Grassy Glide|p2b: Swampert",
+        "|faint|p2b: Swampert",
+        "|move|p2a: Pelipper|Hurricane|p1a: Rillaboom",
+        "|faint|p1a: Rillaboom",
+        "|move|p1b: Primarina|Moonblast|p2a: Pelipper",
+        "|faint|p2a: Pelipper",
+        "|switch|p1a: Heatran|Heatran, L50, F|170/187",
+        "|switch|p1a: Heatran|Heatran, L50, F|90/100",
+        "|switch|p2b: Charizard|Charizard, L50, F|155/155",
+        "|switch|p2b: Charizard|Charizard, L50, F|100/100",
+        "|turn|7",
+        "|-mega|p2b: Charizard|Charizard|Charizardite Y",
+        "|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Charizard",
+        "|move|p1a: Heatran|Protect|p1a: Heatran",
+        "|move|p2b: Charizard|Solar Beam||[still]",
+        "|faint|p1b: Primarina",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|8",
+        "|move|p2b: Charizard|Heat Wave|p1a: Heatran",
+        "|move|p1a: Heatran|Heat Wave|p2b: Charizard",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|9",
+        "|move|p2b: Charizard|Heat Wave|p1a: Heatran",
+        "|move|p1a: Heatran|Heat Wave|p2b: Charizard",
+        "|faint|p2b: Charizard",
+        "|win|Player"
+      ]
+    },
+    "water": {
+      "seed": 75453,
+      "win": true,
+      "ended": true,
+      "turns": 8,
+      "critical": false,
+      "log": [
+        "|switch|p1b: Primarina|Primarina, L50, F|187/187",
+        "|switch|p1b: Primarina|Primarina, L50, F|100/100",
+        "|move|p2a: Pelipper|Wide Guard|p2a: Pelipper",
+        "|move|p1a: Salamence|Draco Meteor|p2b: Archaludon",
+        "|move|p2b: Archaludon|Dragon Pulse|p1b: Primarina",
+        "|-weather|RainDance|[upkeep]",
+        "|turn|3",
+        "|move|p1a: Salamence|Draco Meteor|p2b: Archaludon",
+        "|faint|p2b: Archaludon",
+        "|move|p2a: Pelipper|Tailwind|p2a: Pelipper",
+        "|move|p1b: Primarina|Moonblast|p2a: Pelipper",
+        "|faint|p2a: Pelipper",
+        "|-weather|RainDance|[upkeep]",
+        "|switch|p2b: Charizard|Charizard, L50, F|155/155",
+        "|switch|p2b: Charizard|Charizard, L50, F|100/100",
+        "|switch|p2a: Swampert|Swampert, L50, F|207/207",
+        "|switch|p2a: Swampert|Swampert, L50, F|100/100",
+        "|turn|4",
+        "|-mega|p2b: Charizard|Charizard|Charizardite Y",
+        "|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Charizard",
+        "|move|p1a: Salamence|Protect|p1a: Salamence",
+        "|move|p2b: Charizard|Solar Beam||[still]",
+        "|move|p2a: Swampert|Ice Punch|p1a: Salamence",
+        "|-activate|p1a: Salamence|move: Protect",
+        "|move|p1b: Primarina|Hyper Voice|p2b: Charizard|[spread] p2a,p2b",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|5",
+        "|move|p2b: Charizard|Air Slash|p1b: Primarina",
+        "|faint|p1b: Primarina",
+        "|move|p1a: Salamence|Tailwind|p1a: Salamence",
+        "|move|p2a: Swampert|Ice Punch|p1a: Salamence",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p1b: Rillaboom|Rillaboom, L50, F|94/204",
+        "|switch|p1b: Rillaboom|Rillaboom, L50, F|46/100",
+        "|turn|6",
+        "|move|p1b: Rillaboom|Grassy Glide|p2a: Swampert",
+        "|faint|p2a: Swampert",
+        "|move|p1a: Salamence|Draco Meteor|p2b: Charizard",
+        "|move|p2b: Charizard|Heat Wave|p1b: Rillaboom|[spread] p1a,p1b",
+        "|faint|p1a: Salamence",
+        "|faint|p1b: Rillaboom",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p1b: Heatran|Heatran, L50, F|187/187",
+        "|switch|p1b: Heatran|Heatran, L50, F|100/100",
+        "|turn|7",
+        "|move|p1b: Heatran|Heat Wave|p2b: Charizard",
+        "|move|p2b: Charizard|Heat Wave|p1b: Heatran",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|8",
+        "|move|p1b: Heatran|Flash Cannon|p2b: Charizard",
+        "|faint|p2b: Charizard",
+        "|win|Player"
+      ]
+    },
+    "removeRain": {
+      "seed": 43777,
+      "win": true,
+      "ended": true,
+      "turns": 7,
+      "critical": false,
+      "log": [
+        "|switch|p1b: Heatran|Heatran, L50, F|187/187",
+        "|switch|p1b: Heatran|Heatran, L50, F|100/100",
+        "|move|p2a: Pelipper|Wide Guard|p2a: Pelipper",
+        "|move|p1a: Salamence|Draco Meteor|p2a: Pelipper",
+        "|faint|p2a: Pelipper",
+        "|move|p2b: Archaludon|Dragon Pulse|p1b: Heatran",
+        "|-weather|RainDance|[upkeep]",
+        "|switch|p2a: Charizard|Charizard, L50, F|155/155",
+        "|switch|p2a: Charizard|Charizard, L50, F|100/100",
+        "|turn|3",
+        "|-mega|p2a: Charizard|Charizard|Charizardite Y",
+        "|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard",
+        "|move|p1a: Salamence|Tailwind|p1a: Salamence",
+        "|move|p1b: Heatran|Earth Power|p2b: Archaludon",
+        "|move|p2a: Charizard|Heat Wave|p1a: Salamence|[spread] p1a",
+        "|move|p2b: Archaludon|Dragon Pulse|p1a: Salamence",
+        "|faint|p1a: Salamence",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p1a: Primarina|Primarina, L50, F|187/187",
+        "|switch|p1a: Primarina|Primarina, L50, F|100/100",
+        "|turn|4",
+        "|move|p2b: Archaludon|Protect|p2b: Archaludon",
+        "|move|p1b: Heatran|Heat Wave|p2a: Charizard|[spread] p2a",
+        "|-activate|p2b: Archaludon|move: Protect",
+        "|move|p2a: Charizard|Solar Beam||[still]",
+        "|move|p1a: Primarina|Hyper Voice|p2b: Archaludon|[spread] p2a",
+        "|-activate|p2b: Archaludon|move: Protect",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|5",
+        "|move|p1b: Heatran|Heat Wave|p2a: Charizard|[spread] p2a,p2b",
+        "|faint|p2a: Charizard",
+        "|faint|p2b: Archaludon",
+        "|move|p1a: Primarina|Moonblast|p2: Charizard|[notarget]",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p2b: Swampert|Swampert, L50, F|207/207",
+        "|switch|p2b: Swampert|Swampert, L50, F|100/100",
+        "|turn|6",
+        "|switch|p1b: Rillaboom|Rillaboom, L50, F|94/204",
+        "|switch|p1b: Rillaboom|Rillaboom, L50, F|46/100",
+        "|move|p1a: Primarina|Moonblast|p2b: Swampert",
+        "|move|p2b: Swampert|Earthquake|p1a: Primarina|[spread] p1a,p1b",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|7",
+        "|move|p1b: Rillaboom|Grassy Glide|p2b: Swampert",
+        "|faint|p2b: Swampert",
+        "|win|Player"
+      ]
+    },
+    "removeRainWater": {
+      "seed": 51696,
+      "win": true,
+      "ended": true,
+      "turns": 8,
+      "critical": false,
+      "log": [
+        "|switch|p1b: Primarina|Primarina, L50, F|187/187",
+        "|switch|p1b: Primarina|Primarina, L50, F|100/100",
+        "|move|p2a: Pelipper|Wide Guard|p2a: Pelipper",
+        "|move|p1a: Salamence|Draco Meteor|p2a: Pelipper",
+        "|faint|p2a: Pelipper",
+        "|move|p2b: Archaludon|Dragon Pulse|p1b: Primarina",
+        "|-weather|RainDance|[upkeep]",
+        "|switch|p2a: Charizard|Charizard, L50, F|155/155",
+        "|switch|p2a: Charizard|Charizard, L50, F|100/100",
+        "|turn|3",
+        "|-mega|p2a: Charizard|Charizard|Charizardite Y",
+        "|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard",
+        "|move|p1a: Salamence|Protect|p1a: Salamence",
+        "|move|p2a: Charizard|Protect|p2a: Charizard",
+        "|move|p2b: Archaludon|Dragon Pulse|p1a: Salamence",
+        "|-activate|p1a: Salamence|move: Protect",
+        "|move|p1b: Primarina|Hyper Voice|p2b: Archaludon|[spread] p2b",
+        "|-activate|p2a: Charizard|move: Protect",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|4",
+        "|move|p1a: Salamence|Tailwind|p1a: Salamence",
+        "|move|p2a: Charizard|Solar Beam||[still]",
+        "|move|p1b: Primarina|Hyper Voice|p2b: Archaludon|[spread] p2a,p2b",
+        "|move|p2b: Archaludon|Dragon Pulse|p1a: Salamence",
+        "|faint|p1a: Salamence",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p1a: Heatran|Heatran, L50, F|187/187",
+        "|switch|p1a: Heatran|Heatran, L50, F|100/100",
+        "|turn|5",
+        "|move|p2b: Archaludon|Protect|p2b: Archaludon",
+        "|move|p1a: Heatran|Earth Power|p2b: Archaludon",
+        "|-activate|p2b: Archaludon|move: Protect",
+        "|move|p2a: Charizard|Air Slash|p1b: Primarina",
+        "|faint|p1b: Primarina",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p1b: Rillaboom|Rillaboom, L50, F|94/204",
+        "|switch|p1b: Rillaboom|Rillaboom, L50, F|46/100",
+        "|turn|6",
+        "|move|p1b: Rillaboom|Fake Out|p2a: Charizard",
+        "|move|p1a: Heatran|Earth Power|p2b: Archaludon",
+        "|cant|p2a: Charizard|flinch",
+        "|move|p2b: Archaludon|Flash Cannon|p1b: Rillaboom",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|7",
+        "|move|p1b: Rillaboom|Wood Hammer|p2a: Charizard",
+        "|move|p1a: Heatran|Heat Wave|p2a: Charizard|[spread] p2a,p2b",
+        "|faint|p2a: Charizard",
+        "|faint|p2b: Archaludon",
+        "|-weather|none",
+        "|switch|p2a: Swampert|Swampert, L50, F|207/207",
+        "|switch|p2a: Swampert|Swampert, L50, F|100/100",
+        "|turn|8",
+        "|move|p1b: Rillaboom|Grassy Glide|p2a: Swampert",
+        "|faint|p2a: Swampert",
+        "|win|Player"
+      ]
+    },
+    "spreadSwitch": {
+      "seed": 170481,
+      "win": true,
+      "ended": true,
+      "turns": 8,
+      "critical": false,
+      "log": [
+        "|switch|p1b: Heatran|Heatran, L50, F|187/187",
+        "|switch|p1b: Heatran|Heatran, L50, F|100/100",
+        "|move|p2a: Pelipper|Wide Guard|p2a: Pelipper",
+        "|move|p1a: Salamence|Hyper Voice|p2b: Archaludon|[spread] ",
+        "|-activate|p2a: Pelipper|move: Wide Guard",
+        "|-activate|p2b: Archaludon|move: Wide Guard",
+        "|move|p2b: Archaludon|Dragon Pulse|p1b: Heatran",
+        "|-weather|RainDance|[upkeep]",
+        "|turn|3",
+        "|move|p1b: Heatran|Protect|p1b: Heatran",
+        "|move|p1a: Salamence|Hyper Voice|p2a: Pelipper|[spread] p2a,p2b",
+        "|move|p2b: Archaludon|Dragon Pulse|p1a: Salamence",
+        "|faint|p1a: Salamence",
+        "|move|p2a: Pelipper|Tailwind|p2a: Pelipper",
+        "|-weather|RainDance|[upkeep]",
+        "|switch|p1a: Primarina|Primarina, L50, F|187/187",
+        "|switch|p1a: Primarina|Primarina, L50, F|100/100",
+        "|turn|4",
+        "|move|p1a: Primarina|Protect|p1a: Primarina",
+        "|move|p2a: Pelipper|Wide Guard|p2a: Pelipper",
+        "|move|p2b: Archaludon|Electro Shot||[still]",
+        "|-activate|p1a: Primarina|move: Protect",
+        "|move|p1b: Heatran|Earth Power|p2b: Archaludon",
+        "|-weather|RainDance|[upkeep]",
+        "|turn|5",
+        "|move|p2b: Archaludon|Electro Shot||[still]",
+        "|faint|p1a: Primarina",
+        "|move|p2a: Pelipper|Hurricane|p1b: Heatran",
+        "|move|p1b: Heatran|Heat Wave|p2a: Pelipper|[spread] p2a,p2b",
+        "|faint|p2a: Pelipper",
+        "|faint|p2b: Archaludon",
+        "|-weather|none",
+        "|switch|p2b: Charizard|Charizard, L50, F|155/155",
+        "|switch|p2b: Charizard|Charizard, L50, F|100/100",
+        "|switch|p2a: Swampert|Swampert, L50, F|207/207",
+        "|switch|p2a: Swampert|Swampert, L50, F|100/100",
+        "|switch|p1a: Rillaboom|Rillaboom, L50, F|94/204",
+        "|switch|p1a: Rillaboom|Rillaboom, L50, F|46/100",
+        "|turn|6",
+        "|-mega|p2b: Charizard|Charizard|Charizardite Y",
+        "|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Charizard",
+        "|move|p1b: Heatran|Protect|p1b: Heatran",
+        "|move|p1a: Rillaboom|Grassy Glide|p2a: Swampert",
+        "|faint|p2a: Swampert",
+        "|move|p2b: Charizard|Heat Wave|p1a: Rillaboom|[spread] p1a",
+        "|-activate|p1b: Heatran|move: Protect",
+        "|faint|p1a: Rillaboom",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|7",
+        "|move|p2b: Charizard|Heat Wave|p1b: Heatran",
+        "|move|p1b: Heatran|Heat Wave|p2b: Charizard",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|8",
+        "|move|p2b: Charizard|Heat Wave|p1b: Heatran",
+        "|move|p1b: Heatran|Heat Wave|p2b: Charizard",
+        "|faint|p2b: Charizard",
+        "|win|Player"
+      ]
+    },
+    "spreadWater": {
+      "seed": 43777,
+      "win": true,
+      "ended": true,
+      "turns": 6,
+      "critical": false,
+      "log": [
+        "|switch|p1b: Primarina|Primarina, L50, F|187/187",
+        "|switch|p1b: Primarina|Primarina, L50, F|100/100",
+        "|move|p2a: Pelipper|Wide Guard|p2a: Pelipper",
+        "|move|p1a: Salamence|Hyper Voice|p2b: Archaludon|[spread] ",
+        "|-activate|p2a: Pelipper|move: Wide Guard",
+        "|-activate|p2b: Archaludon|move: Wide Guard",
+        "|move|p2b: Archaludon|Dragon Pulse|p1b: Primarina",
+        "|-weather|RainDance|[upkeep]",
+        "|turn|3",
+        "|move|p2a: Pelipper|Wide Guard|p2a: Pelipper",
+        "|move|p1a: Salamence|Hyper Voice|p2a: Pelipper|[spread] ",
+        "|-activate|p2a: Pelipper|move: Wide Guard",
+        "|-activate|p2b: Archaludon|move: Wide Guard",
+        "|move|p2b: Archaludon|Dragon Pulse|p1a: Salamence",
+        "|faint|p1a: Salamence",
+        "|move|p1b: Primarina|Moonblast|p2a: Pelipper",
+        "|faint|p2a: Pelipper",
+        "|-weather|RainDance|[upkeep]",
+        "|switch|p1a: Heatran|Heatran, L50, F|187/187",
+        "|switch|p1a: Heatran|Heatran, L50, F|100/100",
+        "|switch|p2a: Charizard|Charizard, L50, F|155/155",
+        "|switch|p2a: Charizard|Charizard, L50, F|100/100",
+        "|turn|4",
+        "|-mega|p2a: Charizard|Charizard|Charizardite Y",
+        "|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard",
+        "|move|p2a: Charizard|Solar Beam||[still]",
+        "|move|p1a: Heatran|Earth Power|p2b: Archaludon",
+        "|move|p2b: Archaludon|Electro Shot||[still]",
+        "|move|p1b: Primarina|Hyper Voice|p2a: Charizard|[spread] p2a,p2b",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|5",
+        "|move|p2a: Charizard|Solar Beam||[still]",
+        "|faint|p1b: Primarina",
+        "|move|p1a: Heatran|Heat Wave|p2a: Charizard|[spread] p2a,p2b",
+        "|faint|p2b: Archaludon",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p2b: Swampert|Swampert, L50, F|207/207",
+        "|switch|p2b: Swampert|Swampert, L50, F|100/100",
+        "|switch|p1b: Rillaboom|Rillaboom, L50, F|94/204",
+        "|switch|p1b: Rillaboom|Rillaboom, L50, F|46/100",
+        "|turn|6",
+        "|move|p1b: Rillaboom|Grassy Glide|p2b: Swampert",
+        "|faint|p2b: Swampert",
+        "|move|p2a: Charizard|Heat Wave|p1b: Rillaboom|[spread] p1b",
+        "|faint|p1b: Rillaboom",
+        "|move|p1a: Heatran|Heat Wave|p2a: Charizard",
+        "|faint|p2a: Charizard",
+        "|win|Player"
+      ]
+    },
+    "wind": {
+      "seed": 115048,
+      "win": true,
+      "ended": true,
+      "turns": 8,
+      "critical": false,
+      "log": [
+        "|move|p2a: Pelipper|Wide Guard|p2a: Pelipper",
+        "|move|p1a: Salamence|Tailwind|p1a: Salamence",
+        "|-activate|p1b: Rillaboom|confusion",
+        "|move|p1b: Rillaboom|Wood Hammer|p2a: Pelipper",
+        "|faint|p2a: Pelipper",
+        "|move|p2b: Archaludon|Dragon Pulse|p1b: Rillaboom",
+        "|faint|p1b: Rillaboom",
+        "|-weather|RainDance|[upkeep]",
+        "|switch|p1b: Heatran|Heatran, L50, F|187/187",
+        "|switch|p1b: Heatran|Heatran, L50, F|100/100",
+        "|switch|p2a: Charizard|Charizard, L50, F|155/155",
+        "|switch|p2a: Charizard|Charizard, L50, F|100/100",
+        "|turn|3",
+        "|-mega|p2a: Charizard|Charizard|Charizardite Y",
+        "|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard",
+        "|move|p1a: Salamence|Draco Meteor|p2a: Charizard",
+        "|move|p1b: Heatran|Earth Power|p2b: Archaludon",
+        "|move|p2a: Charizard|Heat Wave|p1a: Salamence|[spread] p1a",
+        "|move|p2b: Archaludon|Dragon Pulse|p1a: Salamence",
+        "|faint|p1a: Salamence",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p1a: Primarina|Primarina, L50, F|187/187",
+        "|switch|p1a: Primarina|Primarina, L50, F|100/100",
+        "|turn|4",
+        "|move|p1b: Heatran|Heat Wave|p2b: Archaludon|[spread] p2a,p2b",
+        "|faint|p2a: Charizard",
+        "|faint|p2b: Archaludon",
+        "|move|p1a: Primarina|Hyper Voice|p2: Charizard|[notarget]",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p2b: Swampert|Swampert, L50, F|207/207",
+        "|switch|p2b: Swampert|Swampert, L50, F|100/100",
+        "|turn|5",
+        "|move|p1b: Heatran|Protect|p1b: Heatran",
+        "|move|p1a: Primarina|Moonblast|p2b: Swampert",
+        "|move|p2b: Swampert|Earthquake|p1a: Primarina|[spread] p1a",
+        "|-activate|p1b: Heatran|move: Protect",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|6",
+        "|move|p1b: Heatran|Earth Power|p2b: Swampert",
+        "|move|p2b: Swampert|Earthquake|p1b: Heatran|[spread] p1a,p1b",
+        "|move|p1a: Primarina|Hyper Voice|p2b: Swampert",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|7",
+        "|move|p1b: Heatran|Earth Power|p2b: Swampert",
+        "|move|p2b: Swampert|Earthquake|p1b: Heatran|[spread] p1a,p1b",
+        "|faint|p1b: Heatran",
+        "|move|p1a: Primarina|Hyper Voice|p2b: Swampert",
+        "|-weather|none",
+        "|turn|8",
+        "|move|p1a: Primarina|Moonblast|p2b: Swampert",
+        "|faint|p2b: Swampert",
+        "|win|Player"
+      ]
+    },
+    "shield": {
+      "seed": 20020,
+      "win": true,
+      "ended": true,
+      "turns": 6,
+      "critical": false,
+      "log": [
+        "|move|p1a: Salamence|Protect|p1a: Salamence",
+        "|move|p2a: Pelipper|Wide Guard|p2a: Pelipper",
+        "|-activate|p1b: Rillaboom|confusion",
+        "|move|p1b: Rillaboom|Wood Hammer|p2a: Pelipper",
+        "|faint|p2a: Pelipper",
+        "|move|p2b: Archaludon|Dragon Pulse|p1b: Rillaboom",
+        "|faint|p1b: Rillaboom",
+        "|-weather|RainDance|[upkeep]",
+        "|switch|p1b: Heatran|Heatran, L50, F|187/187",
+        "|switch|p1b: Heatran|Heatran, L50, F|100/100",
+        "|switch|p2a: Charizard|Charizard, L50, F|155/155",
+        "|switch|p2a: Charizard|Charizard, L50, F|100/100",
+        "|turn|3",
+        "|-mega|p2a: Charizard|Charizard|Charizardite Y",
+        "|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard",
+        "|move|p1a: Salamence|Tailwind|p1a: Salamence",
+        "|move|p1b: Heatran|Earth Power|p2b: Archaludon",
+        "|move|p2a: Charizard|Heat Wave|p1a: Salamence|[spread] p1a",
+        "|move|p2b: Archaludon|Dragon Pulse|p1a: Salamence",
+        "|faint|p1a: Salamence",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p1a: Primarina|Primarina, L50, F|187/187",
+        "|switch|p1a: Primarina|Primarina, L50, F|100/100",
+        "|turn|4",
+        "|move|p1b: Heatran|Heat Wave|p2a: Charizard|[spread] p2a,p2b",
+        "|faint|p2b: Archaludon",
+        "|move|p2a: Charizard|Solar Beam||[still]",
+        "|move|p1a: Primarina|Hyper Voice|p2a: Charizard",
+        "|-weather|SunnyDay|[upkeep]",
+        "|switch|p2b: Swampert|Swampert, L50, F|207/207",
+        "|switch|p2b: Swampert|Swampert, L50, F|100/100",
+        "|turn|5",
+        "|move|p1b: Heatran|Heat Wave|p2a: Charizard|[spread] p2a,p2b",
+        "|faint|p2a: Charizard",
+        "|move|p1a: Primarina|Hyper Voice|p2b: Swampert",
+        "|move|p2b: Swampert|Earthquake|p1a: Primarina|[spread] p1a,p1b",
+        "|-weather|SunnyDay|[upkeep]",
+        "|turn|6",
+        "|move|p1b: Heatran|Heat Wave|p2b: Swampert",
+        "|move|p1a: Primarina|Moonblast|p2b: Swampert",
+        "|faint|p2b: Swampert",
+        "|win|Player"
+      ]
+    }
+  }
+}

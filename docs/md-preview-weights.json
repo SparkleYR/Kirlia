@@ -1,0 +1,48 @@
+{
+  "actor_sha256": "0266b438af56159c8c0dbdd09202860bc3f38c0a9ebbc6eb52201593dcebcacb",
+  "preview_sha256": "4d29662fbdb9404e0645ade195a95d0cea5f9fbda476b058810e3c4695363cd0",
+  "reset_four": {
+    "changed_four": 1783,
+    "changed_leads": 1844,
+    "seed": 505720,
+    "pairs": 1024,
+    "games": 2048,
+    "attempted": 2048,
+    "excluded": [],
+    "wins": 1044,
+    "ties": 0,
+    "paired_interval": [
+      0.49365234375,
+      0.5263671875
+    ],
+    "sweeps": 158,
+    "splits": 728,
+    "losses_both": 138,
+    "decisions": 10834,
+    "non_heuristic": 4135,
+    "turns": 10833,
+    "trap_reselections": 2
+  },
+  "reset_lead": {
+    "changed_four": 1783,
+    "changed_leads": 1844,
+    "seed": 505720,
+    "pairs": 1024,
+    "games": 2048,
+    "attempted": 2048,
+    "excluded": [],
+    "wins": 1143,
+    "ties": 0,
+    "paired_interval": [
+      0.53953857421875,
+      0.5771484375
+    ],
+    "sweeps": 265,
+    "splits": 613,
+    "losses_both": 146,
+    "decisions": 10853,
+    "non_heuristic": 4161,
+    "turns": 10853,
+    "trap_reselections": 0
+  }
+}
