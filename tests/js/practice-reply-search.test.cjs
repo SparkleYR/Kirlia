@@ -83,3 +83,19 @@ test('native first turn resolves Mega and Snow Warning before the priority hit, 
   assert.ok(seen[1]>seen[0],seen);
  }finally{base.destroy();}
 });
+test('lean caps grid, retains key reply classes, reuses completed cells and respects native budget',()=>{
+ const req={scenarios:[scenario],ledger:field(),joint:true,depth:1},rows=[];
+ const result=require('../../tools/practice_lean_reply_search.cjs').runPolicy(req,'staged',r=>rows.push(r));
+ assert.ok(result.complete,result.reason);assert.deepEqual(rows.map(r=>r.stage),['actor','screened','refined']);
+ assert.equal(result.stats.profile,'lean');
+ const tags=new Set(result.stats.reply_classes.flat(2));
+ for(const t of ['mega','fresh-fakeout','guard','positioning'])assert.ok(tags.has(t),t);
+ const batches=result.stats.completed_batches;
+ assert.ok(batches[0].candidates<=3);assert.ok(batches[1].candidates<=6);
+ assert.ok(batches.every(x=>x.cells_per_candidate<=5&&x.total_cells===x.candidates*x.cells_per_candidate));
+ assert.equal(batches[1].new_transitions,batches[1].total_cells-batches[0].total_cells);
+ let charged=0,emitted=[];
+ const stopped=require('../../tools/practice_lean_reply_search.cjs').runPolicy(req,'staged',r=>emitted.push(r),{maxChoose:rows[0].nodes+1,onNode:()=>charged++});
+ assert.equal(stopped.reason,'budget');assert.equal(stopped.nodes,charged);
+ assert.deepEqual(emitted.map(r=>r.stage),['actor']);
+});

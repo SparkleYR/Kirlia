@@ -16,6 +16,12 @@ const STAGES=[
  {stage:'screened',candidates:4,replies:6,samples:1},
  {stage:'refined',candidates:8,replies:6,samples:2},
 ];
+// Lean challenger retains the contextual reply reservations but bounds each
+// complete comparison grid. No early adoption of a partially compared row.
+const LEAN_STAGES=[
+ {stage:'screened',candidates:3,replies:5,samples:1},
+ {stage:'refined',candidates:6,replies:5,samples:1},
+];
 const seed=(world,sample)=>[71,world+1,sample+1,321]; // common random numbers; not the observed game's RNG
 
 function details(b,side,cmd){
@@ -77,18 +83,24 @@ function classes(b,side,cmd){
  }
  return tags;
 }
-function ordered(b,side,legal){
+function ordered(b,side,legal,lean=false){
  const set=new Set(legal);
  const result=new Map();
- for(const style of ['heuristic','aggressive','defensive']){
+ for(const style of lean?['heuristic']:['heuristic','aggressive','defensive']){
   const ranked=rankPairs(b,b.sides[side],style).filter(r=>set.has(r.choice));
   result.set(style,ranked);
  }
  return result;
 }
-function replies(b,legal){
- const styles=ordered(b,1,legal),ranked=styles.get('heuristic'),out=[];
- const add=cmd=>{if(cmd&&!out.includes(cmd)&&out.length<6)out.push(cmd);};
+function replies(b,legal,lean=false){
+ const styles=ordered(b,1,legal,lean),ranked=styles.get('heuristic'),out=[];
+ const add=cmd=>{if(cmd&&!out.includes(cmd)&&out.length<(lean?5:6))out.push(cmd);};
+ const tags=new Map();
+ const classify=cmd=>{
+  if(!lean)return classes(b,1,cmd);
+  if(!tags.has(cmd))tags.set(cmd,classes(b,1,cmd));
+  return tags.get(cmd);
+ };
  const strip=cmd=>cmd.replace(/ mega(?:x|y)?(?=,|$)/g,'');
  // Reserve a paired transform/non-transform branch where the same moves
  // and targets are legal in both. Native execution resolves exact timing.
@@ -97,9 +109,9 @@ function replies(b,legal){
  // Distinct entry denial, defense and switching receive explicit slots.
  // Fake Out is screened only with confirmed first-action eligibility.
  for(const tag of ['fresh-fakeout','guard','positioning']){
-  if(!out.some(c=>classes(b,1,c).has(tag)))add(ranked.find(r=>classes(b,1,r.choice).has(tag))?.choice);
+  if(!out.some(c=>classify(c).has(tag)))add(ranked.find(r=>classify(r.choice).has(tag))?.choice);
  }
- add(styles.get('defensive')[0]?.choice);add(styles.get('aggressive')[0]?.choice);
+ add(styles.get('defensive')?.[0]?.choice);add(styles.get('aggressive')?.[0]?.choice);
  for(const r of ranked)add(r.choice);
  if(!out.length)add(legal[0]);
  return out;
@@ -118,10 +130,11 @@ function runPolicy(request,arm,emit=()=>{},options={}){
  if(!ARMS.includes(arm))throw Error('Unknown clock policy '+arm);
  const maxChoose=options.maxChoose??8192;
  if(!Number.isSafeInteger(maxChoose)||maxChoose<1)throw Error('Invalid Battle.choose ceiling');
+ const lean=options.lean===true,stages=lean?LEAN_STAGES:STAGES;
  const started=performance.now(),proto=sim.Battle.prototype,original=proto.choose;
  const limit=Error('equal simulated decision ceiling');
  let nodes=0,phase='setup',phaseTime=started,best=null;
- const stats={arm,maxChoose,phases:{},worlds:request?.scenarios?.length||0,completed_batches:[],
+ const stats={arm,profile:lean?'lean':'expanded',maxChoose,phases:{},worlds:request?.scenarios?.length||0,completed_batches:[],
   completed_transitions:0,attempted_transitions:0,discarded_batch:false};
  const roots=[];
  const phases=()=>({...stats.phases,[phase]:{...(stats.phases[phase]||{}),
@@ -181,26 +194,31 @@ function runPolicy(request,arm,emit=()=>{},options={}){
   mark('proposals');
   const candidates=[actor],seen=new Set([actor.key]);
   const add=cmd=>{const c=firstCommand.get(cmd);if(c&&!seen.has(c.key)){candidates.push(c);seen.add(c.key);}};
-  const ranked=ordered(roots[0],0,[...firstCommand.keys()]);
-  const byRank=ranked.get('heuristic');
+  const ranked=ordered(roots[0],0,[...firstCommand.keys()],lean);
+  const byRank=ranked.get('heuristic'), ownClasses=new Map();
+  const classify=cmd=>{
+   if(!lean)return classes(roots[0],0,cmd);
+   if(!ownClasses.has(cmd))ownClasses.set(cmd,classes(roots[0],0,cmd));
+   return ownClasses.get(cmd);
+  };
   for(const tag of ['priority','ordinary','guard','positioning','speed','redirection','setup']){
-   if(candidates.some(c=>classes(roots[0],0,c.commands[0]).has(tag)))continue;
-   add(byRank.find(r=>classes(roots[0],0,r.choice).has(tag))?.choice);
-   if(candidates.length>=STAGES.at(-1).candidates)break;
+   if(candidates.some(c=>classify(c.commands[0]).has(tag)))continue;
+   add(byRank.find(r=>classify(r.choice).has(tag))?.choice);
+   if(candidates.length>=stages.at(-1).candidates)break;
   }
-  for(const style of ['heuristic','defensive','aggressive'])add(ranked.get(style).find(r=>!seen.has(firstCommand.get(r.choice).key))?.choice);
-  for(const [cmd] of actorRanks)if(candidates.length<STAGES.at(-1).candidates)add(cmd);
-  for(const r of byRank)if(candidates.length<STAGES.at(-1).candidates)add(r.choice);
-  const plan=candidates.slice(0,STAGES.at(-1).candidates);
+  for(const style of ['heuristic','defensive','aggressive'])add(ranked.get(style)?.find(r=>!seen.has(firstCommand.get(r.choice).key))?.choice);
+  for(const [cmd] of actorRanks)if(candidates.length<stages.at(-1).candidates)add(cmd);
+  for(const r of byRank)if(candidates.length<stages.at(-1).candidates)add(r.choice);
+  const plan=candidates.slice(0,stages.at(-1).candidates);
   stats.proposed=plan.length;stats.pruned=common.size-plan.length;
-  const replySets=roots.map((b,i)=>replies(b,usable(b,1,scenarios[i])));
+  const replySets=roots.map((b,i)=>replies(b,usable(b,1,scenarios[i]),lean));
   stats.foe_replies=replySets.map(r=>r.length);
   stats.reply_classes=replySets.map((rs,i)=>rs.map(c=>[...classes(roots[i],1,c)]));
   stats.candidate_classes=plan.map(c=>[...classes(roots[0],0,c.commands[0])]);
-  stats.reply_source='distinct heuristic/aggressive/defensive and tactical replies in each forecast world; no calibrated response probabilities';
+  stats.reply_source=lean?'distinct heuristic and reserved tactical replies per world; no calibrated response probabilities':'distinct heuristic/aggressive/defensive and tactical replies in each forecast world; no calibrated response probabilities';
   const cache=new Map();
   const starts=roots.map((b,i)=>value(b,scenarios[i].known_four));
-  for(const config of STAGES){
+  for(const config of stages){
    const rows=plan.slice(0,config.candidates);
    const grid=[];
    for(let i=0;i<roots.length;i++)for(let j=0;j<Math.min(config.replies,replySets[i].length);j++)
@@ -245,4 +263,4 @@ function runPolicy(request,arm,emit=()=>{},options={}){
   for(const b of roots)b.destroy();
  }
 }
-module.exports={runPolicy,ARMS,STAGES,replies,usable,classes};
+module.exports={runPolicy,ARMS,STAGES,LEAN_STAGES,replies,usable,classes};

@@ -1,0 +1,104 @@
+{
+  "rosters": [
+    {
+      "id": "arena7b",
+      "name": "MetaVGC Arena #7",
+      "date": "2026-12-12",
+      "event": "6b18276a13afd1a674546c27",
+      "place": 4,
+      "sheet": "https://play.limitlesstcg.com/tournament/6b18276a13afd1a674546c27/player/ursavogn/teamlist",
+      "standings": "https://play.limitlesstcg.com/tournament/6b18276a13afd1a674546c27/standings",
+      "details": "https://play.limitlesstcg.com/tournament/6b18276a13afd1a674546c27/details",
+      "source_sha256": "31b5ac2ea74029e0b0fa5be838feeac20fcafb6482c98bf93e296f831d49bb41",
+      "players": 107,
+      "roster": "basculegion/decidueyehisui/incineroar/kingambit/latias/raichu",
+      "known_individual_signatures": 6,
+      "excluded": [
+        [
+          1,
+          "shares five or six species with study roster"
+        ],
+        [
+          2,
+          "field+fieldContext"
+        ],
+        [
+          3,
+          "field+fieldContext"
+        ]
+      ]
+    },
+    {
+      "id": "fight114b",
+      "name": "Talon's FIGHT CLUB #114",
+      "date": "2026-12-18",
+      "event": "6ad8edbe8a8383117e3f0baf",
+      "place": 5,
+      "sheet": "https://play.limitlesstcg.com/tournament/6ad8edbe8a8383117e3f0baf/player/chwarvgc/teamlist",
+      "standings": "https://play.limitlesstcg.com/tournament/6ad8edbe8a8383117e3f0baf/standings",
+      "details": "https://play.limitlesstcg.com/tournament/6ad8edbe8a8383117e3f0baf/details",
+      "source_sha256": "cd3b7424d90281a0fea9788cb951b06f7ef03712dd0dcccf3c27ac7cc26b99ac",
+      "players": 108,
+      "roster": "gholdengo/raichu/regidrago/rillaboom/staraptor/whimsicott",
+      "known_individual_signatures": 6,
+      "excluded": [
+        [
+          1,
+          "field+fieldContext"
+        ],
+        [
+          2,
+          "field+fieldContext"
+        ],
+        [
+          3,
+          "shares five or six species with study roster"
+        ],
+        [
+          4,
+          "field+fieldContext"
+        ]
+      ]
+    },
+    {
+      "id": "arena8b",
+      "name": "MetaVGC Arena #8",
+      "date": "2026-12-19",
+      "event": "6b203e62d3a8bbad63669aa7",
+      "place": 5,
+      "sheet": "https://play.limitlesstcg.com/tournament/6b203e62d3a8bbad63669aa7/player/simba92/teamlist",
+      "standings": "https://play.limitlesstcg.com/tournament/6b203e62d3a8bbad63669aa7/standings",
+      "details": "https://play.limitlesstcg.com/tournament/6b203e62d3a8bbad63669aa7/details",
+      "source_sha256": "210fb459295683eaaeab1138d8d7abbbd6082ab6a86500628265250dcfef8c87",
+      "players": 72,
+      "roster": "annihilape/heatran/metagross/ninetalesalola/raichu/rillaboom",
+      "known_individual_signatures": 6,
+      "excluded": [
+        [
+          1,
+          "field+fieldContext+public"
+        ],
+        [
+          2,
+          "shares five or six species with study roster"
+        ],
+        [
+          3,
+          "field+fieldContext"
+        ],
+        [
+          4,
+          "field+fieldContext+otherPreview"
+        ]
+      ]
+    }
+  ],
+  "excludedPools": {
+    "field": 1766,
+    "fieldContext": 1766,
+    "public": 42,
+    "fixture": 64,
+    "otherPreview": 109
+  },
+  "panel_sha256": "f2f6d48915a26e3f803c27f93c019c93993e63bd4fdac399412befe7ec55854b"
+}

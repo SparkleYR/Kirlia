@@ -23,6 +23,8 @@ Both use a five-second wall clock per action and the same 8,192 simulated-choice
 | Passive endgames | The earlier [rain diagnosis](MD_RAIN_HORIZON_DIAGNOSIS.md) separated pruning from continuation error. Repeated success is no longer assumed in the practice state. In the earlier production-like manual control the no-progress gate already rejected double Protect; the shorter nonmanual search could still favor it. | No arbitrary “never Protect” rule. Proving a new endgame evaluator stronger requires repeated complete outcomes under the same action budget; see [independent experiments](MD_PRACTICE_PLAN_TRIAL.md). |
 | Preview plans | Preview is measured separately with two unused synthetic rosters, two new seeds and both seats. Compare chosen fours/leads as well as wins; a win difference with the *same choice* isn't evidence of better preview. | The proposed planner is not promoted. The three private games do not isolate bad team composition, a stronger lead, or better preview. |
 
+The subsequent [tournament-roster study](MD_TOURNAMENT_PRACTICE.md) compares stock, expanded, and lean search and validates the preview gains against different opposing leads. The historical v1 campaign below remains sealed: to **rerun its simulations**, use commit `1424ceb7` in a separate checkout and its pinned dependencies. Reporting its unmodified archived evidence still works from current main.
+
 ## Reproducible tests
 
 ```powershell

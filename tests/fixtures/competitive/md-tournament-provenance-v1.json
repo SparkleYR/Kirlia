@@ -1,0 +1,71 @@
+{
+  "rosters": [
+    {
+      "id": "arena7",
+      "name": "MetaVGC Arena #7",
+      "date": "2026-12-12",
+      "event": "6b18276a13afd1a674546c27",
+      "place": 1,
+      "sheet": "https://play.limitlesstcg.com/tournament/6b18276a13afd1a674546c27/player/aerxdri/teamlist",
+      "standings": "https://play.limitlesstcg.com/tournament/6b18276a13afd1a674546c27/standings",
+      "details": "https://play.limitlesstcg.com/tournament/6b18276a13afd1a674546c27/details",
+      "source_sha256": "31b5ac2ea74029e0b0fa5be838feeac20fcafb6482c98bf93e296f831d49bb41",
+      "players": 107,
+      "roster": "basculegion/floetteeternal/heatran/regidrago/regieleki/staraptor",
+      "known_individual_signatures": 5,
+      "excluded": []
+    },
+    {
+      "id": "fight114",
+      "name": "Talon's FIGHT CLUB #114",
+      "date": "2026-12-18",
+      "event": "6ad8edbe8a8383117e3f0baf",
+      "place": 3,
+      "sheet": "https://play.limitlesstcg.com/tournament/6ad8edbe8a8383117e3f0baf/player/annoyedpowere/teamlist",
+      "standings": "https://play.limitlesstcg.com/tournament/6ad8edbe8a8383117e3f0baf/standings",
+      "details": "https://play.limitlesstcg.com/tournament/6ad8edbe8a8383117e3f0baf/details",
+      "source_sha256": "cd3b7424d90281a0fea9788cb951b06f7ef03712dd0dcccf3c27ac7cc26b99ac",
+      "players": 108,
+      "roster": "basculegion/dragonite/kingambit/raichu/rillaboom/scovillain",
+      "known_individual_signatures": 4,
+      "excluded": [
+        [
+          1,
+          "field+fieldContext"
+        ],
+        [
+          2,
+          "field+fieldContext"
+        ]
+      ]
+    },
+    {
+      "id": "arena8",
+      "name": "MetaVGC Arena #8",
+      "date": "2026-12-19",
+      "event": "6b203e62d3a8bbad63669aa7",
+      "place": 2,
+      "sheet": "https://play.limitlesstcg.com/tournament/6b203e62d3a8bbad63669aa7/player/braydenthe/teamlist",
+      "standings": "https://play.limitlesstcg.com/tournament/6b203e62d3a8bbad63669aa7/standings",
+      "details": "https://play.limitlesstcg.com/tournament/6b203e62d3a8bbad63669aa7/details",
+      "source_sha256": "210fb459295683eaaeab1138d8d7abbbd6082ab6a86500628265250dcfef8c87",
+      "players": 72,
+      "roster": "basculegion/baxcalibur/gholdengo/raichu/staraptor/whimsicott",
+      "known_individual_signatures": 6,
+      "excluded": [
+        [
+          1,
+          "field+fieldContext+public"
+        ]
+      ]
+    }
+  ],
+  "excludedPools": {
+    "field": 1766,
+    "fieldContext": 1766,
+    "public": 42,
+    "fixture": 64,
+    "otherPreview": 109
+  },
+  "panel_sha256": "787bf921905ff2a41364fe6b5c41e94132d08c50e7c40197c6670c8df9bd8ec5"
+}

@@ -52,8 +52,15 @@ def main():
     p.add_argument('directory',type=Path);p.add_argument('--models',type=Path);p.add_argument('--database',type=Path)
     p.add_argument('--report',action='store_true');p.add_argument('--export',type=Path);args=p.parse_args()
     c=json.loads(CONTRACT.read_text());h=sha256(CONTRACT.read_bytes()).hexdigest()
-    for path,digest in c['code'].items():
-        if sha256((ROOT/path).read_text(encoding='utf8').encode()).hexdigest()!=digest:raise ValueError('Campaign source mismatch: '+path)
+    # Re-reading the immutable historical evidence needs the original bytes,
+    # not the historical runtime. New/recomputed campaigns still require all pins.
+    published = args.report and args.directory.is_file() and (
+        sha256(args.directory.read_bytes()).hexdigest()
+        == '1dcca0c32ad8a0e5711df15f17800a3cc37f27e6040da0480d98c1139127bfe1')
+    if not published:
+        for path,digest in c['code'].items():
+            if sha256((ROOT/path).read_text(encoding='utf8').encode()).hexdigest()!=digest:
+                raise ValueError('Campaign source mismatch: '+path+'; run historical v1 at commit 1424ceb7.')
     if not args.report:
         if not args.models or not args.database:p.error('Supply frozen --models and --database, or --report on a completed campaign')
         args.directory.mkdir(exist_ok=False,parents=True)

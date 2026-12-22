@@ -1,0 +1,52 @@
+{
+  "rosters": {
+    "arena7": [
+      "Heatran",
+      "Floette-Eternal",
+      "Regieleki",
+      "Staraptor",
+      "Basculegion",
+      "Regidrago"
+    ],
+    "fight114": [
+      "Dragonite",
+      "Kingambit",
+      "Raichu",
+      "Rillaboom",
+      "Basculegion",
+      "Scovillain"
+    ],
+    "arena8": [
+      "Staraptor",
+      "Raichu",
+      "Whimsicott",
+      "Gholdengo",
+      "Basculegion",
+      "Baxcalibur"
+    ],
+    "arena7b": [
+      "Decidueye-Hisui",
+      "Incineroar",
+      "Kingambit",
+      "Raichu",
+      "Basculegion",
+      "Latias"
+    ],
+    "fight114b": [
+      "Regidrago",
+      "Whimsicott",
+      "Rillaboom",
+      "Raichu",
+      "Gholdengo",
+      "Staraptor"
+    ],
+    "arena8b": [
+      "Raichu",
+      "Metagross",
+      "Annihilape",
+      "Heatran",
+      "Ninetales-Alola",
+      "Rillaboom"
+    ]
+  }
+}

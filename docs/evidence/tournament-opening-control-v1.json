@@ -1,0 +1,821 @@
+{
+  "panel_sha256": "787bf921905ff2a41364fe6b5c41e94132d08c50e7c40197c6670c8df9bd8ec5",
+  "deadline_ms": 5000,
+  "budget": 8192,
+  "seed": 63301,
+  "own_lead": "3614",
+  "rows": [
+    {
+      "roster": "arena7",
+      "observation_sha256": "02168094bcedc119eb952db3262f17f39a957a5fc0b1a305176e196a18844b48",
+      "request_sha256": "94469e7c9942da7da203735bc46edcdefc01d9015725ed0a474e5bb75ab5576e",
+      "worlds": 3,
+      "project_ms": 13.2687990000004,
+      "forecast_ms": 42.176798999999846,
+      "arms": [
+        {
+          "arm": "baseline",
+          "stage": "screened",
+          "stage_timings": {
+            "actor": 2073.337606000001,
+            "screened": 2867.8721970000006
+          },
+          "first_valid_ms": 2073.337606000001,
+          "total_ms": 5013.961262000001,
+          "nodes": 312,
+          "nodes_lower_bound": true,
+          "clock_expired": true,
+          "fallback": false,
+          "coverage": [
+            {
+              "eligible_replies": 96,
+              "retained": 2,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "setup"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary"
+              ],
+              "omitted": [
+                "setup"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": false
+            },
+            {
+              "eligible_replies": 224,
+              "retained": 2,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary"
+              ],
+              "omitted": [
+                "positioning"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": false
+            },
+            {
+              "eligible_replies": 116,
+              "retained": 2,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "setup"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary"
+              ],
+              "omitted": [
+                "positioning",
+                "setup"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": false
+            }
+          ]
+        },
+        {
+          "arm": "expanded",
+          "stage": "actor",
+          "stage_timings": {
+            "actor": 711.7217800000035
+          },
+          "first_valid_ms": 711.7217800000035,
+          "total_ms": 5062.633354000001,
+          "nodes": 104,
+          "nodes_lower_bound": true,
+          "clock_expired": true,
+          "fallback": false,
+          "coverage": [
+            {
+              "eligible_replies": 96,
+              "retained": 0,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "setup"
+              ],
+              "tested": [],
+              "omitted": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "setup"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": false
+            },
+            {
+              "eligible_replies": 224,
+              "retained": 0,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning"
+              ],
+              "tested": [],
+              "omitted": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": false
+            },
+            {
+              "eligible_replies": 116,
+              "retained": 0,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "setup"
+              ],
+              "tested": [],
+              "omitted": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "setup"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": false
+            }
+          ]
+        },
+        {
+          "arm": "lean",
+          "stage": "refined",
+          "stage_timings": {
+            "actor": 771.4391139999971,
+            "screened": 1643.8849699999992,
+            "refined": 2169.2684090000002
+          },
+          "first_valid_ms": 771.4391139999971,
+          "total_ms": 2169.9531899999965,
+          "nodes": 186,
+          "nodes_lower_bound": false,
+          "clock_expired": false,
+          "fallback": false,
+          "coverage": [
+            {
+              "eligible_replies": 96,
+              "retained": 5,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "setup"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary"
+              ],
+              "omitted": [
+                "setup"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            },
+            {
+              "eligible_replies": 224,
+              "retained": 5,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning"
+              ],
+              "omitted": [],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            },
+            {
+              "eligible_replies": 116,
+              "retained": 5,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "setup"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning"
+              ],
+              "omitted": [
+                "setup"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roster": "fight114",
+      "observation_sha256": "e30696d128da7b1e51e93c768d7dba4867fd22614b88226a154faef71b8b88e5",
+      "request_sha256": "5016f0e99fc11a0cba5788c641f94f19948c3ff5bb002c1217739f4e0bb72b80",
+      "worlds": 3,
+      "project_ms": 5.583010000002105,
+      "forecast_ms": 47.90472399999999,
+      "arms": [
+        {
+          "arm": "expanded",
+          "stage": "screened",
+          "stage_timings": {
+            "actor": 457.12325399999827,
+            "screened": 3568.160164000001
+          },
+          "first_valid_ms": 457.12325399999827,
+          "total_ms": 5007.217370999999,
+          "nodes": 360,
+          "nodes_lower_bound": true,
+          "clock_expired": true,
+          "fallback": false,
+          "coverage": [
+            {
+              "eligible_replies": 96,
+              "retained": 6,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "priority",
+                "setup",
+                "speed"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "priority",
+                "speed"
+              ],
+              "omitted": [
+                "setup"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            },
+            {
+              "eligible_replies": 168,
+              "retained": 6,
+              "available": [
+                "attack",
+                "ordinary",
+                "positioning",
+                "priority"
+              ],
+              "tested": [
+                "attack",
+                "ordinary",
+                "positioning",
+                "priority"
+              ],
+              "omitted": [],
+              "paired_mega_available": false,
+              "paired_mega_tested": false
+            },
+            {
+              "eligible_replies": 116,
+              "retained": 6,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "priority",
+                "setup",
+                "speed"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "priority",
+                "speed"
+              ],
+              "omitted": [
+                "setup"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            }
+          ]
+        },
+        {
+          "arm": "lean",
+          "stage": "refined",
+          "stage_timings": {
+            "actor": 343.59568600000057,
+            "screened": 1430.6133870000049,
+            "refined": 2793.2120980000036
+          },
+          "first_valid_ms": 343.59568600000057,
+          "total_ms": 2793.4273109999995,
+          "nodes": 186,
+          "nodes_lower_bound": false,
+          "clock_expired": false,
+          "fallback": false,
+          "coverage": [
+            {
+              "eligible_replies": 96,
+              "retained": 5,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "priority",
+                "setup",
+                "speed"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "priority",
+                "speed"
+              ],
+              "omitted": [
+                "setup"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            },
+            {
+              "eligible_replies": 168,
+              "retained": 5,
+              "available": [
+                "attack",
+                "ordinary",
+                "positioning",
+                "priority"
+              ],
+              "tested": [
+                "attack",
+                "ordinary",
+                "positioning",
+                "priority"
+              ],
+              "omitted": [],
+              "paired_mega_available": false,
+              "paired_mega_tested": false
+            },
+            {
+              "eligible_replies": 116,
+              "retained": 5,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "priority",
+                "setup",
+                "speed"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "priority",
+                "speed"
+              ],
+              "omitted": [
+                "setup"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            }
+          ]
+        },
+        {
+          "arm": "baseline",
+          "stage": "screened",
+          "stage_timings": {
+            "actor": 603.0542679999999,
+            "screened": 1541.0555279999971
+          },
+          "first_valid_ms": 603.0542679999999,
+          "total_ms": 5002.890272999997,
+          "nodes": 378,
+          "nodes_lower_bound": true,
+          "clock_expired": true,
+          "fallback": false,
+          "coverage": [
+            {
+              "eligible_replies": 96,
+              "retained": 2,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "priority",
+                "setup",
+                "speed"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "speed"
+              ],
+              "omitted": [
+                "priority",
+                "setup"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": false
+            },
+            {
+              "eligible_replies": 168,
+              "retained": 2,
+              "available": [
+                "attack",
+                "ordinary",
+                "positioning",
+                "priority"
+              ],
+              "tested": [
+                "attack",
+                "ordinary",
+                "priority"
+              ],
+              "omitted": [
+                "positioning"
+              ],
+              "paired_mega_available": false,
+              "paired_mega_tested": false
+            },
+            {
+              "eligible_replies": 116,
+              "retained": 2,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "priority",
+                "setup",
+                "speed"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "speed"
+              ],
+              "omitted": [
+                "positioning",
+                "priority",
+                "setup"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roster": "arena8",
+      "observation_sha256": "eac6c7b0f60811f760e8beab2e41f9133f4ada74afa8a9836cf3d4865232fc28",
+      "request_sha256": "b63bb0738ef9c100657638f2625236b8041b0fd912b67bfe4acd5ab067f3786f",
+      "worlds": 3,
+      "project_ms": 5.3212599999969825,
+      "forecast_ms": 25.965581999997084,
+      "arms": [
+        {
+          "arm": "lean",
+          "stage": "refined",
+          "stage_timings": {
+            "actor": 442.76012900000205,
+            "screened": 1595.9815559999988,
+            "refined": 2332.8248650000023
+          },
+          "first_valid_ms": 442.76012900000205,
+          "total_ms": 2333.071747000002,
+          "nodes": 186,
+          "nodes_lower_bound": false,
+          "clock_expired": false,
+          "fallback": false,
+          "coverage": [
+            {
+              "eligible_replies": 240,
+              "retained": 5,
+              "available": [
+                "attack",
+                "fresh-fakeout",
+                "guard",
+                "mega",
+                "ordinary",
+                "priority",
+                "speed"
+              ],
+              "tested": [
+                "attack",
+                "fresh-fakeout",
+                "guard",
+                "mega",
+                "ordinary",
+                "priority"
+              ],
+              "omitted": [
+                "speed"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            },
+            {
+              "eligible_replies": 328,
+              "retained": 5,
+              "available": [
+                "attack",
+                "fresh-fakeout",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "priority"
+              ],
+              "tested": [
+                "attack",
+                "fresh-fakeout",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "priority"
+              ],
+              "omitted": [],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            },
+            {
+              "eligible_replies": 276,
+              "retained": 5,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning"
+              ],
+              "omitted": [],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            }
+          ]
+        },
+        {
+          "arm": "baseline",
+          "stage": "refined",
+          "stage_timings": {
+            "actor": 369.10545199999615,
+            "screened": 1094.0907709999956,
+            "refined": 3790.166551000002
+          },
+          "first_valid_ms": 369.10545199999615,
+          "total_ms": 3791.4259759999986,
+          "nodes": 390,
+          "nodes_lower_bound": false,
+          "clock_expired": false,
+          "fallback": false,
+          "coverage": [
+            {
+              "eligible_replies": 240,
+              "retained": 4,
+              "available": [
+                "attack",
+                "fresh-fakeout",
+                "guard",
+                "mega",
+                "ordinary",
+                "priority",
+                "speed"
+              ],
+              "tested": [
+                "attack",
+                "fresh-fakeout",
+                "guard",
+                "mega",
+                "ordinary",
+                "priority",
+                "speed"
+              ],
+              "omitted": [],
+              "paired_mega_available": true,
+              "paired_mega_tested": false
+            },
+            {
+              "eligible_replies": 328,
+              "retained": 4,
+              "available": [
+                "attack",
+                "fresh-fakeout",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "priority"
+              ],
+              "tested": [
+                "attack",
+                "fresh-fakeout",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "priority"
+              ],
+              "omitted": [],
+              "paired_mega_available": true,
+              "paired_mega_tested": false
+            },
+            {
+              "eligible_replies": 276,
+              "retained": 4,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning"
+              ],
+              "omitted": [],
+              "paired_mega_available": true,
+              "paired_mega_tested": false
+            }
+          ]
+        },
+        {
+          "arm": "expanded",
+          "stage": "screened",
+          "stage_timings": {
+            "actor": 356.9322570000004,
+            "screened": 1653.6323919999995
+          },
+          "first_valid_ms": 356.9322570000004,
+          "total_ms": 5008.875112999995,
+          "nodes": 372,
+          "nodes_lower_bound": true,
+          "clock_expired": true,
+          "fallback": false,
+          "coverage": [
+            {
+              "eligible_replies": 240,
+              "retained": 6,
+              "available": [
+                "attack",
+                "fresh-fakeout",
+                "guard",
+                "mega",
+                "ordinary",
+                "priority",
+                "speed"
+              ],
+              "tested": [
+                "attack",
+                "fresh-fakeout",
+                "guard",
+                "mega",
+                "ordinary",
+                "priority"
+              ],
+              "omitted": [
+                "speed"
+              ],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            },
+            {
+              "eligible_replies": 328,
+              "retained": 6,
+              "available": [
+                "attack",
+                "fresh-fakeout",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "priority"
+              ],
+              "tested": [
+                "attack",
+                "fresh-fakeout",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning",
+                "priority"
+              ],
+              "omitted": [],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            },
+            {
+              "eligible_replies": 276,
+              "retained": 6,
+              "available": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning"
+              ],
+              "tested": [
+                "attack",
+                "guard",
+                "mega",
+                "ordinary",
+                "positioning"
+              ],
+              "omitted": [],
+              "paired_mega_available": true,
+              "paired_mega_tested": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

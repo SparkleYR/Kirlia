@@ -39,3 +39,8 @@ docs/evidence/postgame-entry-v1.jsonl.gz -text
 tests/fixtures/competitive/md-practice-*-v1.json text eol=lf
 tools/practice_plan_trial.cjs text eol=lf
 docs/evidence/practice-*.jsonl.gz -text
+
+# Offline tournament study locks are byte-addressed.
+tests/fixtures/competitive/md-tournament-*.json text eol=lf
+tools/tournament_endgame*.cjs text eol=lf
+docs/evidence/tournament-*.jsonl.gz -text

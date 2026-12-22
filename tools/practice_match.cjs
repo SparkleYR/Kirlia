@@ -63,15 +63,16 @@ function practiceForecast(forecast,b,i,onProjection) {
      }
     };
 }
-async function play({row,seed,seat=1,lead='3614',deadlineMs=5000,budget=8192,forecast,experimentalReplies=false}){
+async function play({row,seed,seat=1,lead='3614',deadlineMs=5000,budget=8192,forecast,experimentalReplies=false,leanReplies=false}){
  if(!row||!Number.isInteger(seed)||seed<0||seed>65535||![1,2].includes(seat)||
     !/^[1-6]{4}$/.test(lead)||new Set(lead).size!==4||!Number.isSafeInteger(deadlineMs)||deadlineMs<100||deadlineMs>18000)
   throw Error('Invalid synthetic match options');
+ if(experimentalReplies&&leanReplies)throw Error('Select just one reply experiment');
  const ownIndex=seat-1,registered=seat===1?[ours,row.team]:[row.team,ours],ids=registered.map(t=>t.map(v=>sim.toID(v.species)));
  const seats=registered.map((t,i)=>({name:i===ownIndex?'Practice':'Reference',team:structuredClone(t)}));
  const b=new sim.Battle({formatid:owner.format().id,seed:[319,seed,4229,(seed*1237)%65536],send(){},p1:seats[0],p2:seats[1]});
  const ref=require.resolve('./bench_clock_games.cjs');
- const workers=[0,1].map(i=>new ClockWatchdog({policyModule:experimentalReplies&&i===ownIndex?require.resolve('./practice_reply_search.cjs'):ref}));
+ const workers=[0,1].map(i=>new ClockWatchdog({policyModule:i===ownIndex&&leanReplies?require.resolve('./practice_lean_reply_search.cjs'):experimentalReplies&&i===ownIndex?require.resolve('./practice_reply_search.cjs'):ref}));
  const decisions=[],maxRequests=128;
  try{
   await Promise.all(workers.map(w=>w.warm()));
@@ -95,15 +96,15 @@ async function play({row,seed,seat=1,lead='3614',deadlineMs=5000,budget=8192,for
    }
    step(b,cmds);
   }
-  return {mode:'completed local M-D simulation',seed,seat,opponent:row.id,deadline_ms:deadlineMs,budget,experimental_replies:experimentalReplies,experimental_worlds:forecast instanceof RiskForecast,
+  return {mode:'completed local M-D simulation',seed,seat,opponent:row.id,deadline_ms:deadlineMs,budget,experimental_replies:experimentalReplies,lean_replies:leanReplies,experimental_worlds:forecast instanceof RiskForecast,
    status:b.ended?'complete':'censored',outcome:b.ended?(b.winner?'Practice'===b.winner?'win':'loss':'draw'):null,
    turns:b.turn,decisions,replacement_policy:'first legal; not evaluated by this experiment'};
  }finally{b.destroy();await Promise.all(workers.map(w=>w.close()));}
 }
 async function main(){
  const args=process.argv.slice(2);
- if(args.length<2||args.includes('--help'))throw Error('Usage: node tools/practice_match.cjs MODELS DATABASE [ROSTER SEED SEAT] [--experimental-replies] [--experimental-worlds]');
- const [models,database,roster='snow-clock-3',seed='63211',seat='1']=args.filter(a=>!['--experimental-replies','--experimental-worlds'].includes(a));
+ if(args.length<2||args.includes('--help'))throw Error('Usage: node tools/practice_match.cjs MODELS DATABASE [ROSTER SEED SEAT] [--experimental-replies | --lean-replies] [--experimental-worlds]');
+ const [models,database,roster='snow-clock-3',seed='63211',seat='1']=args.filter(a=>!['--experimental-replies','--lean-replies','--experimental-worlds'].includes(a));
  const {panel}=loadFrozenPanel(path.join(root,'tests/fixtures/competitive/md-clock-holdout-v1.json'),pinned.panel_sha256);
  const row=panel.rosters.find(r=>r.id===roster);
  if(!row)throw Error('Unknown synthetic roster');
@@ -114,7 +115,7 @@ async function main(){
   const probe=await forecast.requestUntil(warmInput(),performance.now()+60000);
   if(probe.status!=='scenarios_only'||probe.model_id!==pinned.model_id)throw Error('Frozen practice model did not validate');
   console.log(JSON.stringify(await play({row,seed:Number(seed),seat:Number(seat),forecast,
-   experimentalReplies:args.includes('--experimental-replies')})));
+   experimentalReplies:args.includes('--experimental-replies'),leanReplies:args.includes('--lean-replies')})));
  }finally{await forecast.shutdown();}
 }
 module.exports={play,practiceForecast};

@@ -1,0 +1,565 @@
+{
+  "cold": {
+    "panel_hash": "787bf921905ff2a41364fe6b5c41e94132d08c50e7c40197c6670c8df9bd8ec5",
+    "seeds": [
+      64417,
+      64439
+    ],
+    "deadline_ms": 5000,
+    "rows": [
+      {
+        "id": "arena7",
+        "selection": {
+          "baseline": {
+            "arm": "baseline",
+            "order": "1234",
+            "elapsed_ms": 5029.010216999723,
+            "fallback": true,
+            "plans": null
+          },
+          "coherent": {
+            "arm": "coherent",
+            "order": "1234",
+            "elapsed_ms": 5031.2903379999625,
+            "fallback": true,
+            "plans": null
+          }
+        },
+        "games": [
+          {
+            "plan": 0,
+            "seed": 64417,
+            "swap": false,
+            "score": 1,
+            "turns": 5,
+            "ms": 1611.562407
+          },
+          {
+            "plan": 0,
+            "seed": 64417,
+            "swap": true,
+            "score": 1,
+            "turns": 5,
+            "ms": 353.07111299999997
+          },
+          {
+            "plan": 0,
+            "seed": 64439,
+            "swap": false,
+            "score": 0,
+            "turns": 7,
+            "ms": 366.6213459999999
+          },
+          {
+            "plan": 0,
+            "seed": 64439,
+            "swap": true,
+            "score": 0,
+            "turns": 7,
+            "ms": 215.542602
+          },
+          {
+            "plan": 1,
+            "seed": 64417,
+            "swap": false,
+            "score": 1,
+            "turns": 5,
+            "ms": 203.9508340000002
+          },
+          {
+            "plan": 1,
+            "seed": 64417,
+            "swap": true,
+            "score": 1,
+            "turns": 5,
+            "ms": 159.48975999999993
+          },
+          {
+            "plan": 1,
+            "seed": 64439,
+            "swap": false,
+            "score": 0,
+            "turns": 7,
+            "ms": 95.1467249999996
+          },
+          {
+            "plan": 1,
+            "seed": 64439,
+            "swap": true,
+            "score": 0,
+            "turns": 7,
+            "ms": 159.90227499999992
+          }
+        ]
+      },
+      {
+        "id": "fight114",
+        "selection": {
+          "coherent": {
+            "arm": "coherent",
+            "order": "1234",
+            "elapsed_ms": 5212.043809000079,
+            "fallback": true,
+            "plans": null
+          },
+          "baseline": {
+            "arm": "baseline",
+            "order": "1234",
+            "elapsed_ms": 5024.795687999813,
+            "fallback": true,
+            "plans": null
+          }
+        },
+        "games": [
+          {
+            "plan": 0,
+            "seed": 64417,
+            "swap": false,
+            "score": 1,
+            "turns": 5,
+            "ms": 1463.695471
+          },
+          {
+            "plan": 0,
+            "seed": 64417,
+            "swap": true,
+            "score": 1,
+            "turns": 5,
+            "ms": 474.11735899999985
+          },
+          {
+            "plan": 0,
+            "seed": 64439,
+            "swap": false,
+            "score": 1,
+            "turns": 4,
+            "ms": 354.57399899999973
+          },
+          {
+            "plan": 0,
+            "seed": 64439,
+            "swap": true,
+            "score": 1,
+            "turns": 4,
+            "ms": 53.370768000000226
+          },
+          {
+            "plan": 1,
+            "seed": 64417,
+            "swap": false,
+            "score": 1,
+            "turns": 5,
+            "ms": 209.15162499999997
+          },
+          {
+            "plan": 1,
+            "seed": 64417,
+            "swap": true,
+            "score": 1,
+            "turns": 5,
+            "ms": 447.68149399999993
+          },
+          {
+            "plan": 1,
+            "seed": 64439,
+            "swap": false,
+            "score": 1,
+            "turns": 4,
+            "ms": 92.99103800000012
+          },
+          {
+            "plan": 1,
+            "seed": 64439,
+            "swap": true,
+            "score": 1,
+            "turns": 4,
+            "ms": 44.46864800000003
+          }
+        ]
+      },
+      {
+        "id": "arena8",
+        "selection": {
+          "baseline": {
+            "arm": "baseline",
+            "order": "2514",
+            "elapsed_ms": 3734.0937270000722,
+            "fallback": false,
+            "plans": null
+          },
+          "coherent": {
+            "arm": "coherent",
+            "order": "1234",
+            "elapsed_ms": 5012.74912100007,
+            "fallback": true,
+            "plans": null
+          }
+        },
+        "games": [
+          {
+            "plan": 0,
+            "seed": 64417,
+            "swap": false,
+            "score": 1,
+            "turns": 5,
+            "ms": 12857.852845000001
+          },
+          {
+            "plan": 0,
+            "seed": 64417,
+            "swap": true,
+            "score": 1,
+            "turns": 5,
+            "ms": 3275.8976360000015
+          },
+          {
+            "plan": 0,
+            "seed": 64439,
+            "swap": false,
+            "score": 0,
+            "turns": 7,
+            "ms": 886.1950799999977
+          },
+          {
+            "plan": 0,
+            "seed": 64439,
+            "swap": true,
+            "score": 0,
+            "turns": 7,
+            "ms": 608.3582309999983
+          },
+          {
+            "plan": 1,
+            "seed": 64417,
+            "swap": false,
+            "score": 1,
+            "turns": 6,
+            "ms": 1910.1402220000018
+          },
+          {
+            "plan": 1,
+            "seed": 64417,
+            "swap": true,
+            "score": 1,
+            "turns": 6,
+            "ms": 529.5302139999985
+          },
+          {
+            "plan": 1,
+            "seed": 64439,
+            "swap": false,
+            "score": 1,
+            "turns": 6,
+            "ms": 1376.1579280000005
+          },
+          {
+            "plan": 1,
+            "seed": 64439,
+            "swap": true,
+            "score": 1,
+            "turns": 6,
+            "ms": 1151.1398579999986
+          }
+        ]
+      }
+    ],
+    "scope": "cold-start smoke, initial worker received public visible six and bundled own team through stdin; now restricted to canned public ID (cold startup differs slightly)"
+  },
+  "warm": {
+    "panel_hash": "f2f6d48915a26e3f803c27f93c019c93993e63bd4fdac399412befe7ec55854b",
+    "seeds": [
+      64513,
+      64537
+    ],
+    "deadline_ms": 5000,
+    "warm": true,
+    "rows": [
+      {
+        "id": "arena7b",
+        "selection": {
+          "baseline": {
+            "arm": "baseline",
+            "order": "1345",
+            "elapsed_ms": 502.1579720000773,
+            "warmup_ms": 2247.696374000043,
+            "first_valid_ms": 235.94070200033457,
+            "fallback": false,
+            "stage": "stock",
+            "clock_expired": false,
+            "unsupported": false,
+            "plans": null
+          },
+          "coherent": {
+            "arm": "coherent",
+            "order": "1345",
+            "elapsed_ms": 781.664826999986,
+            "warmup_ms": 1601.5461179999875,
+            "first_valid_ms": 175.43193800020163,
+            "fallback": false,
+            "stage": "stock",
+            "clock_expired": false,
+            "unsupported": true,
+            "plans": null
+          }
+        },
+        "games": [
+          {
+            "plan": 0,
+            "seed": 64513,
+            "swap": false,
+            "score": 1,
+            "turns": 8,
+            "ms": 1044.724725
+          },
+          {
+            "plan": 0,
+            "seed": 64513,
+            "swap": true,
+            "score": 1,
+            "turns": 8,
+            "ms": 178.14005799999995
+          },
+          {
+            "plan": 0,
+            "seed": 64537,
+            "swap": false,
+            "score": 1,
+            "turns": 7,
+            "ms": 228.07831899999996
+          },
+          {
+            "plan": 0,
+            "seed": 64537,
+            "swap": true,
+            "score": 1,
+            "turns": 7,
+            "ms": 151.01465300000018
+          },
+          {
+            "plan": 1,
+            "seed": 64513,
+            "swap": false,
+            "score": 1,
+            "turns": 8,
+            "ms": 116.67866299999969
+          },
+          {
+            "plan": 1,
+            "seed": 64513,
+            "swap": true,
+            "score": 1,
+            "turns": 8,
+            "ms": 104.89468299999999
+          },
+          {
+            "plan": 1,
+            "seed": 64537,
+            "swap": false,
+            "score": 1,
+            "turns": 7,
+            "ms": 131.6002510000003
+          },
+          {
+            "plan": 1,
+            "seed": 64537,
+            "swap": true,
+            "score": 1,
+            "turns": 7,
+            "ms": 104.82763299999988
+          }
+        ]
+      },
+      {
+        "id": "fight114b",
+        "selection": {
+          "coherent": {
+            "arm": "coherent",
+            "order": "1625",
+            "elapsed_ms": 2469.8920119999457,
+            "warmup_ms": 1700.459778000095,
+            "first_valid_ms": 299.09369699998933,
+            "fallback": false,
+            "stage": "coherent",
+            "clock_expired": false,
+            "unsupported": false,
+            "plans": 90
+          },
+          "baseline": {
+            "arm": "baseline",
+            "order": "1245",
+            "elapsed_ms": 525.7540609995885,
+            "warmup_ms": 2024.0884010004265,
+            "first_valid_ms": 298.16307099963524,
+            "fallback": false,
+            "stage": "stock",
+            "clock_expired": false,
+            "unsupported": false,
+            "plans": null
+          }
+        },
+        "games": [
+          {
+            "plan": 0,
+            "seed": 64513,
+            "swap": false,
+            "score": 0,
+            "turns": 4,
+            "ms": 967.455079
+          },
+          {
+            "plan": 0,
+            "seed": 64513,
+            "swap": true,
+            "score": 0,
+            "turns": 4,
+            "ms": 100.4480010000002
+          },
+          {
+            "plan": 0,
+            "seed": 64537,
+            "swap": false,
+            "score": 0,
+            "turns": 4,
+            "ms": 127.3137999999999
+          },
+          {
+            "plan": 0,
+            "seed": 64537,
+            "swap": true,
+            "score": 0,
+            "turns": 4,
+            "ms": 109.55264699999998
+          },
+          {
+            "plan": 1,
+            "seed": 64513,
+            "swap": false,
+            "score": 1,
+            "turns": 3,
+            "ms": 55.11611200000016
+          },
+          {
+            "plan": 1,
+            "seed": 64513,
+            "swap": true,
+            "score": 1,
+            "turns": 3,
+            "ms": 44.37351599999988
+          },
+          {
+            "plan": 1,
+            "seed": 64537,
+            "swap": false,
+            "score": 0,
+            "turns": 4,
+            "ms": 60.215731000000005
+          },
+          {
+            "plan": 1,
+            "seed": 64537,
+            "swap": true,
+            "score": 0,
+            "turns": 4,
+            "ms": 85.7659430000001
+          }
+        ]
+      },
+      {
+        "id": "arena8b",
+        "selection": {
+          "baseline": {
+            "arm": "baseline",
+            "order": "2514",
+            "elapsed_ms": 427.9828870003257,
+            "warmup_ms": 1564.6736699995927,
+            "first_valid_ms": 219.81827900026474,
+            "fallback": false,
+            "stage": "stock",
+            "clock_expired": false,
+            "unsupported": false,
+            "plans": null
+          },
+          "coherent": {
+            "arm": "coherent",
+            "order": "1623",
+            "elapsed_ms": 3718.6030860002575,
+            "warmup_ms": 1631.3905879997037,
+            "first_valid_ms": 247.72087800010922,
+            "fallback": false,
+            "stage": "coherent",
+            "clock_expired": false,
+            "unsupported": false,
+            "plans": 90
+          }
+        },
+        "games": [
+          {
+            "plan": 0,
+            "seed": 64513,
+            "swap": false,
+            "score": 0,
+            "turns": 5,
+            "ms": 1483.0345379999999
+          },
+          {
+            "plan": 0,
+            "seed": 64513,
+            "swap": true,
+            "score": 0,
+            "turns": 5,
+            "ms": 96.44735300000025
+          },
+          {
+            "plan": 0,
+            "seed": 64537,
+            "swap": false,
+            "score": 0,
+            "turns": 6,
+            "ms": 159.27651500000002
+          },
+          {
+            "plan": 0,
+            "seed": 64537,
+            "swap": true,
+            "score": 0,
+            "turns": 6,
+            "ms": 102.09352399999989
+          },
+          {
+            "plan": 1,
+            "seed": 64513,
+            "swap": false,
+            "score": 1,
+            "turns": 6,
+            "ms": 81.02604799999972
+          },
+          {
+            "plan": 1,
+            "seed": 64513,
+            "swap": true,
+            "score": 1,
+            "turns": 6,
+            "ms": 83.90962899999977
+          },
+          {
+            "plan": 1,
+            "seed": 64537,
+            "swap": false,
+            "score": 1,
+            "turns": 7,
+            "ms": 66.09745199999998
+          },
+          {
+            "plan": 1,
+            "seed": 64537,
+            "swap": true,
+            "score": 1,
+            "turns": 7,
+            "ms": 70.86452300000019
+          }
+        ]
+      }
+    ],
+    "scope": "warmed selection stock first and coherent refinement, 5-second deadline, frozen actor continuation"
+  }
+}
