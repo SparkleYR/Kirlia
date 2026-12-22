@@ -38,40 +38,54 @@ class Observer:
 
 
 class TestCapturePipeline(unittest.TestCase):
-    def test_overlapping_usb_reads_keep_order_and_merge_focus_gaps(self):
-        from threading import Event, Lock
+    def test_ordered_usb_reads_archive_one_focus_gap_and_recovery(self):
+        from concurrent.futures import Future
+        from datetime import datetime, timezone
         from unittest.mock import Mock
-        released, resumed = Event(), Event()
-        capture_index = Lock()
-        class Device(AndroidCapture):
-            count=0
-            def capture(self):
-                with capture_index:
-                    self.count+=1
-                    n=self.count
-                if n==1:
-                    released.wait(2)
-                if n==2:
-                    released.set()
-                if n in (3,4,5):
-                    raise GameFocusLost('covered')
-                if n>=7 and not resumed.wait(3):
-                    monitor.stop_event.set()
-                return str(n).encode(),1000,500
-        monitor=LiveMonitor(capture=Device('adb',transport='guarded'),capture_interval=.02)
+        monitor=LiveMonitor(capture=Capture(),capture_interval=.02)
         monitor.metrics=dict(captured=0,max_backlog=0,dropped_frames=0)
         monitor.archive=Mock()
-        def archive_event(kind, **fields):
-            if kind=='capture_resumed':
-                monitor.stop_event.set()
-                resumed.set()
-        monitor.archive.add.side_effect=archive_event
+        def samples():
+            # _samples yields completed futures in submission order. Use known
+            # captures here to verify recovery separately from worker timing.
+            for n in range(1,7):
+                sample=Future()
+                if n in (3,4,5):
+                    sample.set_exception(GameFocusLost('covered'))
+                else:
+                    sample.set_result((str(n).encode(),1000,500))
+                yield time.monotonic(), datetime.now(timezone.utc).isoformat(), sample
+        monitor._samples=samples
         monitor._capture_loop()
         records=monitor.archive.add.call_args_list
         self.assertEqual([c.args[0] for c in records],['frame','frame','capture_gap','frame','capture_resumed'])
         self.assertEqual([c.args[0] for c in monitor.archive.frame.call_args_list],[b'1',b'2',b'6'])
         self.assertEqual([p['png'] for p in monitor.frames],[b'6'])
         self.assertNotIn('capture_issue',monitor.latest)
+
+    def test_guarded_sampler_starts_another_read_before_the_first_finishes(self):
+        from threading import Event, Lock
+        started, second = Event(), Event()
+        gate = Lock()
+        class Device(AndroidCapture):
+            def capture(self):
+                with gate:
+                    first = not started.is_set()
+                    started.set()
+                if first:
+                    if not second.wait(3):
+                        raise TimeoutError('No overlapping capture started')
+                    return b'first', 1000, 500
+                second.set()
+                return b'later', 1000, 500
+        monitor=LiveMonitor(capture=Device('adb',transport='guarded'),capture_interval=.05)
+        samples=monitor._samples()
+        try:
+            self.assertEqual(next(samples)[2].result()[0],b'first')
+            self.assertEqual(next(samples)[2].result()[0],b'later')
+        finally:
+            monitor.stop_event.set()
+            samples.close()
 
     def test_manual_dispatch_skips_automated_archive(self):
         from unittest.mock import Mock
