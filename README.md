@@ -2,6 +2,8 @@
 
 [Manual M-D doubles](docs/MD_MANUAL.md) uses the paired self-play checkpoints for the bring, leads and turn recommendations. The dashboard identifies the model used for each recommendation.
 
+[Independent M-D strategy audit](docs/MD_STRATEGY_AUDIT.md) compares the frozen planner against several opponent policies, recent top tournament sheets and held-out public battle positions.
+
 [Full-game M-D study and GPU training](docs/MD_GAMES.md) · The 18 December offline runner simulates battles through a terminal result. The learned evaluator can identify a turn to study in a completed game. Try `python -m kirlia.engine.trajectories docs/md-turn-study.log` with the package installed.
 
 For offline M-D preparation, see [the 17 December field model](docs/MD_FIELD.md). It ranks public sets using partner context and feeds tournament rosters to the offline team search. The legacy dashboard below has a separate M-C builder.
