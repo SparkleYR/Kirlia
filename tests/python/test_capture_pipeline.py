@@ -39,26 +39,33 @@ class Observer:
 
 class TestCapturePipeline(unittest.TestCase):
     def test_overlapping_usb_reads_keep_order_and_merge_focus_gaps(self):
-        from threading import Event
+        from threading import Event, Lock
         from unittest.mock import Mock
-        released=Event()
+        released, resumed = Event(), Event()
+        capture_index = Lock()
         class Device(AndroidCapture):
             count=0
             def capture(self):
-                self.count+=1
-                n=self.count
+                with capture_index:
+                    self.count+=1
+                    n=self.count
                 if n==1:
                     released.wait(2)
                 if n==2:
                     released.set()
                 if n in (3,4,5):
                     raise GameFocusLost('covered')
-                if n>=7:
+                if n>=7 and not resumed.wait(3):
                     monitor.stop_event.set()
                 return str(n).encode(),1000,500
         monitor=LiveMonitor(capture=Device('adb',transport='guarded'),capture_interval=.02)
         monitor.metrics=dict(captured=0,max_backlog=0,dropped_frames=0)
         monitor.archive=Mock()
+        def archive_event(kind, **fields):
+            if kind=='capture_resumed':
+                monitor.stop_event.set()
+                resumed.set()
+        monitor.archive.add.side_effect=archive_event
         monitor._capture_loop()
         records=monitor.archive.add.call_args_list
         self.assertEqual([c.args[0] for c in records],['frame','frame','capture_gap','frame','capture_resumed'])

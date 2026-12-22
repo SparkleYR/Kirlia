@@ -1,0 +1,5 @@
+# Policy manifests hash the packaged checkpoint bytes.
+src/python/kirlia/resources/md-actor.json -text whitespace=cr-at-eol
+src/python/kirlia/resources/md-manual-actor.json -text whitespace=cr-at-eol
+src/python/kirlia/resources/md-preview.json -text whitespace=cr-at-eol
+docs/md-1220-candidate.json -text whitespace=cr-at-eol
