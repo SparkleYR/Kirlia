@@ -83,7 +83,9 @@ All five arms lost both Commander battles. The frozen input adapter rejected the
 
 Before each game the fixed development probe took median 3.03s (production forecast), 2.29s (decision worker) and 2.59s (reference worker), reported separately from the timed active decision. The 60 games consumed 33.63 aggregate minutes inside the game runners, plus process/launcher/initialization overhead. Reported choose calls are simulator work, not CPU seconds or phone latency.
 
-**18-second sensitivity:** preregistered separately; not pooled or represented as a completed result in this primary report. For a clean repeat after subsequent engine changes, use the exact Git revision containing the original frozen sources and these contract files, not an unsealed replacement revision.
+**18-second sensitivity:** all 60 of 60 games in the separate preregistered [18-second campaign](MD_CLOCK_SENSITIVITY_18S.md) completed. Staged won 6/12 versus stock combined 3/12, a paired difference of +25 percentage points (descriptive roster bootstrap -16.7 to +66.7; six roster units). Do not pool the campaigns: they reuse the same roster/seed/seat units. For reproduction after subsequent engine changes, use the exact [original frozen source revision](MD_CLOCK_REPRODUCTION.md), not an unsealed replacement revision.
+
+The complete synthetic per-game and decision-level [numeric evidence and decoder](evidence/README.md) reproduce the sealed reporter summaries, including paired intervals, node and timing denominators, without including raw actions or private traces.
 
 ## Reproduce or resume
 
@@ -101,9 +103,15 @@ To review a **saved** practice forecast, `node tools/review_clock_position.cjs -
 
 ## Related verification
 
+- [Separate sealed strategy factorial results](MD_STRATEGY_FACTORIAL_RESULTS.md), with treatment-exposure controls and public numeric evidence.
+
 - [Root reconstruction, forecast caching and transition-count diagnosis](MD_CLOCK_LATENCY_DIAGNOSIS.md)
 - [Why the rain endgame gave up the better retained action](MD_RAIN_HORIZON_DIAGNOSIS.md)
 - [What the Choice Specs / Assault Vest references establish](MD_ITEM_REFERENCE_AUDIT.md)
 - [Protocol for independently labelling and grading a current-device practice recording](MD_DEVICE_VALIDATION.md)
+- [Public postgame reply coverage](MD_PUBLIC_REPLY_COVERAGE.md): individual represented/legal labels 11/11, but complete represented/legal joint pairs 3/5. The screen omitted two genuinely represented legal pairs: Fake Out + Trick Room and double Protect. No voluntary-switch denominator at the seven measured cutoffs.
+- [Preview first-turn stress diagnostic](MD_PREVIEW_DRAGON_ENERGY_DIAGNOSTIC.md)
+- [Public set and joint reply coverage study](MD_TARGETED_PUBLIC_SET_REPLY_STUDY.md)
+- [Mega and Trick Room execution-order diagnosis](MD_EXECUTION_ORDER_DIAGNOSIS.md)
 
 The pre-experiment baseline `452e6148858a842d372a2b5a23662c125fcffe17` passed [all five GitHub Actions jobs](https://github.com/SparkleYR/Kirlia/actions/runs/51003092647): Windows and Ubuntu on Python 3.12/3.14 plus native C++. That result is for the baseline, not a substitute for running CI on this proposed change.

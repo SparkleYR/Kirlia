@@ -24,3 +24,9 @@ tools/bench_clock_games.cjs text eol=lf
 
 # Historical rain diagnostic verifies exact stored artifact bytes.
 tests/fixtures/engine/md-rain-horizon-diagnosis.json text eol=lf
+
+# Public compact measurement evidence uses literal SHA-256 fingerprints.
+docs/evidence/** text eol=lf
+
+# Sealed offline strategy factorial contract is distributed by byte hash.
+tests/fixtures/competitive/md-strategy-factorial*.json text eol=lf

@@ -1,0 +1,38 @@
+{
+  "5s": {
+    "games": 60,
+    "decisions": 1206,
+    "practice": 603,
+    "reference": 603,
+    "primary_effect": {
+      "paired_rosters": 6,
+      "mean_roster_delta": 0.25,
+      "roster_bootstrap_95": [
+        0.083,
+        0.417
+      ],
+      "exact_two_sided_sign_p": null,
+      "tied_rosters": 3
+    },
+    "sealed_summary_sha256": "7bbeb865c043653bdaa1130945eb59dd2401e0f4b8eb27a9ca49585570cdf03e",
+    "full_summary_exact": true
+  },
+  "18s": {
+    "games": 60,
+    "decisions": 1150,
+    "practice": 575,
+    "reference": 575,
+    "primary_effect": {
+      "paired_rosters": 6,
+      "mean_roster_delta": 0.25,
+      "roster_bootstrap_95": [
+        -0.167,
+        0.667
+      ],
+      "exact_two_sided_sign_p": null,
+      "tied_rosters": 3
+    },
+    "sealed_summary_sha256": "cd1007bc3f44293f8a2ec9554f83e0b80c1e08a1af7fdf37c7c97a5462b03477",
+    "full_summary_exact": true
+  }
+}

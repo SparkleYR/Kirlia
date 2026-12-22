@@ -1,0 +1,82 @@
+{
+  "schema": "kirlia-clock-contract-v1",
+  "phase": "holdout",
+  "protocol": "offline-clock-v1",
+  "baseline": "452e6148858a842d372a2b5a23662c125fcffe17",
+  "simulator_revision": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "panel_sha256": "c812a4fbc4789b0fb35172ca0cc453105061fdc5edc68dda89a069ee2e270fb3",
+  "model_id": "e00e55cd0209c76d26ad1ef267d872f018de4468ccc711c42a5fa9a2dcd11fc1",
+  "manifest_sha256": "2a655a6b317c52f9178e95535719959a63e8d4c43df0e3eb7ac42742d62eecd5",
+  "deadline_ms": 18000,
+  "budget": 8192,
+  "seconds_remaining": 18,
+  "seeds": [
+    62311
+  ],
+  "seats": [
+    1,
+    2
+  ],
+  "arms": [
+    "combined",
+    "staged",
+    "actor",
+    "search-only",
+    "independent"
+  ],
+  "rosters": [
+    {
+      "id": "trick-room-clock-2",
+      "archetype": "trick-room"
+    },
+    {
+      "id": "tailwind-clock-2",
+      "archetype": "tailwind"
+    },
+    {
+      "id": "rain-clock-2",
+      "archetype": "rain"
+    },
+    {
+      "id": "snow-clock-2",
+      "archetype": "snow"
+    },
+    {
+      "id": "commander-clock-2",
+      "archetype": "commander"
+    },
+    {
+      "id": "redirection-clock-2",
+      "archetype": "redirection"
+    }
+  ],
+  "opponent": "defensive",
+  "sources": {
+    "tools/clock_trial.py": "2723e456a3117e062f4e89cf6ee42f5b5f242f433edd9f1552ff7f645d528065",
+    "tools/clock_worker.cjs": "9ebd1a3ef63340860dea05fa13ed28efcf8d6e368887903583754e6b98436bb1",
+    "tools/clock_watchdog.cjs": "b3d10064b4a23ac68dd6ff595939823d5a0bba83e74dc691b113b4af000d2bea",
+    "tools/clock_policy.cjs": "9806f1843e19744bc6d6fead17aa8e016e4a10a1d976fb84035756573811d6c2",
+    "tools/bench_clock_games.cjs": "d103a49df4645c364b417b1739e8cb0ad6f81e285f35c8c5ff96722562bb008b",
+    "tools/clock_panel.cjs": "a76862b9f68041b10a724bde3586c135061995838d12ea9c33504c4e55f81ca0",
+    "tools/bench_frozen_bundle.py": "63a0099093f122f28973bea2e9dadee5aee20f95ff3b9d7bc8a711066b008100",
+    "tools/bench_live_bundle_games.cjs": "3946a55466c262ab5eb23306c6b0f5ccfbd53f3bbc6356d46a5b820ea59b2043",
+    "tools/bench_live_controllers.cjs": "31472003926007ea38e4d786c05a251244e3119e4bf12eab14fc50c864b8333f",
+    "tools/bench_public_view.cjs": "eba073a58beb38466b4b3d68e6a601fd41c2369d5777cead94931423b8ff51ab",
+    "tools/strategy_eval.cjs": "5c04e8ddbb662134094288350641af852819b6c314e29e68bd177f6126759026",
+    "tools/bench_panel.cjs": "3ac1cc38663c1e60095d0e60f4fa089b69fc25136d1af76085c0be1b5cbfc9ea",
+    "src/python/kirlia/live_planner.py": "dd5c7e82a2000a681f549c950b5aaef3c1930fc658574221226bdb801b72b3df",
+    "src/python/kirlia/md_live.py": "3afa10ef0b406a868a08941e7adab808caeeb937090e45f6405af6bc71a631c4",
+    "src/python/kirlia/simulator/live-model.cjs": "2cf61a267af60831239adb4188ef447b133fe5eef6018b6e4e1d2fb51fd9174b",
+    "src/python/kirlia/simulator/manual-policy.cjs": "d21d0309e01b097565f3ffc76103fc1b50d55881030f348e7b858d6e0e80ae65",
+    "src/python/kirlia/simulator/md_actions.cjs": "aa0c2e7ab558f1d54b2c4d5a82f8111c25cd27713e2a4a495882230b9b9e7ef7",
+    "src/python/kirlia/simulator/md_policy.cjs": "6ca7cf65aa3c6675f976afb4b46e4493d8c903db3bf78f22e80986a22191e24c",
+    "src/python/kirlia/simulator/bridge.cjs": "b27ec199f8282a737dde32d8bcb3cc7f2519ca0d9b740221ab22c2de11ec3f82"
+  },
+  "gate": {
+    "primary": "staged minus combined, roster-weighted, wins including fallback",
+    "secondary": "staged minus actor; compare all four stock arms on complete common blocks",
+    "uncertainty": "paired roster bootstrap only with at least six independently selected roster IDs",
+    "adoption": "do not promote unless all six paired, lower 95% bound positive, no worsening first-legal fallback, no stale or illegal decisions; still requires replication vs other opponents and hardware",
+    "scope": "fixed defensive opponent, one predeclared seed and two seats per synthetic roster; not human or instrumented device play"
+  }
+}

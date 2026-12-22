@@ -1,0 +1,19 @@
+{
+  "protocol": "offline-clock-v1",
+  "contract_sha256": "8797002aac1c4f9ffd083ed62ce62334e3b9e29bb3d317d68700a39620829242",
+  "baseline": "452e6148858a842d372a2b5a23662c125fcffe17",
+  "panel_sha256": "c812a4fbc4789b0fb35172ca0cc453105061fdc5edc68dda89a069ee2e270fb3",
+  "manifest_sha256": "2a655a6b317c52f9178e95535719959a63e8d4c43df0e3eb7ac42742d62eecd5",
+  "model_id": "e00e55cd0209c76d26ad1ef267d872f018de4468ccc711c42a5fa9a2dcd11fc1",
+  "simulator_revision": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "engine_hash": "dcb724553d09b803416bdb8903a49225fc56e4efa35f36464e614ba4ffbed4d2",
+  "policy_module_sha256": "fce6ac730e14f2329998abbbd010341706c102a88fb45f287d55e2927b75a02c",
+  "python_forecast_sha256": "171b4a8f57196e0f2ac61b779c2d3105c227fc6bdc7514b8698ff2e62f144f92",
+  "split": "holdout",
+  "deadline_ms": 5000,
+  "budget": 8192,
+  "seconds_remaining": 18,
+  "adapter_timeout_ms": 60000,
+  "warm_mode": "fixed-development-probe-and-warmed-policy-workers",
+  "opponent": "defensive"
+}
