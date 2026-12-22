@@ -1,16 +1,19 @@
 """Independent evidence and battle-state checks for M-D doubles."""
+import json
 from pathlib import Path
+from types import SimpleNamespace
 from unittest import TestCase, skipUnless
 
 from kirlia.advisor import LiveAdvisor
-from kirlia.md_live import MDAdvisor
+from kirlia.engine.catalog import load_catalog
+from kirlia.md_live import MDAdvisor, MDField
 from kirlia.server import practice_sheet
 from kirlia.simulator.client import MD_FORMAT, SimulatorClient
 from test_manual_session import screen
 
 ROOT=Path(__file__).resolve().parents[2]
 DB=ROOT/'out/champions-md.db'
-BUNDLE=ROOT/'out/engine/md/audit-v2/validated/models'
+SOURCES=ROOT/'tests/fixtures/engine/sources.json'
 
 
 @skipUnless(DB.exists(),'M-D database required')
@@ -89,8 +92,9 @@ class EvidenceTests(TestCase):
         self.assertFalse(regice['item_active'])
 
 
-@skipUnless(BUNDLE.is_dir() and DB.exists(),'M-D models required')
+@skipUnless((ROOT/'out/engine/md/upstream/dist/sim/index.js').is_file(),'M-D simulator required')
 class TacticalTests(TestCase):
+    @skipUnless(DB.exists(), 'M-D database required')
     def test_preview_stress_archetypes(self):
         cases={
             'snow':['regieleki','froslass','regice','heatran','basculegion','scrafty'],
@@ -104,7 +108,13 @@ class TacticalTests(TestCase):
             'defensive':['milotic','sinistcha','heatran','rillaboom','corviknight','scrafty'],
         }
         with SimulatorClient(format=MD_FORMAT) as client:
-            a=MDAdvisor(DB,client,BUNDLE)
+            # Preview uses the distributed frozen preview weights and field
+            # evidence, not the separately generated execution-model bundle.
+            a=MDAdvisor.__new__(MDAdvisor)
+            LiveAdvisor.__init__(a,DB)
+            c=load_catalog(json.loads(SOURCES.read_text())['rules'], SOURCES)
+            a.policy_status=client.request('policy-status')
+            a.planner=SimpleNamespace(client=client,tournaments=MDField(c))
             six=client.validate(practice_sheet()['paste'])['team']
             a.configure(dict(own_team=six))
             for expected,foe in cases.items():

@@ -3,12 +3,31 @@ from itertools import combinations
 
 SETTERS={'snowwarning':'snow','drizzle':'rain','sandstream':'sand','drought':'sun',
          'snow':'snow','snowscape':'snow','raindance':'rain','sandstorm':'sand','sunnyday':'sun'}
-BENEFITS={'slushrush':'snow','swiftswim':'rain','sandrush':'sand','chlorophyll':'sun','solarpower':'sun'}
-WEATHER_ATTACK={'snow':'Ice','rain':'Water','sand':'Ground','sun':'Fire'}
+WEATHER_BALL={'snow':'Ice','rain':'Water','sand':'Rock','sun':'Fire'}
 TERRAIN={'psychicsurge':'Psychic Terrain','grassysurge':'Grassy Terrain',
          'electricsurge':'Electric Terrain','mistysurge':'Misty Terrain'}
 SETUP={'swordsdance','nastyplot','calmmind','dragondance','irondefense','bulkup','shellsmash','stockpile'}
 STALL={'recover','roost','slackoff','shoreup','synthesis','substitute','leechseed'}
+
+
+def attack_profile(catalog, field, mon, types, moves, weather):
+    """Possible coverage, not a prediction of a move or an in-game damage roll."""
+    power={t:1 for t in types}
+    for m in moves:
+        info=catalog['moves'][m]
+        rate=field.frequency(mon,m) or 0
+        if info['category']=='Status' or rate<.20:
+            continue
+        if m=='weatherball' and weather:
+            for w in weather:
+                t=WEATHER_BALL[w]
+                power[t]=max(power.get(t,0),.55+min(.3,rate*.45))
+        elif info.get('basePower',0)>=75:
+            power[info['type']]=max(power.get(info['type'],0),.55+min(.3,rate*.45))
+    # A weather speed ability cannot add an attacking type or boost its damage.
+    return {t:weight*(1.4 if ('sun' in weather and t=='Fire' or
+                 'rain' in weather and t=='Water') else 1)
+            for t,weight in power.items()}
 
 
 def validate_preview(advisor, foe, plan):
@@ -56,18 +75,7 @@ def validate_preview(advisor, foe, plan):
         if combo or weather:
             weight+=.85
         for mon,(species,types,abilities,moves) in zip(members,rows):
-            power={t:1 for t in types if t!='Normal'}
-            for weather_name in weather:
-                t=WEATHER_ATTACK[weather_name]
-                if t in types or any(BENEFITS.get(a)==weather_name for a in abilities):
-                    power[t]=1.4
-            for m in moves:
-                info=catalog['moves'][m]
-                if info['category']!='Status' and info.get('basePower',0)>=75:
-                    rate=field.frequency(mon,m) or 0
-                    if rate>=.20:
-                        power[info['type']]=max(power.get(info['type'],0),.55+min(.3,rate*.45))
-            attacks[mon]=power
+            attacks[mon]=attack_profile(catalog,field,mon,types,moves,weather)
         pairs.append((members,weight,attacks,combo,screen,room,terrain,setup,defensive))
     if not pairs:
         return plan

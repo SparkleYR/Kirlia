@@ -27,6 +27,7 @@ jobs:
       - run: python tools/setup_simulator.py --regulation M-D
         env:
           GH_TOKEN: ${{ github.token }}
+      - run: python -m kirlia build-data --regulation M-D --output out/champions-md.db
       - run: npm run test:bridge
       - run: python -m unittest discover -s tests/python
         env:

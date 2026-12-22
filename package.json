@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "description": "Pinned build tools for Kirlia's Champions simulator bridge",
-  "engines": {"node": ">=22.18.0"},
+  "engines": {
+    "node": ">=22.18.0"
+  },
   "scripts": {
     "setup:simulator": "python tools/setup_simulator.py",
     "test:bridge": "node --test tests/js/*.test.cjs"
@@ -11,5 +13,8 @@
   "dependencies": {
     "esbuild": "0.25.0",
     "ts-chacha20": "1.2.0"
+  },
+  "devDependencies": {
+    "@smogon/calc": "0.12.0"
   }
 }

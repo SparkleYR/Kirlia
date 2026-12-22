@@ -375,6 +375,25 @@ function setSP(team,build){
    return {...m,evs}
  })
 }
+// Portable full-game control. Published sheets are packaged priors, NOT a
+// hidden test set. Select without reference to outcomes and keep team RNGs
+// attached to each team across the paired seat swap.
+if(process.argv[2]==='packed-panel'){
+ const {gunzipSync}=require('node:zlib')
+ const data=JSON.parse(gunzipSync(fs.readFileSync(path.join(__dirname,'../src/python/kirlia/resources/md-opponent-evidence.json.gz'))))
+ const used=new Set()
+ for(const [i,marker] of ['trickroom','drizzle','swordsdance'].entries()){
+   const ix=data.top_sheets.findIndex((team,k)=>!used.has(k)&&team.some(row=>row.slice(1).includes(marker)))
+   if(ix<0)throw Error('Missing roster for '+marker)
+   used.add(ix)
+   const team=data.top_sheets[ix].map(([species,ability,item,nature,...moves])=>({species,ability,item,nature:dex.natures.get(nature).name,moves,level:50}))
+   for(const policy of ['heuristic','aggressive','defensive','search']){
+     const build=i%2?'bulky':'fast', orderB=i%2?'3456':'auto'
+     record('packed-panel',{ix,marker,build},[ours,valid(setSP(team,build))],['auto',orderB],
+       ['actor',policy],range(policy==='search'?1:4,41500+i*33))
+   }
+ }
+}
 if(process.argv[2]==='control'){
  for(const order of ['1645','1642','2615'])for(let build=0;build<3;build++)
  record('replica',{build,orderA:order},[ours,foe(build)],[order,'1234'],['actor','actor'],range(80))

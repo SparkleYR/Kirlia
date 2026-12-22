@@ -340,6 +340,8 @@ class LivePlanner:
             result['analysis']['search']['clock_limited']=True
         if manual:
             result['analysis']['top_recommendations'] = model['recommendations']
+            result['analysis']['sampled_replies'] = [
+                dict(scenario=world['index'], responses=world['responses']) for world in model['scenarios']]
             result['analysis']['state_uncertainty'] = [
                 dict(side=side,species=mon,**record['pending_stat_change'])
                 for side,records in state.get('pokemon',{}).items() for mon,record in records.items()
@@ -456,6 +458,7 @@ class LivePlanner:
                 **({'preservation_bonus':save['bonus']} if save else {}),
                 **({'rollout_bonus':1.5*recommendation['continuation_value']} if 'continuation_value' in recommendation else {}),
                 'score': recommendation['score'], 'actions': actions, 'plan_kind':'joint',
+                'score_components':recommendation.get('score_components',{}),
                 'first_turn_mean':recommendation.get('mean'), 'first_turn_worst':recommendation.get('worst')})
         if not complete:
             result['warnings'].insert(0, {'level': 'info', 'text': 'Open each active Pokémon’s Fight menu or import its full set. Paired simulation needs confirmed moves for both slots.'})

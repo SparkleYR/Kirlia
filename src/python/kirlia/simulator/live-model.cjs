@@ -41,12 +41,14 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0) {
       side.pokemon.forEach((mon, slot) => {
         if (!mon) return;
         const row = slot<2 ? scenario[SIDES[index]][slot] : scenario.bench?.[SIDES[index]]?.[slot-2];
-        if (!row) {
+        const observed = row ? ledger.pokemon?.[SIDES[index]]?.[row.species] || {} : {};
+        if (!row || observed.fainted || observed.confirmed_faint || observed.hp === 0) {
+          // Hydrate an already-resolved faint without firing a second faint or
+          // switch-in event. The slot remains present for Showdown's pass command.
           mon.hp=0; mon.fainted=true; mon.isActive=false; mon.ability='noability';
           side.pokemonLeft--;
           return;
         }
-        const observed = ledger.pokemon?.[SIDES[index]]?.[row.species] || {};
         if (scenario.allow_mega?.[SIDES[index]]===false) {
           mon.canMegaEvo=mon.canMegaEvoX=mon.canMegaEvoY=null;
         }
@@ -234,7 +236,7 @@ function value(battle, knownFour={}) {
         threats.some(f=>m.getActionSpeed()>=f.getActionSpeed() && m.getActionSpeed()/2<f.getActionSpeed()));
       score += (crosses ? .11 : .045)*Math.min(3,remaining);
     }
-    if (knownFour.own) score+=coverageValue(side,battle.dex);
+    if (knownFour[SIDES[side.n]]) score+=coverageValue(side,battle.dex);
     if (side.sideConditions.reflect) score += .10;
     if (side.sideConditions.lightscreen) score += .10;
     if (side.sideConditions.auroraveil) score += .18;
@@ -576,23 +578,48 @@ function windReplies(battle,scenario,legal) {
 
 // Include threats that a generic damage shortlist misses, especially a
 // protected target buying its partner a knockout on the other side.
-function impact(battle,side,action,table) {
-  if (action.target_side==='ally' || !action.move) return 0;
+function damageCells(side,action,table) {
+  if (action.target_side==='ally' || !action.move) return [];
+  return table.filter(d=>d.side===side && d.actor===action.actor && d.move===action.move &&
+    d.available && (!action.target || d.target===action.target));
+}
+
+// Shortlist heuristic only. Combine landed damage before crediting a target's
+// remaining HP and a KO. For up to two attacks enumerate hit/miss alternatives;
+// this preserves the benefit of a second attack covering a miss. The existing
+// interval-crossing weight is a ranking heuristic, not a measured KO rate.
+function jointImpact(actions) {
+  const targets=new Map();
   let score=0;
-  for (const d of table) {
-    if (d.side!==side || d.actor!==action.actor || d.move!==action.move ||
-        !d.available || (action.target && d.target!==action.target)) continue;
-    const target=battle.sides[1-side].active.find(m=>m?.species.id===d.target);
-    const hp=target.hp/target.maxhp;
-    const accuracy=typeof d.accuracy==='number'?d.accuracy/100:1;
-    score+=accuracy*(Math.min(hp,(d.min+d.max)/2)+(d.min>=hp?1:d.max>=hp ? .45:0));
-    if (!d.safe_alternative) score-=.035;
+  for (const cells of actions) for (const cell of cells) {
+    if (!targets.has(cell.target)) targets.set(cell.target,[]);
+    targets.get(cell.target).push(cell);
+    if (!cell.safe_alternative) score-=.035;
+  }
+  for (const cells of targets.values()) {
+    const hp=cells[0].target_hp;
+    function credit(i,low,high,mass) {
+      if (!mass) return 0;
+      if (i===cells.length) return mass*(Math.min(hp,(low+high)/2)+(low>=hp?1:high>=hp?.45:0));
+      const d=cells[i], hit=typeof d.accuracy==='number'?d.accuracy/100:1;
+      return credit(i+1,low+d.min,high+d.max,mass*hit)+credit(i+1,low,high,mass*(1-hit));
+    }
+    score+=credit(0,0,0,1);
   }
   return score;
 }
 
+function impact(battle,side,action,table) {
+  return jointImpact([damageCells(side,action,table)]);
+}
+
 function tacticalPairs(battle,side,legal,table) {
-  const pairs=new Map();
+  const pairs=new Map(), cache=new Map();
+  const cells=a=>{
+    const key=[a.slot,a.move,a.target_side,a.target].join(':');
+    if (!cache.has(key)) cache.set(key,damageCells(side,a,table));
+    return cache.get(key);
+  };
   for (const cmd of legal) {
     const actions=choiceDetails(battle,side,cmd);
     if (actions.length!==2 || actions.some(a=>a.target_side==='ally')) continue;
@@ -617,7 +644,7 @@ function tacticalPairs(battle,side,legal,table) {
     else if (!side && actions.every(a=>a.target_side==='foe') && actions[0].target!==actions[1].target &&
              actions.every(a=>battle.dex.moves.get(a.move).category!=='Status')) group='split '+actions[0].target;
     else continue;
-    const score=actions.reduce((s,a)=>s+impact(battle,side,a,table)+(a.mega ? .05:0),0);
+    const score=jointImpact(actions.map(cells)) + .05*actions.filter(a=>a.mega).length;
     if (!pairs.has(group) || pairs.get(group).score<score) pairs.set(group,{cmd,score});
   }
   return [...pairs.values()].sort((a,b)=>b.score-a.score).map(p=>p.cmd);
@@ -631,6 +658,25 @@ function replyWeight(battle,scenario,action,table) {
     if (table.some(d=>!d.side && d.available && d.target===action.actor && d.max>=mon.hp/mon.maxhp)) weight*=3;
   } else weight*=.65+impact(battle,1,action,table);
   return weight;
+}
+
+// An observed move preference is not a separate prior for each legal target.
+// Split a joint intent's evidence among its screened target/bench alternatives.
+// Keep the strongest contextual support for the intent, so adding a weak or
+// equivalent alternative cannot multiply that support.
+function replyWeights(responses, actionWeight) {
+  const intents=new Map(), weights=new Map();
+  for (const response of responses) {
+    const key=JSON.stringify(response.actions.map(a=>[a.slot,a.move||a.kind,a.mega||null]));
+    const raw=response.actions.reduce((total,a)=>total*actionWeight(a),1);
+    if (!intents.has(key)) intents.set(key,[]);
+    intents.get(key).push([response.choice,raw]);
+  }
+  for (const rows of intents.values()) {
+    const total=rows.reduce((sum,r)=>sum+r[1],0), peak=Math.max(...rows.map(r=>r[1]));
+    for (const [choice,raw] of rows) weights.set(choice,total ? peak*raw/total : 0);
+  }
+  return weights;
 }
 
 function guardAlternatives(battle,commands,table) {
@@ -797,9 +843,10 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
     if (!joint || !scenarios.every(s=>s.own.every(mon=>mon.moves.length))) continue;
     const battle=createPosition(owner,scenario,ledger,scenarioIndex);
     try {
-      const weights=new Map(all[scenarioIndex].responses.map(response=>[response.choice,
-        response.actions.reduce((w,action)=>w*(manual ? replyWeight(battle,scenario,action,all[scenarioIndex].damage) :
-          action.kind==='switch' ? .15 : scenario.opponent[action.slot].move_weights?.[action.move] ?? 1),1)]));
+      const weights=replyWeights(all[scenarioIndex].responses,action=>
+        manual ? replyWeight(battle,scenario,action,all[scenarioIndex].damage) :
+        action.kind==='switch' ? .15 : scenario.opponent[action.slot].move_weights?.[action.move] ?? 1);
+      for (const response of all[scenarioIndex].responses) response.relative_weight=weights.get(response.choice);
       const start = value(battle,scenario.known_four);
       for (const key of common) {
         const row=screen.commands.get(key);
@@ -1005,7 +1052,15 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
       search.refined_candidates++;
     }
   }
-  for (const row of finalists) row.score-=risk(row);
+  for (const row of finalists) {
+    row.score_components = {
+      simulated_position:row.score, tactical_adjustment:-risk(row),
+      actor:policy?.active ? .10*Math.sqrt(row.actor_weight/policy.peak) : 0,
+      preservation:policy?.active ? row.preservation?.bonus || 0 : 0,
+      rollout:policy?.active ? 1.5*(row.continuation_value || 0) : 0,
+    };
+    row.score-=risk(row);
+  }
   if (policy?.active) for (const row of finalists) {
     row.search_score=row.score;
     row.score+=bonus(row);
@@ -1039,6 +1094,7 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
   search.candidate_evidence=candidate_evidence;
   search.candidate_counts=candidate_counts;
   search.rejected_examples=rejected_examples;
+  search.reply_weight_kind='Relative weights among screened replies, not calibrated probabilities.';
   return {backend:'Pokemon Showdown Champions',scenarios:all,recommendations,search,policy,
     limitations:['Finite joint-action shortlist and heuristic position values. Up to six live lines receive bounded two-turn refinement. Fully accounted endgames with a lone survivor and no reserves use up to two further fixed-policy turns.',
       'Assumed sets and stat points are counterfactuals, not hidden game information.',
@@ -1097,4 +1153,4 @@ function checkOpenings(owner, {teams, lineups}) {
   } finally {root.destroy();}
 }
 
-module.exports = {analyzeLive,createPosition,value,sharedFollowups,checkOpenings};
+module.exports = {analyzeLive,createPosition,value,sharedFollowups,checkOpenings,jointImpact,replyWeights};

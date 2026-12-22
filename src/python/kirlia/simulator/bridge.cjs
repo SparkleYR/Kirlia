@@ -270,7 +270,7 @@ class Simulator {
       format: fields(this.format(), ['id', 'name', 'mod', 'gameType', 'ruleset']),
       species,
       moves: dex.moves.all().filter(item => item.exists && !item.isNonstandard).map(item => ({
-        ...fields(item, ['id', 'name', 'num', 'type', 'category', 'basePower', 'accuracy', 'priority', 'target', 'flags', 'boosts', 'secondary', 'secondaries', 'status', 'volatileStatus', 'sideCondition', 'weather', 'terrain', 'drain', 'recoil', 'heal', 'self', 'critRatio']),
+        ...fields(item, ['id', 'name', 'num', 'type', 'category', 'basePower', 'accuracy', 'priority', 'target', 'flags', 'boosts', 'secondary', 'secondaries', 'status', 'volatileStatus', 'sideCondition', 'pseudoWeather', 'weather', 'terrain', 'drain', 'recoil', 'heal', 'self', 'critRatio']),
         base_pp: item.pp, battle_pp: dex.data.Scripts.calculatePP(item), callbacks: callbacks(item),
       })),
       items: dex.items.all().filter(item => item.exists && !item.isNonstandard).map(item => ({...fields(item, ['id', 'name', 'num', 'megaStone', 'megaEvolves', 'isBerry']), callbacks: callbacks(item)})),

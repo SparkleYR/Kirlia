@@ -126,15 +126,26 @@ class EffectReducer:
         if field in SIDE_TIMERS and move.get('target')=='allySide':
             if not ledger.sides[side].get(field):
                 ledger.effect(field,side,list(SIDE_TIMERS[field]),source='inferred from move execution')
-                self.pending[since]=('side',side,field)
+                self.pending[since]=(ledger.sides[side], field, None, ledger.sides[side][field])
                 self.log(ledger,field,'inferred from move execution',side=side,actor=actor)
         elif field in FIELD_TIMERS or field in WEATHER or field in TERRAIN:
             key_='weather' if field in WEATHER else 'terrain' if field in TERRAIN else field
-            if not ledger.field.get(key_):
-                length=FIELD_TIMERS.get(field,(5,8))
-                ledger.effect(field,duration=list(length),source='inferred from move execution')
-                self.pending[since]=('field',key_,field)
-                self.log(ledger,field,'inferred from move execution',side=side,actor=actor)
+            previous = ledger.field.get(key_)
+            toggle = field in ('trickroom', 'magicroom', 'wonderroom')
+            if not previous or previous['id'] != field or toggle:
+                if toggle and previous:
+                    # If the prior timer straddles expiry, OCR cannot establish
+                    # which direction the room toggled. Wait for a start/end banner.
+                    if previous.get('remaining') and previous['remaining'][0] == 0:
+                        return
+                    ledger.field[key_] = None
+                else:
+                    length = (self.field_window(ledger, advisor, field)
+                              if field in EXTENDERS else list(FIELD_TIMERS[field]))
+                    ledger.effect(field,duration=length,source='inferred from move execution')
+                self.pending[since] = (ledger.field, key_, previous, ledger.field[key_])
+                self.log(ledger,field,'inferred from move execution',side=side,actor=actor,
+                         transition='end' if ledger.field[key_] is None else 'start')
         boosts = move.get('self',{}).get('boosts') or (move.get('boosts') if move.get('target')=='self' and not move.get('callbacks') else None)
         if boosts:
             record=ledger.mon(side,actor)
@@ -177,6 +188,9 @@ class EffectReducer:
         self.boost(ledger,side,host,COMBAT_STATS,2,effect='commander',evidence=pair['source'])
 
     def expire(self, ledger, side, effect, container):
+        for command, (group, name, _, _) in list(self.pending.items()):
+            if group is container and name == effect:
+                del self.pending[command]
         container[effect]=None
         self.log(ledger,effect,'observed expiry',side=side)
 
@@ -186,22 +200,30 @@ class EffectReducer:
         confirmed=[]
         possible=[]
         for side,roster in (('own',advisor.own_team),('opponent',advisor.opponent_team)):
+            active = set(ledger.slots[side].values())
             for mon in roster:
                 form=ledger.forms[side].get(mon,mon)
-                record=advisor.known[side].get(form,{})
+                if len(active)==2 and not {mon,form} & active:
+                    continue
+                record=(side,form)
+                known=advisor.known[side].get(form,{})
                 options={key(v) for v in advisor.data['species'][form]['abilities'].values()}
-                if record.get('ability')==ability:
+                if known.get('ability')==ability:
                     confirmed.append(record)
-                if ability in options and (not record.get('ability') or record['ability']==ability):
+                if ability in options and (not known.get('ability') or known['ability']==ability):
                     possible.append(record)
         prior=ledger.reducer.last
-        if prior and prior[0]==ledger.turn and prior[3] in {name,'snowscape','chillyreception'}:
-            record=advisor.known[prior[1]].get(prior[2],{})
+        if prior and prior[0]==ledger.turn and (prior[3]==name or name=='snow' and prior[3] in {'snowscape','chillyreception'}):
+            side,mon=prior[1:3]
+            actor=(side,ledger.forms[side].get(mon,mon))
         elif len(possible)==len(confirmed)==1:
-            record=confirmed[0]
+            actor=confirmed[0]
         else:
-            record={}
-        held=record.get('item')
+            return [5,8]
+        side,mon=actor
+        if ledger.mons[side].get(mon,{}).get('item_active') is False:
+            return [5,5]
+        held=advisor.known[side].get(mon,{}).get('item')
         return [8,8] if held==item else [5,5] if held else [5,8]
 
     def read(self, ledger, advisor, text):
@@ -237,14 +259,15 @@ class EffectReducer:
         if ('nothappen' in compact or 'butitfailed' in compact or 'protecteditselffrom' in compact or
                 'attackmissed' in compact or 'avoidedtheattack' in compact or 'noeffect' in compact
                 or 'doesntaffect' in compact) and last:
-            pending=self.pending.pop(last,None)
-            if pending and ('failed' in compact or 'nothappen' in compact):
-                scope,where,fx=pending
-                group=ledger.sides[where] if scope=='side' else ledger.field
-                name=fx if scope=='side' else where
-                if (group.get(name) or {}).get('source')=='inferred from move execution':
-                    group[name]=None
-                    self.log(ledger,fx,'inference cancelled by failure',side=last[1])
+            if 'failed' in compact or 'nothappen' in compact:
+                pending = self.pending.pop(last, None)
+                if pending:
+                    group, name, previous, proposed = pending
+                    # A later direct observation wins over an inferred effect.
+                    if group.get(name) is proposed and (proposed is None or
+                            proposed.get('source') == 'inferred from move execution'):
+                        group[name] = previous
+                        self.log(ledger,last[3],'inference cancelled by failure',side=last[1])
             r=ledger.mon(last[1],last[2])
             if (r.get('pending_stat_change') or {}).get('move')==last[3]:
                 r['pending_stat_change']['reason']='Failure or target avoidance observed. Spread result may be partial.'
@@ -339,7 +362,9 @@ class EffectReducer:
                 ledger.effect(name,duration=[5,5] if mega else self.field_window(ledger,advisor,name),source='observed effect banner')
                 return True
             if key(end) in compact:
-                self.expire(ledger,None,'weather',ledger.field);return True
+                if (ledger.field.get('weather') or {}).get('id') == name:
+                    self.expire(ledger,None,'weather',ledger.field)
+                return True
             if key(continued) in compact:
                 if not ledger.field['weather'] or ledger.field['weather']['id']!=name:
                     ledger.effect(name,source='observed weather upkeep; remaining duration unknown')
@@ -348,7 +373,9 @@ class EffectReducer:
             if key(start) in compact:
                 ledger.effect(name,duration=self.field_window(ledger,advisor,name),source='observed effect banner');return True
             if key(end) in compact:
-                self.expire(ledger,None,'terrain',ledger.field);return True
+                if (ledger.field.get('terrain') or {}).get('id') == name:
+                    self.expire(ledger,None,'terrain',ledger.field)
+                return True
         if 'twistedthedimensions' in compact:
             ledger.effect('trickroom',duration=[5,5],source='observed effect banner');return True
         if 'dimensionsreturnedtonormal' in compact:

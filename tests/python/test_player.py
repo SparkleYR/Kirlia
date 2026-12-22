@@ -264,16 +264,17 @@ class TestPlayerAPI(unittest.TestCase):
     @classmethod
     def tearDownClass(cls):
         cls.server.shutdown();cls.server.server_close();cls.service.close();cls.thread.join();cls.directory.cleanup()
-    def request(self,path,payload=None):
+    def request(self,path,payload=None,timeout=10):
         request=Request(f'http://127.0.0.1:{self.port}'+path,data=json.dumps(payload).encode() if payload is not None else None,
             headers={'Content-Type':'application/json'})
-        with urlopen(request,timeout=10) as response:return json.load(response)
+        with urlopen(request,timeout=timeout) as response:return json.load(response)
     def test_opening_check_runs_four_cells_without_mutating_profile(self):
         profile = self.request('/api/player')
         plan = self.service.builder.public_plan()['plans'][0]
         field = self.service.builder.field[0]['team']
         run = self.request('/api/team-builder/openings', {
-            'own_team_text':plan['export_text'], 'opponent_team':[r['species'] for r in field]})
+            'own_team_text':plan['export_text'], 'opponent_team':[r['species'] for r in field]},
+            timeout=45)  # This endpoint allows a 30-second simulator RPC after validation.
         self.assertEqual({(c['own'],c['foe']) for c in run['cells']}, {(0,0),(0,1),(1,0),(1,1)})
         self.assertIn(run['recommended'], (0,1))
         for cell in run['cells']:

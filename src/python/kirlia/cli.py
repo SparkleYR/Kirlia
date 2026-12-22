@@ -7,6 +7,7 @@ import random
 
 from .data import build_database
 from .simulator import SimulatorClient, SimulatorError
+from .simulator.client import FORMAT, MD_FORMAT
 from .strategy import recommend
 
 
@@ -22,7 +23,8 @@ def main(argv=None):
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("doctor", help="Check simulator revision and format")
     catalog = commands.add_parser("build-data", help="Atomically build resolved Champions SQLite data")
-    catalog.add_argument("--output", type=Path, default=Path("out/champions.db"))
+    catalog.add_argument("--output", type=Path, help="Default: out/champions.db (M-C) or out/champions-md.db (M-D)")
+    catalog.add_argument("--regulation", choices=("M-C","M-D"), default="M-C")
     validate = commands.add_parser("validate", help="Validate both teams in a scenario JSON")
     validate.add_argument("teams", type=Path)
     demo = commands.add_parser("battle", help="Run a seeded legal-action baseline battle")
@@ -52,11 +54,13 @@ def main(argv=None):
         serve(port=args.port, connect=args.connect, md_models=args.md_models)
         return 0
     try:
-        with SimulatorClient() as client:
+        format_id = MD_FORMAT if getattr(args,'regulation',None)=='M-D' else FORMAT
+        with SimulatorClient(format=format_id) as client:
             if args.command == "doctor":
                 result = client.metadata
             elif args.command == "build-data":
-                result = build_database(args.output, client=client)
+                output = args.output or Path("out/champions-md.db" if format_id == MD_FORMAT else "out/champions.db")
+                result = build_database(output, client=client)
             elif args.command == "validate":
                 result = [client.validate(team) for team in load_teams(args.teams)]
             else:
