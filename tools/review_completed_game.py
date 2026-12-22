@@ -1,0 +1,68 @@
+"""Offline aggregate state review of completed M-D game(s); no inference or device.
+
+Reconciles positive OCR evidence against each recorded first fight board.
+Default output contains counts only. Optional order review uses species and move
+labels, not player names or raw OCR. Does not alter input.
+"""
+import argparse
+from copy import deepcopy
+import json
+from types import SimpleNamespace
+from kirlia.advisor import LiveAdvisor
+from kirlia.battle_state import BattleLedger
+try:
+    from .completed_replay_state import Evidence, completed_journal, counts
+    from .postgame_order_evidence import OrderReview
+except ImportError:
+    from completed_replay_state import Evidence, completed_journal, counts
+    from postgame_order_evidence import OrderReview
+
+
+def review(path, data, review_order=False):
+    state = Evidence(data)
+    order = OrderReview(data) if review_order else None
+    repaired, windows = set(), []
+    seen = set()
+    with completed_journal(path) as f:
+        for line in f:
+            row = json.loads(line)
+            state.feed(row)
+            if order:order.feed(row)
+            view = row.get('observation') or {}
+            if view.get('controls',{}).get('choice')!='fight_or_switch':
+                continue
+            snap = view['battle_state']
+            turn = snap['turn']
+            if turn in seen or not turn or not all(view['active'].values()):
+                continue
+            seen.add(turn)
+            ledger = BattleLedger()
+            ledger.turn = turn
+            ledger.forms = deepcopy(snap['forms'])
+            ledger.mons = deepcopy(snap['pokemon'])
+            ledger.slots = {s:{m['slot']:m['species'] for m in members
+                               if m.get('slot') in (0,1) and m.get('species')}
+                            for s,members in view['active'].items()}
+            # Note updates are intentionally not persisted by this aggregate CLI.
+            detached = SimpleNamespace(data=data,ledger=ledger,note=lambda *args,**kwargs:None)
+            changes = state.apply(detached)
+            repaired.update(changes)
+            windows.append({'turn':turn,'changes':counts(changes)})
+    result=dict(measurement='archived board versus prior corroborated evidence, not battle outcomes',
+                decision_turns=len(windows),unique_disagreements=counts(repaired),windows=windows)
+    if order:result['order_review']=order.report()
+    return result
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--database',required=True)
+    p.add_argument('--order-review',action='store_true',help='Include local postgame species/move labels, not player identities')
+    p.add_argument('trace',nargs='+')
+    args = p.parse_args()
+    data = LiveAdvisor(args.database).data
+    print(json.dumps([review(path,data,args.order_review) for path in args.trace],indent=2))
+
+
+if __name__=='__main__':
+    main()

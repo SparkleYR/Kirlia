@@ -103,6 +103,8 @@ Game frames, OCR diagnostics and the most recent recognized phase frames stay in
 
 ## Research and audited data
 
+[Review a completed M-D recording](docs/MD_COMPLETED_REPLAY_REVIEW.md): verify Mega form, mirrored switch-in and Protect evidence; compare conditional damage and inspect the paired offline benchmark. No changes to the phone service or default strategy.
+
 The **Your next competitive team** section defaults to **My box · no new recruits**: species are constrained to the saved collection, while current M-C tournament/usage evidence guides sets and public sources supply item acquisition/prices. No shop/stat scan is required. The proposed six changes with the box, budget, pinned core and opposing roster. The [earlier box build](docs/CURRENT_BOX_TEAM.md) is a historical example. Add acquired Pokémon by name to automatically recompute; trial-only entries are excluded. Account scanning remains off by default.
 
 The builder keeps item/species clauses, limits the default proposal to one Mega stone, preserves roster diversity during search and avoids unsupported field-dependent sets or Choice Scarf with Protect/setup. The score is a role/typing/evidence heuristic, not a win rate. The [unrestricted public-meta reference](docs/PUBLIC_META_BUILD.md) remains available as a separate mode. Save a target without changing current-team facts; after building the exact sets in game, explicitly confirm them to supply own-set knowledge to live advice. Nothing is bought or applied to the phone. A contradictory complete move menu still needs repeat confirmation before replacing a saved set.

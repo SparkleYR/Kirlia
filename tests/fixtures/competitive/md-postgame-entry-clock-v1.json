@@ -1,0 +1,17 @@
+{
+  "protocol": "postgame-entry-clock-v1",
+  "base": "9cc6c2f8b94f35c97bb8af0624d120b7324980c6",
+  "panel_sha256": "c812a4fbc4789b0fb35172ca0cc453105061fdc5edc68dda89a069ee2e270fb3",
+  "model_id": "e00e55cd0209c76d26ad1ef267d872f018de4468ccc711c42a5fa9a2dcd11fc1",
+  "manifest_sha256": "2a655a6b317c52f9178e95535719959a63e8d4c43df0e3eb7ac42742d62eecd5",
+  "simulator": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "rosters": ["tailwind-clock-3","priority-clock-2","snow-clock-3","redirection-clock-3"],
+  "seed": 62401,
+  "seats": [1,2],
+  "arms": ["reference","entry"],
+  "deadline_ms": 5000,
+  "budget": 8192,
+  "primary": "Terminal wins including fallback choices; all paired cells, cluster by roster.",
+  "projection": "Previously unseen opponent entry on preceding turn, now active, no observed action so far: do not count the switch as the actor's first move. No true opposing sheet or future log is supplied.",
+  "limits": "Independent synthetic rosters unused in prior 168 scored games; fixed practice preview and fixed defensive opponent. Tests a public-log analogue of the entry repair, not OCR, hidden-speed inference, preview, retraining or the entire live advisor."
+}

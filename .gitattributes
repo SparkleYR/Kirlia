@@ -30,3 +30,7 @@ docs/evidence/** text eol=lf
 
 # Sealed offline strategy factorial contract is distributed by byte hash.
 tests/fixtures/competitive/md-strategy-factorial*.json text eol=lf
+
+# Byte-pinned completed-replay experiment contract.
+tests/fixtures/competitive/md-postgame-entry-clock-v1.json text eol=lf
+docs/evidence/postgame-entry-v1.jsonl.gz -text
