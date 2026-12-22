@@ -1,0 +1,4379 @@
+{
+  "metadata": {
+    "schema": 1,
+    "format": "gen9championsvgc2026regmd",
+    "simulator_revision": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+    "baseline": "a3ee7d64d377d94a4fff1d94ed990c05056df3db",
+    "provenance": "Synthetic novel sixes assembled without seeing outcomes from registered public-prior sets; not new human plays or proof of no overlap with private training data.",
+    "selection": "Fixed core templates and split before policy outcomes; deterministic frequency ranking + item clause + pinned validator.",
+    "sources": {
+      "field_sha256": "f20b381b1f40d2f4ac2bc96de582042e416e2b9d830fe29d7b3dacec535364c5",
+      "public_sha256": "f75f953965dcdf9004707b72fc2e2c1126f0348d6b1daad1904fecf2856c5928",
+      "practice_sha256": "647279571aca882db3ff91624dc139c6289593a61e1d2ee85f5a9e47debeb2b0"
+    }
+  },
+  "seeds": [
+    51521,
+    51583,
+    51607,
+    51679
+  ],
+  "rosters": [
+    {
+      "id": "trick-room-1",
+      "archetype": "trick-room",
+      "split": "development",
+      "team": [
+        {
+          "species": "Farigiraf",
+          "ability": "Armor Tail",
+          "item": "Sitrus Berry",
+          "nature": "Calm",
+          "moves": [
+            "Helping Hand",
+            "Protect",
+            "Psychic",
+            "Trick Room"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Torkoal",
+          "ability": "Drought",
+          "item": "Charcoal",
+          "nature": "Quiet",
+          "moves": [
+            "Earth Power",
+            "Eruption",
+            "Protect",
+            "Weather Ball"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "ability": "Defiant",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Protect",
+            "Sucker Punch",
+            "Swords Dance"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Primarina",
+          "ability": "Liquid Voice",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Arcanine",
+          "ability": "Intimidate",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Extreme Speed",
+            "Flare Blitz",
+            "Snarl",
+            "Wild Charge"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Gliscor",
+          "ability": "Poison Heal",
+          "item": "Toxic Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Dual Wingbeat",
+            "High Horsepower",
+            "Protect",
+            "Tailwind"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "arcanine/farigiraf/gliscor/kingambit/primarina/torkoal",
+      "required_tags": [
+        "farigiraf+trickroom",
+        "torkoal",
+        "kingambit",
+        "primarina",
+        "arcanine",
+        "gliscor"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "trick-room-2",
+      "archetype": "trick-room",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Hatterene",
+          "ability": "Magic Bounce",
+          "item": "Life Orb",
+          "nature": "Quiet",
+          "moves": [
+            "Dazzling Gleam",
+            "Expanding Force",
+            "Protect",
+            "Trick Room"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Indeedee-F",
+          "ability": "Psychic Surge",
+          "item": "Rocky Helmet",
+          "nature": "Bold",
+          "moves": [
+            "Follow Me",
+            "Helping Hand",
+            "Protect",
+            "Psychic"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Armarouge",
+          "ability": "Weak Armor",
+          "item": "Weakness Policy",
+          "nature": "Modest",
+          "moves": [
+            "Armor Cannon",
+            "Aura Sphere",
+            "Endure",
+            "Expanding Force"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Rhyperior",
+          "ability": "Lightning Rod",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Heavy Slam",
+            "High Horsepower",
+            "Ice Punch",
+            "Rock Slide"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Scrafty",
+          "ability": "Intimidate",
+          "item": "Chople Berry",
+          "nature": "Careful",
+          "moves": [
+            "Coaching",
+            "Fake Out",
+            "Knock Off",
+            "Taunt"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Conkeldurr",
+          "ability": "Guts",
+          "item": "Flame Orb",
+          "nature": "Brave",
+          "moves": [
+            "Close Combat",
+            "Detect",
+            "Facade",
+            "Knock Off"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "armarouge/conkeldurr/hatterene/indeedeef/rhyperior/scrafty",
+      "required_tags": [
+        "hatterene+trickroom",
+        "indeedeef+followme",
+        "armarouge",
+        "rhyperior",
+        "scrafty",
+        "conkeldurr"
+      ],
+      "build": "bulky",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "trick-room-3",
+      "archetype": "trick-room",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Sinistcha",
+          "ability": "Hospitality",
+          "item": "Occa Berry",
+          "nature": "Calm",
+          "moves": [
+            "Life Dew",
+            "Matcha Gotcha",
+            "Rage Powder",
+            "Trick Room"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Conkeldurr",
+          "ability": "Guts",
+          "item": "Flame Orb",
+          "nature": "Brave",
+          "moves": [
+            "Close Combat",
+            "Detect",
+            "Facade",
+            "Knock Off"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Slowbro",
+          "ability": "Oblivious",
+          "item": "Leftovers",
+          "nature": "Relaxed",
+          "moves": [
+            "Ice Beam",
+            "Psychic",
+            "Scald",
+            "Trick Room"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Camerupt",
+          "ability": "Solid Rock",
+          "item": "Cameruptite",
+          "nature": "Quiet",
+          "moves": [
+            "Ancient Power",
+            "Earth Power",
+            "Heat Wave",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "ability": "Defiant",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Protect",
+            "Sucker Punch",
+            "Swords Dance"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Bellibolt",
+          "ability": "Electromorphosis",
+          "item": "Electric Seed",
+          "nature": "Relaxed",
+          "moves": [
+            "Muddy Water",
+            "Parabolic Charge",
+            "Soak",
+            "Sucker Punch"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "bellibolt/camerupt/conkeldurr/kingambit/sinistcha/slowbro",
+      "required_tags": [
+        "sinistcha+trickroom",
+        "conkeldurr",
+        "slowbro",
+        "camerupt",
+        "kingambit",
+        "bellibolt"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "tailwind-1",
+      "archetype": "tailwind",
+      "split": "development",
+      "team": [
+        {
+          "species": "Whimsicott",
+          "ability": "Prankster",
+          "item": "Focus Sash",
+          "nature": "Timid",
+          "moves": [
+            "Encore",
+            "Moonblast",
+            "Protect",
+            "Tailwind"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Garchomp",
+          "ability": "Rough Skin",
+          "item": "Garchompite Z",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Earth Power",
+            "Power Gem",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Gyarados",
+          "ability": "Intimidate",
+          "item": "Gyaradosite",
+          "nature": "Adamant",
+          "moves": [
+            "Crunch",
+            "Dragon Dance",
+            "Protect",
+            "Waterfall"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Pawmot",
+          "ability": "Iron Fist",
+          "item": "Assault Vest",
+          "nature": "Jolly",
+          "moves": [
+            "Close Combat",
+            "Double Shock",
+            "Fake Out",
+            "Ice Punch"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Heatran",
+          "ability": "Flash Fire",
+          "item": "Shuca Berry",
+          "nature": "Modest",
+          "moves": [
+            "Earth Power",
+            "Flash Cannon",
+            "Heat Wave",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Milotic",
+          "ability": "Competitive",
+          "item": "Sitrus Berry",
+          "nature": "Calm",
+          "moves": [
+            "Ice Beam",
+            "Icy Wind",
+            "Protect",
+            "Scald"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "garchomp/gyarados/heatran/milotic/pawmot/whimsicott",
+      "required_tags": [
+        "whimsicott+tailwind",
+        "garchomp",
+        "gyarados",
+        "pawmot",
+        "heatran",
+        "milotic"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "tailwind-2",
+      "archetype": "tailwind",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Talonflame",
+          "ability": "Gale Wings",
+          "item": "Sharp Beak",
+          "nature": "Jolly",
+          "moves": [
+            "Brave Bird",
+            "Flare Blitz",
+            "Protect",
+            "Tailwind"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Dragapult",
+          "ability": "Clear Body",
+          "item": "Life Orb",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Light Screen",
+            "Shadow Ball",
+            "Will-O-Wisp"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Gholdengo",
+          "ability": "Good as Gold",
+          "item": "Choice Specs",
+          "nature": "Modest",
+          "moves": [
+            "Make It Rain",
+            "Power Gem",
+            "Shadow Ball",
+            "Trick"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Primarina",
+          "ability": "Liquid Voice",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Krookodile",
+          "ability": "Intimidate",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Earthquake",
+            "Iron Head",
+            "Rock Slide",
+            "Throat Chop"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Scizor",
+          "ability": "Technician",
+          "item": "Choice Band",
+          "nature": "Adamant",
+          "moves": [
+            "Bug Bite",
+            "Bullet Punch",
+            "Close Combat",
+            "U-turn"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "dragapult/gholdengo/krookodile/primarina/scizor/talonflame",
+      "required_tags": [
+        "talonflame+tailwind",
+        "dragapult",
+        "gholdengo",
+        "primarina",
+        "krookodile",
+        "scizor"
+      ],
+      "build": "bulky",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "tailwind-3",
+      "archetype": "tailwind",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Pelipper",
+          "ability": "Drizzle",
+          "item": "Sitrus Berry",
+          "nature": "Modest",
+          "moves": [
+            "Hurricane",
+            "Tailwind",
+            "Weather Ball",
+            "Wide Guard"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Regidrago",
+          "ability": "Dragon's Maw",
+          "item": "Life Orb",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Dragon Energy",
+            "Earth Power",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "ability": "Defiant",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Iron Head",
+            "Kowtow Cleave",
+            "Low Kick",
+            "Sucker Punch"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Porygon-Z",
+          "ability": "Adaptability",
+          "item": "Choice Specs",
+          "nature": "Timid",
+          "moves": [
+            "Hyper Beam",
+            "Tri Attack",
+            "Trick",
+            "Volt Switch"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Venusaur",
+          "ability": "Chlorophyll",
+          "item": "Focus Sash",
+          "nature": "Modest",
+          "moves": [
+            "Leaf Storm",
+            "Protect",
+            "Sleep Powder",
+            "Sludge Bomb"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Lucario",
+          "ability": "Inner Focus",
+          "item": "Lucarionite Z",
+          "nature": "Timid",
+          "moves": [
+            "Aura Sphere",
+            "Detect",
+            "Flash Cannon",
+            "Nasty Plot"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "kingambit/lucario/pelipper/porygonz/regidrago/venusaur",
+      "required_tags": [
+        "pelipper+tailwind",
+        "regidrago",
+        "kingambit",
+        "porygonz",
+        "venusaur",
+        "lucario"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "rain-1",
+      "archetype": "rain",
+      "split": "development",
+      "team": [
+        {
+          "species": "Pelipper",
+          "ability": "Drizzle",
+          "item": "Sitrus Berry",
+          "nature": "Modest",
+          "moves": [
+            "Hurricane",
+            "Tailwind",
+            "Weather Ball",
+            "Wide Guard"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Basculegion",
+          "ability": "Swift Swim",
+          "item": "Choice Band",
+          "nature": "Jolly",
+          "moves": [
+            "Aqua Jet",
+            "Flip Turn",
+            "Last Respects",
+            "Wave Crash"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Archaludon",
+          "ability": "Stamina",
+          "item": "Assault Vest",
+          "nature": "Calm",
+          "moves": [
+            "Dragon Pulse",
+            "Electro Shot",
+            "Flash Cannon",
+            "Snarl"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Raichu",
+          "ability": "Lightning Rod",
+          "item": "Raichunite Y",
+          "nature": "Timid",
+          "moves": [
+            "Fake Out",
+            "Focus Blast",
+            "Protect",
+            "Zap Cannon"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Toxicroak",
+          "ability": "Dry Skin",
+          "item": "Focus Sash",
+          "nature": "Jolly",
+          "moves": [
+            "Close Combat",
+            "Fake Out",
+            "Poison Jab",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Scizor",
+          "ability": "Technician",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Bug Bite",
+            "Bullet Punch",
+            "Dual Wingbeat",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "archaludon/basculegion/pelipper/raichu/scizor/toxicroak",
+      "required_tags": [
+        "pelipper+drizzle",
+        "basculegion+swiftswim",
+        "archaludon",
+        "raichu",
+        "toxicroak",
+        "scizor"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "rain-2",
+      "archetype": "rain",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Politoed",
+          "ability": "Drizzle",
+          "item": "Mystic Water",
+          "nature": "Modest",
+          "moves": [
+            "Ice Beam",
+            "Muddy Water",
+            "Protect",
+            "Weather Ball"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Beartic",
+          "ability": "Swift Swim",
+          "item": "Choice Band",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Earthquake",
+            "Icicle Crash",
+            "Liquidation"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Archaludon",
+          "ability": "Stamina",
+          "item": "Assault Vest",
+          "nature": "Calm",
+          "moves": [
+            "Dragon Pulse",
+            "Electro Shot",
+            "Flash Cannon",
+            "Snarl"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Toxicroak",
+          "ability": "Dry Skin",
+          "item": "Focus Sash",
+          "nature": "Jolly",
+          "moves": [
+            "Close Combat",
+            "Fake Out",
+            "Poison Jab",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Gyarados",
+          "ability": "Intimidate",
+          "item": "Gyaradosite",
+          "nature": "Adamant",
+          "moves": [
+            "Crunch",
+            "Dragon Dance",
+            "Protect",
+            "Waterfall"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Raichu",
+          "ability": "Lightning Rod",
+          "item": "Raichunite Y",
+          "nature": "Timid",
+          "moves": [
+            "Fake Out",
+            "Focus Blast",
+            "Protect",
+            "Zap Cannon"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "archaludon/beartic/gyarados/politoed/raichu/toxicroak",
+      "required_tags": [
+        "politoed+drizzle",
+        "beartic+swiftswim",
+        "archaludon",
+        "toxicroak",
+        "gyarados",
+        "raichu"
+      ],
+      "build": "bulky",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "rain-3",
+      "archetype": "rain",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Pelipper",
+          "ability": "Drizzle",
+          "item": "Sitrus Berry",
+          "nature": "Modest",
+          "moves": [
+            "Hurricane",
+            "Tailwind",
+            "Weather Ball",
+            "Wide Guard"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Basculegion",
+          "ability": "Swift Swim",
+          "item": "Choice Band",
+          "nature": "Jolly",
+          "moves": [
+            "Aqua Jet",
+            "Flip Turn",
+            "Last Respects",
+            "Wave Crash"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Palafin",
+          "ability": "Zero to Hero",
+          "item": "Mystic Water",
+          "nature": "Adamant",
+          "moves": [
+            "Haze",
+            "Jet Punch",
+            "Protect",
+            "Wave Crash"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Bellibolt",
+          "ability": "Electromorphosis",
+          "item": "Electric Seed",
+          "nature": "Relaxed",
+          "moves": [
+            "Muddy Water",
+            "Parabolic Charge",
+            "Soak",
+            "Sucker Punch"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Chesnaught",
+          "ability": "Bulletproof",
+          "item": "Chesnaughtite",
+          "nature": "Impish",
+          "moves": [
+            "Body Press",
+            "Iron Defense",
+            "Spiky Shield",
+            "Wood Hammer"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Tsareena",
+          "ability": "Queenly Majesty",
+          "item": "Choice Scarf",
+          "nature": "Jolly",
+          "moves": [
+            "Low Sweep",
+            "Power Whip",
+            "Triple Axel",
+            "Zen Headbutt"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "basculegion/bellibolt/chesnaught/palafin/pelipper/tsareena",
+      "required_tags": [
+        "pelipper+drizzle",
+        "basculegion+swiftswim",
+        "palafin",
+        "bellibolt",
+        "chesnaught",
+        "tsareena"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "sun-1",
+      "archetype": "sun",
+      "split": "development",
+      "team": [
+        {
+          "species": "Torkoal",
+          "ability": "Drought",
+          "item": "Charcoal",
+          "nature": "Quiet",
+          "moves": [
+            "Earth Power",
+            "Eruption",
+            "Protect",
+            "Weather Ball"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Venusaur",
+          "ability": "Chlorophyll",
+          "item": "Focus Sash",
+          "nature": "Modest",
+          "moves": [
+            "Leaf Storm",
+            "Protect",
+            "Sleep Powder",
+            "Sludge Bomb"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Armarouge",
+          "ability": "Weak Armor",
+          "item": "Weakness Policy",
+          "nature": "Modest",
+          "moves": [
+            "Armor Cannon",
+            "Aura Sphere",
+            "Endure",
+            "Expanding Force"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Primarina",
+          "ability": "Liquid Voice",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "ability": "Defiant",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Protect",
+            "Sucker Punch",
+            "Swords Dance"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Flygon",
+          "ability": "Levitate",
+          "item": "Choice Band",
+          "nature": "Adamant",
+          "moves": [
+            "Earthquake",
+            "Outrage",
+            "Rock Slide",
+            "Superpower"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "armarouge/flygon/kingambit/primarina/torkoal/venusaur",
+      "required_tags": [
+        "torkoal+drought",
+        "venusaur+chlorophyll",
+        "armarouge",
+        "primarina",
+        "kingambit",
+        "flygon"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "sun-2",
+      "archetype": "sun",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Charizard",
+          "ability": "Blaze",
+          "item": "Charizardite Y",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Solar Beam",
+            "Weather Ball"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Venusaur",
+          "ability": "Chlorophyll",
+          "item": "Focus Sash",
+          "nature": "Modest",
+          "moves": [
+            "Leaf Storm",
+            "Protect",
+            "Sleep Powder",
+            "Sludge Bomb"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Volcarona",
+          "ability": "Flame Body",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Quiver Dance",
+            "Struggle Bug"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Farigiraf",
+          "ability": "Armor Tail",
+          "item": "Sitrus Berry",
+          "nature": "Calm",
+          "moves": [
+            "Helping Hand",
+            "Protect",
+            "Psychic",
+            "Trick Room"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Scrafty",
+          "ability": "Intimidate",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Fake Out",
+            "Knock Off",
+            "Poison Jab"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Rhyperior",
+          "ability": "Solid Rock",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Ice Punch",
+            "Protect",
+            "Rock Slide",
+            "Stomping Tantrum"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "charizard/farigiraf/rhyperior/scrafty/venusaur/volcarona",
+      "required_tags": [
+        "charizard+charizarditey",
+        "venusaur+chlorophyll",
+        "volcarona",
+        "farigiraf",
+        "scrafty",
+        "rhyperior"
+      ],
+      "build": "bulky",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "sun-3",
+      "archetype": "sun",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Torkoal",
+          "ability": "Drought",
+          "item": "Charcoal",
+          "nature": "Quiet",
+          "moves": [
+            "Earth Power",
+            "Eruption",
+            "Protect",
+            "Weather Ball"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Scovillain",
+          "ability": "Chlorophyll",
+          "item": "Scovillainite",
+          "nature": "Bold",
+          "moves": [
+            "Leech Seed",
+            "Overheat",
+            "Protect",
+            "Rage Powder"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Leafeon",
+          "ability": "Chlorophyll",
+          "item": "Choice Band",
+          "nature": "Adamant",
+          "moves": [
+            "Aerial Ace",
+            "Knock Off",
+            "Play Rough",
+            "Solar Blade"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Scizor",
+          "ability": "Technician",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Bug Bite",
+            "Bullet Punch",
+            "Dual Wingbeat",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Salamence",
+          "ability": "Intimidate",
+          "item": "Salamencite",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Hyper Voice",
+            "Protect",
+            "Tailwind"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Swampert",
+          "ability": "Torrent",
+          "item": "Swampertite",
+          "nature": "Adamant",
+          "moves": [
+            "High Horsepower",
+            "Ice Punch",
+            "Protect",
+            "Wave Crash"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "leafeon/salamence/scizor/scovillain/swampert/torkoal",
+      "required_tags": [
+        "torkoal+drought",
+        "scovillain+chlorophyll",
+        "leafeon",
+        "scizor",
+        "salamence",
+        "swampert"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "snow-1",
+      "archetype": "snow",
+      "split": "development",
+      "team": [
+        {
+          "species": "Ninetales-Alola",
+          "ability": "Snow Warning",
+          "item": "Light Clay",
+          "nature": "Timid",
+          "moves": [
+            "Aurora Veil",
+            "Blizzard",
+            "Encore",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Beartic",
+          "ability": "Slush Rush",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Icicle Crash",
+            "Low Kick",
+            "Protect",
+            "Rock Slide"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Milotic",
+          "ability": "Competitive",
+          "item": "Sitrus Berry",
+          "nature": "Calm",
+          "moves": [
+            "Ice Beam",
+            "Icy Wind",
+            "Protect",
+            "Scald"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Baxcalibur",
+          "ability": "Thermal Exchange",
+          "item": "Baxcalibrite",
+          "nature": "Careful",
+          "moves": [
+            "Glaive Rush",
+            "Ice Shard",
+            "Protect",
+            "Stomping Tantrum"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kommo-o",
+          "ability": "Soundproof",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Aura Sphere",
+            "Clanging Scales",
+            "Clangorous Soul",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Arcanine",
+          "ability": "Intimidate",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Extreme Speed",
+            "Flare Blitz",
+            "Snarl",
+            "Wild Charge"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "arcanine/baxcalibur/beartic/kommoo/milotic/ninetalesalola",
+      "required_tags": [
+        "ninetalesalola+snowwarning",
+        "beartic+slushrush",
+        "milotic",
+        "baxcalibur",
+        "kommoo",
+        "arcanine"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "snow-2",
+      "archetype": "snow",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Abomasnow",
+          "ability": "Snow Warning",
+          "item": "Abomasite",
+          "nature": "Quiet",
+          "moves": [
+            "Aurora Veil",
+            "Blizzard",
+            "Earth Power",
+            "Leaf Storm"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Froslass",
+          "ability": "Cursed Body",
+          "item": "Froslassite",
+          "nature": "Timid",
+          "moves": [
+            "Aurora Veil",
+            "Blizzard",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Mamoswine",
+          "ability": "Oblivious",
+          "item": "Focus Sash",
+          "nature": "Adamant",
+          "moves": [
+            "High Horsepower",
+            "Ice Shard",
+            "Icicle Crash",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Gyarados",
+          "ability": "Intimidate",
+          "item": "Gyaradosite",
+          "nature": "Adamant",
+          "moves": [
+            "Crunch",
+            "Dragon Dance",
+            "Protect",
+            "Waterfall"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Dragapult",
+          "ability": "Clear Body",
+          "item": "Life Orb",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Light Screen",
+            "Shadow Ball",
+            "Will-O-Wisp"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Aegislash",
+          "ability": "Stance Change",
+          "item": "Kasib Berry",
+          "nature": "Adamant",
+          "moves": [
+            "Iron Head",
+            "King's Shield",
+            "Poltergeist",
+            "Wide Guard"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "abomasnow/aegislash/dragapult/froslass/gyarados/mamoswine",
+      "required_tags": [
+        "abomasnow+snowwarning",
+        "froslass+auroraveil",
+        "mamoswine",
+        "gyarados",
+        "dragapult",
+        "aegislash"
+      ],
+      "build": "bulky",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "snow-3",
+      "archetype": "snow",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Ninetales-Alola",
+          "ability": "Snow Warning",
+          "item": "Light Clay",
+          "nature": "Timid",
+          "moves": [
+            "Aurora Veil",
+            "Blizzard",
+            "Encore",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Froslass",
+          "ability": "Cursed Body",
+          "item": "Froslassite",
+          "nature": "Timid",
+          "moves": [
+            "Aurora Veil",
+            "Blizzard",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Glaceon",
+          "ability": "Snow Cloak",
+          "item": "Bright Powder",
+          "nature": "Modest",
+          "moves": [
+            "Blizzard",
+            "Calm Mind",
+            "Detect",
+            "Freeze-Dry"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Corviknight",
+          "ability": "Mirror Armor",
+          "item": "Leftovers",
+          "nature": "Impish",
+          "moves": [
+            "Brave Bird",
+            "Bulk Up",
+            "Roost",
+            "Tailwind"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Regice",
+          "ability": "Ice Body",
+          "item": "Weakness Policy",
+          "nature": "Modest",
+          "moves": [
+            "Blizzard",
+            "Ice Beam",
+            "Protect",
+            "Thunderbolt"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Scrafty",
+          "ability": "Intimidate",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Fake Out",
+            "Knock Off",
+            "Poison Jab"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "corviknight/froslass/glaceon/ninetalesalola/regice/scrafty",
+      "required_tags": [
+        "ninetalesalola+snowwarning",
+        "froslass+blizzard",
+        "glaceon",
+        "corviknight",
+        "regice",
+        "scrafty"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "commander-1",
+      "archetype": "commander",
+      "split": "development",
+      "team": [
+        {
+          "species": "Dondozo",
+          "ability": "Unaware",
+          "item": "Leftovers",
+          "nature": "Adamant",
+          "moves": [
+            "Earthquake",
+            "Order Up",
+            "Protect",
+            "Wave Crash"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Tatsugiri",
+          "ability": "Commander",
+          "item": "Tatsugirinite",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Icy Wind",
+            "Muddy Water",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Arcanine",
+          "ability": "Intimidate",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Extreme Speed",
+            "Flare Blitz",
+            "Snarl",
+            "Wild Charge"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Gengar",
+          "ability": "Cursed Body",
+          "item": "Gengarite",
+          "nature": "Modest",
+          "moves": [
+            "Perish Song",
+            "Protect",
+            "Shadow Ball",
+            "Sludge Bomb"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Terrakion",
+          "ability": "Justified",
+          "item": "Focus Sash",
+          "nature": "Jolly",
+          "moves": [
+            "Close Combat",
+            "High Horsepower",
+            "Protect",
+            "Rock Slide"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Primarina",
+          "ability": "Liquid Voice",
+          "item": "Sitrus Berry",
+          "nature": "Modest",
+          "moves": [
+            "Haze",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "arcanine/dondozo/gengar/primarina/tatsugiri/terrakion",
+      "required_tags": [
+        "dondozo",
+        "tatsugiri+commander",
+        "arcanine",
+        "gengar",
+        "terrakion",
+        "primarina"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "commander-2",
+      "archetype": "commander",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Dondozo",
+          "ability": "Unaware",
+          "item": "Leftovers",
+          "nature": "Adamant",
+          "moves": [
+            "Earthquake",
+            "Order Up",
+            "Protect",
+            "Wave Crash"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Tatsugiri-Droopy",
+          "ability": "Commander",
+          "item": "Tatsugirinite",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Icy Wind",
+            "Muddy Water",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Gardevoir",
+          "ability": "Trace",
+          "item": "Gardevoirite",
+          "nature": "Modest",
+          "moves": [
+            "Expanding Force",
+            "Hyper Voice",
+            "Mystical Fire",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "ability": "Defiant",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Protect",
+            "Sucker Punch",
+            "Swords Dance"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Meowscarada",
+          "ability": "Protean",
+          "item": "Choice Scarf",
+          "nature": "Jolly",
+          "moves": [
+            "Flower Trick",
+            "Knock Off",
+            "Triple Axel",
+            "U-turn"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Gyarados",
+          "ability": "Intimidate",
+          "item": "Gyaradosite",
+          "nature": "Adamant",
+          "moves": [
+            "Crunch",
+            "Dragon Dance",
+            "Protect",
+            "Waterfall"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "dondozo/gardevoir/gyarados/kingambit/meowscarada/tatsugiridroopy",
+      "required_tags": [
+        "dondozo",
+        "tatsugiridroopy+commander",
+        "gardevoir",
+        "kingambit",
+        "meowscarada",
+        "gyarados"
+      ],
+      "build": "bulky",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "commander-3",
+      "archetype": "commander",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Dondozo",
+          "ability": "Unaware",
+          "item": "Leftovers",
+          "nature": "Adamant",
+          "moves": [
+            "Earthquake",
+            "Order Up",
+            "Protect",
+            "Wave Crash"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Tatsugiri-Stretchy",
+          "ability": "Commander",
+          "item": "Tatsugirinite",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Icy Wind",
+            "Muddy Water",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Annihilape",
+          "ability": "Defiant",
+          "item": "Sitrus Berry",
+          "nature": "Careful",
+          "moves": [
+            "Bulk Up",
+            "Drain Punch",
+            "Protect",
+            "Rage Fist"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "ability": "Grassy Surge",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "High Horsepower",
+            "Wood Hammer"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Volcarona",
+          "ability": "Flame Body",
+          "item": "Focus Sash",
+          "nature": "Timid",
+          "moves": [
+            "Overheat",
+            "Protect",
+            "Rage Powder",
+            "Struggle Bug"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kleavor",
+          "ability": "Sharpness",
+          "item": "Wide Lens",
+          "nature": "Jolly",
+          "moves": [
+            "Night Slash",
+            "Protect",
+            "Stone Axe",
+            "X-Scissor"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "annihilape/dondozo/kleavor/rillaboom/tatsugiristretchy/volcarona",
+      "required_tags": [
+        "dondozo",
+        "tatsugiristretchy+commander",
+        "annihilape",
+        "rillaboom",
+        "volcarona",
+        "kleavor"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "screens-1",
+      "archetype": "screens",
+      "split": "development",
+      "team": [
+        {
+          "species": "Grimmsnarl",
+          "ability": "Prankster",
+          "item": "Light Clay",
+          "nature": "Careful",
+          "moves": [
+            "Light Screen",
+            "Parting Shot",
+            "Reflect",
+            "Spirit Break"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Kommo-o",
+          "ability": "Soundproof",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Aura Sphere",
+            "Clanging Scales",
+            "Clangorous Soul",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Gholdengo",
+          "ability": "Good as Gold",
+          "item": "Life Orb",
+          "nature": "Modest",
+          "moves": [
+            "Make It Rain",
+            "Nasty Plot",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Swampert",
+          "ability": "Torrent",
+          "item": "Swampertite",
+          "nature": "Adamant",
+          "moves": [
+            "High Horsepower",
+            "Ice Punch",
+            "Protect",
+            "Wave Crash"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Scizor",
+          "ability": "Technician",
+          "item": "Choice Band",
+          "nature": "Adamant",
+          "moves": [
+            "Bug Bite",
+            "Bullet Punch",
+            "Close Combat",
+            "U-turn"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Raichu",
+          "ability": "Lightning Rod",
+          "item": "Raichunite Y",
+          "nature": "Timid",
+          "moves": [
+            "Fake Out",
+            "Focus Blast",
+            "Protect",
+            "Zap Cannon"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "gholdengo/grimmsnarl/kommoo/raichu/scizor/swampert",
+      "required_tags": [
+        "grimmsnarl+lightscreen+reflect",
+        "kommoo",
+        "gholdengo",
+        "swampert",
+        "scizor",
+        "raichu"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "screens-2",
+      "archetype": "screens",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Klefki",
+          "ability": "Prankster",
+          "item": "Light Clay",
+          "nature": "Bold",
+          "moves": [
+            "Dazzling Gleam",
+            "Light Screen",
+            "Rain Dance",
+            "Reflect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Kingambit",
+          "ability": "Defiant",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Protect",
+            "Sucker Punch",
+            "Swords Dance"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Gyarados",
+          "ability": "Intimidate",
+          "item": "Gyaradosite",
+          "nature": "Adamant",
+          "moves": [
+            "Crunch",
+            "Dragon Dance",
+            "Protect",
+            "Waterfall"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Baxcalibur",
+          "ability": "Thermal Exchange",
+          "item": "Baxcalibrite",
+          "nature": "Careful",
+          "moves": [
+            "Glaive Rush",
+            "Ice Shard",
+            "Protect",
+            "Stomping Tantrum"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Chandelure",
+          "ability": "Flash Fire",
+          "item": "Chandelurite",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Shadow Ball",
+            "Trick Room"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Chesnaught",
+          "ability": "Bulletproof",
+          "item": "Chesnaughtite",
+          "nature": "Impish",
+          "moves": [
+            "Body Press",
+            "Iron Defense",
+            "Spiky Shield",
+            "Wood Hammer"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "baxcalibur/chandelure/chesnaught/gyarados/kingambit/klefki",
+      "required_tags": [
+        "klefki+lightscreen+reflect",
+        "kingambit",
+        "gyarados",
+        "baxcalibur",
+        "chandelure",
+        "chesnaught"
+      ],
+      "build": "bulky",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "screens-3",
+      "archetype": "screens",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Sableye",
+          "ability": "Prankster",
+          "item": "Light Clay",
+          "nature": "Sassy",
+          "moves": [
+            "Fake Out",
+            "Foul Play",
+            "Light Screen",
+            "Reflect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Annihilape",
+          "ability": "Defiant",
+          "item": "Sitrus Berry",
+          "nature": "Careful",
+          "moves": [
+            "Bulk Up",
+            "Drain Punch",
+            "Protect",
+            "Rage Fist"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Salamence",
+          "ability": "Intimidate",
+          "item": "Salamencite",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Hyper Voice",
+            "Protect",
+            "Tailwind"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Primarina",
+          "ability": "Liquid Voice",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Garchomp",
+          "ability": "Rough Skin",
+          "item": "Garchompite Z",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Earth Power",
+            "Power Gem",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Garganacl",
+          "ability": "Clear Body",
+          "item": "Assault Vest",
+          "nature": "Relaxed",
+          "moves": [
+            "Body Press",
+            "Heavy Slam",
+            "Rock Slide",
+            "Salt Cure"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "annihilape/garchomp/garganacl/primarina/sableye/salamence",
+      "required_tags": [
+        "sableye+lightscreen+reflect",
+        "annihilape",
+        "salamence",
+        "primarina",
+        "garchomp",
+        "garganacl"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "setup-1",
+      "archetype": "setup",
+      "split": "development",
+      "team": [
+        {
+          "species": "Gholdengo",
+          "ability": "Good as Gold",
+          "item": "Life Orb",
+          "nature": "Modest",
+          "moves": [
+            "Make It Rain",
+            "Nasty Plot",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Maushold",
+          "ability": "Technician",
+          "item": "King's Rock",
+          "nature": "Adamant",
+          "moves": [
+            "Bullet Seed",
+            "Follow Me",
+            "Population Bomb",
+            "Taunt"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kommo-o",
+          "ability": "Soundproof",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Aura Sphere",
+            "Clanging Scales",
+            "Clangorous Soul",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Gengar",
+          "ability": "Cursed Body",
+          "item": "Gengarite",
+          "nature": "Modest",
+          "moves": [
+            "Perish Song",
+            "Protect",
+            "Shadow Ball",
+            "Sludge Bomb"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Incineroar",
+          "ability": "Intimidate",
+          "item": "Sitrus Berry",
+          "nature": "Careful",
+          "moves": [
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot",
+            "Throat Chop"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Flygon",
+          "ability": "Levitate",
+          "item": "Choice Band",
+          "nature": "Adamant",
+          "moves": [
+            "Earthquake",
+            "Outrage",
+            "Rock Slide",
+            "Superpower"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "flygon/gengar/gholdengo/incineroar/kommoo/maushold",
+      "required_tags": [
+        "gholdengo+nastyplot",
+        "maushold+followme",
+        "kommoo+clangoroussoul",
+        "gengar",
+        "incineroar",
+        "flygon"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "setup-2",
+      "archetype": "setup",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Kingambit",
+          "ability": "Defiant",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Protect",
+            "Sucker Punch",
+            "Swords Dance"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Sinistcha",
+          "ability": "Hospitality",
+          "item": "Rocky Helmet",
+          "nature": "Bold",
+          "moves": [
+            "Matcha Gotcha",
+            "Protect",
+            "Rage Powder",
+            "Strength Sap"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Gyarados",
+          "ability": "Intimidate",
+          "item": "Gyaradosite",
+          "nature": "Adamant",
+          "moves": [
+            "Crunch",
+            "Dragon Dance",
+            "Protect",
+            "Waterfall"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Garchomp",
+          "ability": "Rough Skin",
+          "item": "Garchompite Z",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Earth Power",
+            "Power Gem",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Umbreon",
+          "ability": "Inner Focus",
+          "item": "Choice Scarf",
+          "nature": "Timid",
+          "moves": [
+            "Fake Tears",
+            "Foul Play",
+            "Round",
+            "Snarl"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Pawmot",
+          "ability": "Iron Fist",
+          "item": "Focus Sash",
+          "nature": "Jolly",
+          "moves": [
+            "Close Combat",
+            "Double Shock",
+            "Fake Out",
+            "Revival Blessing"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "garchomp/gyarados/kingambit/pawmot/sinistcha/umbreon",
+      "required_tags": [
+        "kingambit+swordsdance",
+        "sinistcha+ragepowder",
+        "gyarados+dragondance",
+        "garchomp",
+        "umbreon",
+        "pawmot"
+      ],
+      "build": "bulky",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "setup-3",
+      "archetype": "setup",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Volcarona",
+          "ability": "Flame Body",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Quiver Dance",
+            "Struggle Bug"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Indeedee-F",
+          "ability": "Psychic Surge",
+          "item": "Rocky Helmet",
+          "nature": "Bold",
+          "moves": [
+            "Follow Me",
+            "Helping Hand",
+            "Protect",
+            "Psychic"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Scizor",
+          "ability": "Technician",
+          "item": "Scizorite",
+          "nature": "Adamant",
+          "moves": [
+            "Bug Bite",
+            "Bullet Punch",
+            "Protect",
+            "Swords Dance"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Milotic",
+          "ability": "Competitive",
+          "item": "Sitrus Berry",
+          "nature": "Calm",
+          "moves": [
+            "Ice Beam",
+            "Icy Wind",
+            "Protect",
+            "Scald"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Tyranitar",
+          "ability": "Sand Stream",
+          "item": "Tyranitarite",
+          "nature": "Jolly",
+          "moves": [
+            "Dragon Dance",
+            "Knock Off",
+            "Protect",
+            "Rock Slide"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Gardevoir",
+          "ability": "Trace",
+          "item": "Gardevoirite",
+          "nature": "Modest",
+          "moves": [
+            "Expanding Force",
+            "Hyper Voice",
+            "Mystical Fire",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "gardevoir/indeedeef/milotic/scizor/tyranitar/volcarona",
+      "required_tags": [
+        "volcarona+quiverdance",
+        "indeedeef+followme",
+        "scizor+swordsdance",
+        "milotic",
+        "tyranitar",
+        "gardevoir"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "priority-1",
+      "archetype": "priority",
+      "split": "development",
+      "team": [
+        {
+          "species": "Dragonite",
+          "ability": "Inner Focus",
+          "item": "Choice Band",
+          "nature": "Jolly",
+          "moves": [
+            "Dragon Claw",
+            "Extreme Speed",
+            "Ice Spinner",
+            "Stomping Tantrum"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Incineroar",
+          "ability": "Intimidate",
+          "item": "Sitrus Berry",
+          "nature": "Careful",
+          "moves": [
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot",
+            "Throat Chop"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Primarina",
+          "ability": "Liquid Voice",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "ability": "Grassy Surge",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "High Horsepower",
+            "Wood Hammer"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Terrakion",
+          "ability": "Justified",
+          "item": "Focus Sash",
+          "nature": "Jolly",
+          "moves": [
+            "Close Combat",
+            "High Horsepower",
+            "Protect",
+            "Rock Slide"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Gardevoir",
+          "ability": "Trace",
+          "item": "Gardevoirite",
+          "nature": "Modest",
+          "moves": [
+            "Expanding Force",
+            "Hyper Voice",
+            "Mystical Fire",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "dragonite/gardevoir/incineroar/primarina/rillaboom/terrakion",
+      "required_tags": [
+        "dragonite+extremespeed",
+        "incineroar+fakeout",
+        "primarina",
+        "rillaboom+grassyglide",
+        "terrakion",
+        "gardevoir"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "priority-2",
+      "archetype": "priority",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Arcanine",
+          "ability": "Intimidate",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Extreme Speed",
+            "Flare Blitz",
+            "Snarl",
+            "Wild Charge"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Sneasler",
+          "ability": "Unburden",
+          "item": "White Herb",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Fake Out",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "ability": "Defiant",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Protect",
+            "Sucker Punch",
+            "Swords Dance"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Primarina",
+          "ability": "Liquid Voice",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Porygon-Z",
+          "ability": "Adaptability",
+          "item": "Choice Specs",
+          "nature": "Timid",
+          "moves": [
+            "Hyper Beam",
+            "Tri Attack",
+            "Trick",
+            "Volt Switch"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Gliscor",
+          "ability": "Poison Heal",
+          "item": "Toxic Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Dual Wingbeat",
+            "High Horsepower",
+            "Protect",
+            "Tailwind"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "arcanine/gliscor/kingambit/porygonz/primarina/sneasler",
+      "required_tags": [
+        "arcanine+extremespeed",
+        "sneasler+fakeout",
+        "kingambit+suckerpunch",
+        "primarina",
+        "porygonz",
+        "gliscor"
+      ],
+      "build": "bulky",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "priority-3",
+      "archetype": "priority",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Raichu",
+          "ability": "Lightning Rod",
+          "item": "Raichunite Y",
+          "nature": "Timid",
+          "moves": [
+            "Fake Out",
+            "Focus Blast",
+            "Protect",
+            "Zap Cannon"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Scizor",
+          "ability": "Technician",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Bug Bite",
+            "Bullet Punch",
+            "Dual Wingbeat",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Basculegion",
+          "ability": "Adaptability",
+          "item": "Choice Scarf",
+          "nature": "Jolly",
+          "moves": [
+            "Aqua Jet",
+            "Flip Turn",
+            "Last Respects",
+            "Wave Crash"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Salamence",
+          "ability": "Intimidate",
+          "item": "Salamencite",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Hyper Voice",
+            "Protect",
+            "Tailwind"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kommo-o",
+          "ability": "Soundproof",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Aura Sphere",
+            "Clanging Scales",
+            "Clangorous Soul",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Armarouge",
+          "ability": "Weak Armor",
+          "item": "Weakness Policy",
+          "nature": "Modest",
+          "moves": [
+            "Armor Cannon",
+            "Aura Sphere",
+            "Endure",
+            "Expanding Force"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "armarouge/basculegion/kommoo/raichu/salamence/scizor",
+      "required_tags": [
+        "raichu+fakeout",
+        "scizor+bulletpunch",
+        "basculegion+aquajet",
+        "salamence",
+        "kommoo",
+        "armarouge"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "redirection-1",
+      "archetype": "redirection",
+      "split": "development",
+      "team": [
+        {
+          "species": "Maushold",
+          "ability": "Technician",
+          "item": "King's Rock",
+          "nature": "Adamant",
+          "moves": [
+            "Bullet Seed",
+            "Follow Me",
+            "Population Bomb",
+            "Taunt"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Annihilape",
+          "ability": "Defiant",
+          "item": "Sitrus Berry",
+          "nature": "Careful",
+          "moves": [
+            "Bulk Up",
+            "Drain Punch",
+            "Protect",
+            "Rage Fist"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Heatran",
+          "ability": "Flash Fire",
+          "item": "Shuca Berry",
+          "nature": "Modest",
+          "moves": [
+            "Earth Power",
+            "Flash Cannon",
+            "Heat Wave",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Meowscarada",
+          "ability": "Protean",
+          "item": "Choice Scarf",
+          "nature": "Jolly",
+          "moves": [
+            "Flower Trick",
+            "Knock Off",
+            "Triple Axel",
+            "U-turn"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Pelipper",
+          "ability": "Drizzle",
+          "item": "Damp Rock",
+          "nature": "Bold",
+          "moves": [
+            "Hurricane",
+            "Tailwind",
+            "Weather Ball",
+            "Wide Guard"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Gardevoir",
+          "ability": "Trace",
+          "item": "Gardevoirite",
+          "nature": "Modest",
+          "moves": [
+            "Expanding Force",
+            "Hyper Voice",
+            "Mystical Fire",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "annihilape/gardevoir/heatran/maushold/meowscarada/pelipper",
+      "required_tags": [
+        "maushold+followme",
+        "annihilape+ragefist",
+        "heatran",
+        "meowscarada",
+        "pelipper",
+        "gardevoir"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "redirection-2",
+      "archetype": "redirection",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Indeedee-F",
+          "ability": "Psychic Surge",
+          "item": "Rocky Helmet",
+          "nature": "Bold",
+          "moves": [
+            "Follow Me",
+            "Helping Hand",
+            "Protect",
+            "Psychic"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Armarouge",
+          "ability": "Weak Armor",
+          "item": "Weakness Policy",
+          "nature": "Modest",
+          "moves": [
+            "Armor Cannon",
+            "Aura Sphere",
+            "Endure",
+            "Expanding Force"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Gallade",
+          "ability": "Sharpness",
+          "item": "Life Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Leaf Blade",
+            "Protect",
+            "Psycho Cut",
+            "Sacred Sword"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Primarina",
+          "ability": "Liquid Voice",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Tinkaton",
+          "ability": "Mold Breaker",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Gigaton Hammer",
+            "Play Rough",
+            "Wood Hammer"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Hydreigon",
+          "ability": "Levitate",
+          "item": "Choice Scarf",
+          "nature": "Modest",
+          "moves": [
+            "Dark Pulse",
+            "Draco Meteor",
+            "Earth Power",
+            "Snarl"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "armarouge/gallade/hydreigon/indeedeef/primarina/tinkaton",
+      "required_tags": [
+        "indeedeef+followme",
+        "armarouge+expandingforce",
+        "gallade",
+        "primarina",
+        "tinkaton",
+        "hydreigon"
+      ],
+      "build": "bulky",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "redirection-3",
+      "archetype": "redirection",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Sinistcha",
+          "ability": "Hospitality",
+          "item": "Rocky Helmet",
+          "nature": "Bold",
+          "moves": [
+            "Matcha Gotcha",
+            "Protect",
+            "Rage Powder",
+            "Strength Sap"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Volcarona",
+          "ability": "Flame Body",
+          "item": "Leftovers",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Quiver Dance",
+            "Struggle Bug"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Dragonite",
+          "ability": "Inner Focus",
+          "item": "Dragoninite",
+          "nature": "Modest",
+          "moves": [
+            "Dragon Pulse",
+            "Heat Wave",
+            "Protect",
+            "Tailwind"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Tyranitar",
+          "ability": "Sand Stream",
+          "item": "Tyranitarite",
+          "nature": "Jolly",
+          "moves": [
+            "Dragon Dance",
+            "Knock Off",
+            "Protect",
+            "Rock Slide"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Lucario",
+          "ability": "Inner Focus",
+          "item": "Lucarionite Z",
+          "nature": "Timid",
+          "moves": [
+            "Aura Sphere",
+            "Detect",
+            "Flash Cannon",
+            "Nasty Plot"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Vaporeon",
+          "ability": "Water Absorb",
+          "item": "Mystic Water",
+          "nature": "Quiet",
+          "moves": [
+            "Detect",
+            "Ice Beam",
+            "Scald",
+            "Surf"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "dragonite/lucario/sinistcha/tyranitar/vaporeon/volcarona",
+      "required_tags": [
+        "sinistcha+ragepowder",
+        "volcarona+quiverdance",
+        "dragonite",
+        "tyranitar",
+        "lucario",
+        "vaporeon"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "defensive-1",
+      "archetype": "defensive",
+      "split": "development",
+      "team": [
+        {
+          "species": "Milotic",
+          "ability": "Competitive",
+          "item": "Leftovers",
+          "nature": "Bold",
+          "moves": [
+            "Coil",
+            "Hypnosis",
+            "Muddy Water",
+            "Recover"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Corviknight",
+          "ability": "Mirror Armor",
+          "item": "Psychic Seed",
+          "nature": "Careful",
+          "moves": [
+            "Brave Bird",
+            "Bulk Up",
+            "Power Trip",
+            "Roost"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Heatran",
+          "ability": "Flash Fire",
+          "item": "Shuca Berry",
+          "nature": "Modest",
+          "moves": [
+            "Earth Power",
+            "Flash Cannon",
+            "Heat Wave",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Vaporeon",
+          "ability": "Water Absorb",
+          "item": "Mystic Water",
+          "nature": "Quiet",
+          "moves": [
+            "Detect",
+            "Ice Beam",
+            "Scald",
+            "Surf"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Sableye",
+          "ability": "Prankster",
+          "item": "Focus Sash",
+          "nature": "Careful",
+          "moves": [
+            "Encore",
+            "Fake Out",
+            "Foul Play",
+            "Rain Dance"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Gliscor",
+          "ability": "Poison Heal",
+          "item": "Toxic Orb",
+          "nature": "Adamant",
+          "moves": [
+            "Dual Wingbeat",
+            "High Horsepower",
+            "Protect",
+            "Tailwind"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "corviknight/gliscor/heatran/milotic/sableye/vaporeon",
+      "required_tags": [
+        "milotic+recover",
+        "corviknight+roost",
+        "heatran",
+        "vaporeon",
+        "sableye",
+        "gliscor"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "defensive-2",
+      "archetype": "defensive",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Garganacl",
+          "ability": "Purifying Salt",
+          "item": "Leftovers",
+          "nature": "Careful",
+          "moves": [
+            "Protect",
+            "Recover",
+            "Salt Cure",
+            "Wide Guard"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Umbreon",
+          "ability": "Inner Focus",
+          "item": "Choice Scarf",
+          "nature": "Timid",
+          "moves": [
+            "Fake Tears",
+            "Foul Play",
+            "Round",
+            "Snarl"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Sinistcha",
+          "ability": "Hospitality",
+          "item": "Rocky Helmet",
+          "nature": "Bold",
+          "moves": [
+            "Matcha Gotcha",
+            "Protect",
+            "Rage Powder",
+            "Strength Sap"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Scrafty",
+          "ability": "Intimidate",
+          "item": "Assault Vest",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Fake Out",
+            "Knock Off",
+            "Poison Jab"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Drampa",
+          "ability": "Cloud Nine",
+          "item": "Quick Claw",
+          "nature": "Modest",
+          "moves": [
+            "Ice Beam",
+            "Protect",
+            "Rain Dance",
+            "Thunderbolt"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Slowking",
+          "ability": "Regenerator",
+          "item": "Sitrus Berry",
+          "nature": "Calm",
+          "moves": [
+            "Chilly Reception",
+            "Protect",
+            "Scald",
+            "Trick Room"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "drampa/garganacl/scrafty/sinistcha/slowking/umbreon",
+      "required_tags": [
+        "garganacl+saltcure+recover",
+        "umbreon",
+        "sinistcha+strengthsap",
+        "scrafty",
+        "drampa",
+        "slowking"
+      ],
+      "build": "bulky",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    },
+    {
+      "id": "defensive-3",
+      "archetype": "defensive",
+      "split": "holdout",
+      "team": [
+        {
+          "species": "Toxapex",
+          "ability": "Regenerator",
+          "item": "Leftovers",
+          "nature": "Bold",
+          "moves": [
+            "Baneful Bunker",
+            "Infestation",
+            "Recover",
+            "Toxic"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        },
+        {
+          "species": "Blastoise",
+          "ability": "Rain Dish",
+          "item": "Blastoisinite",
+          "nature": "Modest",
+          "moves": [
+            "Dark Pulse",
+            "Protect",
+            "Shell Smash",
+            "Water Spout"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Milotic",
+          "ability": "Competitive",
+          "item": "Rindo Berry",
+          "nature": "Calm",
+          "moves": [
+            "Haze",
+            "Ice Beam",
+            "Protect",
+            "Scald"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Goodra-Hisui",
+          "ability": "Shell Armor",
+          "item": "Bright Powder",
+          "nature": "Relaxed",
+          "moves": [
+            "Body Press",
+            "Gyro Ball",
+            "Life Dew",
+            "Shelter"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Arboliva",
+          "ability": "Harvest",
+          "item": "Sitrus Berry",
+          "nature": "Quiet",
+          "moves": [
+            "Earth Power",
+            "Giga Drain",
+            "Pollen Puff",
+            "Strength Sap"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Trevenant",
+          "ability": "Frisk",
+          "item": "Focus Sash",
+          "nature": "Brave",
+          "moves": [
+            "Disable",
+            "Protect",
+            "Rock Slide",
+            "Trick Room"
+          ],
+          "level": 50,
+          "evs": {
+            "hp": 32,
+            "def": 17,
+            "spd": 17
+          }
+        }
+      ],
+      "lead": "1234",
+      "altLead": "1256",
+      "roster_key": "arboliva/blastoise/goodrahisui/milotic/toxapex/trevenant",
+      "required_tags": [
+        "toxapex+recover",
+        "blastoise+protect",
+        "milotic+haze",
+        "goodrahisui+bodypress",
+        "arboliva",
+        "trevenant"
+      ],
+      "build": "offensive-or-support",
+      "prior_overlap": {
+        "full_roster_in_field": false,
+        "full_roster_in_public": false,
+        "individual_sets_from_field": true
+      }
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import hashlib
 import gzip
 from io import BytesIO
 import json
+import logging
 import math
 import os
 from pathlib import Path
@@ -16,18 +17,26 @@ import subprocess
 from threading import Event, RLock, Thread
 from queue import Queue, Empty
 import time
+import zlib
 
 GAME_PACKAGE = 'jp.pokemon.pokemonchampions'
 CREATE_NO_WINDOW = getattr(subprocess, 'CREATE_NO_WINDOW', 0)
+
+class CaptureTransportError(ValueError):
+    """An Android command or its returned frame failed transport validation."""
+
 
 class GameFocusLost(ValueError):
     """Capture must stop until Champions owns the visible window again."""
 
 
 def run(args, timeout=15):
-    result = subprocess.run(args, capture_output=True, timeout=timeout, creationflags=CREATE_NO_WINDOW)
+    try:
+        result = subprocess.run(args, capture_output=True, timeout=timeout, creationflags=CREATE_NO_WINDOW)
+    except (OSError, subprocess.TimeoutExpired) as error:
+        raise CaptureTransportError(str(error)) from error
     if result.returncode:
-        raise ValueError(result.stderr.decode('utf-8', errors='replace').strip() or 'Device command failed')
+        raise CaptureTransportError(result.stderr.decode('utf-8', errors='replace').strip() or 'Device command failed')
     return result.stdout
 
 
@@ -60,7 +69,7 @@ class AndroidCapture:
 
     def capture(self):
         if not self.serial:
-            raise ValueError('Connect a phone first')
+            raise CaptureTransportError('Connect a phone first')
         prefix = [self.adb, '-s', self.serial]
         if self.transport == 'guarded':
             return self._guarded_capture(prefix)
@@ -72,7 +81,7 @@ class AndroidCapture:
         if self.transport == 'gzip':
             try:
                 frame = run(prefix + ['exec-out','screencap | gzip -1'])
-            except ValueError:
+            except CaptureTransportError:
                 self.transport = 'raw'
                 return self.capture()
         else:
@@ -85,7 +94,7 @@ class AndroidCapture:
                 frame = gzip.decompress(frame)
                 if not frame:
                     raise EOFError('Empty compressed capture')
-            except (OSError, EOFError):
+            except (OSError, EOFError, zlib.error):
                 self.transport='raw'
                 return self.capture()
         if self.transport in ('gzip','raw'):
@@ -97,10 +106,10 @@ class AndroidCapture:
         else:
             png = frame
         if len(png) < 24 or not png.startswith(b'\x89PNG\r\n\x1a\n'):
-            raise ValueError('The phone did not return a PNG screen capture')
+            raise CaptureTransportError('The phone did not return a PNG screen capture')
         width, height = struct.unpack('>II', png[16:24])
         if width < 100 or height < 100:
-            raise ValueError('Invalid screen size')
+            raise CaptureTransportError('Invalid screen size')
         return png, width, height
 
     def _guarded_capture(self, prefix):
@@ -134,7 +143,7 @@ fi"""
             if not raw:
                 raise EOFError('Missing screenshot')
             png = self.raw_png(raw, compression=0)
-        except (OSError, EOFError, ImportError, NotImplementedError):
+        except (OSError, EOFError, zlib.error, ImportError, NotImplementedError):
             self.transport = 'raw'
             return self.capture()
         return png, *struct.unpack('<II',raw[:8])
@@ -143,12 +152,12 @@ fi"""
     def raw_png(frame, compression=1):
         """Lossless host encoding avoids the phone's slow PNG compressor."""
         from PIL import Image
-        if len(frame)<16:raise ValueError('Truncated raw Android screenshot')
+        if len(frame)<16:raise CaptureTransportError('Truncated raw Android screenshot')
         width,height,format_id=struct.unpack('<III',frame[:12])
-        if not 100<=width<=8192 or not 100<=height<=8192:raise ValueError('Invalid raw screen size')
+        if not 100<=width<=8192 or not 100<=height<=8192:raise CaptureTransportError('Invalid raw screen size')
         if format_id not in (1,2):raise NotImplementedError('Unsupported Android pixel format; use PNG')
         header=len(frame)-width*height*4
-        if header not in (12,16):raise ValueError('Raw Android screenshot payload size mismatch')
+        if header not in (12,16):raise CaptureTransportError('Raw Android screenshot payload size mismatch')
         picture=Image.frombytes('RGB',(width,height),frame[header:],'raw','RGBX')
         output=BytesIO();picture.save(output,format='PNG',compress_level=compression)
         return output.getvalue()
@@ -467,7 +476,7 @@ class LiveMonitor:
             self.epoch += 1
             self.frames.clear();self.buffer_bytes = 0
             self.metrics = {'captured':0,'event_frames':0,'analyses':0,'dropped_frames':0,'target_capture_hz':1/self.capture_interval,
-                            'capture_hz':0.,'max_backlog':0,'ocr_seconds':0.,'last_event_latency_seconds':0.,'recognition_errors':0}
+                            'capture_hz':0.,'max_backlog':0,'ocr_seconds':0.,'last_event_latency_seconds':0.,'recognition_errors':0,'capture_internal_errors':0}
             self.latest = {'connected':True,'status':'reading','device':device,'message':'Waiting for a Champions frame'}
         self.stop_event.clear();self.frames_ready.clear()
         self.thread = Thread(target=self._loop,daemon=True,name='kirlia-recognition')
@@ -498,31 +507,112 @@ class LiveMonitor:
                 if wait([oldest],timeout=timeout).done and not self.stop_event.is_set():
                     yield pending.popleft()
 
+    def _capture_failure_issue(self, error):
+        if isinstance(error, GameFocusLost):
+            return 'focus'
+        if isinstance(error, CaptureTransportError):
+            return 'transport'
+        # Injected/older capture providers used ValueError or OSError for
+        # device failures. The built-in adapter has a stricter typed boundary.
+        if not isinstance(self.capture, AndroidCapture) and isinstance(
+                error, (ValueError, OSError, EOFError, subprocess.TimeoutExpired)):
+            return 'transport'
+        return None
+
+    def _pause_capture(self, error, issue):
+        # Call under the monitor lock. In-flight recognition must not publish
+        # a result from the old epoch after either a device or internal pause.
+        self.epoch += 1
+        self.frames.clear();self.buffer_bytes = 0;self.png = None
+        self.latest.pop('observation', None);self.latest.pop('ocr', None)
+        self.latest.update(status='paused', message=str(error), capture_issue=issue)
+
+    def _record_capture_event(self, kind, **details):
+        # The same archive failure policy as ordinary frame records.
+        if self.archive is not None:
+            try:
+                self.archive.add(kind, **details)
+            except OSError as error:
+                self.latest['archive_error'] = str(error)
+                self.archive = None
+
+    def _capture_internal_failure(self, error, phase):
+        logging.getLogger(__name__).exception("Internal capture pipeline failure (%s)", phase)
+        with self.lock:
+            self._pause_capture(error, 'internal')
+            self.metrics['capture_internal_errors'] = self.metrics.get('capture_internal_errors', 0)+1
+            detail = {'phase':phase, 'error_type':type(error).__name__, 'message':str(error)}
+            self.latest.update(message=f"Internal capture error ({phase}): {error}. Restart capture to retry.",
+                               last_capture_error=detail)
+            # An unexpected archive exception must not try writing to the
+            # same failing archive again, or masquerade as a phone disconnect.
+            if phase=='archive':
+                self.latest['archive_error'] = str(error)
+                self.archive = None
+            else:
+                try:
+                    self._record_capture_event('capture_internal_error', **detail)
+                except Exception as archive_error:
+                    logging.getLogger(__name__).exception("Could not journal internal capture failure")
+                    self.latest['archive_error'] = str(archive_error)
+                    self.archive = None
+        # Fatal unexpected pipeline failure: hide advice and stop both workers.
+        # A new explicit start resets state rather than silently retrying a bug.
+        self.stop_event.set();self.frames_ready.set()
+
     def _capture_loop(self):
         sequence, previous, previous_at = 0, None, 0
         gap_started = None
         times = deque(maxlen=20)
-        for started,stamp,sample in self._samples():
-            try:
-                png,width,height = sample.result()
+        phase = 'sampling'
+        try:
+            for started,stamp,sample in self._samples():
+                # Only device errors arriving from the capture Future can make
+                # a transport/focus gap. Do not include host processing here.
+                phase = 'sample'
+                try:
+                    result = sample.result()
+                except Exception as error:
+                    issue = self._capture_failure_issue(error)
+                    if issue is None:
+                        raise
+                    phase = 'capture_state'
+                    with self.lock:
+                        self._pause_capture(error, issue)
+                        if gap_started is None:
+                            gap_started = started
+                            phase = 'archive'
+                            self._record_capture_event('capture_gap', error=str(error), issue=issue)
+                    phase = 'sampling'
+                    continue
+                phase = 'processing'
+                png,width,height = result
                 moment = time.monotonic();times.append(moment)
                 digest = hashlib.sha256(png).hexdigest()
                 with self.lock:
                     self.metrics['captured'] += 1
                     self.metrics['transport'] = getattr(self.capture,'transport','test')
-                    if len(times)>1:self.metrics['capture_hz']=round((len(times)-1)/(times[-1]-times[0]),2)
+                    # Completed reads may share a monotonic clock tick. No
+                    # elapsed interval means no rate estimate, not a gap.
+                    phase = 'fps'
+                    if len(times)>1 and times[-1]>times[0]:
+                        self.metrics['capture_hz']=round((len(times)-1)/(times[-1]-times[0]),2)
                     self.png = png
                     self.latest.update(frame_captured_at=stamp,width=width,height=height)
+                    phase = 'archive'
                     self.record_packet('frame', {'png':png,'digest':digest,'captured_at':stamp}, width=width, height=height)
                     if gap_started is not None:
-                        if self.archive is not None:
-                            self.archive.add('capture_resumed', duration_seconds=round(moment-gap_started,3))
+                        phase = 'recovery_timing'
+                        duration = round(moment-gap_started,3)
+                        phase = 'archive'
+                        self._record_capture_event('capture_resumed', duration_seconds=duration)
                         gap_started = None
                         previous = None
                         times.clear()
                         times.append(moment)
                         self.latest.pop('capture_issue', None)
                         self.latest.update(status='reading',message='Resuming Champions recognition')
+                    phase = 'queue'
                     refresh = .55 if self.latest.get('observation',{}).get('phase') in (
                         'preview','move_selection','target_selection','battle') else 2
                     if digest != previous or moment-previous_at>=refresh:
@@ -535,16 +625,9 @@ class LiveMonitor:
                         self.metrics['max_backlog']=max(self.metrics['max_backlog'],len(self.frames))
                         self.frames_ready.set();previous_at=moment
                     previous = digest
-            except Exception as error:
-                with self.lock:
-                    self.epoch += 1
-                    self.frames.clear();self.buffer_bytes=0;self.png=None
-                    self.latest.update(status='paused',message=str(error),
-                                       capture_issue='focus' if isinstance(error,GameFocusLost) else 'transport')
-                    if gap_started is None:
-                        gap_started = started
-                        if self.archive is not None:
-                            self.archive.add('capture_gap', error=str(error), issue=self.latest['capture_issue'])
+                phase = 'sampling'
+        except Exception as error:
+            self._capture_internal_failure(error, phase)
 
     def _valid(self, packet):
         return not self.stop_event.is_set() and packet['epoch']==self.epoch

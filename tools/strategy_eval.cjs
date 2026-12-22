@@ -613,3 +613,6 @@ if(process.argv[2]==='intervene'){
      record('opening',{build,orderB},[ours,foe(build)],['1645',orderB],['actor',kind],
        range(kind==='search'?8:30,57300+build*100))
 }
+
+// Offline experiment adapters. Importing does not schedule any games.
+module.exports={owner,sim,dex,ours,seat,step,independent,realCommand,withoutActor,analyzeLive,rankPairs};

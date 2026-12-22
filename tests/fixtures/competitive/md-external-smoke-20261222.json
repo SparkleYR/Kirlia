@@ -1,0 +1,146 @@
+{
+  "metadata": {
+    "format": "gen9championsvgc2026regmd",
+    "index_url": "https://replay.pokemonshowdown.com/search.json?format=gen9championsvgc2026regmd",
+    "retrieval_started_utc": "2026-12-22T06:20:17.837336+00:00",
+    "cutoff_utc": "2026-12-22T06:16:23+00:00",
+    "field_cutoff": "2026-12-17T12:30:00Z",
+    "packaged_public_cutoff": "2026-12-21",
+    "synthetic_panel_sha256": "d22d936ef39d44b09e4b99ce625c12810b0a03ee3a87c9220a3e9adcf16bc373",
+    "selection": "Index snapshot, upload strictly after cutoff; earliest qualifying complete game, unique visible species rosters by exact six against shipped priors, synthetic panel, and previously accepted games. No player names, winner labels, moves or logs stored.",
+    "limits": "Public replay upload is not necessarily battle start. Exact hidden sets, Stat Points and private training history are unavailable; evaluate human revealed moves as observed decisions, not oracle-optimal labels. This is optional smoke data, not a large representative held-out panel.",
+    "max_games": 4,
+    "max_requests": 18,
+    "index_candidates": 13,
+    "fetch_attempts": 9
+  },
+  "games": [
+    {
+      "id": "gen9championsvgc2026regmd-2732719753",
+      "source": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2732719753.json",
+      "upload_utc": "2026-12-22T06:16:47+00:00",
+      "earliest_protocol_timestamp_utc": "2026-12-22T06:15:57+00:00",
+      "teams": {
+        "p1": [
+          "Charizard",
+          "Garchomp",
+          "Gholdengo",
+          "Archaludon",
+          "Pelipper",
+          "Grimmsnarl"
+        ],
+        "p2": [
+          "Regieleki",
+          "Staraptor",
+          "Froslass",
+          "Whimsicott",
+          "Basculegion",
+          "Kingambit"
+        ]
+      },
+      "roster_keys": [
+        "archaludon/charizard/garchomp/gholdengo/grimmsnarl/pelipper",
+        "basculegion/froslass/kingambit/regieleki/staraptor/whimsicott"
+      ],
+      "turns_observed": 7,
+      "public_log_sha256": "9ddb6c5d6b1007e1dce0a53e417040d4902c8c836ed17e6d8bdc3e4c2c7a0da8"
+    },
+    {
+      "id": "gen9championsvgc2026regmd-2732719492",
+      "source": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2732719492.json",
+      "upload_utc": "2026-12-22T06:18:32+00:00",
+      "earliest_protocol_timestamp_utc": "2026-12-22T06:14:54+00:00",
+      "teams": {
+        "p1": [
+          "Rillaboom",
+          "Palafin",
+          "Metagross",
+          "Grafaiai",
+          "Garchomp",
+          "Heatran"
+        ],
+        "p2": [
+          "Scrafty",
+          "Vileplume",
+          "Staraptor",
+          "Farigiraf",
+          "Sylveon",
+          "Torkoal"
+        ]
+      },
+      "roster_keys": [
+        "garchomp/grafaiai/heatran/metagross/palafin/rillaboom",
+        "farigiraf/scrafty/staraptor/sylveon/torkoal/vileplume"
+      ],
+      "turns_observed": 9,
+      "public_log_sha256": "f9026061e3963c705d6ed4932a5ac7be603373cfde1db858510a15b292b4e889"
+    },
+    {
+      "id": "gen9championsvgc2026regmd-2732719735",
+      "source": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2732719735.json",
+      "upload_utc": "2026-12-22T06:18:50+00:00",
+      "earliest_protocol_timestamp_utc": "2026-12-22T06:15:52+00:00",
+      "teams": {
+        "p1": [
+          "Dragapult",
+          "Mamoswine",
+          "Lucario",
+          "Kleavor",
+          "Talonflame",
+          "Farigiraf"
+        ],
+        "p2": [
+          "Dondozo",
+          "Tatsugiri-Droopy",
+          "Gengar",
+          "Dragonite",
+          "Ninetales-Alola",
+          "Kingambit"
+        ]
+      },
+      "roster_keys": [
+        "dragapult/farigiraf/kleavor/lucario/mamoswine/talonflame",
+        "dondozo/dragonite/gengar/kingambit/ninetalesalola/tatsugiridroopy"
+      ],
+      "turns_observed": 6,
+      "public_log_sha256": "9cca4dabd05b1b7fc96833aeaa04150bed830d129e08b74ae5f4937368d1cf59"
+    },
+    {
+      "id": "gen9championsvgc2026regmd-2732720044",
+      "source": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2732720044.json",
+      "upload_utc": "2026-12-22T06:18:51+00:00",
+      "earliest_protocol_timestamp_utc": "2026-12-22T06:17:07+00:00",
+      "teams": {
+        "p1": [
+          "Basculegion",
+          "Regieleki",
+          "Rillaboom",
+          "Heatran",
+          "Froslass",
+          "Garchomp"
+        ],
+        "p2": [
+          "Raichu",
+          "Golisopod",
+          "Rillaboom",
+          "Heatran",
+          "Primarina",
+          "Regidrago"
+        ]
+      },
+      "roster_keys": [
+        "basculegion/froslass/garchomp/heatran/regieleki/rillaboom",
+        "golisopod/heatran/primarina/raichu/regidrago/rillaboom"
+      ],
+      "turns_observed": 7,
+      "public_log_sha256": "f6b2966356a30345910d755b5d081e2e2ab4e88e2f341b3e0361e2137fb3cdc0"
+    }
+  ],
+  "rejected": {
+    "gen9championsvgc2026regmd-2732719556": "roster overlap with known priors or accepted external smoke roster",
+    "gen9championsvgc2026regmd-2732719409": "roster overlap with known priors or accepted external smoke roster",
+    "gen9championsvgc2026regmd-2732719921": "roster overlap with known priors or accepted external smoke roster",
+    "gen9championsvgc2026regmd-2732719847": "roster overlap with known priors or accepted external smoke roster",
+    "gen9championsvgc2026regmd-2732719903": "roster overlap with known priors or accepted external smoke roster"
+  }
+}

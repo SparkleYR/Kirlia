@@ -59,10 +59,10 @@ class FieldTests(unittest.TestCase):
         self.assertNotIn('player',field)
 
     def test_priors_and_constraints(self):
-        path = ROOT/'out/engine/md/release-0.1.1/catalog'
-        if not path.exists():
-            self.skipTest('requires pinned M-D catalog')
-        cat = load_catalog(json.loads((path/'manifest.json').read_bytes())['rules'],path)
+        # The checked-in source manifest pins the same M-D catalog used by
+        # the distributed public-sheet model; read_field checks its digest.
+        path = ROOT/'tests/fixtures/engine/sources.json'
+        cat = load_catalog(json.loads(path.read_bytes())['rules'],path)
         result = read_field(cat)
         model = apply_field(cat,result,['Rillaboom','Heatran','Primarina'])
         best = set_candidates(cat,'salamence',model,limit=1)[0]
