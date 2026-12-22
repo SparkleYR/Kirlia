@@ -608,6 +608,19 @@ class LiveAdvisor:
             self.ledger.update_active(active)
         self.ledger.ingest([line for line in lines if not .50 < line["y"] < .87] if menu_help or streaming and (not manual or party) else lines, normalized, self,
                            decision=in_decision if manual else True if decision else None)
+        if manual and self.phase in ('battle','move_selection','target_selection'):
+            for side,pair in self.ledger.reducer.combos_active(self.ledger).items():
+                partner,host=pair['partner'],pair['host']
+                if any(m['species']==host for m in active[side]) and not any(m['species']==partner for m in active[side]):
+                    slot=1-next(m['slot'] for m in active[side] if m['species']==host)
+                    species=self.data['species'][partner]
+                    previous=self.ledger.mon(side,partner)
+                    active[side].append(dict(species=partner,name=species['name'],types=species['types'],
+                        slot=slot,x=(.118 if side=='own' else .665)+slot*.166,source='observed Commander',
+                        hp=previous.get('hp'),health=previous.get('health'),commanding=True))
+                    active[side].sort(key=lambda m:m['slot'])
+                    if side=='opponent':
+                        self.unresolved.pop(slot,None)
         for side, mons in active.items():
             for mon in mons:
                 form = self.ledger.forms[side].get(mon['species'])

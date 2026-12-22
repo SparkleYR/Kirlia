@@ -31,7 +31,7 @@ function status(owner) {
   catch (error) { return {ready:false,reason:error.message}; }
 }
 
-function previewPlan(owner,{own,foe}) {
+function previewPlan(owner,{own,foe,include_all=false}) {
   const {preview,picks,metadata} = load(owner);
   const dex = owner.sim.Dex.mod('champions');
   const foes = foe.map(id=>dex.species.get(id));
@@ -53,8 +53,8 @@ function previewPlan(owner,{own,foe}) {
     const alternatives = preview.actions.map((indices,i)=>{
       const command = indices.map(j=>battle.p1.pokemon[j].species.id);
       return {command,lead:command.slice(0,2),reserve:command.slice(2),expected_score:logits[i]};
-    }).sort((a,b)=>b.expected_score-a.expected_score).slice(0,3);
-    return {recommended:alternatives[0],alternatives,score_kind:'Self-play preview · 90 lead and reserve combinations',
+    }).sort((a,b)=>b.expected_score-a.expected_score);
+    return {recommended:alternatives[0],alternatives:alternatives.slice(0,3),...(include_all?{all_plans:alternatives}:{}),score_kind:'Self-play preview · 90 lead and reserve combinations',
       policy:{kind:'preview',active:true,id:metadata.preview_sha256,candidates:logits.length}};
   } finally { battle.destroy(); }
 }

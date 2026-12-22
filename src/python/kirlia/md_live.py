@@ -5,6 +5,8 @@ from functools import lru_cache
 from concurrent.futures import ThreadPoolExecutor
 from copy import copy, deepcopy
 import json
+import gzip
+from pathlib import Path
 import time
 
 from .advisor import LiveAdvisor
@@ -20,6 +22,7 @@ from .metagame import Metagame
 from .ranked_layout import project
 from .simulator import SimulatorError
 from . import manual_state
+from .preview_validation import validate_preview
 
 
 class MDAdvisor(LiveAdvisor):
@@ -62,7 +65,7 @@ class MDAdvisor(LiveAdvisor):
     def decision_state(state):
         # Keep the numerical HP and remove only cosmetic OCR formatting.
         # "≈100% (bar)" -> "100%" must not restart a running search.
-        return {**state,'pokemon':{side:{name:{k:v for k,v in mon.items() if k!='health'}
+        return {**{k:v for k,v in state.items() if k!='effect_evidence'},'pokemon':{side:{name:{k:v for k,v in mon.items() if k!='health'}
                         for name,mon in mons.items()} for side,mons in state.get('pokemon',{}).items()}}
 
     def position_key(self):
@@ -153,6 +156,7 @@ class MDAdvisor(LiveAdvisor):
                     computed = future.result()
                 except Exception as error:
                     self.pending_search = None
+                    result['analysis']={'status':'unavailable','error':str(error),'backend':'Pokémon Showdown Champions'}
                     result['warnings'].append({'level':'warning','text':f'Battle search failed: {error}'})
                     return
                 for field in ('analysis','warnings','suggestions','opponent_options','opponent_model','limits','damage_estimates','speed_estimates'):
@@ -214,6 +218,9 @@ class MDAdvisor(LiveAdvisor):
                     if len(rows)>1:
                         observation.setdefault('analysis',{})['alternatives'] = rows[1:]
                         observation[field] = rows[:1]
+                review=observation.get('analysis',{})
+                if observation.get('suggestions'):
+                    review['recommendations'] = [*observation['suggestions'], *review.get('alternatives',[])][:3]
                 if observation.get('suggestions'):
                     observation.pop('decision_reference',None)
                 if observation.get('reference_context'):
@@ -241,7 +248,8 @@ class MDAdvisor(LiveAdvisor):
             sets.append(dict(species=mon, **{k:record.get(k) for k in ('item','ability','nature','evs','moves')}))
         key = json.dumps([sets,foe],sort_keys=True)
         if not self.preview_cache or self.preview_cache[0]!=key:
-            plan = self.planner.client.request('policy-preview',own=sets,foe=foe)
+            plan = self.planner.client.request('policy-preview',own=sets,foe=foe,include_all=True)
+            plan = validate_preview(self,foe,plan)
             self.preview_cache = key,plan
         return deepcopy(self.preview_cache[1])
 
@@ -282,6 +290,7 @@ class MDAdvisor(LiveAdvisor):
             lead = " + ".join(self.data["species"][mon]["name"] for mon in choice["lead"])
             back = " + ".join(self.data["species"][mon]["name"] for mon in choice["reserve"])
             result["suggestions"].append({"title": f"Lead {lead}", "why": f"Bring {back} in reserve.",
+                                          "preview_risk":choice.get('preview_risk'),"preview_reasons":choice.get('preview_reasons',[]),
                                           "basis": comparison["score_kind"], "score":choice["expected_score"],
                                           "command":choice["command"],"plan_kind":"preview"})
         rank_options(result["suggestions"])
@@ -291,6 +300,15 @@ class MDField:
     """Only observations constrain a closed sheet. Preview partners change its prior."""
     def __init__(self, catalog):
         self.model = read_field(catalog)
+        path=Path(__file__).with_name('resources')/'md-opponent-evidence.json.gz'
+        self.public=json.loads(gzip.decompress(path.read_bytes())) if path.is_file() else {}
+        if self.public and (self.public['regulation'],self.public['patch'],self.public['catalog'])!=('M-D',catalog.rules.patch,catalog.checksum):
+            raise ValueError('Incompatible public opponent evidence')
+        self.top=Counter(row for team in self.public.get('top_sheets',[]) for row in map(tuple,team))
+        self.top_rows={}
+        for team in self.public.get('top_sheets',[]):
+            for row in team:
+                self.top_rows.setdefault(row[0],[]).append((row[1:],[x[0] for x in team if x[0]!=row[0]],1))
         self.counts, self.moves = {}, {}
         for mon, rows in self.model['sheets'].items():
             self.counts[mon] = sum(n for _,_,n in rows)
@@ -300,7 +318,10 @@ class MDField:
                     counts[move] += n
 
     def metadata(self):
-        return dict(regulation='M-D', **{k:self.model[k] for k in ('teams','cutoff','patch')})
+        return dict(regulation='M-D', **{k:self.model[k] for k in ('teams','cutoff','patch')},
+                    top_tournament_teams=self.public.get('unique_top_teams',0),
+                    public_replay_games=self.public.get('games',0),public_move_executions=self.public.get('actions',0),
+                    current_event_ids=self.public.get('event_ids',[]))
 
     def frequency(self, mon, move):
         if mon in self.counts:
@@ -313,14 +334,14 @@ class MDField:
     @lru_cache(maxsize=512)
     def _compatible(self, mon, revealed, item, ability, partners):
         # Very sparse sheets inform the weights but don't lock all worlds to a set.
-        if self.counts.get(mon,0)<12:
+        if self.counts.get(mon,0)+len(self.top_rows.get(mon,()))<12:
             return ()
         weights = Counter()
-        for signature, others, n in self.model['sheets'][mon]:
+        for signature, others, n in self.model['sheets'].get(mon,[])+self.top_rows.get(mon,[]):
             if item and item!=signature[1] or ability and ability!=signature[0]:
                 continue
             if revealed.issubset(signature[3:]):
-                weights[tuple(signature)] += n*self.model['factor']**len(partners.intersection(others))
+                weights[tuple(signature)] += n*self.model['factor']**len(partners.intersection(others)) * (1+min(2,.35*self.top[(mon,*signature)]))
         return tuple(dict(ability=s[0],item=s[1],nature=s[2],moves=s[3:],weight=w,md=True)
                      for s,w in weights.most_common())
 
@@ -369,6 +390,11 @@ class MDPlanner(LivePlanner):
             for move in s['moves']:
                 support[move] += s['weight']/mass
         weather = (advisor.ledger.field.get('weather') or {}).get('id')
+        public=field.public.get('moves',{}).get(mon,{}) or field.public.get('moves',{}).get(base,{})
+        context=Counter()
+        for type_ in {t for m in faced for t in advisor.data['species'][m]['types']}:
+            context.update(field.public.get('type_context',{}).get(mon+':'+type_,{}))
+        public_count,context_count=sum(public.values()),sum(context.values())
         stats = species['baseStats']
         weights = {}
         for move,p in zip(candidates, softmax(scores,self.model['temperature'])):
@@ -380,6 +406,7 @@ class MDPlanner(LivePlanner):
             rate = field.frequency(base,move) or 0
             prior = .75*support[move]+.25*rate if sets else rate*min(1,field.counts.get(base,0)/12)
             w = .002 + (.45 if sets else 1)*p + .24*prior
+            w += .16*public.get(move,0)/(public_count+16) + .12*context[move]/(context_count+20)
             if move in revealed:
                 w = max(.30,w)
             if info['category']=='Status':

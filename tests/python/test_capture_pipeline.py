@@ -103,7 +103,7 @@ class TestCapturePipeline(unittest.TestCase):
                 try:
                     monitor.start()
                     deadline=time.monotonic()+3
-                    while not monitor.snapshot().get('observation') and time.monotonic()<deadline:
+                    while not monitor.snapshot().get('observation',{}).get('suggestions') and time.monotonic()<deadline:
                         time.sleep(.02)
                     expected='current' if mode=='automated' else 'manual'
                     self.assertEqual(monitor.snapshot()['observation']['suggestions'],[expected])

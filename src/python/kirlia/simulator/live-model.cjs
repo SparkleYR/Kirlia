@@ -72,7 +72,8 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0) {
         mon.activeTurns = observed.active_turns ?? 1;
         mon.activeMoveActions = observed.active_turns ?? 1;
         mon.newlySwitched = mon.activeTurns === 0;
-        if (observed.last_move) mon.lastMove = dex.moves.get(observed.last_move);
+        if (observed.last_move && dex.moves.get(observed.last_move).exists)
+          mon.lastMove = dex.getActiveMove(observed.last_move);
         for (const move of mon.moveSlots) {
           const pp = row.move_pp?.[move.id];
           if (Number.isInteger(pp) && pp>=0 && pp<=move.maxpp) move.pp=pp;
@@ -90,7 +91,14 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0) {
           if (name==='itemlost' && slot<2 && !mon.item && mon.hasAbility('unburden')) mon.addVolatile('unburden',mon);
           if (name==='flashfire' && mon.hasAbility('flashfire')) mon.addVolatile('flashfire',mon);
           if (name==='recharge') name='mustrecharge';
-          if (['taunt','encore','disable','substitute','confusion','leechseed','yawn','protect','mustrecharge'].includes(name)) mon.addVolatile(name,mon);
+          if (['taunt','encore','disable','substitute','confusion','leechseed','yawn','protect','mustrecharge'].includes(name)) {
+            mon.addVolatile(name,mon);
+            const seen=observed.volatiles[name];
+            // A substitute's remaining HP is not displayed. Stress-test an
+            // already active substitute as weakened in the second world.
+            if (name==='substitute' && mon.volatiles.substitute &&
+                scenarioIndex===1 && seen?.turn<ledger.turn-1) mon.volatiles.substitute.hp=1;
+          }
         }
         // Initializing an already observed Substitute runs its creation hook;
         // its HP cost is already reflected in the captured health value.
@@ -104,13 +112,32 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0) {
     if (stillActive(field.terrain) && field.terrain.id) battle.field.setTerrain(field.terrain.id,source);
     if (stillActive(field.trickroom)) battle.field.addPseudoWeather('trickroom',source);
     for (const [key,effect] of Object.entries(field)) {
+      if (key!=='weather' && key!=='terrain' && key!=='trickroom' && stillActive(effect) &&
+          ['magicroom','wonderroom','gravity','watersport','mudsport','fairylock'].includes(key))
+        battle.field.addPseudoWeather(key,source);
       const state = key==='weather' ? battle.field.weatherState : key==='terrain' ? battle.field.terrainState : battle.field.pseudoWeather[key];
       if (state && effect?.remaining) state.duration=Math.max(1,effect.remaining[Math.min(1,scenarioIndex)]);
     }
     for (let index=0;index<2;index++) {
+      const pair=ledger.interactions?.[SIDES[index]];
+      if (pair) {
+        const side=battle.sides[index];
+        const host=side.active.find(m=>!m.fainted && m.species.id===pair.host);
+        const partner=side.active.find(m=>!m.fainted && m.species.id===pair.partner);
+        if (host && partner) {
+          // Restore an existing link. The onStart handler would apply +2 again.
+          const effect=battle.dex.conditions.get('commanded');
+          host.volatiles.commanded=battle.initEffectState({id:effect.id,target:host,source:partner,
+            sourceSlot:partner.getSlot(),duration:0});
+          partner.addVolatile('commanding',host);
+        }
+      }
       for (const [id, effect] of Object.entries(ledger.sides?.[SIDES[index]] || {})) {
-        if (stillActive(effect) && ['tailwind','reflect','lightscreen','auroraveil','safeguard','mist','wideguard','quickguard'].includes(id)) {
-          battle.sides[index].addSideCondition(id,source);
+        if (stillActive(effect) && ['tailwind','reflect','lightscreen','auroraveil','safeguard','mist',
+             'wideguard','quickguard','craftyshield','matblock','luckychant','stealthrock','spikes','toxicspikes','stickyweb'].includes(id)) {
+          const state=battle.sides[index];
+          state.addSideCondition(id,source);
+          if (effect.layers && state.sideConditions[id]) state.sideConditions[id].layers=effect.layers;
           if (effect.remaining && battle.sides[index].sideConditions[id]) battle.sides[index].sideConditions[id].duration=Math.max(1,effect.remaining[Math.min(1,scenarioIndex)]);
         }
       }
@@ -195,10 +222,18 @@ function value(battle, knownFour={}) {
       const attacks = mon.moveSlots.map(slot=>battle.dex.moves.get(slot.id)).filter(move=>move.category!=='Status');
       const relevant = new Set(attacks.map(move=>move.overrideOffensiveStat || (move.category==='Physical' ? 'atk' : 'spa')));
       const offensive = [...relevant].reduce((score,stat)=>score+(mon.boosts[stat] || 0),0)/Math.max(1,relevant.size);
-      const potential = .06*offensive + .035*(mon.boosts.def+mon.boosts.spd) + .045*mon.boosts.spe;
-      return total + .9 + mon.hp/mon.maxhp - status + potential + (mon.volatiles.substitute ? .12 : 0) - (mon.volatiles.taunt ? .07 : 0);
+      const potential = .09*offensive + .04*(mon.boosts.def+mon.boosts.spd) + .05*mon.boosts.spe;
+      const flashFire=mon.volatiles.flashfire && attacks.some(m=>m.type==='Fire') ? .16 : 0;
+      return total + .9 + mon.hp/mon.maxhp - status + potential + flashFire +
+        (mon.volatiles.substitute ? .12 : 0) - (mon.volatiles.taunt ? .07 : 0);
     },0);
-    if (side.sideConditions.tailwind) score += .22;
+    if (side.sideConditions.tailwind) {
+      const remaining=side.sideConditions.tailwind.duration || 1;
+      const threats=side.foe.active.filter(m=>m && !m.fainted && !m.volatiles.commanding);
+      const crosses=side.active.filter(m=>m && !m.fainted && !m.volatiles.commanding).some(m=>
+        threats.some(f=>m.getActionSpeed()>=f.getActionSpeed() && m.getActionSpeed()/2<f.getActionSpeed()));
+      score += (crosses ? .11 : .045)*Math.min(3,remaining);
+    }
     if (knownFour.own) score+=coverageValue(side,battle.dex);
     if (side.sideConditions.reflect) score += .10;
     if (side.sideConditions.lightscreen) score += .10;
@@ -243,7 +278,7 @@ function liveChoices(owner,battle,side,scenario) {
     if (!match) return true;
     const loc=Number(match[1]);
     const target=battle.sides[loc>0 ? 1-side : side].active[Math.abs(loc)-1];
-    return target && !target.fainted;
+    return target && !target.fainted && !target.volatiles.commanding;
   }));
   const candidates=occupied.length ? occupied : legal;
   const team=battle.sides[side];
@@ -346,7 +381,12 @@ function screen(battle, side, choices, table, limit) {
         return total+Math.min(1.4,power/130*2**battle.dex.getEffectiveness(move.type,target));
       },0);
     }
-    return sum+cells.reduce((total,row)=>total+Math.min(1.3,(row.min+row.max)/2)*(row.accuracy===true ? 1 : Number(row.accuracy || 100)/100),0);
+    return sum+cells.reduce((total,row)=>{
+      const hp=row.target_hp;
+      const range=(row.min+row.max)/2;
+      return total+(Math.min(hp,range)+(row.min>=hp && !row.per_hit ? .46 : row.max>=hp ? .22 : 0))*
+        (row.accuracy===true ? 1 : Number(row.accuracy || 100)/100);
+    },0);
   },0);
   const ranked = choices.map(choice=>({choice,score:score(choice)})).sort((a,b)=>b.score-a.score);
   const selected = ranked.slice(0,Math.max(1,limit-4)).map(row=>row.choice);
@@ -570,6 +610,10 @@ function tacticalPairs(battle,side,legal,table) {
     else if (!side && wind && pivot) group='wind switch '+pivot.switch_to;
     else if (!side && wind && guard) group='wind guard';
     else if (!side && fake && hit) group='fake hit '+fake.target;
+    else if (!side && hit && actions.some(a=>a.move==='haze')) group='haze '+(hit.target||'spread');
+    else if (!side && pivot && hit) group='pivot '+pivot.slot+' '+pivot.switch_to+' '+(hit.target||'spread');
+    else if (!side && actions.every(a=>a.target_side==='foe') && actions[0].target===actions[1].target &&
+             actions.every(a=>battle.dex.moves.get(a.move).category!=='Status')) group='focus '+actions[0].target;
     else if (!side && actions.every(a=>a.target_side==='foe') && actions[0].target!==actions[1].target &&
              actions.every(a=>battle.dex.moves.get(a.move).category!=='Status')) group='split '+actions[0].target;
     else continue;
@@ -608,8 +652,8 @@ function guardAlternatives(battle,commands,table) {
   return guards;
 }
 
-function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
-  if (!Array.isArray(scenarios) || scenarios.length<1 || scenarios.length>3) throw new Error('Require one to three live set scenarios');
+function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=null}) {
+  if (!Array.isArray(scenarios) || scenarios.length<1 || scenarios.length>5) throw new Error('Require one to five live set scenarios');
   if (![1,2].includes(depth)) throw new Error('Live search depth must be one or two turns');
   const all = [], screens = [], combined = new Map();
   const manual = joint && scenarios.every(s=>s.use_actor===true) ? require('./manual-policy.cjs') : null;
@@ -643,13 +687,13 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
       const table = [], speeds = [];
       for (let side=0;side<2;side++) {
         battle.sides[side].active.forEach((source,slot)=>{
-          if (!source || source.fainted || !scenario[SIDES[side]][slot]) return;
+          if (!source || source.fainted || source.volatiles.commanding || !scenario[SIDES[side]][slot]) return;
           speeds.push({side,actor:source.species.id,speed:source.getStat('spe'),action_speed:source.getActionSpeed()});
           for (const id of scenario[SIDES[side]][slot].moves) {
             const move=battle.dex.moves.get(id);
             if (move.category==='Status' || (['fakeout','firstimpression'].includes(id) && source.activeMoveActions>0)) continue;
             battle.sides[1-side].active.forEach((target,targetSlot)=>{
-              if (!target || target.fainted) return;
+              if (!target || target.fainted || target.volatiles.commanding) return;
               const low=damage(owner,battle,side,slot,targetSlot,id,15),high=damage(owner,battle,side,slot,targetSlot,id,0);
               if (low && high) table.push({side,actor:source.species.id,move:id,target:target.species.id,
                 target_hp:target.hp/target.maxhp,
@@ -692,7 +736,8 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
       }
       const guards=manual ? guardAlternatives(battle,commands,table) : new Map();
       const tactics=manual ? tacticalPairs(battle,0,legal[0],table).map(cmd=>ownChoiceKey(battle,cmd)) : [];
-      screens.push({commands,proposed:rows.map(cmd=>ownChoiceKey(battle,cmd)),columns,guards,tactics});
+      const details=new Map(legal[0].map(cmd=>[ownChoiceKey(battle,cmd),choiceDetails(battle,0,cmd)]));
+      screens.push({commands,proposed:rows.map(cmd=>ownChoiceKey(battle,cmd)),columns,guards,tactics,details});
       all.push({index:scenarioIndex,damage:table,speeds,responses,legal_joint:legal.map(rows=>rows.length),screened_joint:[0,columns.length]});
     } finally { battle.destroy(); }
   }
@@ -728,11 +773,20 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
         }
       }
     }
-    const tactics=screens[0].tactics.filter(k=>screens.every(s=>s.commands.has(k)));
+    const sharedTactics=screens[0].tactics.filter(k=>screens.every(s=>s.commands.has(k)));
+    const windTactics=sharedTactics.filter(k=>k.includes(' move tailwind'));
+    const tactics=[...windTactics,...sharedTactics.filter(k=>!k.includes(' move tailwind')).slice(0,10)];
     common=[...new Set([...common,...[...guarded.keys()].slice(0,4),...tactics])];
     search.tactics={roots:common,guard_replies:all.map(world=>world.responses
       .filter(r=>r.actions.some(a=>PROTECT.has(a.move)))
       .map(r=>r.actions.map(a=>[a.actor,a.move||'switch',a.target||a.switch_to].filter(Boolean).join(' ')).join(', ')))};
+  }
+  if (audit_moves) {
+    if (!Array.isArray(audit_moves) || audit_moves.length>8)
+      throw Error('Audit expects a list of up to eight move IDs or switch');
+    common=[...screens[0].commands.keys()].filter(key=>screens.every(s=>s.commands.has(key)) &&
+      screens[0].details.get(key).every(a=>audit_moves.includes(a.move||a.kind)));
+    if (common.length>100) throw Error('Narrow the list of moves for exhaustive root scoring');
   }
   const extended=policy?.active && depth===2 && search.preservation_candidates>0 &&
     scenarios.every(s=>s.known_four?.own && s.bench?.opponent?.length);
@@ -751,7 +805,7 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
         const row=screen.commands.get(key);
         const actions=choiceDetails(battle,0,row);
         const ineffective=new Set(immuneSlots(battle,actions,all[scenarioIndex].damage,scenario));
-        let total=0,worst=Infinity,n=0;
+        let total=0,worst=Infinity,n=0,abilityCost=0,policyCost=0;
         const outcomes=[];
         for (const column of screen.columns) {
           let columnTotal=0;
@@ -763,13 +817,23 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
                 const action=actions.find(a=>a.slot===slot);
                 if (reachedTarget(work.log.slice(battle.log.length),slot,battle.dex.moves.get(action.move).name)) ineffective.delete(slot);
               }
-              const gain=value(work,scenario.known_four)-start;
+              const gained=work.p2.pokemon.filter(m=>!m.fainted).reduce((penalty,mon)=>{
+                const prior=battle.p2.pokemon.find(p=>p.species.id===mon.species.id);
+                if (!prior) return penalty;
+                if (mon.volatiles.flashfire && !prior.volatiles.flashfire) penalty[0]+=.09;
+                if (prior.item==='weaknesspolicy' && !mon.item &&
+                    (mon.boosts.atk>prior.boosts.atk || mon.boosts.spa>prior.boosts.spa)) penalty[1]+=.20;
+                return penalty;
+              },[0,0]);
+              const gain=value(work,scenario.known_four)-start-gained[0]-gained[1];
               const weight=weights.get(column);
+              abilityCost+=gained[0]*weight;
+              policyCost+=gained[1]*weight;
               total+=gain*weight; worst=Math.min(worst,gain); n+=weight;
               columnTotal+=gain/firstSamples;
             } finally { work.destroy(); }
           }
-          outcomes.push({choice:column,score:columnTotal,actions:choiceDetails(battle,1,column)});
+          outcomes.push({choice:column,score:columnTotal,weight:weights.get(column),actions:choiceDetails(battle,1,column)});
         }
         const record = combined.get(key) || {choice:row,actions,sum:0,worst:Infinity,scenarios:0,branches:[],ineffective:[...ineffective]};
         if (policy?.active) record.actor_weight=priors.get(key)||0;
@@ -786,7 +850,15 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
           }
         }
         record.sum+=n ? total/n : 0; record.worst=Math.min(record.worst,worst); record.scenarios++;
-        record.branches.push({scenarioIndex,command:row,responses:outcomes.sort((a,b)=>a.score-b.score).slice(0,2)});
+        record.ability_cost=(record.ability_cost||0)+(n?abilityCost/n:0)/scenarios.length;
+        record.policy_cost=(record.policy_cost||0)+(n?policyCost/n:0)/scenarios.length;
+        const adverse=outcomes.slice().sort((a,b)=>a.score-b.score)[0];
+        const likely=outcomes.slice().sort((a,b)=>b.weight-a.weight)[0];
+        const second=outcomes.filter(r=>r!==adverse).sort((a,b)=>a.score-b.score)[0];
+        // Include a common likely reply. Selecting only the worst immediate
+        // replies for each root can distort comparisons two turns later.
+        const nextReplies=manual?[adverse,likely===adverse?second:likely].filter(Boolean):[adverse,second].filter(Boolean);
+        record.branches.push({scenarioIndex,command:row,responses:nextReplies});
         combined.set(key,record);
       }
     } finally { battle.destroy(); }
@@ -800,7 +872,15 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
     const stall=Object.values(ledger.field||{}).some(expires) ||
       Object.values(ledger.sides?.opponent||{}).some(expires) ||
       scenarios.some(s=>s.opponent.some(m=>['tox','psn','brn'].includes(ledger.pokemon?.opponent?.[m.species]?.status)));
-    const progress=productive.filter(row=>stall || row.actions.length<2 || !row.actions.every(a=>PROTECT.has(a.move)));
+    const progress=productive.filter(row=>{
+      if (!row.actions.every(a=>PROTECT.has(a.move))) return true;
+      if (row.actions.length>1) return stall && row.sum/row.scenarios>=.5;
+      if (stall) return true;
+      const record=ledger.pokemon?.own?.[row.actions[0]?.actor];
+      const heals=scenarios.some(s=>s.own.some(m=>m.species===row.actions[0]?.actor &&
+        m.item==='leftovers' && (record?.hp??1)<.94));
+      return !record?.protect_chain || heals;
+    });
     if (progress.length) productive=progress;
   }
   // Paired comparisons protect against noisy short continuations. Charge for
@@ -810,6 +890,19 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
       row.actions.every((a,i)=>a===action ? test(other.actions[i],other) : JSON.stringify(a)===JSON.stringify(other.actions[i])));
     for (const a of row.actions) {
       if (!a.move) continue;
+      if (a.spread && !a.mega && all.every(w=>{
+        const cells=w.damage.filter(d=>d.side===0 && d.actor===a.actor && d.move===a.move && d.available);
+        return cells.some(d=>d.max===0) && cells.filter(d=>d.max>0).length===1;
+      }) && paired(a,other=>!other.mega && other.target_side==='foe' && all.every(w=>{
+        const hit=w.damage.find(d=>!d.side && d.actor===a.actor && d.move===a.move &&
+          d.target===other.target && d.available && d.max>0);
+        const focused=w.damage.find(d=>!d.side && d.actor===a.actor && d.move===other.move &&
+          d.target===other.target && d.available);
+        if(!hit || !focused || !focused.safe_alternative) return false;
+        const accuracy=m=>m.accuracy===true?100:Number(m.accuracy);
+        return focused.min>=Math.min(hit.min,hit.target_hp) && focused.priority>=hit.priority &&
+          accuracy(focused)>=accuracy(hit);
+      }))) row.immune_spread_cost=.20;
       // Recoil with a threatened, irreplaceable counter can spend the
       // reserve matchup even if the partner finishes the same target.
       if (row.incoming.some(d=>d.target===a.actor) &&
@@ -827,7 +920,8 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
           !other.mega && all.every(w=>{
             const cost=cell(w,a),safe=cell(w,other);
             return safe?.safe_alternative && safe.priority>=cost.priority && safe.min>=safe.target_hp &&
-              safe.min>=cost.min && Number(safe.accuracy===true?100:safe.accuracy)>=Number(cost.accuracy===true?100:cost.accuracy);
+              cost.min>=cost.target_hp && !safe.per_hit &&
+              Number(safe.accuracy===true?100:safe.accuracy)>=Number(cost.accuracy===true?100:cost.accuracy);
           }))) row.finishing_cost=.25;
     }
   }
@@ -835,7 +929,7 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
   // preference alone should never buy a Pokémon's worth of position value.
   const bonus=row=>policy?.active ? .10*Math.sqrt(row.actor_weight/policy.peak)+
     (row.preservation?.bonus||0)+1.5*(row.continuation_value||0) : 0;
-  const risk=row=>(row.exposure||0)+(row.finishing_cost||0);
+  const risk=row=>(row.exposure||0)+(row.finishing_cost||0)+(row.immune_spread_cost||0);
   const compare=(a,b)=>(b.score+bonus(b)-risk(b))-(a.score+bonus(a)-risk(a));
   const ranked=(productive.length ? productive : complete).map(row=>({
     ...row,score:.65*(row.sum/row.scenarios)+.35*row.worst,
@@ -866,12 +960,25 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
     }
     ranked.sort(compare);
   }
-  const finalists=ranked.slice(0,3);
+  const finalists=audit_moves ? ranked.slice() : ranked.slice(0,3);
   const defense=ranked.find(row=>row.guarded);
   const wind=manual && scenarios.some(s=>s.opponent.some(m=>m.moves.includes('tailwind'))) &&
     ranked.find(row=>row.actions.some(a=>a.move==='tailwind'));
   const challenger=defense && !finalists.includes(defense) ? defense : wind;
   if (challenger && !finalists.includes(challenger)) finalists.push(challenger);
+  if (manual && !audit_moves) {
+    const critical=ledger.sides?.own?.tailwind?.remaining?.[0]===1;
+    const threatened=action=>all.some(w=>w.damage.some(
+      d=>d.side===1 && d.target===action.actor && d.available && d.max>=.85*d.target_hp));
+    const guards=ranked.filter(row=>row.actions.some(a=>PROTECT.has(a.move) && (critical||threatened(a))));
+    const preserve=guards[0];
+    const activeGuard=critical && guards.filter(row=>preserve.score-row.score<.35)
+      .sort((a,b)=>b.mean-a.mean)[0];
+    const reposition=ranked.find(row=>row.actions.some(a=>a.kind==='switch' && threatened(a)));
+    for (const candidate of [preserve,activeGuard,reposition]) {
+      if (candidate && !finalists.includes(candidate) && finalists.length<6) finalists.push(candidate);
+    }
+  }
   if (depth===2) for (const record of finalists) {
     const branches=[];
     for (const branch of record.branches) {
@@ -892,7 +999,9 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
     if (gains.length) {
       record.one_turn_score=record.score;
       const mean=gains.reduce((a,b)=>a+b,0)/gains.length;
-      record.score=.35*record.score+.65*(.65*mean+.35*Math.min(...gains));
+      record.second_turn_mean=mean;
+      record.second_turn_worst=Math.min(...gains);
+      record.score=.35*record.score+.65*(.65*mean+.35*record.second_turn_worst);
       search.refined_candidates++;
     }
   }
@@ -905,8 +1014,33 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2}) {
     const threat=branches.flatMap(branch=>branch.responses).sort((a,b)=>a.score-b.score)[0];
     return {...row,adverse_reply:threat.actions};
   });
+  const selected=new Set(finalists.slice(0,3).map(row=>row.choice));
+  const candidate_evidence=[];
+  const candidate_counts={};
+  const rejected_examples={};
+  for (const [key,choice] of screens[0].commands) {
+    const row=combined.get(key);
+    const refined=finalists.find(r=>r.choice===choice);
+    const reason=selected.has(choice)?'selected':
+      !screens.every(s=>s.commands.has(key))?'not legal in every scenario':
+      !row?'outside tactical shortlist':!productive.includes(row)?'ineffective or no progress':
+      refined?'lower score after refinement':'lower first-turn score';
+    candidate_counts[reason]=(candidate_counts[reason]||0)+1;
+    if (reason!=='selected' && (rejected_examples[reason]||[]).length<3) {
+      (rejected_examples[reason]||=[]).push(screens[0].details.get(key));
+    }
+    if (audit_moves ? common.includes(key) : reason!=='selected'&&!['outside tactical shortlist','not legal in every scenario'].includes(reason))
+      candidate_evidence.push({actions:screens[0].details.get(key),choice,reason,
+        ...(row?{mean:row.sum/row.scenarios,worst:row.worst,ability_cost:row.ability_cost,policy_cost:row.policy_cost,
+          immune_spread_cost:row.immune_spread_cost,finishing_cost:row.finishing_cost,exposure:row.exposure}:{}),
+        ...(refined?{final_score:refined.score,second_turn_mean:refined.second_turn_mean,second_turn_worst:refined.second_turn_worst,
+          replies:refined.branches.map(x=>x.responses.map(y=>({actions:y.actions,position_value:y.score})))}:{})});
+  }
+  search.candidate_evidence=candidate_evidence;
+  search.candidate_counts=candidate_counts;
+  search.rejected_examples=rejected_examples;
   return {backend:'Pokemon Showdown Champions',scenarios:all,recommendations,search,policy,
-    limitations:['Finite joint-action shortlist and heuristic position values. Up to four lines receive bounded two-turn refinement. Fully accounted endgames with a lone survivor and no reserves use up to two further fixed-policy turns.',
+    limitations:['Finite joint-action shortlist and heuristic position values. Up to six live lines receive bounded two-turn refinement. Fully accounted endgames with a lone survivor and no reserves use up to two further fixed-policy turns.',
       'Assumed sets and stat points are counterfactuals, not hidden game information.',
       (manual ? 'Your reserves require confirmation. Opposing switches may include preview hypotheses. ' :
         'Only previously observed battle members are switch candidates. ')+

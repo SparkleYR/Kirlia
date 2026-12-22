@@ -2,6 +2,8 @@
 
 22 December 2026 UTC · Champions 1.3.0 · Showdown revision `362d3972f02ecc7a1cf69de7d4415e37754202df` · Kirlia planner from `eb72d23`.
 
+**Regulation correction.** The Las Vegas Regional used M-C under its event-specific rules. The Las Vegas figures below describe M-C registered teams tested in the M-D simulator as a cross-format stress test. The community and replay panels used M-D. Las Vegas sheets are excluded from the live M-D opponent evidence. [Event regulation and teams](https://limitlessvgc.com/tournaments/452/teams) · [Event-specific rule confirmation](https://victoryroad.pro/category/events/page/4/)
+
 ## What explained the original results
 
 | Kirlia leads | Reserves | Wins as player 1 | Wins as player 2 |

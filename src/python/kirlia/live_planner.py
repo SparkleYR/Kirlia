@@ -52,9 +52,10 @@ class LivePlanner:
     def close(self):
         self.client.close()
 
-    def evaluate_position(self, scenarios, state, joint):
+    def evaluate_position(self, scenarios, state, joint, depth=2):
         try:
-            return self.client.request('live-model', scenarios=scenarios, ledger=state, joint=joint)
+            return self.client.request('live-model', scenarios=scenarios, ledger=state, joint=joint,
+                                       depth=depth)
         except SimulatorError:
             if self.client.running:
                 raise
@@ -107,8 +108,14 @@ class LivePlanner:
                 def cover(mon):
                     return sum(max(0,max(advisor.effectiveness(t,advisor.data['species'][r['species']])
                         for r in active['opponent'])-advisor.effectiveness(t,advisor.data['species'][mon])) for t in attacks)
-                potential=sorted((m for m in advisor.opponent_team if m not in seen),key=cover,reverse=True)
-        for index in range(3):
+                def reserve_risk(mon):
+                    on_board={base(advisor,r['species']) for r in active['opponent']}
+                    combo=(mon=='dondozo' and any(m.startswith('tatsugiri') for m in on_board) or
+                           mon.startswith('tatsugiri') and 'dondozo' in on_board)
+                    return cover(mon)+(3 if combo else 0)
+                potential=sorted((m for m in advisor.opponent_team if m not in seen),key=reserve_risk,reverse=True)
+        worlds=max(3,len(((result or {}).get('unknown_slot') or {}).get('possible',[])))
+        for index in range(worlds):
             scenario = {'allow_mega': {side:not bool(advisor.ledger.forms[side]) for side in ('own','opponent')},
                         'bench':{'own':[],'opponent':[]}}
             for side in ('own', 'opponent'):
@@ -294,7 +301,8 @@ class LivePlanner:
         # or the other slot has been explicitly observed to faint.
         def accounted(side):
             lost = {advisor.ledger.forms[side].get(m,m) for m,r in state['pokemon'][side].items() if r.get('fainted')}
-            return len(active[side])==2 or len(lost)>=3
+            interaction=state.get('interactions',{}).get(side,{})
+            return len(active[side])==2 or len(lost)>=3 or any(m['species']==interaction.get('host') for m in active[side])
         own_alive,foe_alive = accounted('own'),accounted('opponent')
         hp_complete = all(row.get('hp') is not None for row in active['own'])
         joint = complete and enemy_complete and own_alive and foe_alive and hp_complete and result['phase'] != 'target_selection'
@@ -309,10 +317,13 @@ class LivePlanner:
             if all(len(row['moves'])==4 for row in scenarios[0]['own']):
                 for scenario in scenarios:
                     scenario['use_actor']=True
-        key = json.dumps({'scenarios': scenarios, 'state': state, 'joint': joint}, sort_keys=True)
+        seconds=result.get('controls',{}).get('seconds_remaining')
+        short_clock=manual and isinstance(seconds,int) and 0<seconds<=18
+        depth=1 if len(scenarios)>3 or short_clock else 2
+        key = json.dumps({'scenarios': scenarios, 'state': state, 'joint': joint, 'depth':depth}, sort_keys=True)
         try:
             if key != self.cache_key:
-                model = self.evaluate_position(scenarios, state, joint)
+                model = self.evaluate_position(scenarios, state, joint, depth)
                 self.cache_key, self.cache = key, model
             else:
                 model = deepcopy(self.cache)
@@ -325,6 +336,15 @@ class LivePlanner:
                 {'legal': row['legal_joint'], 'screened': row['screened_joint']} for row in model['scenarios']]}
         result['analysis']['tournament_model'] = self.tournaments.metadata()
         result['analysis']['search'] = model.get('search',{})
+        if short_clock:
+            result['analysis']['search']['clock_limited']=True
+        if manual:
+            result['analysis']['top_recommendations'] = model['recommendations']
+            result['analysis']['state_uncertainty'] = [
+                dict(side=side,species=mon,**record['pending_stat_change'])
+                for side,records in state.get('pokemon',{}).items() for mon,record in records.items()
+                if record.get('pending_stat_change') and not record['pending_stat_change'].get('applied')
+                and mon in {m['species'] for m in active[side]}]
         if manual:
             result['analysis']['possible_switches'] = list(dict.fromkeys(
                 s['possible_switch'] for s in scenarios if s.get('possible_switch')))
@@ -407,6 +427,10 @@ class LivePlanner:
             threats = recommendation.get('incoming',[])
             if any(action.get('move')=='haze' for action in actions):
                 reasons.append('Haze clears stat stages on both sides, including opposing Attack drops from Intimidate.')
+            if recommendation.get('policy_cost',0)>.02:
+                reasons.append('A surviving opponent can activate a sampled Weakness Policy.')
+            if recommendation.get('ability_cost',0)>.01:
+                reasons.append('This line can activate the opponent’s Flash Fire in a sampled reply.')
             for hit in recommendation.get('guarded',[]):
                 foe = advisor.data['species'][hit['actor']]['name']
                 move = advisor.data['moves'][hit['move']]['name']

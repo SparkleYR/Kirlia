@@ -5,12 +5,9 @@ animation text never proves that all events in a turn were seen.
 """
 from copy import deepcopy
 import re
+from .effect_events import EffectReducer, STATS as STAT_NAMES
 
-STAT_NAMES = {'attack': 'atk', 'defense': 'def', 'spatk': 'spa', 'specialattack': 'spa',
-              'spdef': 'spd', 'specialdefense': 'spd', 'speed': 'spe', 'accuracy': 'accuracy', 'evasiveness': 'evasion'}
 MAJOR = {'slp', 'brn', 'par', 'psn', 'tox', 'frz', None}
-VOLATILES = {'confusion', 'taunt', 'encore', 'disable', 'substitute', 'leechseed', 'yawn', 'protect', 'recharge', 'flinch', 'followme', 'ragepowder', 'wideguard', 'quickguard'}
-SIDE_CONDITIONS = {'tailwind', 'reflect', 'lightscreen', 'auroraveil', 'safeguard', 'mist', 'wideguard', 'quickguard'}
 GUARDS = {'protect','detect','spikyshield','kingsshield','banefulbunker','silktrap','burningbulwark'}
 
 
@@ -27,6 +24,7 @@ class BattleLedger:
         self.slots = {'own': {}, 'opponent': {}}
         self.forms = {'own': {}, 'opponent': {}}
         self.issues = []
+        self.reducer = EffectReducer()
 
     def mon(self, side, species):
         species = self.forms[side].get(species, species)
@@ -67,8 +65,15 @@ class BattleLedger:
         delta = turn-self.turn if self.turn else turn-1
         self.turn, self.turn_source = turn, source
         self.seen.clear()
+        self.reducer.pending.clear()
         for side in self.mons.values():
             for record in side.values():
+                pending=record.get('pending_stat_change')
+                if pending and pending['turn'] < turn:
+                    if pending.get('applied'):
+                        record.pop('pending_stat_change',None)
+                    else:
+                        pending['reason']='Previous execution unresolved. No stat-stage change was assumed.'
                 for volatile in ('protect', 'flinch', 'followme', 'ragepowder', 'wideguard', 'quickguard'):
                     record['volatiles'].pop(volatile, None)
                 if record.get('protected_turn',turn) < turn-1:
@@ -106,19 +111,24 @@ class BattleLedger:
                 record = self.mon(side, species)
                 if from_preview and self.turn==1 and record['active_turns'] is None:
                     record['active_turns'] = 0
-                record['was_active'] = True
                 slot = int(row.get('x', .1 if side == 'own' else .6) >= (.22 if side == 'own' else .75))
                 previous = previous_slots.get(slot)
                 if previous and previous != species:
-                    if previous not in visible:
+                    if previous not in visible and previous not in (
+                        self.reducer.combos_active(self).get(side,{}).get('partner'),
+                        self.reducer.combos_active(self).get(side,{}).get('host')
+                    ):
                         old = self.mon(side, previous)
                         old.update(boosts={},volatiles={},active_turns=None,last_move=None)
                         old.pop('last_move_turn',None)
+                        old.pop('pending_stat_change',None)
                         old.pop('awaiting_first_action',None)
                         old.pop('protect_chain',None)
                         old.pop('protected_turn',None)
                     if species not in previous_slots.values():
-                        record.update(boosts={},volatiles={},active_turns=0)
+                        # Entry/activation banners can appear before the first HUD
+                        # that identifies their user. Clear only on withdrawal.
+                        record['active_turns']=0
                         if self.turn and not self.decision_open:
                             record['awaiting_first_action'] = True
                 if self.decision_open:
@@ -129,6 +139,7 @@ class BattleLedger:
                     if old_slot!=slot and occupant==species and self.slots[side].get(old_slot)==species:
                         del self.slots[side][old_slot]
                 self.slots[side][slot] = species
+                record['was_active'] = True
                 if record.get('confirmed_faint'):
                     row.update(hp=0, health=record['health'])
                 elif row.get('hp') is not None:
@@ -165,6 +176,8 @@ class BattleLedger:
             lower = text.lower().replace('’', "'")
             if ' used ' in lower:
                 self.resolving = True
+            if self.reducer.read(self,advisor,lower):
+                continue
             # Match the subject alone. Joining "Basculegion fainted" would
             # produce the valid but different species ID basculegionf.
             subject = re.split(r"\s+(?:fainted|used|hung on|protected|flinched)\b|['’]s\b", text, maxsplit=1, flags=re.I)[0]
@@ -178,30 +191,6 @@ class BattleLedger:
                     mon = candidates[0]['id']
                     self.mon(side,self.forms[side].get(mon,mon))['volatiles'].pop('confusion',None)
                     continue
-            lower = re.sub(r'\b(sharply|drastically|harshly|severely) (rose|fell)\b',r'\2 \1',lower)
-            stat = re.search(r"'s\s+(.+?)\s+(rose|fell)(?:\s+(sharply|drastically|harshly|severely))?[!.]?$", lower)
-            if stat:
-                stat_ids = [STAT_NAMES.get(advisor_id(name)) for name in stat[1].split(' and ')]
-            if stat and all(stat_ids):
-                delta = (3 if stat[3] in ('drastically', 'severely') else 2 if stat[3] else 1)*(1 if stat[2] == 'rose' else -1)
-                for subject in lower[:stat.start()].split(' and '):
-                    side = 'opponent' if subject.startswith('the opposing ') else 'own'
-                    roster = set(self.slots[side].values()) | set(advisor.opponent_team if side=='opponent' else advisor.own_team)
-                    name = subject.removeprefix('the opposing ')
-                    matches = advisor.nameplate(name,roster) if roster else [
-                        member for member in mons if advisor_id(name)==advisor_id(member['name'])]
-                    if len(matches)!=1:
-                        continue
-                    ident = matches[0]['id']
-                    record = self.mon(side,self.forms[side].get(ident,ident))
-                    # The event stream and full-frame OCR can spell the same
-                    # actor differently. Count the same displayed message once.
-                    event = ('stat',side,record.get('active_turns'),ident,tuple(stat_ids),delta)
-                    if event not in self.seen:
-                        self.seen.add(event)
-                        for stat_id in stat_ids:
-                            record['boosts'][stat_id] = max(-6,min(6,record['boosts'].get(stat_id,0)+delta))
-                continue
             actor = mons[0]['id'] if len(mons) == 1 else None
             side = None
             if actor:
@@ -240,7 +229,7 @@ class BattleLedger:
             if record is not None:
                 if 'withdrew ' in lower or 'come back' in lower:
                     record.update(boosts={},volatiles={},active_turns=None,last_move=None)
-                    for name in ('protect_chain','protected_turn','last_move_turn','awaiting_first_action'):
+                    for name in ('protect_chain','protected_turn','last_move_turn','awaiting_first_action','pending_stat_change'):
                         record.pop(name,None)
                     for slot,occupant in list(self.slots[side].items()):
                         if occupant==actor:
@@ -285,8 +274,7 @@ class BattleLedger:
                         if record['last_move'] not in GUARDS:
                             record.pop('protected_turn',None)
                             record.pop('protect_chain',None)
-                if "power of" in lower and "fire-type moves rose" in lower:
-                    record['volatiles']['flashfire']={'turn':self.turn,'source':'observed text'}
+                        self.reducer.infer_move(self,advisor,side,actor,moves[0])
                 herb = 'returned its stats to normal' in lower and 'white herb' in lower
                 if herb:
                     record['boosts']={k:v for k,v in record['boosts'].items() if v>0}
@@ -300,49 +288,13 @@ class BattleLedger:
                     if previous!=self.turn:
                         record['protect_chain'] = record.get('protect_chain', 0)+1 if previous == self.turn-1 else 1
                         record['protected_turn'] = self.turn
-            if 'twisted the dimensions' in lower:
-                self.effect('trickroom', duration=[5, 5])
-            if 'dimensions returned to normal' in lower:
-                self.field['trickroom'] = None
-            weather = {'sunnyday': ('sunlight turned harsh', 'sunlight is strong'), 'raindance': ('started to rain', 'rain continues'),
-                       'sandstorm': ('sandstorm kicked up', 'sandstorm is raging'), 'snow': ('started to snow', 'snow is falling')}
-            for name, phrases in weather.items():
-                if any(phrase in lower for phrase in phrases):
-                    if phrases[0] in lower:
-                        # A weather rock can extend an unidentified setter.
-                        # A newly evolved weather setter holds its Mega Stone.
-                        ability = {'sunnyday':'drought','raindance':'drizzle','sandstorm':'sandstream','snow':'snowwarning'}[name]
-                        mega_setter = any(self.mon(side,form).get('mega_turn')==self.turn and
-                            advisor.known[side].get(form,{}).get('ability')==ability
-                            for side,forms in self.forms.items() for form in forms.values())
-                        self.effect(name,duration=[5,5] if mega_setter else [5,8])
-                    elif not self.field['weather'] or self.field['weather']['id'] != name:
-                        self.effect(name)
-            if any(phrase in lower for phrase in ('sunlight faded', 'rain stopped', 'sandstorm subsided', 'snow stopped')):
-                self.field['weather'] = None
-            for name, phrase in (('grassyterrain', 'grass grew to cover'), ('electricterrain', 'electric current ran'),
-                                ('psychicterrain', 'battlefield got weird'), ('mistyterrain', 'mist swirled around')):
-                if phrase in lower:
-                    self.effect(name,duration=[5,8])
-            if any(phrase in lower for phrase in ('grass disappeared', 'electricity disappeared', 'weirdness disappeared', 'mist disappeared')):
-                self.field['terrain'] = None
-            # Champions says "A tailwind started blowing on your side!".
-            # Only an actual effect banner can start a timer. A move name,
-            # move description or a failed attempt is insufficient.
-            team_side = ('opponent' if any(p in lower for p in ('opposing team','opposing side',"opponent's side","opponent's team")) else
-                         'own' if 'your team' in lower or 'your side' in lower else None)
-            if team_side:
-                for name, pattern in (('tailwind', 'tailwind'), ('reflect', 'reflect'), ('lightscreen', 'light screen'), ('auroraveil', 'aurora veil')):
-                    if pattern in lower:
-                        if any(p in lower for p in ('petered out', 'wore off', 'disappeared', 'stopped blowing', 'died down')):
-                            self.sides[team_side][name] = None
-                        elif (any(p in lower for p in ('blew','started blowing','stronger against','raised','protected','made'))
-                              and not (name=='tailwind' and self.sides[team_side].get(name))):
-                            self.effect(name, team_side, [4, 4] if name == 'tailwind' else [5, 8])
 
     def snapshot(self):
         return deepcopy({'turn': self.turn, 'turn_source': self.turn_source, 'field': self.field,
-                         'sides': self.sides, 'pokemon': self.mons, 'forms': self.forms, 'coverage': 'Partial observed ledger; unobserved effects may exist.'})
+                         'sides': self.sides, 'pokemon': self.mons, 'forms': self.forms,
+                         'interactions': self.reducer.combos_active(self),
+                         'effect_evidence': self.reducer.effects,
+                         'coverage': 'Partial observed ledger; unobserved effects may exist.'})
 
 
 def advisor_id(text):

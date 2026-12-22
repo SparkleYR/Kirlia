@@ -27,9 +27,15 @@ def identify(a, label, candidates):
 
 
 def resolve(a, label):
-    matches = a.foe_aliases.get(key(label),set())
+    text=key(label)
+    matches = a.foe_aliases.get(text,set())
     if len(matches)==1:
         return next(iter(matches))
+    if matches or len(text)<5:
+        return None
+    nick=close_label(label,a.foe_aliases)
+    if nick and len(a.foe_aliases[nick])==1:
+        return next(iter(a.foe_aliases[nick]))
     return None
 
 
@@ -87,7 +93,8 @@ def item_banner(a, row, rows):
     side = 'own' if row['x'] < .26 else 'opponent'
     roster = set(a.ledger.slots[side].values())
     roster.update(m for m,form in a.ledger.forms[side].items() if form in roster)
-    mon = key(row['text'][:-2])
+    mon = resolve(a,row['text'][:-2]) if side=='opponent' else None
+    mon = mon or key(row['text'][:-2])
     if mon not in roster:
         return
     items = {key(r['text']) for r in rows if .40<r['y']<.45 and abs(r['x']-row['x'])<.13}
@@ -98,6 +105,13 @@ def item_banner(a, row, rows):
     a.note(mon,side=side,item=item,source='split item activation')
     if item.endswith('berry') or item in {'focussash','whiteherb','mentalherb','powerherb','grassyseed',
                                          'electricseed','psychicseed','mistyseed','weaknesspolicy'}:
+        record=a.ledger.mon(side,mon)
+        if record['item_active'] is not False and item=='weaknesspolicy':
+            record['policy_boost_turn']=a.ledger.turn
+            already={s for s in ('atk','spa') if ('effect stat',a.ledger.turn,side,
+                     a.ledger.forms[side].get(mon,mon),'stat banner',s,2) in a.ledger.seen}
+            a.ledger.reducer.boost(a.ledger,side,mon,tuple(s for s in ('atk','spa') if s not in already),2,
+                                   effect='weaknesspolicy',evidence='observed item activation')
         a.ledger.lose_item(side,mon)
 
 
@@ -108,12 +122,15 @@ def messages(a, lines, full):
     stamina = set()
     for row in rows:
         text = row['text'].strip()
-        if full and .32<row['y']<.40 and (row['x']<.26 or row['x']>.74) and re.search(r"['’]s$",text):
-            item_banner(a,row,rows)
-        if full and .32<row['y']<.40 and row['x']>.74 and re.search(r"['’]s$",text):
-            name = text[:-2]
+        banner=re.match(r"(.+?)['’]s(?:$|\s+)",text)
+        if .32<row['y']<.40 and (row['x']<.26 or row['x']>.74) and banner:
+            item_banner(a,{**row,'text':banner[1]+"'s"},rows)
+        if .32<row['y']<.40 and row['x']>.74 and banner:
+            name = banner[1]
             labels = [key(r['text']) for r in rows if r['x']>.74 and .40<r['y']<.45]
             for ability in labels:
+                if ability not in a.data['abilities']:
+                    ability=close_label(ability,a.data['abilities'])
                 if ability not in a.data['abilities']:
                     continue
                 candidates = [m for m in roster if ability in map(key,a.data['species'][m]['abilities'].values())]
@@ -123,6 +140,9 @@ def messages(a, lines, full):
                     continue
                 if mon in candidates:
                     a.note(mon,side='opponent',ability=ability,source='observed ability banner')
+                    if ability=='flashfire':
+                        a.ledger.mon('opponent',mon)['volatiles']['flashfire']={
+                            'source':'observed activation banner','turn':a.ledger.turn}
                     if ability=='stamina':
                         stamina.add(mon)
                 else:
@@ -152,7 +172,8 @@ def messages(a, lines, full):
         def canonical(hit):
             mon = resolve(a,hit[1])
             return 'the opposing '+a.data['species'][mon]['name'] if mon else hit[0]
-        text = re.sub(r'\bthe opposing ([^\s’\'!.,]+)',canonical,text,flags=re.I)
+        text = re.sub(r"\bthe\s*opposing\s+(.+?)(?=['’]s\b|\s+(?:used|fainted|protected|put in|lost|was)\b|[!.]|$)",
+                      canonical,text,flags=re.I)
         row['text'] = battle_message(a,text)
     if full:
         # Two separate hits can activate Stamina twice in one turn. Repeated
@@ -161,7 +182,7 @@ def messages(a, lines, full):
             if a.banner_gap.get(mon,0)>=2 and a.banner_turn.get(mon)==a.ledger.turn:
                 a.ledger.seen = {k for k in a.ledger.seen if not (
                     (len(k)==2 and k[1]=='theopposing'+mon+'sdefenserose') or
-                    (len(k)==6 and k[0]=='stat' and k[1]=='opponent' and k[3]==mon and k[4]==('def',)))}
+                    (len(k)==7 and k[:4]==('effect stat',a.ledger.turn,'opponent',mon) and k[5]=='def'))}
             a.banner_gap[mon]=0
             a.banner_turn[mon]=a.ledger.turn
         for mon in a.banner_gap.keys()-stamina:
@@ -191,7 +212,7 @@ def complete_hud(a, active, labels):
                 possible = [m for m in a.opponent_team if not a.ledger.mon(side,m).get('was_active')
                             and not a.ledger.mon(side,m).get('fainted')
                             and m not in {base(a,r['species']) for r in mons}]
-                if len(a.opponent_team)==6 and 1<=len(possible)<=3:
+                if len(a.opponent_team)==6 and 1<=len(possible)<=5:
                     prior=previous_unknown.get(slot,{})
                     if prior.get('epoch')==a.decision_epoch and key(prior['label'])==key(label):
                         a.unresolved[slot]=dict(prior,possible=possible)
