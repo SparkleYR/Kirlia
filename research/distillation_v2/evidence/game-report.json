@@ -1,0 +1,326 @@
+{
+  "schema": "public-distill-fullgame-report-1",
+  "calibration_gate": false,
+  "locked_margin": 1.0,
+  "evaluation_kind": "fixed-margin diagnostic only",
+  "complete_game_pairs": 24,
+  "independent_roster_pairs_with_complete_pairs": 12,
+  "arms": {
+    "actor": {
+      "attempts": 24,
+      "completed": 24,
+      "failures": [],
+      "wins": 15,
+      "draws": 0,
+      "losses": 9,
+      "focus_decisions": 167,
+      "focus_actor_fallbacks": 3,
+      "opponent_actor_fallbacks": 3,
+      "actor_first_ms": {
+        "n": 164,
+        "p50": 67.62162450000142,
+        "p95": 249.2267258000003,
+        "max": 438.2487600000022
+      },
+      "anchor_total_ms": {
+        "n": 167,
+        "p50": 68.76483800000278,
+        "p95": 248.64052420000002,
+        "max": 438.68701000000146
+      },
+      "decision_total_ms": {
+        "n": 167,
+        "p50": 68.77024800000072,
+        "p95": 248.6461982999986,
+        "max": 438.6923200000019
+      },
+      "over_3s": 0,
+      "student_attempted": 0,
+      "student_revisions": 0,
+      "student_tardy": 0,
+      "student_unsupported": 0,
+      "student_extra_ms": {
+        "n": 0
+      },
+      "student_reasons": {}
+    },
+    "student": {
+      "attempts": 24,
+      "completed": 24,
+      "failures": [],
+      "wins": 16,
+      "draws": 0,
+      "losses": 8,
+      "focus_decisions": 131,
+      "focus_actor_fallbacks": 4,
+      "opponent_actor_fallbacks": 2,
+      "actor_first_ms": {
+        "n": 127,
+        "p50": 75.03305,
+        "p95": 251.64237390000415,
+        "max": 386.7756389999995
+      },
+      "anchor_total_ms": {
+        "n": 131,
+        "p50": 78.05817899999965,
+        "p95": 251.39628500000254,
+        "max": 387.0205969999952
+      },
+      "decision_total_ms": {
+        "n": 131,
+        "p50": 88.1201729999957,
+        "p95": 264.6972360000036,
+        "max": 454.148583999995
+      },
+      "over_3s": 0,
+      "student_attempted": 127,
+      "student_revisions": 18,
+      "student_tardy": 0,
+      "student_unsupported": 0,
+      "student_extra_ms": {
+        "n": 127,
+        "p50": 8.040776999998343,
+        "p95": 23.934503200000464,
+        "max": 98.18261299999904
+      },
+      "student_reasons": {
+        "retain actor margin": 109,
+        "learned public override": 18
+      }
+    }
+  },
+  "paired_student_minus_actor": {
+    "delta_complete_pairs": 0.041666666666666664,
+    "equal_roster_delta": 0.041666666666666664,
+    "roster_95": [
+      -0.08333333333333333,
+      0.16666666666666666
+    ],
+    "total_intended_pair_delta_bounds": [
+      0.041666666666666664,
+      0.041666666666666664
+    ],
+    "improved": 2,
+    "worsened": 1,
+    "unchanged": 21,
+    "complete_pairs": [
+      {
+        "group": 0,
+        "seat": 0,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 0
+      },
+      {
+        "group": 0,
+        "seat": 1,
+        "actor": 1,
+        "student": 0,
+        "delta": -1,
+        "changed_opening": false,
+        "student_revisions": 1
+      },
+      {
+        "group": 1,
+        "seat": 0,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 1
+      },
+      {
+        "group": 1,
+        "seat": 1,
+        "actor": 0,
+        "student": 0,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 0
+      },
+      {
+        "group": 2,
+        "seat": 0,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 0
+      },
+      {
+        "group": 2,
+        "seat": 1,
+        "actor": 0,
+        "student": 0,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 2
+      },
+      {
+        "group": 3,
+        "seat": 0,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 0
+      },
+      {
+        "group": 3,
+        "seat": 1,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 1
+      },
+      {
+        "group": 4,
+        "seat": 0,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 2
+      },
+      {
+        "group": 4,
+        "seat": 1,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 0
+      },
+      {
+        "group": 5,
+        "seat": 0,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 2
+      },
+      {
+        "group": 5,
+        "seat": 1,
+        "actor": 0,
+        "student": 1,
+        "delta": 1,
+        "changed_opening": true,
+        "student_revisions": 3
+      },
+      {
+        "group": 6,
+        "seat": 0,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 0
+      },
+      {
+        "group": 6,
+        "seat": 1,
+        "actor": 0,
+        "student": 0,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 0
+      },
+      {
+        "group": 7,
+        "seat": 0,
+        "actor": 0,
+        "student": 0,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 0
+      },
+      {
+        "group": 7,
+        "seat": 1,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 0
+      },
+      {
+        "group": 8,
+        "seat": 0,
+        "actor": 0,
+        "student": 0,
+        "delta": 0,
+        "changed_opening": true,
+        "student_revisions": 1
+      },
+      {
+        "group": 8,
+        "seat": 1,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 0
+      },
+      {
+        "group": 9,
+        "seat": 0,
+        "actor": 0,
+        "student": 0,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 2
+      },
+      {
+        "group": 9,
+        "seat": 1,
+        "actor": 0,
+        "student": 1,
+        "delta": 1,
+        "changed_opening": false,
+        "student_revisions": 1
+      },
+      {
+        "group": 10,
+        "seat": 0,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 1
+      },
+      {
+        "group": 10,
+        "seat": 1,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 1
+      },
+      {
+        "group": 11,
+        "seat": 0,
+        "actor": 1,
+        "student": 1,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 0
+      },
+      {
+        "group": 11,
+        "seat": 1,
+        "actor": 0,
+        "student": 0,
+        "delta": 0,
+        "changed_opening": false,
+        "student_revisions": 0
+      }
+    ],
+    "unpaired": []
+  }
+}

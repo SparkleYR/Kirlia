@@ -1,0 +1,24 @@
+{
+  "base_main": "4988660a70ea60b416a34816a17a4d69d385ec79",
+  "contract_commit": "3360cadb4999f42efba89accbafbf420a332bec4",
+  "mask_protocol_commit": "3c498fa",
+  "source_before_labels_commit": "e0107fd6c6a52c9d63e996bdfee2c397b5029a66",
+  "teacher_manifest_sha256": "ffbf864d15c5f25f424fb4c6a87f0e8dd7dd00bce11359791321aefd86965bb5",
+  "held_manifest_sha256": "0706569d7c206fd42b534ea2e651fd6c086690eea9a3075680f59e82891e7930",
+  "canonical_public_label_sha256": {
+    "train": "e00a93dff0820bad4351747f68f200b5672ac78fafdd76118d6802e2eb5c82f4",
+    "calibrate": "82b6f463fe6f166242bbbf8080468a759bf07c0ef70bb787e32f8c4024abeae0",
+    "evaluate": "db0587c92edcf44bb0a8dcf6ab05dd6ef23e8b9dbbddaa92ace86c808df0dd24"
+  },
+  "artifact_sha256": {
+    "held-manifest.json": "0706569d7c206fd42b534ea2e651fd6c086690eea9a3075680f59e82891e7930",
+    "prepared.json": "202ae419287fdacc681e8d1ceb4aa155a5311366f91c58374780b610562854a3",
+    "model/student.json": "b80b9527bc3987895874c8259c9dfff0bff1ddc8af864c07b9b72681d35522ac",
+    "model/fit-report.json": "0a94475d72d513b4649f2cb2a914b5e0d05085163f2d5b1bde01f674725c27aa",
+    "game-report.json": "75233b28764110adcca232fec4c6a9e634bcfcb9a327524701b4a3c088432e2e",
+    "audit.json": "5eae553a6bb063607291dbe1fb826225442f0912ce319fd8e810dd5951a9b6e9"
+  },
+  "deploy": false,
+  "public_policy_default_changed": false,
+  "actor_weights_changed": false
+}

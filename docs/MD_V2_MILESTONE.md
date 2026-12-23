@@ -34,6 +34,15 @@ their preferred choices conflict. Evaluate new team groups and complete
 game outcomes before promotion. Any such candidate needs its own independent
 fresh tournament validation and eventually consent-based human Bo3 tests.
 
+The [public transfer pilot](MD_V2_PUBLIC_DISTILLATION.md) subsequently used
+192 independently verified synthetic contexts and 65,641 terminal planning
+rollouts. 28 cross-world preferences passed the primary confidence gate;
+17 passed fresh-policy confirmation. The public student won 16/24 vs 15/24
+actor on twelve other synthetic pairs (paired +4.17 pp, interval −8.33 to
++16.67). The calibration gate failed: the teacher had not scored the public
+student's highest proposals. **No public policy promotion.** Better teacher
+coverage of a shared public candidate slate is the next hypothesis.
+
 The existing offline practice and replay entry points remain unchanged.
 Use the linked documents for the exact pinned data, reproduction commands,
 timings, uncertainty, and known failure modes.
