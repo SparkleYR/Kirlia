@@ -67,3 +67,5 @@ npm run test:bridge
 ```
 
 Tests exercise real simulator mechanics, source/data integrity, API behavior, capture isolation, recorded phone OCR, per-slot HP, mirror information boundaries and stale advice suppression. Live phone/OCR/icon smoke checks require Windows and the connected phone; CI cannot replace those checks. Optional Torch tests skip when that research dependency is absent. The native C++ toolchain is not installed on the development PC.
+
+For completed M-D journals, [review nameplates, missing recommendations, and Commander interactions offline](docs/MD_COMPLETED_DECISION_REVIEW.md). On Windows, drag a closed journal onto **Review completed battles.cmd**.
