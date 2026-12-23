@@ -50,3 +50,7 @@ tests/fixtures/competitive/md-elite-*.json text eol=lf
 tests/fixtures/competitive/md-robust-*.json text eol=lf
 tools/endgame_guidance*.cjs text eol=lf
 docs/evidence/elite-phase-v2.jsonl.gz -text
+
+# Portable randomized M-D research evidence and normalized source records.
+docs/evidence/random-ablation-v3.json.gz -text
+tests/fixtures/competitive/md-ladder-*-v3.json text eol=lf

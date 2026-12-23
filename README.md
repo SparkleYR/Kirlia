@@ -12,6 +12,8 @@ A local **Pokémon Champions live match assistant for an Android phone connected
 
 The previous decision-study interface has been removed. The simulator and training CLI remain development tools behind the assistant.
 
+**Play a complete offline M-D battle:** `npm run practice` (PowerShell: `npm.cmd run practice`). Choose your four, moves, targets and replacements against a local opponent. [Setup, team import, self-play and verified replays](docs/MD_OFFLINE_ARENA.md). No connected phone or model download is needed for the default opponent.
+
 ## Scout matchups without connecting a phone
 
 Run `./tools/run.ps1 serve` and open the local dashboard at `http://127.0.0.1:8765/`. In **My box**, pin any owned core you want to keep. Enter an opposing six to compare against that preview, or leave the field blank to compare against four representative M-C tournament rosters. The alternatives show which opponent each six covers better. Choose a candidate to view or export its exact sets.

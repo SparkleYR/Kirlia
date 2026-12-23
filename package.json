@@ -7,6 +7,7 @@
     "node": ">=22.18.0"
   },
   "scripts": {
+    "practice": "node tools/offline_arena.cjs",
     "setup:simulator": "python tools/setup_simulator.py",
     "test:bridge": "node --test tests/js/*.test.cjs"
   },

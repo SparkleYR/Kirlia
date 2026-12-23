@@ -1,0 +1,434 @@
+[
+  {
+    "id": "grassy-fresh-denial",
+    "seed": 47111,
+    "eligible": 50,
+    "worst": [
+      1,
+      -0.178743961352657
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.178743961352657
+      ],
+      "exact": true,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.178743961352657
+      ],
+      "exact": true,
+      "ko": true
+    }
+  },
+  {
+    "id": "grassy-fresh-denial",
+    "seed": 47119,
+    "eligible": 50,
+    "worst": [
+      1,
+      -0.178743961352657
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.178743961352657
+      ],
+      "exact": true,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.178743961352657
+      ],
+      "exact": true,
+      "ko": true
+    }
+  },
+  {
+    "id": "grassy-spent-denial",
+    "seed": 47111,
+    "eligible": 35,
+    "worst": [
+      1,
+      -0.22705314009661837
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.22705314009661837
+      ],
+      "exact": true,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.22705314009661837
+      ],
+      "exact": true,
+      "ko": true
+    }
+  },
+  {
+    "id": "grassy-spent-denial",
+    "seed": 47119,
+    "eligible": 35,
+    "worst": [
+      1,
+      -0.22705314009661837
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.22705314009661837
+      ],
+      "exact": true,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.22705314009661837
+      ],
+      "exact": true,
+      "ko": true
+    }
+  },
+  {
+    "id": "terrain-replaced",
+    "seed": 47111,
+    "eligible": 30,
+    "worst": [
+      0,
+      -0.8189790455090926
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.8189790455090926
+      ],
+      "exact": true,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.8189790455090926
+      ],
+      "exact": true,
+      "ko": true
+    }
+  },
+  {
+    "id": "terrain-replaced",
+    "seed": 47119,
+    "eligible": 30,
+    "worst": [
+      0,
+      -0.8189790455090926
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.8189790455090926
+      ],
+      "exact": true,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.8189790455090926
+      ],
+      "exact": true,
+      "ko": true
+    }
+  },
+  {
+    "id": "room-last-turn",
+    "seed": 47111,
+    "eligible": 50,
+    "worst": [
+      2,
+      0
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        2,
+        0
+      ],
+      "exact": true,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        2,
+        0
+      ],
+      "exact": true,
+      "ko": true
+    }
+  },
+  {
+    "id": "room-last-turn",
+    "seed": 47119,
+    "eligible": 50,
+    "worst": [
+      1,
+      -0.7676767676767676
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.4161102550933059
+      ],
+      "exact": false,
+      "ko": false
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.4161102550933059
+      ],
+      "exact": false,
+      "ko": false
+    }
+  },
+  {
+    "id": "wind-fast-pair",
+    "seed": 47111,
+    "eligible": 42,
+    "worst": [
+      1,
+      -0.7005347593582888
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.7005347593582888
+      ],
+      "exact": true,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.7005347593582888
+      ],
+      "exact": true,
+      "ko": true
+    }
+  },
+  {
+    "id": "wind-fast-pair",
+    "seed": 47119,
+    "eligible": 42,
+    "worst": [
+      1,
+      -0.7005347593582888
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.7005347593582888
+      ],
+      "exact": true,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.7005347593582888
+      ],
+      "exact": true,
+      "ko": true
+    }
+  },
+  {
+    "id": "conditional-sucker",
+    "seed": 47111,
+    "eligible": 30,
+    "worst": [
+      1,
+      -0.22033898305084745
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.3754191969545908
+      ],
+      "exact": false,
+      "ko": false
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.3754191969545908
+      ],
+      "exact": false,
+      "ko": false
+    }
+  },
+  {
+    "id": "conditional-sucker",
+    "seed": 47119,
+    "eligible": 30,
+    "worst": [
+      1,
+      -0.22033898305084745
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.3754191969545908
+      ],
+      "exact": false,
+      "ko": false
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.3754191969545908
+      ],
+      "exact": false,
+      "ko": false
+    }
+  },
+  {
+    "id": "team-priority-block",
+    "seed": 47111,
+    "eligible": 30,
+    "worst": [
+      0,
+      -0.46972056802565276
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.8264773247824095
+      ],
+      "exact": false,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.8264773247824095
+      ],
+      "exact": false,
+      "ko": true
+    }
+  },
+  {
+    "id": "team-priority-block",
+    "seed": 47119,
+    "eligible": 30,
+    "worst": [
+      0,
+      -0.46972056802565276
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.8264773247824095
+      ],
+      "exact": false,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        0,
+        -0.8264773247824095
+      ],
+      "exact": false,
+      "ko": true
+    }
+  },
+  {
+    "id": "no-emergency-control",
+    "seed": 47111,
+    "eligible": 50,
+    "worst": [
+      2,
+      0
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        2,
+        0
+      ],
+      "exact": true,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        2,
+        0
+      ],
+      "exact": true,
+      "ko": true
+    }
+  },
+  {
+    "id": "no-emergency-control",
+    "seed": 47119,
+    "eligible": 50,
+    "worst": [
+      1,
+      -0.6042780748663101
+    ],
+    "lean": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.6042780748663101
+      ],
+      "exact": true,
+      "ko": true
+    },
+    "verify": {
+      "kept": 5,
+      "worst": [
+        1,
+        -0.6042780748663101
+      ],
+      "exact": true,
+      "ko": true
+    }
+  }
+]

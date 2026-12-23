@@ -1,0 +1,410 @@
+{
+  "schema": 1,
+  "source": "https://poch.ms/en/leaderboard?team=2106000465242759285",
+  "snapshot_sha256": "3541b5640a3f2bb8dfef2cac3d7eb46ef9d5320a71c4a95fabc79aef1aa6a1fd",
+  "feed_postings": 198,
+  "rows": [
+    {
+      "post": "2132951021202579716",
+      "player_group": "53fe2445a5674678",
+      "date": "2026-12-15",
+      "rating": 1938,
+      "listed_rank": 555,
+      "tier": "Master Ball",
+      "original": "https://x.com/i/status/2132951021202579716",
+      "mons": [
+        {
+          "slug": "archaludon",
+          "name": "Archaludon",
+          "ability": "Stamina",
+          "moves": [
+            "Electro Shot",
+            "Protect",
+            "Dragon Pulse",
+            "Snarl"
+          ]
+        },
+        {
+          "slug": "grimmsnarl",
+          "name": "Grimmsnarl",
+          "ability": "Prankster",
+          "moves": [
+            "Spirit Break",
+            "Parting Shot",
+            "Reflect",
+            "Light Screen"
+          ]
+        },
+        {
+          "slug": "politoed",
+          "name": "Politoed",
+          "ability": "Drizzle",
+          "moves": [
+            "Weather Ball",
+            "Muddy Water",
+            "Ice Beam",
+            "Protect"
+          ]
+        },
+        {
+          "slug": "venusaur",
+          "name": "Venusaur",
+          "ability": "Chlorophyll",
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Earth Power",
+            "Sleep Powder"
+          ]
+        },
+        {
+          "slug": "runerigus",
+          "name": "Runerigus",
+          "ability": "Wandering Spirit",
+          "moves": [
+            "Earth Power",
+            "Trick Room",
+            "Poltergeist",
+            "Will-O-Wisp"
+          ]
+        },
+        {
+          "slug": "incineroar",
+          "name": "Incineroar",
+          "ability": "Intimidate",
+          "moves": [
+            "Flare Blitz",
+            "Throat Chop",
+            "Fake Out",
+            "Parting Shot"
+          ]
+        }
+      ]
+    },
+    {
+      "post": "2133229234026086770",
+      "player_group": "8402d54e8d2346c2",
+      "date": "2026-12-16",
+      "rating": 1997,
+      "listed_rank": 529,
+      "tier": "Master Ball",
+      "original": "https://x.com/i/status/2133229234026086770",
+      "mons": [
+        {
+          "slug": "kecleon",
+          "name": "Kecleon",
+          "ability": "Protean",
+          "moves": [
+            "Fire Punch",
+            "Power Whip",
+            "Knock Off",
+            "Sucker Punch"
+          ]
+        },
+        {
+          "slug": "sneasler",
+          "name": "Sneasler",
+          "ability": "Unburden",
+          "moves": [
+            "Dire Claw",
+            "Rock Tomb",
+            "Close Combat",
+            "Fake Out"
+          ]
+        },
+        {
+          "slug": "whimsicott",
+          "name": "Whimsicott",
+          "ability": "Prankster",
+          "moves": [
+            "Moonblast",
+            "Encore",
+            "Tailwind",
+            "Protect"
+          ]
+        },
+        {
+          "slug": "regidrago",
+          "name": "Regidrago",
+          "ability": "Dragon\u2019s Maw",
+          "moves": [
+            "Dragon Energy",
+            "Earth Power",
+            "Draco Meteor",
+            "Dragon Pulse"
+          ]
+        },
+        {
+          "slug": "charizard",
+          "name": "Charizard",
+          "ability": "Blaze",
+          "moves": [
+            "Scorching Sands",
+            "Weather Ball",
+            "Heat Wave",
+            "Protect"
+          ]
+        },
+        {
+          "slug": "venusaur",
+          "name": "Venusaur",
+          "ability": "Chlorophyll",
+          "moves": [
+            "Sludge Bomb",
+            "Leaf Storm",
+            "Sleep Powder",
+            "Protect"
+          ]
+        }
+      ]
+    },
+    {
+      "post": "2134144934244659233",
+      "player_group": "217609cf8591f809",
+      "date": "2026-12-19",
+      "rating": 2092,
+      "listed_rank": null,
+      "tier": "Champion",
+      "original": "https://x.com/i/status/2134144934244659233",
+      "mons": [
+        {
+          "slug": "flamigo",
+          "name": "Flamigo",
+          "ability": null,
+          "moves": []
+        },
+        {
+          "slug": "farigiraf",
+          "name": "Farigiraf",
+          "ability": null,
+          "moves": []
+        },
+        {
+          "slug": "regidrago",
+          "name": "Regidrago",
+          "ability": null,
+          "moves": []
+        },
+        {
+          "slug": "incineroar",
+          "name": "Incineroar",
+          "ability": null,
+          "moves": []
+        },
+        {
+          "slug": "primarina",
+          "name": "Primarina",
+          "ability": null,
+          "moves": []
+        },
+        {
+          "slug": "gengar",
+          "name": "Gengar",
+          "ability": null,
+          "moves": []
+        }
+      ]
+    },
+    {
+      "post": "2134278170144804889",
+      "player_group": "069557bcde1150d3",
+      "date": "2026-12-19",
+      "rating": 1762,
+      "listed_rank": null,
+      "tier": "Master Ball",
+      "original": "https://x.com/i/status/2134278170144804889",
+      "mons": [
+        {
+          "slug": "raichu",
+          "name": "Raichu",
+          "ability": "Static",
+          "moves": [
+            "Volt Tackle",
+            "Quick Guard",
+            "Feint",
+            "Fake Out"
+          ]
+        },
+        {
+          "slug": "regieleki",
+          "name": "Regieleki",
+          "ability": "Transistor",
+          "moves": [
+            "Rising Voltage",
+            "Thunderbolt",
+            "Volt Switch",
+            "Electroweb"
+          ]
+        },
+        {
+          "slug": "regice",
+          "name": "Regice",
+          "ability": "Ice Body",
+          "moves": [
+            "Blizzard",
+            "Ice Beam",
+            "Mirror Coat",
+            "Focus Blast"
+          ]
+        },
+        {
+          "slug": "staraptor",
+          "name": "Staraptor",
+          "ability": "Intimidate",
+          "moves": [
+            "Close Combat",
+            "Brave Bird",
+            "Tailwind",
+            "Final Gambit"
+          ]
+        },
+        {
+          "slug": "ninetalesalola",
+          "name": "Ninetales (Alola)",
+          "ability": "Snow Warning",
+          "moves": [
+            "Blizzard",
+            "Freeze-Dry",
+            "Aurora Veil",
+            "Encore"
+          ]
+        },
+        {
+          "slug": "heatran",
+          "name": "Heatran",
+          "ability": "Flash Fire",
+          "moves": [
+            "Heat Wave",
+            "Flash Cannon",
+            "Earth Power",
+            "Protect"
+          ]
+        }
+      ]
+    },
+    {
+      "post": "2134544177417625998",
+      "player_group": "812d87e45d864d5d",
+      "date": "2026-12-20",
+      "rating": 1845,
+      "listed_rank": 55346,
+      "tier": "Master Ball",
+      "original": "https://x.com/i/status/2134544177417625998",
+      "mons": [
+        {
+          "slug": "whimsicott",
+          "name": "Whimsicott",
+          "ability": null,
+          "moves": []
+        },
+        {
+          "slug": "garchomp",
+          "name": "Garchomp",
+          "ability": null,
+          "moves": []
+        },
+        {
+          "slug": "charizard",
+          "name": "Charizard",
+          "ability": null,
+          "moves": []
+        },
+        {
+          "slug": "rotom",
+          "name": "Rotom",
+          "ability": null,
+          "moves": []
+        },
+        {
+          "slug": "kangaskhan",
+          "name": "Kangaskhan",
+          "ability": null,
+          "moves": []
+        },
+        {
+          "slug": "azumarill",
+          "name": "Azumarill",
+          "ability": null,
+          "moves": []
+        }
+      ]
+    },
+    {
+      "post": "2135311558196768997",
+      "player_group": "0d82879ddc247b69",
+      "date": "2026-12-22",
+      "rating": 1806,
+      "listed_rank": null,
+      "tier": "Master Ball",
+      "original": "https://x.com/i/status/2135311558196768997",
+      "mons": [
+        {
+          "slug": "talonflame",
+          "name": "Talonflame",
+          "ability": "Gale Wings",
+          "moves": [
+            "Hurricane",
+            "Flamethrower",
+            "Tailwind",
+            "Protect"
+          ]
+        },
+        {
+          "slug": "garchomp",
+          "name": "Garchomp",
+          "ability": "Rough Skin",
+          "moves": [
+            "Dragon Claw",
+            "Earthquake",
+            "Rock Slide",
+            "Protect"
+          ]
+        },
+        {
+          "slug": "sneasler",
+          "name": "Sneasler",
+          "ability": "Unburden",
+          "moves": [
+            "Gunk Shot",
+            "Close Combat",
+            "Rock Slide",
+            "Protect"
+          ]
+        },
+        {
+          "slug": "kingambit",
+          "name": "Kingambit",
+          "ability": "Defiant",
+          "moves": [
+            "Kowtow Cleave",
+            "Iron Head",
+            "Low Kick",
+            "Sucker Punch"
+          ]
+        },
+        {
+          "slug": "froslass",
+          "name": "Froslass",
+          "ability": "Cursed Body",
+          "moves": [
+            "Blizzard",
+            "Shadow Ball",
+            "Haze",
+            "Protect"
+          ]
+        },
+        {
+          "slug": "charizard",
+          "name": "Charizard",
+          "ability": "Blaze",
+          "moves": [
+            "Heat Wave",
+            "Weather Ball",
+            "Solar Beam",
+            "Protect"
+          ]
+        }
+      ]
+    }
+  ]
+}

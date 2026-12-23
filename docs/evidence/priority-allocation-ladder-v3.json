@@ -1,0 +1,554 @@
+{
+  "contract": {
+    "panel": "d4bb326a80b2ac36c8a38fe3e7267436e86c1a050a741b2793aa4a642b3b4147",
+    "trajectorySeeds": [
+      26801,
+      26813,
+      26821,
+      26833,
+      26839,
+      26849
+    ],
+    "own": "3614",
+    "foe": [
+      "3412",
+      "5634"
+    ],
+    "seats": [
+      1,
+      2
+    ],
+    "held": [
+      65203,
+      65213,
+      65239,
+      65257,
+      65267,
+      65269
+    ],
+    "deadline": 3000,
+    "maxChoose": 480
+  },
+  "rows": [
+    {
+      "roster": "rated-1",
+      "seat": 1,
+      "turn": 8,
+      "info": {
+        "count": 2,
+        "positions": 7,
+        "seed": 26813,
+        "threshold": true
+      },
+      "d": {
+        "lean": {
+          "choice": "move 4 1, pass",
+          "stage": "refined",
+          "nodes": 78,
+          "lower": false,
+          "firstMs": 236.70395500000086,
+          "totalMs": 1051.3833759999998,
+          "inferred": true,
+          "expired": false
+        },
+        "verify": {
+          "choice": "move 4 1, pass",
+          "stage": "refined",
+          "nodes": 84,
+          "lower": false,
+          "firstMs": 232.35785399999804,
+          "totalMs": 501.6140860000014,
+          "inferred": true,
+          "expired": false
+        }
+      },
+      "held": [
+        {
+          "seed": 65203,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65213,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65239,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65257,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65267,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65269,
+          "lean": -1,
+          "verify": -1
+        }
+      ]
+    },
+    {
+      "roster": "rated-1",
+      "seat": 2,
+      "turn": 2,
+      "info": {
+        "count": 6,
+        "positions": 13,
+        "seed": 26813,
+        "threshold": false
+      },
+      "d": {
+        "verify": {
+          "choice": "switch 4, move 1 2 mega",
+          "stage": "refined",
+          "nodes": 186,
+          "lower": false,
+          "firstMs": 437.315042000002,
+          "totalMs": 2186.9036700000033,
+          "inferred": true,
+          "expired": false
+        },
+        "lean": {
+          "choice": "move 2 1, move 1 2 mega",
+          "stage": "screened",
+          "nodes": 116,
+          "lower": true,
+          "firstMs": 839.4006819999995,
+          "totalMs": 3008.2500260000015,
+          "inferred": true,
+          "expired": true
+        }
+      },
+      "held": [
+        {
+          "seed": 65203,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65213,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65239,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65257,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65267,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65269,
+          "lean": -1,
+          "verify": -1
+        }
+      ]
+    },
+    {
+      "roster": "rated-2",
+      "seat": 1,
+      "turn": 2,
+      "info": {
+        "count": 6,
+        "positions": 9,
+        "seed": 26821,
+        "threshold": false
+      },
+      "d": {
+        "verify": {
+          "choice": "move 2 2, move 1 1",
+          "stage": "refined",
+          "nodes": 186,
+          "lower": false,
+          "firstMs": 452.13992000000144,
+          "totalMs": 2804.189609000001,
+          "inferred": true,
+          "expired": false
+        },
+        "lean": {
+          "choice": "move 2 2, move 1 1",
+          "stage": "screened",
+          "nodes": 140,
+          "lower": true,
+          "firstMs": 277.42366400000174,
+          "totalMs": 3001.3780939999997,
+          "inferred": true,
+          "expired": true
+        }
+      },
+      "held": [
+        {
+          "seed": 65203,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65213,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65239,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65257,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65267,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65269,
+          "lean": 1,
+          "verify": 1
+        }
+      ]
+    },
+    {
+      "roster": "rated-2",
+      "seat": 2,
+      "turn": 2,
+      "info": {
+        "count": 1,
+        "positions": 2,
+        "seed": 26801,
+        "threshold": true
+      },
+      "d": {
+        "lean": {
+          "choice": "move 2 2, move 2 2",
+          "stage": "screened",
+          "nodes": 174,
+          "lower": true,
+          "firstMs": 826.4317010000013,
+          "totalMs": 3102.4438510000036,
+          "inferred": true,
+          "expired": true
+        },
+        "verify": {
+          "choice": "move 2 2, move 2 2",
+          "stage": "screened",
+          "nodes": 102,
+          "lower": true,
+          "firstMs": 532.7872390000048,
+          "totalMs": 3001.7405130000043,
+          "inferred": true,
+          "expired": true
+        }
+      },
+      "held": [
+        {
+          "seed": 65203,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65213,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65239,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65257,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65267,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65269,
+          "lean": 1,
+          "verify": 1
+        }
+      ]
+    },
+    {
+      "roster": "rated-3",
+      "seat": 1,
+      "turn": 2,
+      "info": {
+        "count": 6,
+        "positions": 11,
+        "seed": 26813,
+        "threshold": false
+      },
+      "d": {
+        "lean": {
+          "choice": "switch 4, move 2 2",
+          "stage": "refined",
+          "nodes": 186,
+          "lower": false,
+          "firstMs": 227.79592299999786,
+          "totalMs": 2851.283636,
+          "inferred": true,
+          "expired": false
+        },
+        "verify": {
+          "choice": "move 3 1, move 2 2",
+          "stage": "actor",
+          "nodes": 26,
+          "lower": true,
+          "firstMs": 1112.4660520000034,
+          "totalMs": 3002.4982949999976,
+          "inferred": true,
+          "expired": true
+        }
+      },
+      "held": [
+        {
+          "seed": 65203,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65213,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65239,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65257,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65267,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65269,
+          "lean": -1,
+          "verify": -1
+        }
+      ]
+    },
+    {
+      "roster": "rated-3",
+      "seat": 2,
+      "turn": 4,
+      "info": {
+        "count": 1,
+        "positions": 3,
+        "seed": 26801,
+        "threshold": true
+      },
+      "d": {
+        "verify": {
+          "choice": "move 4, move 1 1",
+          "stage": "screened",
+          "nodes": 118,
+          "lower": true,
+          "firstMs": 1094.3934649999865,
+          "totalMs": 3001.9731509999983,
+          "inferred": true,
+          "expired": true
+        },
+        "lean": {
+          "choice": "move 4, move 1 1",
+          "stage": "screened",
+          "nodes": 128,
+          "lower": true,
+          "firstMs": 512.5807499999937,
+          "totalMs": 3002.633436999997,
+          "inferred": true,
+          "expired": true
+        }
+      },
+      "held": [
+        {
+          "seed": 65203,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65213,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65239,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65257,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65267,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seed": 65269,
+          "lean": -1,
+          "verify": -1
+        }
+      ]
+    },
+    {
+      "roster": "rated-4",
+      "seat": 1,
+      "turn": 3,
+      "info": {
+        "count": 6,
+        "positions": 14,
+        "seed": 26849,
+        "threshold": false
+      },
+      "d": {
+        "verify": {
+          "choice": "move 3 1, switch 3",
+          "stage": "screened",
+          "nodes": 146,
+          "lower": true,
+          "firstMs": 774.8260740000114,
+          "totalMs": 3093.7939040000056,
+          "inferred": true,
+          "expired": true
+        },
+        "lean": {
+          "choice": "move 3 1, switch 3",
+          "stage": "screened",
+          "nodes": 96,
+          "lower": true,
+          "firstMs": 773.2038310000062,
+          "totalMs": 3002.041863999999,
+          "inferred": true,
+          "expired": true
+        }
+      },
+      "held": [
+        {
+          "seed": 65203,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65213,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65239,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65257,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65267,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65269,
+          "lean": 1,
+          "verify": 1
+        }
+      ]
+    },
+    {
+      "roster": "rated-4",
+      "seat": 2,
+      "turn": 3,
+      "info": {
+        "count": 6,
+        "positions": 15,
+        "seed": 26813,
+        "threshold": false
+      },
+      "d": {
+        "lean": {
+          "choice": "move 4 2, move 2 mega",
+          "stage": "actor",
+          "nodes": 6,
+          "lower": true,
+          "firstMs": 2147.173649000004,
+          "totalMs": 3034.1917740000063,
+          "inferred": true,
+          "expired": true
+        },
+        "verify": {
+          "choice": "switch 4, move 4 mega",
+          "stage": "screened",
+          "nodes": 106,
+          "lower": true,
+          "firstMs": 852.3795030000038,
+          "totalMs": 3117.992895000003,
+          "inferred": true,
+          "expired": true
+        }
+      },
+      "held": [
+        {
+          "seed": 65203,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65213,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65239,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65257,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65267,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seed": 65269,
+          "lean": 1,
+          "verify": 1
+        }
+      ]
+    }
+  ]
+}

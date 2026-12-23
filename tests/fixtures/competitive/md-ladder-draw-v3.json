@@ -1,0 +1,60 @@
+{
+  "seed": "kirlia-md-online-20261222-v3",
+  "sha256": "d4bb326a80b2ac36c8a38fe3e7267436e86c1a050a741b2793aa4a642b3b4147",
+  "rows": [
+    {
+      "post": "2134544177417625998",
+      "rating": 1845,
+      "date": "2026-12-20",
+      "species_six": "azumarill/charizard/garchomp/kangaskhan/rotom/whimsicott",
+      "reason": "incomplete species build priors"
+    },
+    {
+      "post": "2133229234026086770",
+      "rating": 1997,
+      "date": "2026-12-16",
+      "species_six": "charizard/kecleon/regidrago/sneasler/venusaur/whimsicott",
+      "id": "rated-1",
+      "known_full_signatures": 5,
+      "disclosed_abilities": 6,
+      "disclosed_moves": 24
+    },
+    {
+      "post": "2134144934244659233",
+      "rating": 2092,
+      "date": "2026-12-19",
+      "species_six": "farigiraf/flamigo/gengar/incineroar/primarina/regidrago",
+      "id": "rated-2",
+      "known_full_signatures": 6,
+      "disclosed_abilities": 0,
+      "disclosed_moves": 0
+    },
+    {
+      "post": "2135311558196768997",
+      "rating": 1806,
+      "date": "2026-12-22",
+      "species_six": "charizard/froslass/garchomp/kingambit/sneasler/talonflame",
+      "id": "rated-3",
+      "known_full_signatures": 5,
+      "disclosed_abilities": 6,
+      "disclosed_moves": 24
+    },
+    {
+      "post": "2134278170144804889",
+      "rating": 1762,
+      "date": "2026-12-19",
+      "species_six": "heatran/ninetalesalola/raichu/regice/regieleki/staraptor",
+      "reason": "no compatible native-legal build"
+    },
+    {
+      "post": "2132951021202579716",
+      "rating": 1938,
+      "date": "2026-12-15",
+      "species_six": "archaludon/grimmsnarl/incineroar/politoed/runerigus/venusaur",
+      "id": "rated-4",
+      "known_full_signatures": 5,
+      "disclosed_abilities": 6,
+      "disclosed_moves": 24
+    }
+  ]
+}

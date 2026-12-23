@@ -1,0 +1,971 @@
+{
+  "cfg": {
+    "version": 1,
+    "deadlineMs": 3000,
+    "maxChoose": 480,
+    "seats": [
+      1,
+      2
+    ],
+    "probes": [
+      60013,
+      60017
+    ],
+    "held": [
+      65101,
+      65111,
+      65119,
+      65123,
+      65129,
+      65141
+    ],
+    "styles": [
+      "aggressive",
+      "defensive",
+      "heuristic"
+    ],
+    "depth": 24
+  },
+  "rows": [
+    {
+      "id": "grassy-fresh-denial",
+      "d": {
+        "lean": {
+          "choice": "move 4, move 2 1",
+          "stage": "refined",
+          "verification": null,
+          "nodes": 62,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 1205.1622120000002,
+          "firstMs": 176.56258799999978
+        },
+        "verify": {
+          "choice": "move 4, move 2 1",
+          "stage": "allocation",
+          "verification": {
+            "alternatives": 3,
+            "changed": false,
+            "cells": 5
+          },
+          "nodes": 94,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 802.2255209999994,
+          "firstMs": 125.6963769999993
+        }
+      },
+      "tested": [
+        {
+          "seat": 1,
+          "separated": true,
+          "unknown": 0,
+          "n": 5
+        },
+        {
+          "seat": 2,
+          "separated": true,
+          "unknown": 0,
+          "n": 5
+        }
+      ],
+      "held": [
+        {
+          "seat": 1,
+          "seed": 65101,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65111,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65119,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65123,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65129,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65141,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65101,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65111,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65119,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65123,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65129,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65141,
+          "lean": 1,
+          "verify": 1
+        }
+      ]
+    },
+    {
+      "id": "grassy-spent-denial",
+      "d": {
+        "verify": {
+          "choice": "move 1 1, move 2 2",
+          "stage": "allocation",
+          "verification": {
+            "alternatives": 2,
+            "changed": false,
+            "cells": 5
+          },
+          "nodes": 84,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 646.9931689999994,
+          "firstMs": 113.43594699999994
+        },
+        "lean": {
+          "choice": "move 1 1, move 2 2",
+          "stage": "refined",
+          "verification": null,
+          "nodes": 62,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 495.2660880000003,
+          "firstMs": 103.32075799999984
+        }
+      },
+      "tested": [
+        {
+          "seat": 1,
+          "separated": true,
+          "unknown": 0,
+          "n": 8
+        },
+        {
+          "seat": 2,
+          "separated": true,
+          "unknown": 0,
+          "n": 8
+        }
+      ],
+      "held": [
+        {
+          "seat": 1,
+          "seed": 65101,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65111,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65119,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65123,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65129,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65141,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65101,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65111,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65119,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65123,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65129,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65141,
+          "lean": -1,
+          "verify": -1
+        }
+      ]
+    },
+    {
+      "id": "terrain-replaced",
+      "d": {
+        "lean": {
+          "choice": "move 1 1, move 1 2",
+          "stage": "refined",
+          "verification": null,
+          "nodes": 62,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 587.4211259999993,
+          "firstMs": 115.40250799999922
+        },
+        "verify": {
+          "choice": "move 1 1, move 1 2",
+          "stage": "refined",
+          "verification": null,
+          "nodes": 64,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 686.5791150000005,
+          "firstMs": 100.19761800000015
+        }
+      },
+      "tested": [
+        {
+          "seat": 1,
+          "separated": false,
+          "unknown": 0,
+          "n": 8
+        },
+        {
+          "seat": 2,
+          "separated": false,
+          "unknown": 0,
+          "n": 8
+        }
+      ],
+      "held": [
+        {
+          "seat": 1,
+          "seed": 65101,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65111,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65119,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65123,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65129,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65141,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65101,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65111,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65119,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65123,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65129,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65141,
+          "lean": 1,
+          "verify": 1
+        }
+      ]
+    },
+    {
+      "id": "room-last-turn",
+      "d": {
+        "verify": {
+          "choice": "move 4 1, move 1",
+          "stage": "allocation",
+          "verification": {
+            "alternatives": 3,
+            "changed": false,
+            "cells": 5
+          },
+          "nodes": 94,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 817.4028859999999,
+          "firstMs": 197.04382199999964
+        },
+        "lean": {
+          "choice": "move 4 1, move 1",
+          "stage": "refined",
+          "verification": null,
+          "nodes": 62,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 619.0056860000004,
+          "firstMs": 172.39961499999845
+        }
+      },
+      "tested": [
+        {
+          "seat": 1,
+          "separated": true,
+          "unknown": 0,
+          "n": 5
+        },
+        {
+          "seat": 2,
+          "separated": true,
+          "unknown": 0,
+          "n": 5
+        }
+      ],
+      "held": [
+        {
+          "seat": 1,
+          "seed": 65101,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65111,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65119,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65123,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65129,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65141,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65101,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65111,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65119,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65123,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65129,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65141,
+          "lean": -1,
+          "verify": -1
+        }
+      ]
+    },
+    {
+      "id": "wind-fast-pair",
+      "d": {
+        "lean": {
+          "choice": "move 2 1, move 2 1",
+          "stage": "refined",
+          "verification": null,
+          "nodes": 62,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 545.9277760000004,
+          "firstMs": 125.93846800000028
+        },
+        "verify": {
+          "choice": "move 2 1, move 2 2",
+          "stage": "allocation",
+          "verification": {
+            "alternatives": 3,
+            "changed": true,
+            "cells": 5
+          },
+          "nodes": 94,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 1025.9068210000005,
+          "firstMs": 194.72363300000143
+        }
+      },
+      "tested": [
+        {
+          "seat": 1,
+          "separated": true,
+          "unknown": 0,
+          "n": 6
+        },
+        {
+          "seat": 2,
+          "separated": true,
+          "unknown": 0,
+          "n": 6
+        }
+      ],
+      "held": [
+        {
+          "seat": 1,
+          "seed": 65101,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65111,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65119,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65123,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65129,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65141,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65101,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65111,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65119,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65123,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65129,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65141,
+          "lean": -1,
+          "verify": -1
+        }
+      ]
+    },
+    {
+      "id": "conditional-sucker",
+      "d": {
+        "verify": {
+          "choice": "move 3, move 1",
+          "stage": "allocation",
+          "verification": {
+            "alternatives": 3,
+            "changed": false,
+            "cells": 5
+          },
+          "nodes": 94,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 865.7125440000018,
+          "firstMs": 123.15153800000189
+        },
+        "lean": {
+          "choice": "move 3, move 1",
+          "stage": "refined",
+          "verification": null,
+          "nodes": 62,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 510.45284099999844,
+          "firstMs": 90.1247629999998
+        }
+      },
+      "tested": [
+        {
+          "seat": 1,
+          "separated": true,
+          "unknown": 0,
+          "n": 5
+        },
+        {
+          "seat": 2,
+          "separated": true,
+          "unknown": 0,
+          "n": 5
+        }
+      ],
+      "held": [
+        {
+          "seat": 1,
+          "seed": 65101,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65111,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65119,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65123,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65129,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65141,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65101,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65111,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65119,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65123,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65129,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65141,
+          "lean": 1,
+          "verify": 1
+        }
+      ]
+    },
+    {
+      "id": "team-priority-block",
+      "d": {
+        "lean": {
+          "choice": "move 3, move 2",
+          "stage": "refined",
+          "verification": null,
+          "nodes": 62,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 621.976118999999,
+          "firstMs": 109.47297799999797
+        },
+        "verify": {
+          "choice": "move 3, move 2",
+          "stage": "refined",
+          "verification": null,
+          "nodes": 64,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 540.2277560000002,
+          "firstMs": 92.53002399999968
+        }
+      },
+      "tested": [
+        {
+          "seat": 1,
+          "separated": true,
+          "unknown": 0,
+          "n": 8
+        },
+        {
+          "seat": 2,
+          "separated": true,
+          "unknown": 0,
+          "n": 8
+        }
+      ],
+      "held": [
+        {
+          "seat": 1,
+          "seed": 65101,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65111,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65119,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65123,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65129,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 1,
+          "seed": 65141,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65101,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65111,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65119,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65123,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65129,
+          "lean": 1,
+          "verify": 1
+        },
+        {
+          "seat": 2,
+          "seed": 65141,
+          "lean": 1,
+          "verify": 1
+        }
+      ]
+    },
+    {
+      "id": "no-emergency-control",
+      "d": {
+        "verify": {
+          "choice": "move 3 2, move 1",
+          "stage": "refined",
+          "verification": null,
+          "nodes": 62,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 1024.4329940000025,
+          "firstMs": 173.18674499999906
+        },
+        "lean": {
+          "choice": "move 3 2, move 1",
+          "stage": "refined",
+          "verification": null,
+          "nodes": 62,
+          "lower": false,
+          "inferred": true,
+          "expired": false,
+          "totalMs": 561.517187999998,
+          "firstMs": 113.21343199999683
+        }
+      },
+      "tested": [
+        {
+          "seat": 1,
+          "separated": true,
+          "unknown": 0,
+          "n": 5
+        },
+        {
+          "seat": 2,
+          "separated": true,
+          "unknown": 0,
+          "n": 5
+        }
+      ],
+      "held": [
+        {
+          "seat": 1,
+          "seed": 65101,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65111,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65119,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65123,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65129,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 1,
+          "seed": 65141,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65101,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65111,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65119,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65123,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65129,
+          "lean": -1,
+          "verify": -1
+        },
+        {
+          "seat": 2,
+          "seed": 65141,
+          "lean": -1,
+          "verify": -1
+        }
+      ]
+    }
+  ]
+}
