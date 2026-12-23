@@ -1,0 +1,11 @@
+✔ full builds retained while exact episode RNG/seed and initial inputs are unavailable to policy (258.910333ms)
+✔ unresolved simultaneous command and midturn pending action cause abstention without inspection (27.064102ms)
+✔ terminal rewards only, incomplete blocks excluded, same terminal evidence under both objectives; no mutation (920.155597ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2420.612141

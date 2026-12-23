@@ -1,0 +1,57 @@
+{
+  "protocol": 2,
+  "native_model_pin": {
+    "protocol": "postgame-entry-clock-v1",
+    "base": "9cc6c2f8b94f35c97bb8af0624d120b7324980c6",
+    "panel_sha256": "c812a4fbc4789b0fb35172ca0cc453105061fdc5edc68dda89a069ee2e270fb3",
+    "model_id": "e00e55cd0209c76d26ad1ef267d872f018de4468ccc711c42a5fa9a2dcd11fc1",
+    "manifest_sha256": "2a655a6b317c52f9178e95535719959a63e8d4c43df0e3eb7ac42742d62eecd5",
+    "simulator": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+    "rosters": [
+      "tailwind-clock-3",
+      "priority-clock-2",
+      "snow-clock-3",
+      "redirection-clock-3"
+    ],
+    "seed": 62401,
+    "seats": [
+      1,
+      2
+    ],
+    "arms": [
+      "reference",
+      "entry"
+    ],
+    "deadline_ms": 5000,
+    "budget": 8192,
+    "primary": "Terminal wins including fallback choices; all paired cells, cluster by roster.",
+    "projection": "Previously unseen opponent entry on preceding turn, now active, no observed action so far: do not count the switch as the actor's first move. No true opposing sheet or future log is supplied.",
+    "limits": "Independent synthetic rosters unused in prior 168 scored games; fixed practice preview and fixed defensive opponent. Tests a public-log analogue of the entry repair, not OCR, hidden-speed inference, preview, retraining or the entire live advisor."
+  },
+  "base_public": "4988660a70ea60b416a34816a17a4d69d385ec79",
+  "base_tree": "c0f85994d404a0b5249b43ec051863d479f2e25d",
+  "native_revision": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "node": "v24.24.0",
+  "cores": [
+    3,
+    4,
+    5
+  ],
+  "files": {
+    "research/oracle_v2/FROZEN_PROTOCOL.md": "6648673e4033f3b9102b0b5a2bb341b66c3dd2a6ba2860674cdf70c508c6e2be",
+    "research/oracle_v2/match.cjs": "bd5f11b058de1c601cf5614e20ea891b810dd4f8af8624ece2a1e377cd7ece87",
+    "research/oracle_v2/panel.cjs": "9e553b986d639261b80ee3f775a92eee71eaf75368a51bb096b96d8836d2a366",
+    "research/oracle_v2/panel.json": "9e14f664d5c13216a9e1ddf3f5a0e88cb4880d46ec502bdc507b8e46195a8518",
+    "research/oracle_v2/run.py": "2bf6406788ab2ca2b3934312f35e8f63df064230ec01905291575535b8abc673",
+    "research/oracle_v2/worker.cjs": "c392e1560e59a26577c84a507ae39f795e46872bf0f3aa8df425ccad6179ffa1",
+    "src/python/kirlia/resources/md-manual-actor.json": "f245e1c4f550f609612a30d8ebeb342b161163ea690a73db8c729ce1f606440b",
+    "tests/fixtures/competitive/md-postgame-entry-clock-v1.json": "b7af4cb2c95a3c496a00ac01df2d043eeafceddfb9ff35b12b96daec3d233688",
+    "tools/clock_watchdog.cjs": "b3d10064b4a23ac68dd6ff595939823d5a0bba83e74dc691b113b4af000d2bea",
+    "tools/offline_arena.cjs": "8852d8ebb347d843748ca2ad99250b30a01291593cdc9258896224037ac8712c",
+    "tools/oracle_teacher_v2.cjs": "1a42751d5c38c10b61c21912eb261a53fad5a33c3cab7fc6a6cfd712e9fa194b",
+    "tools/recovery_campaign.cjs": "c0902f4cff3a2714c3038f8e2fdfa40c5a40513a42dbea825032e0dd54904337",
+    "tools/recovery_decision.cjs": "2d6cd2e5e47c5d47225f1bc6cc9041e7a37726f51cf4ac2fc0631f4a83b9abd8",
+    "tools/recovery_slot_remap_bot.cjs": "723d19dfc9f9e71aa629bf96d2b30072bfcee88f8e751d02e6fc45059efbaba2",
+    "tools/strategy_eval.cjs": "5c04e8ddbb662134094288350641af852819b6c314e29e68bd177f6126759026"
+  }
+}

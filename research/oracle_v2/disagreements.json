@@ -1,0 +1,193 @@
+{
+  "method": "A first divergent command at an otherwise identical observed public decision is descriptive. Later policy changes and subsequent RNG/event divergence prevent assigning sole causal credit to that move. No claim these are human expert decisions.",
+  "vs_actor": {
+    "empirical": {
+      "game_counts": {
+        "games": 64,
+        "has_root_disagreement": 52,
+        "unchanged": 28,
+        "no_disagreement_in_identical_context": 12,
+        "regressed": 7,
+        "improved": 17
+      },
+      "first_disagreement_by_phase": {
+        "T1-2": {
+          "unchanged": 24,
+          "regressed": 6,
+          "improved": 15
+        },
+        "T3-5": {
+          "unchanged": 4,
+          "improved": 2,
+          "regressed": 1
+        }
+      },
+      "first_disagreement_command_form": {
+        "['mega', 'move'] -> ['mega', 'move']": 37,
+        "['move'] -> ['move', 'switch']": 5,
+        "['move'] -> ['move']": 10
+      },
+      "complete_blocks_at_first_disagreement": {
+        "6": 8,
+        "10+": 4,
+        "8": 19,
+        "9": 4,
+        "7": 12,
+        "5": 4,
+        "4": 1
+      },
+      "all_shared_contexts": {
+        "identical_context": 138,
+        "different_command": 52
+      }
+    },
+    "robust": {
+      "game_counts": {
+        "games": 64,
+        "has_root_disagreement": 52,
+        "unchanged": 29,
+        "no_disagreement_in_identical_context": 12,
+        "improved": 17,
+        "regressed": 6
+      },
+      "first_disagreement_by_phase": {
+        "T1-2": {
+          "unchanged": 25,
+          "improved": 15,
+          "regressed": 6
+        },
+        "T3-5": {
+          "unchanged": 4,
+          "improved": 2
+        }
+      },
+      "first_disagreement_command_form": {
+        "['mega', 'move'] -> ['mega', 'move']": 39,
+        "['move'] -> ['move', 'switch']": 4,
+        "['move'] -> ['move']": 7,
+        "['mega', 'move'] -> ['move', 'switch']": 2
+      },
+      "complete_blocks_at_first_disagreement": {
+        "6": 11,
+        "10+": 2,
+        "8": 17,
+        "9": 4,
+        "7": 12,
+        "5": 4,
+        "4": 2
+      },
+      "all_shared_contexts": {
+        "identical_context": 133,
+        "different_command": 52
+      }
+    },
+    "generous": {
+      "game_counts": {
+        "games": 64,
+        "has_root_disagreement": 54,
+        "unchanged": 35,
+        "no_disagreement_in_identical_context": 10,
+        "improved": 17,
+        "regressed": 2
+      },
+      "first_disagreement_by_phase": {
+        "T1-2": {
+          "unchanged": 33,
+          "improved": 17,
+          "regressed": 2
+        },
+        "T3-5": {
+          "unchanged": 2
+        }
+      },
+      "first_disagreement_command_form": {
+        "['mega', 'move'] -> ['mega', 'move']": 40,
+        "['move'] -> ['move', 'switch']": 1,
+        "['move'] -> ['move']": 9,
+        "['mega', 'move'] -> ['move', 'switch']": 4
+      },
+      "complete_blocks_at_first_disagreement": {
+        "10+": 54
+      },
+      "all_shared_contexts": {
+        "identical_context": 109,
+        "different_command": 54
+      }
+    }
+  },
+  "robust_vs_empirical": {
+    "game_counts": {
+      "games": 64,
+      "no_disagreement_in_identical_context": 52,
+      "has_root_disagreement": 12,
+      "improved": 1,
+      "unchanged": 11
+    },
+    "first_disagreement_by_phase": {
+      "T1-2": {
+        "improved": 1,
+        "unchanged": 6
+      },
+      "T3-5": {
+        "unchanged": 3
+      },
+      "T6+": {
+        "unchanged": 2
+      }
+    },
+    "first_disagreement_command_form": {
+      "['mega', 'move'] -> ['mega', 'move']": 4,
+      "['mega', 'move'] -> ['move', 'switch']": 2,
+      "['move'] -> ['move', 'switch']": 2,
+      "['move'] -> ['move']": 3,
+      "['move', 'pass'] -> ['move', 'pass']": 1
+    },
+    "complete_blocks_at_first_disagreement": {
+      "9": 1,
+      "7": 3,
+      "8": 2,
+      "10+": 3,
+      "6": 2,
+      "5": 1
+    },
+    "all_shared_contexts": {
+      "identical_context": 339,
+      "different_command": 12
+    }
+  },
+  "generous_vs_robust": {
+    "game_counts": {
+      "games": 64,
+      "no_disagreement_in_identical_context": 20,
+      "has_root_disagreement": 44,
+      "unchanged": 32,
+      "improved": 8,
+      "regressed": 4
+    },
+    "first_disagreement_by_phase": {
+      "T3-5": {
+        "unchanged": 5,
+        "improved": 2
+      },
+      "T1-2": {
+        "unchanged": 27,
+        "improved": 6,
+        "regressed": 4
+      }
+    },
+    "first_disagreement_command_form": {
+      "['move'] -> ['move', 'switch']": 5,
+      "['move'] -> ['move']": 17,
+      "['mega', 'move'] -> ['move', 'switch']": 2,
+      "['mega', 'move'] -> ['mega', 'move']": 17,
+      "['move', 'switch'] -> ['move']": 3
+    },
+    "complete_blocks_at_first_disagreement": {
+      "10+": 44
+    },
+    "all_shared_contexts": {
+      "identical_context": 174,
+      "different_command": 44
+    }
+  }
+}

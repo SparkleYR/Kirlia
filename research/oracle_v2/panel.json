@@ -1,0 +1,1145 @@
+{
+  "format": "gen9championsvgc2026regmd",
+  "schema": 1,
+  "imputation": "Published species, nature, item, ability and four moves; spreads were not confirmed. Deterministic 32/32/2 Champions stat points via tools/tournament_panel.cjs fill; level 50. IV/gender/type defaults as native simulator interprets when absent. All eight whole teams independently validated under pinned M-D.",
+  "prior_panel_sha256": "f92ae45668798798940db1b733057f760335da675ee5b49c1154f2ec11c20732",
+  "prior_reserve_sha256": "aeb0f7c3dd5103fc1e58afb05757a0eaca6fe261685d246fced2e08dbb2b178c",
+  "historical_doc_sixes": 172,
+  "sources": [
+    {
+      "event": "6b1742a910f9412be58b8333",
+      "title": "Power Creep Championship",
+      "excluded": null,
+      "players": 120,
+      "source_sha256": "72d18488cf155e7d38c6a5973ed4dd78022b119f4d2e9fe714cf6be2287d033c",
+      "details_sha256": "7cd75c393d124ad7995dbd1aaf79652993ff8ea1f30e94d7c858844530515fe9",
+      "details": "https://play.limitlesstcg.com/tournament/6b1742a910f9412be58b8333/details"
+    },
+    {
+      "event": "6aeb39a8e94eae0f947470ff",
+      "title": "London Corviknights weekly",
+      "excluded": null,
+      "players": 53,
+      "source_sha256": "d6fca3af4c50ba6c84837f2f0d44c37bb936422b6aaed0820bc772bff647af1e",
+      "details_sha256": "3572db7505f10833c175a9b77f733d6ed5f6f4af8a09290fbcfd34e3381dc4f9",
+      "details": "https://play.limitlesstcg.com/tournament/6aeb39a8e94eae0f947470ff/details"
+    },
+    {
+      "event": "6b1bd7b2d3a8bbad636670ab",
+      "title": "Matcha Bye Bye 2026",
+      "format": true,
+      "entries": 40,
+      "details": "https://play.limitlesstcg.com/tournament/6b1bd7b2d3a8bbad636670ab/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b1bd7b2d3a8bbad636670ab/standings",
+      "source_sha256": "1db345f24cda7610e50c0dfe3f20d19a6ac7ffb767f93322b7e3ab92ddc995fc",
+      "details_sha256": "1a677a71cff2ef090c543f92fdba83c182d53ac64685af20e7f14e3c25808218",
+      "eligible_top8": 1,
+      "selected": true
+    },
+    {
+      "event": "6b14d31775e96b8a5f6205fe",
+      "title": "Raichu Rivalry",
+      "format": true,
+      "entries": 34,
+      "details": "https://play.limitlesstcg.com/tournament/6b14d31775e96b8a5f6205fe/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b14d31775e96b8a5f6205fe/standings",
+      "source_sha256": "7e2f48337aa33ac01e33d1a3b1d8c0eb6389d7cf302703ca37f350c68184385b",
+      "details_sha256": "2ea8a226c5cf6271e68166702cd24c1f353da740e24ebd8784b5cdf51753b8eb",
+      "eligible_top8": 1,
+      "selected": true
+    },
+    {
+      "event": "6b1ef825d3a8bbad63669022",
+      "title": "VGC Indigo League #11",
+      "format": true,
+      "entries": 33,
+      "details": "https://play.limitlesstcg.com/tournament/6b1ef825d3a8bbad63669022/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b1ef825d3a8bbad63669022/standings",
+      "source_sha256": "941d65eaa4c83308d5e985ffda0cf6c998fbbbc5e5b51c9a0cb88732f8df2adb",
+      "details_sha256": "ddae660811c0f83dfc33c4413149bae63368be4a59d121ca82307190e2226cdd",
+      "eligible_top8": 4,
+      "selected": true
+    },
+    {
+      "event": "6b258673d5f70d6bd1a1b6f5",
+      "title": "Texas Throwdown #5",
+      "format": true,
+      "entries": 28,
+      "details": "https://play.limitlesstcg.com/tournament/6b258673d5f70d6bd1a1b6f5/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b258673d5f70d6bd1a1b6f5/standings",
+      "source_sha256": "ef85a7b47057748bad2cde000482d8a185ec618021c7acb159f4f68abd8dadc6",
+      "details_sha256": "b0aff556aca1fcf69c03fdb8896bce360969055f42deafc20f5754b1dbd24a99",
+      "eligible_top8": 2,
+      "selected": true
+    },
+    {
+      "event": "6b29a18c5f0cd3586df6093c",
+      "title": "Pomelo Late Night Practice",
+      "format": true,
+      "entries": 22,
+      "details": "https://play.limitlesstcg.com/tournament/6b29a18c5f0cd3586df6093c/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b29a18c5f0cd3586df6093c/standings",
+      "source_sha256": "ced516f76bce13f9b8a682d882657320288a9c615d70799aff45c3d6f081b699",
+      "details_sha256": "958607f5b978067a62ccb8338f2b4929ae6291c46dab8d49d5f21d3cc0b0ee73",
+      "eligible_top8": 1,
+      "selected": false
+    },
+    {
+      "event": "6b18311f13afd1a674546c75",
+      "title": "DMV Open 4",
+      "format": true,
+      "entries": 19,
+      "details": "https://play.limitlesstcg.com/tournament/6b18311f13afd1a674546c75/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b18311f13afd1a674546c75/standings",
+      "source_sha256": "9b35a8bc8a9087ee73193ad7773d89fa66ad81a247819e9e7704e3038863e437",
+      "details_sha256": "bb941ecb1cb969ce564e1d426fd1ba9840904af49207bab31fce94ab43c00f52",
+      "eligible_top8": 5,
+      "selected": false
+    },
+    {
+      "event": "6b264090d5f70d6bd1a1c112",
+      "title": "Outlanders Trainers Camp #4",
+      "format": true,
+      "entries": 18,
+      "details": "https://play.limitlesstcg.com/tournament/6b264090d5f70d6bd1a1c112/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b264090d5f70d6bd1a1c112/standings",
+      "source_sha256": "1e1d3d25ae56cfd3409026a1d0e5211e1b3f39b231246c334a3b2efdfa538e94",
+      "details_sha256": "1301eada908d66afe31743a43fe398d8a2f9cb2a58a768f6c6a633fdc4b1295f",
+      "eligible_top8": 3,
+      "selected": false
+    }
+  ],
+  "rosters": [
+    {
+      "id": "protected-1",
+      "requested": "commander",
+      "event": "6aeb39a8e94eae0f947470ff",
+      "title": "London Corviknights weekly",
+      "place": 6,
+      "entrants": 53,
+      "source": "https://play.limitlesstcg.com/tournament/6aeb39a8e94eae0f947470ff/player/wet_flakes/teamlist",
+      "tags": [
+        "commander",
+        "trickroom",
+        "priority",
+        "setup"
+      ],
+      "team": [
+        {
+          "species": "Dondozo",
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "nature": "Adamant",
+          "moves": [
+            "Wave Crash",
+            "Earthquake",
+            "Order Up",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Tatsugiri",
+          "item": "Tatsugirinite",
+          "ability": "Commander",
+          "nature": "Modest",
+          "moves": [
+            "Muddy Water",
+            "Dragon Pulse",
+            "Nasty Plot",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Blaziken",
+          "item": "Blazikenite",
+          "ability": "Speed Boost",
+          "nature": "Adamant",
+          "moves": [
+            "Flare Blitz",
+            "Close Combat",
+            "Rock Slide",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "item": "Focus Sash",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Sucker Punch",
+            "Iron Head",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Bold",
+          "moves": [
+            "Psychic",
+            "Trick Room",
+            "Helping Hand",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "def": 32,
+            "hp": 32,
+            "spd": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Life Orb",
+          "ability": "Grassy Surge",
+          "nature": "Brave",
+          "moves": [
+            "Wood Hammer",
+            "Grassy Glide",
+            "Fake Out",
+            "High Horsepower"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "hp": 32,
+            "spd": 2
+          }
+        }
+      ],
+      "brings": [
+        "1234",
+        "5316"
+      ],
+      "cohort": "untested prior reserve"
+    },
+    {
+      "id": "protected-2",
+      "requested": "snow",
+      "event": "6b1742a910f9412be58b8333",
+      "title": "Power Creep Championship",
+      "place": 13,
+      "entrants": 120,
+      "source": "https://play.limitlesstcg.com/tournament/6b1742a910f9412be58b8333/player/aus29/teamlist",
+      "tags": [
+        "snow",
+        "priority",
+        "setup"
+      ],
+      "team": [
+        {
+          "species": "Raichu",
+          "item": "Raichunite Y",
+          "ability": "Lightning Rod",
+          "nature": "Timid",
+          "moves": [
+            "Zap Cannon",
+            "Focus Blast",
+            "Fake Out",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Froslass",
+          "item": "Froslassite",
+          "ability": "Cursed Body",
+          "nature": "Timid",
+          "moves": [
+            "Blizzard",
+            "Shadow Ball",
+            "Aurora Veil",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Palafin",
+          "item": "Mystic Water",
+          "ability": "Zero to Hero",
+          "nature": "Adamant",
+          "moves": [
+            "Jet Punch",
+            "Wave Crash",
+            "Bulk Up",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Relaxed",
+          "moves": [
+            "Flare Blitz",
+            "Darkest Lariat",
+            "Parting Shot",
+            "Fake Out"
+          ],
+          "level": 50,
+          "evs": {
+            "def": 32,
+            "hp": 32,
+            "spd": 2
+          }
+        },
+        {
+          "species": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Rock Slide",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Life Orb",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Grassy Glide",
+            "Wood Hammer",
+            "High Horsepower",
+            "Fake Out"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "brings": [
+        "2134",
+        "5326"
+      ],
+      "cohort": "untested prior reserve"
+    },
+    {
+      "id": "protected-3",
+      "requested": "commander",
+      "event": "6aeb39a8e94eae0f947470ff",
+      "title": "London Corviknights weekly",
+      "place": 9,
+      "entrants": 53,
+      "source": "https://play.limitlesstcg.com/tournament/6aeb39a8e94eae0f947470ff/player/maxdeesevgc/teamlist",
+      "tags": [
+        "commander"
+      ],
+      "team": [
+        {
+          "species": "Pikachu",
+          "item": "Focus Sash",
+          "ability": "Lightning Rod",
+          "nature": "Jolly",
+          "moves": [
+            "Fake Out",
+            "Nuzzle",
+            "Helping Hand",
+            "Endeavor"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "atk": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Tatsugiri",
+          "item": "Tatsugirinite",
+          "ability": "Commander",
+          "nature": "Modest",
+          "moves": [
+            "Muddy Water",
+            "Dragon Pulse",
+            "Draco Meteor",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Dondozo",
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "nature": "Adamant",
+          "moves": [
+            "Wave Crash",
+            "Order Up",
+            "Earthquake",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Glimmora",
+          "item": "Assault Vest",
+          "ability": "Toxic Debris",
+          "nature": "Timid",
+          "moves": [
+            "Sludge Bomb",
+            "Power Gem",
+            "Earth Power",
+            "Mortal Spin"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Talonflame",
+          "item": "Life Orb",
+          "ability": "Gale Wings",
+          "nature": "Jolly",
+          "moves": [
+            "Tailwind",
+            "Brave Bird",
+            "Flare Blitz",
+            "Quick Guard"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "atk": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Floette-Eternal",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "moves": [
+            "Dazzling Gleam",
+            "Moonblast",
+            "Light of Ruin",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "brings": [
+        "3214",
+        "5136"
+      ],
+      "cohort": "untested prior reserve"
+    },
+    {
+      "id": "protected-4",
+      "requested": "snow",
+      "event": "6aeb39a8e94eae0f947470ff",
+      "title": "London Corviknights weekly",
+      "place": 15,
+      "entrants": 53,
+      "source": "https://play.limitlesstcg.com/tournament/6aeb39a8e94eae0f947470ff/player/cptauroog/teamlist",
+      "tags": [
+        "snow",
+        "commander",
+        "redirection",
+        "priority",
+        "setup"
+      ],
+      "team": [
+        {
+          "species": "Dondozo",
+          "item": "Leftovers",
+          "ability": "Oblivious",
+          "nature": "Impish",
+          "moves": [
+            "Wave Crash",
+            "Order Up",
+            "Body Press",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "def": 32,
+            "hp": 32,
+            "spd": 2
+          }
+        },
+        {
+          "species": "Tatsugiri-Droopy",
+          "item": "Tatsugirinite",
+          "ability": "Commander",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Dragon Pulse",
+            "Muddy Water",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "item": "Life Orb",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Sucker Punch",
+            "Swords Dance",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "nature": "Jolly",
+          "moves": [
+            "Poison Jab",
+            "Close Combat",
+            "Quick Guard",
+            "Fake Out"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "atk": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Scovillain",
+          "item": "Scovillainite",
+          "ability": "Moody",
+          "nature": "Calm",
+          "moves": [
+            "Overheat",
+            "Leech Seed",
+            "Rage Powder",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spd": 32,
+            "hp": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Ninetales-Alola",
+          "item": "Never-Melt Ice",
+          "ability": "Snow Warning",
+          "nature": "Timid",
+          "moves": [
+            "Blizzard",
+            "Freeze-Dry",
+            "Aurora Veil",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "brings": [
+        "1234",
+        "5316"
+      ],
+      "cohort": "untested prior reserve"
+    },
+    {
+      "id": "fresh-1",
+      "event": "6b1bd7b2d3a8bbad636670ab",
+      "title": "Matcha Bye Bye 2026",
+      "place": 6,
+      "entrants": 40,
+      "source": "https://play.limitlesstcg.com/tournament/6b1bd7b2d3a8bbad636670ab/player/gigante3453/teamlist",
+      "tags": [
+        "trickroom",
+        "sand",
+        "redirection"
+      ],
+      "team": [
+        {
+          "species": "Tyranitar",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "nature": "Adamant",
+          "moves": [
+            "Rock Slide",
+            "Knock Off",
+            "Low Kick",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Excadrill",
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "nature": "Adamant",
+          "moves": [
+            "Rock Slide",
+            "High Horsepower",
+            "Iron Head",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Indeedee-F",
+          "item": "Rocky Helmet",
+          "ability": "Psychic Surge",
+          "nature": "Bold",
+          "moves": [
+            "Follow Me",
+            "Psychic",
+            "Helping Hand",
+            "Trick Room"
+          ],
+          "level": 50,
+          "evs": {
+            "def": 32,
+            "hp": 32,
+            "spd": 2
+          }
+        },
+        {
+          "species": "Sneasler",
+          "item": "Psychic Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Acrobatics",
+            "Close Combat",
+            "Dire Claw",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Milotic",
+          "item": "Leftovers",
+          "ability": "Competitive",
+          "nature": "Modest",
+          "moves": [
+            "Scald",
+            "Ice Beam",
+            "Recover",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Meganium",
+          "item": "Meganiumite",
+          "ability": "Leaf Guard",
+          "nature": "Modest",
+          "moves": [
+            "Solar Beam",
+            "Dazzling Gleam",
+            "Weather Ball",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "brings": [
+        "3124",
+        "5236"
+      ],
+      "cohort": "new public registration"
+    },
+    {
+      "id": "fresh-2",
+      "event": "6b14d31775e96b8a5f6205fe",
+      "title": "Raichu Rivalry",
+      "place": 8,
+      "entrants": 34,
+      "source": "https://play.limitlesstcg.com/tournament/6b14d31775e96b8a5f6205fe/player/pokey209/teamlist",
+      "tags": [
+        "commander",
+        "screens",
+        "redirection",
+        "setup"
+      ],
+      "team": [
+        {
+          "species": "Espathra",
+          "item": "Mirror Herb",
+          "ability": "Speed Boost",
+          "nature": "Timid",
+          "moves": [
+            "Lumina Crash",
+            "Calm Mind",
+            "Baton Pass",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Dondozo",
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "nature": "Adamant",
+          "moves": [
+            "Wave Crash",
+            "Order Up",
+            "Earthquake",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Tatsugiri",
+          "item": "Tatsugirinite",
+          "ability": "Commander",
+          "nature": "Modest",
+          "moves": [
+            "Muddy Water",
+            "Dragon Pulse",
+            "Icy Wind",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Grimmsnarl",
+          "item": "Light Clay",
+          "ability": "Prankster",
+          "nature": "Careful",
+          "moves": [
+            "Spirit Break",
+            "Light Screen",
+            "Reflect",
+            "Parting Shot"
+          ],
+          "level": 50,
+          "evs": {
+            "spd": 32,
+            "hp": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Volcarona",
+          "item": "Life Orb",
+          "ability": "Flame Body",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Struggle Bug",
+            "Rage Powder",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Latias",
+          "item": "Focus Sash",
+          "ability": "Levitate",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Mist Ball",
+            "Tailwind",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "brings": [
+        "2314",
+        "5126"
+      ],
+      "cohort": "new public registration"
+    },
+    {
+      "id": "fresh-3",
+      "event": "6b1ef825d3a8bbad63669022",
+      "title": "VGC Indigo League #11",
+      "place": 2,
+      "entrants": 33,
+      "source": "https://play.limitlesstcg.com/tournament/6b1ef825d3a8bbad63669022/player/soup117/teamlist",
+      "tags": [
+        "redirection",
+        "priority",
+        "setup"
+      ],
+      "team": [
+        {
+          "species": "Clefable",
+          "item": "Clefablite",
+          "ability": "Unaware",
+          "nature": "Bold",
+          "moves": [
+            "Moonblast",
+            "Protect",
+            "Follow Me",
+            "Helping Hand"
+          ],
+          "level": 50,
+          "evs": {
+            "def": 32,
+            "hp": 32,
+            "spd": 2
+          }
+        },
+        {
+          "species": "Delphox",
+          "item": "Delphoxite",
+          "ability": "Blaze",
+          "nature": "Timid",
+          "moves": [
+            "Heat Wave",
+            "Psychic",
+            "Nasty Plot",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Gunk Shot",
+            "Acrobatics",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Wood Hammer",
+            "Grassy Glide",
+            "Fake Out",
+            "High Horsepower"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Milotic",
+          "item": "Sitrus Berry",
+          "ability": "Competitive",
+          "nature": "Modest",
+          "moves": [
+            "Scald",
+            "Icy Wind",
+            "Haze",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "item": "Life Orb",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "moves": [
+            "Swords Dance",
+            "Kowtow Cleave",
+            "Sucker Punch",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "brings": [
+        "1234",
+        "5316"
+      ],
+      "cohort": "new public registration"
+    },
+    {
+      "id": "fresh-4",
+      "event": "6b258673d5f70d6bd1a1b6f5",
+      "title": "Texas Throwdown #5",
+      "place": 4,
+      "entrants": 28,
+      "source": "https://play.limitlesstcg.com/tournament/6b258673d5f70d6bd1a1b6f5/player/lanterncomic/teamlist",
+      "tags": [
+        "snow",
+        "redirection",
+        "priority",
+        "setup"
+      ],
+      "team": [
+        {
+          "species": "Froslass",
+          "item": "Froslassite",
+          "ability": "Cursed Body",
+          "nature": "Timid",
+          "moves": [
+            "Blizzard",
+            "Shadow Ball",
+            "Aurora Veil",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Fake Out",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "item": "Life Orb",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Sucker Punch",
+            "Swords Dance",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Garchomp",
+          "item": "Garchompite Z",
+          "ability": "Rough Skin",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Earth Power",
+            "Power Gem",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Volcarona",
+          "item": "Rocky Helmet",
+          "ability": "Flame Body",
+          "nature": "Timid",
+          "moves": [
+            "Fiery Dance",
+            "Rage Powder",
+            "Tailwind",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Primarina",
+          "item": "Assault Vest",
+          "ability": "Liquid Voice",
+          "nature": "Modest",
+          "moves": [
+            "Hyper Voice",
+            "Moonblast",
+            "Aqua Jet",
+            "Hydro Cannon"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ],
+      "brings": [
+        "1234",
+        "5316"
+      ],
+      "cohort": "new public registration"
+    }
+  ]
+}

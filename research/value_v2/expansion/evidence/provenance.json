@@ -1,0 +1,37 @@
+{
+  "base_main": "4988660a70ea60b416a34816a17a4d69d385ec79",
+  "base_tree": "c0f85994d404a0b5249b43ec051863d479f2e25d",
+  "native_revision": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "planning_contract_commit": "a2fc368",
+  "sha256": {
+    "manifest.json": "90a2a9b2dffe7f46c6abd9988a7ddfe933e044dbc0d184cec44b29265946ee06",
+    "models/teacher.json": "3499dbc44feefb4e126e6b2bc26c01fb483f03fcc8f1f807487e2f3f4f85bc31",
+    "models/student.json": "6627ca85376b5b3af848d0b157a2e22ebc593d8aa5ed98395fb23face90de2de",
+    "models/report.json": "170626ec1fc4629d4160941aa9c3465386384d53112ffed250511c6e26c314e4",
+    "preservation-summary.json": "14783329e0164a5b9b78fd336f5dc168cb857a26ebb6b03e04faae55ce9657fe",
+    "preservation.jsonl": "ddc32b48efc5cfd8523e7f884d3fde9d0bb8b02601be65ac96724d4186820142",
+    "same-data-ablation.json": "8b9cd8cd4fc0e73eb6684057186cbc9e6cebf05d247bfc4aad3ab6b1cd01cbbd"
+  },
+  "complete_primary_games": 2304,
+  "additional_cross_cpu_exact_regenerations": 1536,
+  "new_repeats_count_as_new_outcome_evidence": false,
+  "primary_native_commands_and_spectator_evidence_regenerate_with": "python research/value_v2/expansion/run.py --output out/value-v2-expanded --workers 3",
+  "cpu_monotonic_microbench": {
+    "teacher": {
+      "calls": 416,
+      "p50_ms": 0.4808610000000044,
+      "p95_ms": 5.674334000000272
+    },
+    "student": {
+      "calls": 416,
+      "p50_ms": 1.043814000000566,
+      "p95_ms": 5.9294159999999465
+    },
+    "linear": {
+      "calls": 416,
+      "p50_ms": 0.011562000000594708,
+      "p95_ms": 0.03567699999985052
+    }
+  },
+  "no_external_battle_input": true
+}

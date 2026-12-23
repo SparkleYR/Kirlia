@@ -1,0 +1,526 @@
+{
+  "version": "kirlia-offline-match-1",
+  "revision": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "format": "gen9championsvgc2026regmd",
+  "seed": 13793,
+  "opponent": "commander-1",
+  "opponent_hash": "69656bb3b8b4e4be04aa448aa64964b8f4c3efbd0ddaf6fcca4ea793747e5406",
+  "team": [
+    {
+      "name": "Salamence",
+      "species": "Salamence",
+      "item": "Salamencite",
+      "ability": "Intimidate",
+      "gender": "",
+      "nature": "Timid",
+      "evs": {
+        "hp": 2,
+        "atk": 0,
+        "def": 0,
+        "spa": 32,
+        "spd": 0,
+        "spe": 32
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "level": 50,
+      "moves": [
+        "Draco Meteor",
+        "Hyper Voice",
+        "Tailwind",
+        "Protect"
+      ]
+    },
+    {
+      "name": "Incineroar",
+      "species": "Incineroar",
+      "item": "Sitrus Berry",
+      "ability": "Intimidate",
+      "gender": "",
+      "nature": "Careful",
+      "evs": {
+        "hp": 32,
+        "atk": 0,
+        "def": 14,
+        "spa": 0,
+        "spd": 20,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "level": 50,
+      "moves": [
+        "Fake Out",
+        "Flare Blitz",
+        "Darkest Lariat",
+        "Parting Shot"
+      ]
+    },
+    {
+      "name": "Rillaboom",
+      "species": "Rillaboom",
+      "item": "Assault Vest",
+      "ability": "Grassy Surge",
+      "gender": "",
+      "nature": "Adamant",
+      "evs": {
+        "hp": 29,
+        "atk": 32,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 5
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "level": 50,
+      "moves": [
+        "Fake Out",
+        "Grassy Glide",
+        "Wood Hammer",
+        "High Horsepower"
+      ]
+    },
+    {
+      "name": "Heatran",
+      "species": "Heatran",
+      "item": "Shuca Berry",
+      "ability": "Flash Fire",
+      "gender": "",
+      "nature": "Modest",
+      "evs": {
+        "hp": 21,
+        "atk": 0,
+        "def": 0,
+        "spa": 32,
+        "spd": 0,
+        "spe": 13
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "level": 50,
+      "moves": [
+        "Heat Wave",
+        "Earth Power",
+        "Flash Cannon",
+        "Protect"
+      ]
+    },
+    {
+      "name": "Primarina",
+      "species": "Primarina",
+      "item": "Leftovers",
+      "ability": "Liquid Voice",
+      "gender": "",
+      "nature": "Modest",
+      "evs": {
+        "hp": 32,
+        "atk": 0,
+        "def": 14,
+        "spa": 20,
+        "spd": 0,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "level": 50,
+      "moves": [
+        "Hyper Voice",
+        "Moonblast",
+        "Haze",
+        "Protect"
+      ]
+    },
+    {
+      "name": "Sneasler",
+      "species": "Sneasler",
+      "item": "White Herb",
+      "ability": "Unburden",
+      "gender": "",
+      "nature": "Jolly",
+      "evs": {
+        "hp": 2,
+        "atk": 32,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 32
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "level": 50,
+      "moves": [
+        "Close Combat",
+        "Dire Claw",
+        "Fake Out",
+        "Protect"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": [
+        "teampreview",
+        "teampreview"
+      ],
+      "commands": [
+        "team 1356",
+        "team 1235"
+      ]
+    },
+    {
+      "phase": [
+        "move",
+        "move"
+      ],
+      "commands": [
+        "move 1 2 mega, move 3 1",
+        "move 2 1, pass"
+      ]
+    },
+    {
+      "phase": [
+        "move",
+        "move"
+      ],
+      "commands": [
+        "move 1 2, move 3 1",
+        "move 2 1, pass"
+      ]
+    },
+    {
+      "phase": [
+        "",
+        "switch"
+      ],
+      "commands": [
+        null,
+        "switch 3, switch 4"
+      ]
+    },
+    {
+      "phase": [
+        "move",
+        "move"
+      ],
+      "commands": [
+        "move 1 1, move 3 2",
+        "move 2 2, move 4"
+      ]
+    },
+    {
+      "phase": [
+        "switch",
+        ""
+      ],
+      "commands": [
+        "switch 3, switch 4",
+        null
+      ]
+    },
+    {
+      "phase": [
+        "move",
+        "move"
+      ],
+      "commands": [
+        "move 2 2, move 1 2",
+        "move 4 1, move 2 2"
+      ]
+    },
+    {
+      "phase": [
+        "move",
+        "move"
+      ],
+      "commands": [
+        "move 1, pass",
+        "move 4 1, pass"
+      ]
+    }
+  ],
+  "report": {
+    "status": "complete",
+    "outcome": "loss",
+    "turns": 5,
+    "requests": 8,
+    "replacements": 2,
+    "opening": {
+      "trainer": [
+        "Salamence",
+        "Rillaboom"
+      ],
+      "kirlia": [
+        "Dondozo",
+        "Tatsugiri"
+      ]
+    },
+    "fainted": {
+      "trainer": 4,
+      "kirlia": 3
+    },
+    "faint_events": [
+      {
+        "turn": 2,
+        "side": "kirlia",
+        "display": "Dondozo"
+      },
+      {
+        "turn": 2,
+        "side": "kirlia",
+        "display": "Tatsugiri"
+      },
+      {
+        "turn": 3,
+        "side": "trainer",
+        "display": "Salamence"
+      },
+      {
+        "turn": 3,
+        "side": "trainer",
+        "display": "Rillaboom"
+      },
+      {
+        "turn": 4,
+        "side": "trainer",
+        "display": "Sneasler"
+      },
+      {
+        "turn": 4,
+        "side": "kirlia",
+        "display": "Terrakion"
+      },
+      {
+        "turn": 5,
+        "side": "trainer",
+        "display": "Primarina"
+      }
+    ],
+    "transcript_sha256": "098fb8c04ab10f29b95e87df18a93656c6d3912cc000e8e9bd2dd156fe3a707e"
+  },
+  "offline_policy": {
+    "schema": 1,
+    "controller": "public-actor",
+    "side": "opponent",
+    "setup": {
+      "actor": {
+        "cold": true,
+        "warm_wait_ms": 1414.73685,
+        "worker_generation": 1,
+        "worker_start_ms": 124.12435200000004,
+        "worker_ready_ms": 1414.5220170000002,
+        "worker_init_ms": 1288.1159340000002,
+        "worker_restarts": 0
+      },
+      "total_ms": 1415.2541370000001
+    },
+    "decisions": [
+      {
+        "turn": 1,
+        "revision": 1,
+        "first_valid_ms": 163.26366499999995,
+        "final_ms": 164.42587099999992,
+        "native_calls": 2,
+        "generic_fallback": false,
+        "fallback_kind": null,
+        "expired": false,
+        "changed_from_actor": false,
+        "quality_scope": "ordinary",
+        "stage": "public-actor",
+        "completed_batches": 0,
+        "worlds": 0,
+        "phase_ms": {
+          "legal_menu": 8.172160000000076,
+          "public_backup": 0.8306760000000395,
+          "projection": 57.471889000000374,
+          "actor": 97.85659899999973
+        },
+        "decision_budget_ms": 3000,
+        "native_ceiling": 480,
+        "cutoff_lower_bound": false,
+        "actor_dispatched": true,
+        "verifier_dispatched": null,
+        "soft_stop": false,
+        "seed_rank": 1,
+        "actor_dispatch_ms": 67.50189899999987,
+        "actor_worker_cold": false,
+        "actor_worker_ready_ms": 1414.5220170000002,
+        "actor_exit": "complete",
+        "actor_completion": null,
+        "reason": "actor only"
+      },
+      {
+        "turn": 2,
+        "revision": 2,
+        "first_valid_ms": 67.38383700000031,
+        "final_ms": 67.92632300000014,
+        "native_calls": 2,
+        "generic_fallback": false,
+        "fallback_kind": null,
+        "expired": false,
+        "changed_from_actor": false,
+        "quality_scope": "ordinary",
+        "stage": "public-actor",
+        "completed_batches": 0,
+        "worlds": 0,
+        "phase_ms": {
+          "legal_menu": 13.511597000000165,
+          "public_backup": 0.6516400000000431,
+          "projection": 7.352965999999924,
+          "actor": 46.39957099999992
+        },
+        "decision_budget_ms": 3000,
+        "native_ceiling": 480,
+        "cutoff_lower_bound": false,
+        "actor_dispatched": true,
+        "verifier_dispatched": null,
+        "soft_stop": false,
+        "seed_rank": 1,
+        "actor_dispatch_ms": 21.66576299999997,
+        "actor_worker_cold": false,
+        "actor_worker_ready_ms": 1414.5220170000002,
+        "actor_exit": "complete",
+        "actor_completion": null,
+        "reason": "actor only"
+      },
+      {
+        "turn": 3,
+        "revision": 4,
+        "first_valid_ms": 130.46248000000014,
+        "final_ms": 130.88688500000035,
+        "native_calls": 2,
+        "generic_fallback": false,
+        "fallback_kind": null,
+        "expired": false,
+        "changed_from_actor": false,
+        "quality_scope": "ordinary",
+        "stage": "public-actor",
+        "completed_batches": 0,
+        "worlds": 0,
+        "phase_ms": {
+          "legal_menu": 25.98925700000018,
+          "public_backup": 1.0384140000001025,
+          "projection": 15.056039999999939,
+          "actor": 88.7951079999998
+        },
+        "decision_budget_ms": 3000,
+        "native_ceiling": 480,
+        "cutoff_lower_bound": false,
+        "actor_dispatched": true,
+        "verifier_dispatched": null,
+        "soft_stop": false,
+        "seed_rank": 1,
+        "actor_dispatch_ms": 43.02280000000019,
+        "actor_worker_cold": false,
+        "actor_worker_ready_ms": 1414.5220170000002,
+        "actor_exit": "complete",
+        "actor_completion": null,
+        "reason": "actor only"
+      },
+      {
+        "turn": 4,
+        "revision": 6,
+        "first_valid_ms": 95.60528300000033,
+        "final_ms": 96.70500200000015,
+        "native_calls": 2,
+        "generic_fallback": false,
+        "fallback_kind": null,
+        "expired": false,
+        "changed_from_actor": false,
+        "quality_scope": "ordinary",
+        "stage": "public-actor",
+        "completed_batches": 0,
+        "worlds": 0,
+        "phase_ms": {
+          "legal_menu": 23.737692000000152,
+          "public_backup": 1.0266430000001492,
+          "projection": 11.483659999999873,
+          "actor": 60.44428400000015
+        },
+        "decision_budget_ms": 3000,
+        "native_ceiling": 480,
+        "cutoff_lower_bound": false,
+        "actor_dispatched": true,
+        "verifier_dispatched": null,
+        "soft_stop": false,
+        "seed_rank": 1,
+        "actor_dispatch_ms": 36.40628000000015,
+        "actor_worker_cold": false,
+        "actor_worker_ready_ms": 1414.5220170000002,
+        "actor_exit": "complete",
+        "actor_completion": null,
+        "reason": "actor only"
+      },
+      {
+        "turn": 5,
+        "revision": 7,
+        "first_valid_ms": 46.90249300000005,
+        "final_ms": 47.74814600000036,
+        "native_calls": 2,
+        "generic_fallback": false,
+        "fallback_kind": null,
+        "expired": false,
+        "changed_from_actor": false,
+        "quality_scope": "ordinary",
+        "stage": "public-actor",
+        "completed_batches": 0,
+        "worlds": 0,
+        "phase_ms": {
+          "legal_menu": 8.398975000000064,
+          "public_backup": 0.6129479999999603,
+          "projection": 5.553290000000288,
+          "actor": 33.16905699999961
+        },
+        "decision_budget_ms": 3000,
+        "native_ceiling": 480,
+        "cutoff_lower_bound": false,
+        "actor_dispatched": true,
+        "verifier_dispatched": null,
+        "soft_stop": false,
+        "seed_rank": 1,
+        "actor_dispatch_ms": 14.769676000000345,
+        "actor_worker_cold": false,
+        "actor_worker_ready_ms": 1414.5220170000002,
+        "actor_exit": "complete",
+        "actor_completion": null,
+        "reason": "actor only"
+      }
+    ]
+  }
+}

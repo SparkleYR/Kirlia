@@ -1,0 +1,13 @@
+diff --git a/tools/oracle_teacher_v2.cjs b/tools/oracle_teacher_v2.cjs
+index b372f23..7993b89 100644
+--- a/tools/oracle_teacher_v2.cjs
++++ b/tools/oracle_teacher_v2.cjs
+@@ -109,7 +109,7 @@ function portfolio(b,i,menu,rng,anchor){
+  // This proposes protection, NOT a score bonus to the final rollout outcome.
+  const resets=p=>p&&['haze','clearsmog'].some(m=>p.hasMove(m));
+  const threats=s.foe.pokemon.filter(alive),hasReserve=threats.some(p=>!p.isActive);
+- const demandsReset=hasReserve&&(threats.some(p=>p.hasAbility('commander'))&&threats.some(p=>p.baseSpecies.id==='dondozo')||
++ const demandsReset=hasReserve&&(threats.some(p=>p.isActive?p.hasAbility('commander'):p.ability==='commander')&&threats.some(p=>p.baseSpecies.id==='dondozo')||
+   threats.some(p=>!p.isActive&&['swordsdance','nastyplot','quiverdance','dragondance','calmmind','irondefense'].some(m=>p.hasMove(m))));
+  const hazer=s.active.findIndex(p=>alive(p)&&resets(p)&&p.hp<=p.maxhp*.6);
+  if(demandsReset&&hazer>=0&&s.pokemon.filter(p=>alive(p)&&resets(p)).length===1){

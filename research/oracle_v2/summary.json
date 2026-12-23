@@ -1,0 +1,1161 @@
+{
+  "schema": 1,
+  "committed_grid_cells": 256,
+  "completed": 256,
+  "independently_replayed": 256,
+  "outcomes": {
+    "actor": {
+      "w": 42,
+      "d": 0,
+      "l": 22,
+      "n": 64
+    },
+    "empirical": {
+      "w": 52,
+      "d": 0,
+      "l": 12,
+      "n": 64
+    },
+    "robust": {
+      "w": 53,
+      "d": 0,
+      "l": 11,
+      "n": 64
+    },
+    "generous": {
+      "w": 57,
+      "d": 0,
+      "l": 7,
+      "n": 64
+    }
+  },
+  "by_registration": {
+    "fresh-1": {
+      "actor": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "empirical": {
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "n": 8
+      },
+      "robust": {
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "n": 8
+      },
+      "generous": {
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "n": 8
+      }
+    },
+    "fresh-2": {
+      "actor": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "empirical": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "robust": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "generous": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      }
+    },
+    "fresh-3": {
+      "actor": {
+        "w": 4,
+        "d": 0,
+        "l": 4,
+        "n": 8
+      },
+      "empirical": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      },
+      "robust": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      },
+      "generous": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      }
+    },
+    "fresh-4": {
+      "actor": {
+        "w": 4,
+        "d": 0,
+        "l": 4,
+        "n": 8
+      },
+      "empirical": {
+        "w": 3,
+        "d": 0,
+        "l": 5,
+        "n": 8
+      },
+      "robust": {
+        "w": 3,
+        "d": 0,
+        "l": 5,
+        "n": 8
+      },
+      "generous": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      }
+    },
+    "protected-1": {
+      "actor": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "empirical": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "robust": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "generous": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      }
+    },
+    "protected-2": {
+      "actor": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      },
+      "empirical": {
+        "w": 5,
+        "d": 0,
+        "l": 3,
+        "n": 8
+      },
+      "robust": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      },
+      "generous": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      }
+    },
+    "protected-3": {
+      "actor": {
+        "w": 2,
+        "d": 0,
+        "l": 6,
+        "n": 8
+      },
+      "empirical": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "robust": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "generous": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      }
+    },
+    "protected-4": {
+      "actor": {
+        "w": 2,
+        "d": 0,
+        "l": 6,
+        "n": 8
+      },
+      "empirical": {
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "n": 8
+      },
+      "robust": {
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "n": 8
+      },
+      "generous": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      }
+    }
+  },
+  "by_archetype_overlaps": {
+    "commander": {
+      "actor": {
+        "w": 20,
+        "d": 0,
+        "l": 12,
+        "n": 32
+      },
+      "empirical": {
+        "w": 31,
+        "d": 0,
+        "l": 1,
+        "n": 32
+      },
+      "robust": {
+        "w": 31,
+        "d": 0,
+        "l": 1,
+        "n": 32
+      },
+      "generous": {
+        "w": 30,
+        "d": 0,
+        "l": 2,
+        "n": 32
+      }
+    },
+    "priority": {
+      "actor": {
+        "w": 24,
+        "d": 0,
+        "l": 16,
+        "n": 40
+      },
+      "empirical": {
+        "w": 29,
+        "d": 0,
+        "l": 11,
+        "n": 40
+      },
+      "robust": {
+        "w": 30,
+        "d": 0,
+        "l": 10,
+        "n": 40
+      },
+      "generous": {
+        "w": 34,
+        "d": 0,
+        "l": 6,
+        "n": 40
+      }
+    },
+    "redirection": {
+      "actor": {
+        "w": 26,
+        "d": 0,
+        "l": 14,
+        "n": 40
+      },
+      "empirical": {
+        "w": 31,
+        "d": 0,
+        "l": 9,
+        "n": 40
+      },
+      "robust": {
+        "w": 31,
+        "d": 0,
+        "l": 9,
+        "n": 40
+      },
+      "generous": {
+        "w": 33,
+        "d": 0,
+        "l": 7,
+        "n": 40
+      }
+    },
+    "sand": {
+      "actor": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "empirical": {
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "n": 8
+      },
+      "robust": {
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "n": 8
+      },
+      "generous": {
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "n": 8
+      }
+    },
+    "screens": {
+      "actor": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "empirical": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "robust": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "generous": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      }
+    },
+    "setup": {
+      "actor": {
+        "w": 32,
+        "d": 0,
+        "l": 16,
+        "n": 48
+      },
+      "empirical": {
+        "w": 37,
+        "d": 0,
+        "l": 11,
+        "n": 48
+      },
+      "robust": {
+        "w": 38,
+        "d": 0,
+        "l": 10,
+        "n": 48
+      },
+      "generous": {
+        "w": 42,
+        "d": 0,
+        "l": 6,
+        "n": 48
+      }
+    },
+    "snow": {
+      "actor": {
+        "w": 12,
+        "d": 0,
+        "l": 12,
+        "n": 24
+      },
+      "empirical": {
+        "w": 15,
+        "d": 0,
+        "l": 9,
+        "n": 24
+      },
+      "robust": {
+        "w": 16,
+        "d": 0,
+        "l": 8,
+        "n": 24
+      },
+      "generous": {
+        "w": 20,
+        "d": 0,
+        "l": 4,
+        "n": 24
+      }
+    },
+    "trickroom": {
+      "actor": {
+        "w": 16,
+        "d": 0,
+        "l": 0,
+        "n": 16
+      },
+      "empirical": {
+        "w": 15,
+        "d": 0,
+        "l": 1,
+        "n": 16
+      },
+      "robust": {
+        "w": 15,
+        "d": 0,
+        "l": 1,
+        "n": 16
+      },
+      "generous": {
+        "w": 15,
+        "d": 0,
+        "l": 1,
+        "n": 16
+      }
+    }
+  },
+  "by_reference": {
+    "independent": {
+      "actor": {
+        "w": 20,
+        "d": 0,
+        "l": 12,
+        "n": 32
+      },
+      "empirical": {
+        "w": 22,
+        "d": 0,
+        "l": 10,
+        "n": 32
+      },
+      "robust": {
+        "w": 22,
+        "d": 0,
+        "l": 10,
+        "n": 32
+      },
+      "generous": {
+        "w": 26,
+        "d": 0,
+        "l": 6,
+        "n": 32
+      }
+    },
+    "public-actor": {
+      "actor": {
+        "w": 22,
+        "d": 0,
+        "l": 10,
+        "n": 32
+      },
+      "empirical": {
+        "w": 30,
+        "d": 0,
+        "l": 2,
+        "n": 32
+      },
+      "robust": {
+        "w": 31,
+        "d": 0,
+        "l": 1,
+        "n": 32
+      },
+      "generous": {
+        "w": 31,
+        "d": 0,
+        "l": 1,
+        "n": 32
+      }
+    }
+  },
+  "by_seat": {
+    "1": {
+      "actor": {
+        "w": 21,
+        "d": 0,
+        "l": 11,
+        "n": 32
+      },
+      "empirical": {
+        "w": 26,
+        "d": 0,
+        "l": 6,
+        "n": 32
+      },
+      "robust": {
+        "w": 27,
+        "d": 0,
+        "l": 5,
+        "n": 32
+      },
+      "generous": {
+        "w": 29,
+        "d": 0,
+        "l": 3,
+        "n": 32
+      }
+    },
+    "2": {
+      "actor": {
+        "w": 21,
+        "d": 0,
+        "l": 11,
+        "n": 32
+      },
+      "empirical": {
+        "w": 26,
+        "d": 0,
+        "l": 6,
+        "n": 32
+      },
+      "robust": {
+        "w": 26,
+        "d": 0,
+        "l": 6,
+        "n": 32
+      },
+      "generous": {
+        "w": 28,
+        "d": 0,
+        "l": 4,
+        "n": 32
+      }
+    }
+  },
+  "by_seed_bring": {
+    "51679": {
+      "actor": {
+        "w": 20,
+        "d": 0,
+        "l": 12,
+        "n": 32
+      },
+      "empirical": {
+        "w": 25,
+        "d": 0,
+        "l": 7,
+        "n": 32
+      },
+      "robust": {
+        "w": 26,
+        "d": 0,
+        "l": 6,
+        "n": 32
+      },
+      "generous": {
+        "w": 26,
+        "d": 0,
+        "l": 6,
+        "n": 32
+      }
+    },
+    "57221": {
+      "actor": {
+        "w": 22,
+        "d": 0,
+        "l": 10,
+        "n": 32
+      },
+      "empirical": {
+        "w": 27,
+        "d": 0,
+        "l": 5,
+        "n": 32
+      },
+      "robust": {
+        "w": 27,
+        "d": 0,
+        "l": 5,
+        "n": 32
+      },
+      "generous": {
+        "w": 31,
+        "d": 0,
+        "l": 1,
+        "n": 32
+      }
+    }
+  },
+  "by_event": {
+    "6aeb39a8e94eae0f947470ff": {
+      "actor": {
+        "w": 12,
+        "d": 0,
+        "l": 12,
+        "n": 24
+      },
+      "empirical": {
+        "w": 23,
+        "d": 0,
+        "l": 1,
+        "n": 24
+      },
+      "robust": {
+        "w": 23,
+        "d": 0,
+        "l": 1,
+        "n": 24
+      },
+      "generous": {
+        "w": 22,
+        "d": 0,
+        "l": 2,
+        "n": 24
+      }
+    },
+    "6b14d31775e96b8a5f6205fe": {
+      "actor": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "empirical": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "robust": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "generous": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      }
+    },
+    "6b1742a910f9412be58b8333": {
+      "actor": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      },
+      "empirical": {
+        "w": 5,
+        "d": 0,
+        "l": 3,
+        "n": 8
+      },
+      "robust": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      },
+      "generous": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      }
+    },
+    "6b1bd7b2d3a8bbad636670ab": {
+      "actor": {
+        "w": 8,
+        "d": 0,
+        "l": 0,
+        "n": 8
+      },
+      "empirical": {
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "n": 8
+      },
+      "robust": {
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "n": 8
+      },
+      "generous": {
+        "w": 7,
+        "d": 0,
+        "l": 1,
+        "n": 8
+      }
+    },
+    "6b1ef825d3a8bbad63669022": {
+      "actor": {
+        "w": 4,
+        "d": 0,
+        "l": 4,
+        "n": 8
+      },
+      "empirical": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      },
+      "robust": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      },
+      "generous": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      }
+    },
+    "6b258673d5f70d6bd1a1b6f5": {
+      "actor": {
+        "w": 4,
+        "d": 0,
+        "l": 4,
+        "n": 8
+      },
+      "empirical": {
+        "w": 3,
+        "d": 0,
+        "l": 5,
+        "n": 8
+      },
+      "robust": {
+        "w": 3,
+        "d": 0,
+        "l": 5,
+        "n": 8
+      },
+      "generous": {
+        "w": 6,
+        "d": 0,
+        "l": 2,
+        "n": 8
+      }
+    }
+  },
+  "paired": {
+    "empirical": {
+      "delta_roster_pp": 15.625,
+      "ci_roster_pp": [
+        -6.25,
+        39.062
+      ],
+      "delta_equal_event_pp": 5.556,
+      "ci_event_pp": [
+        -10.417,
+        25.0
+      ],
+      "leave_one_event_out_roster_pp": [
+        -2.5,
+        19.643
+      ],
+      "wins_improved": 17,
+      "wins_reversed": 7,
+      "unchanged_scores": 40,
+      "same_full_transcript": 12,
+      "opening_command_changed": 37,
+      "roster_delta_pp": {
+        "protected-1": 0,
+        "protected-2": -12.5,
+        "protected-3": 75.0,
+        "protected-4": 62.5,
+        "fresh-1": -12.5,
+        "fresh-2": 0,
+        "fresh-3": 25.0,
+        "fresh-4": -12.5
+      },
+      "event_delta_pp": {
+        "6aeb39a8e94eae0f947470ff": 45.833,
+        "6b14d31775e96b8a5f6205fe": 0,
+        "6b1742a910f9412be58b8333": -12.5,
+        "6b1bd7b2d3a8bbad636670ab": -12.5,
+        "6b1ef825d3a8bbad63669022": 25.0,
+        "6b258673d5f70d6bd1a1b6f5": -12.5
+      },
+      "outcome_gate_pass": false,
+      "practical_gate_applicable": false
+    },
+    "robust": {
+      "delta_roster_pp": 17.188,
+      "ci_roster_pp": [
+        -3.125,
+        40.625
+      ],
+      "delta_equal_event_pp": 7.639,
+      "ci_event_pp": [
+        -8.333,
+        25.0
+      ],
+      "leave_one_event_out_roster_pp": [
+        0.0,
+        21.429
+      ],
+      "wins_improved": 17,
+      "wins_reversed": 6,
+      "unchanged_scores": 41,
+      "same_full_transcript": 12,
+      "opening_command_changed": 41,
+      "roster_delta_pp": {
+        "protected-1": 0,
+        "protected-2": 0,
+        "protected-3": 75.0,
+        "protected-4": 62.5,
+        "fresh-1": -12.5,
+        "fresh-2": 0,
+        "fresh-3": 25.0,
+        "fresh-4": -12.5
+      },
+      "event_delta_pp": {
+        "6aeb39a8e94eae0f947470ff": 45.833,
+        "6b14d31775e96b8a5f6205fe": 0,
+        "6b1742a910f9412be58b8333": 0,
+        "6b1bd7b2d3a8bbad636670ab": -12.5,
+        "6b1ef825d3a8bbad63669022": 25.0,
+        "6b258673d5f70d6bd1a1b6f5": -12.5
+      },
+      "outcome_gate_pass": false,
+      "practical_gate_applicable": true,
+      "practical_gate_pass": false
+    },
+    "generous": {
+      "delta_roster_pp": 23.438,
+      "ci_roster_pp": [
+        6.25,
+        42.188
+      ],
+      "delta_equal_event_pp": 17.361,
+      "ci_event_pp": [
+        2.083,
+        30.556
+      ],
+      "leave_one_event_out_roster_pp": [
+        12.5,
+        28.571
+      ],
+      "wins_improved": 17,
+      "wins_reversed": 2,
+      "unchanged_scores": 45,
+      "same_full_transcript": 10,
+      "opening_command_changed": 44,
+      "roster_delta_pp": {
+        "protected-1": 0,
+        "protected-2": 25.0,
+        "protected-3": 75.0,
+        "protected-4": 50.0,
+        "fresh-1": -12.5,
+        "fresh-2": 0,
+        "fresh-3": 25.0,
+        "fresh-4": 25.0
+      },
+      "event_delta_pp": {
+        "6aeb39a8e94eae0f947470ff": 41.667,
+        "6b14d31775e96b8a5f6205fe": 0,
+        "6b1742a910f9412be58b8333": 25.0,
+        "6b1bd7b2d3a8bbad636670ab": -12.5,
+        "6b1ef825d3a8bbad63669022": 25.0,
+        "6b258673d5f70d6bd1a1b6f5": 25.0
+      },
+      "outcome_gate_pass": true,
+      "practical_gate_applicable": false
+    }
+  },
+  "metrics": {
+    "actor": {
+      "games": 64,
+      "decisions": 360,
+      "generic_fallback": 0,
+      "first_past_deadline": 0,
+      "raw_deadline_overrun": 0,
+      "oracle_hard_cutoff": 0,
+      "changed": 0,
+      "certified_comparison": 0,
+      "generic_fallback_zero_native": 0,
+      "total_complete_blocks": 0,
+      "all_terminal_rollouts": 0,
+      "unpaired_terminal_rollouts": 0,
+      "oracle_reasons": {
+        "no teacher": 360
+      },
+      "first_ms_valid": {
+        "n": 360,
+        "p50": 85.288,
+        "p95": 342.786,
+        "sum": 45575.962
+      },
+      "final_actual_ms": {
+        "n": 360,
+        "p50": 85.965,
+        "p95": 344.47,
+        "sum": 46186.027
+      },
+      "actor_return_ms": {
+        "n": 360,
+        "p50": 85.958,
+        "p95": 344.458,
+        "sum": 46164.474
+      },
+      "native_calls": {
+        "n": 360,
+        "p50": 2.0,
+        "p95": 2,
+        "sum": 720
+      },
+      "cost_is_lower_bound": 0,
+      "native_oracle_calls_total": 0,
+      "cpu_ms_per_game": {
+        "n": 64,
+        "p50": 4451.549,
+        "p95": 6857.506,
+        "sum": 306957.738
+      },
+      "wall_ms_per_game": {
+        "n": 64,
+        "p50": 4677.647,
+        "p95": 7084.147,
+        "sum": 314850.573
+      },
+      "setup_ms": {
+        "n": 64,
+        "p50": 2259.371,
+        "p95": 3080.354,
+        "sum": 147848.848
+      },
+      "reference_decisions": 360,
+      "reference_fallback": 6,
+      "reference_native_calls": 6148
+    },
+    "empirical": {
+      "games": 64,
+      "decisions": 386,
+      "generic_fallback": 0,
+      "first_past_deadline": 0,
+      "raw_deadline_overrun": 5,
+      "oracle_hard_cutoff": 5,
+      "changed": 138,
+      "certified_comparison": 368,
+      "generic_fallback_zero_native": 0,
+      "total_complete_blocks": 6383,
+      "all_terminal_rollouts": 26054,
+      "unpaired_terminal_rollouts": 522,
+      "oracle_reasons": {
+        "budgeted terminal comparisons": 368,
+        "pending actions withheld": 13,
+        "worker cut at deadline": 5
+      },
+      "first_ms_valid": {
+        "n": 386,
+        "p50": 93.639,
+        "p95": 314.374,
+        "sum": 50215.23
+      },
+      "final_actual_ms": {
+        "n": 386,
+        "p50": 1608.272,
+        "p95": 2987.166,
+        "sum": 652686.37
+      },
+      "actor_return_ms": {
+        "n": 386,
+        "p50": 94.64,
+        "p95": 315.711,
+        "sum": 50728.695
+      },
+      "native_calls": {
+        "n": 386,
+        "p50": 422.0,
+        "p95": 480,
+        "sum": 159105
+      },
+      "cost_is_lower_bound": 5,
+      "native_oracle_calls_total": 158333,
+      "cpu_ms_per_game": {
+        "n": 64,
+        "p50": 14785.123,
+        "p95": 22593.349,
+        "sum": 1004091.3
+      },
+      "wall_ms_per_game": {
+        "n": 64,
+        "p50": 14991.125,
+        "p95": 22678.166,
+        "sum": 1022447.842
+      },
+      "setup_ms": {
+        "n": 64,
+        "p50": 3719.162,
+        "p95": 4735.087,
+        "sum": 239695.496
+      },
+      "reference_decisions": 386,
+      "reference_fallback": 4,
+      "reference_native_calls": 6486
+    },
+    "robust": {
+      "games": 64,
+      "decisions": 387,
+      "generic_fallback": 0,
+      "first_past_deadline": 0,
+      "raw_deadline_overrun": 4,
+      "oracle_hard_cutoff": 3,
+      "changed": 149,
+      "certified_comparison": 374,
+      "generic_fallback_zero_native": 0,
+      "total_complete_blocks": 6382,
+      "all_terminal_rollouts": 26051,
+      "unpaired_terminal_rollouts": 523,
+      "oracle_reasons": {
+        "budgeted terminal comparisons": 374,
+        "pending actions withheld": 10,
+        "worker cut at deadline": 3
+      },
+      "first_ms_valid": {
+        "n": 387,
+        "p50": 94.924,
+        "p95": 307.099,
+        "sum": 50589.618
+      },
+      "final_actual_ms": {
+        "n": 387,
+        "p50": 1570.05,
+        "p95": 2986.96,
+        "sum": 658171.453
+      },
+      "actor_return_ms": {
+        "n": 387,
+        "p50": 96.273,
+        "p95": 308.424,
+        "sum": 51107.51
+      },
+      "native_calls": {
+        "n": 387,
+        "p50": 422,
+        "p95": 480,
+        "sum": 161259
+      },
+      "cost_is_lower_bound": 3,
+      "native_oracle_calls_total": 160485,
+      "cpu_ms_per_game": {
+        "n": 64,
+        "p50": 15040.142,
+        "p95": 22323.362,
+        "sum": 1006247.467
+      },
+      "wall_ms_per_game": {
+        "n": 64,
+        "p50": 15289.357,
+        "p95": 22564.877,
+        "sum": 1024484.206
+      },
+      "setup_ms": {
+        "n": 64,
+        "p50": 3459.954,
+        "p95": 4581.682,
+        "sum": 232061.748
+      },
+      "reference_decisions": 387,
+      "reference_fallback": 6,
+      "reference_native_calls": 6722
+    },
+    "generous": {
+      "games": 64,
+      "decisions": 366,
+      "generic_fallback": 0,
+      "first_past_deadline": 0,
+      "raw_deadline_overrun": 0,
+      "oracle_hard_cutoff": 0,
+      "changed": 150,
+      "certified_comparison": 353,
+      "generic_fallback_zero_native": 0,
+      "total_complete_blocks": 16443,
+      "all_terminal_rollouts": 65884,
+      "unpaired_terminal_rollouts": 112,
+      "oracle_reasons": {
+        "budgeted terminal comparisons": 353,
+        "pending actions withheld": 13
+      },
+      "first_ms_valid": {
+        "n": 366,
+        "p50": 98.692,
+        "p95": 328.62,
+        "sum": 49291.434
+      },
+      "final_actual_ms": {
+        "n": 366,
+        "p50": 5071.314,
+        "p95": 10448.806,
+        "sum": 1888418.053
+      },
+      "actor_return_ms": {
+        "n": 366,
+        "p50": 99.85,
+        "p95": 333.841,
+        "sum": 49798.217
+      },
+      "native_calls": {
+        "n": 366,
+        "p50": 1743.0,
+        "p95": 2533,
+        "sum": 592020
+      },
+      "cost_is_lower_bound": 0,
+      "native_oracle_calls_total": 591288,
+      "cpu_ms_per_game": {
+        "n": 64,
+        "p50": 33041.929,
+        "p95": 51002.893,
+        "sum": 2224957.033
+      },
+      "wall_ms_per_game": {
+        "n": 64,
+        "p50": 33307.874,
+        "p95": 54162.648,
+        "sum": 2263661.949
+      },
+      "setup_ms": {
+        "n": 64,
+        "p50": 3486.985,
+        "p95": 4865.97,
+        "sum": 234029.038
+      },
+      "reference_decisions": 366,
+      "reference_fallback": 13,
+      "reference_native_calls": 6534
+    }
+  }
+}

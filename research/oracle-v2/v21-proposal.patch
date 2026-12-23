@@ -1,0 +1,107 @@
+diff --git a/tools/oracle_teacher_v2.cjs b/tools/oracle_teacher_v2.cjs
+index fb19c3d..b372f23 100644
+--- a/tools/oracle_teacher_v2.cjs
++++ b/tools/oracle_teacher_v2.cjs
+@@ -13,7 +13,16 @@ function snapshot(b){
+  if(b.format.id!=='gen9championsvgc2026regmd'||b.ended)throw Error('Expected a pending local M-D game');
+  // Never inspect an opponent command. A mid-turn pivot can leave previously
+  // committed private commands in the queue. Abstain on these requests instead.
+- if(b.sides.some(s=>s.choice.actions.length)||b.queue.list.some(e=>e.choice!=='start'))return null;
++ const pending=s=>{
++  let mandatory=0;
++  if(s.requestState==='move')while(mandatory<s.active.length){
++   const mon=s.active[mandatory];if(!mon||!(mon.fainted||mon.volatiles.commanding))break;mandatory++;
++  }
++  // Compare counts only. Do NOT read chosen move IDs, targets or switches.
++  // In a normal move request Showdown can only pre-fill these slots with pass.
++  return s.choice.actions.length>mandatory;
++ };
++ if(b.sides.some(pending)||b.queue.list.some(e=>e.choice!=='start'))return null;
+  // Native serializer normally reads the real PRNG and initial seed, and logs include
+  // the engine initialization input. Shadow all three BEFORE serialization.
+  const clean=new Proxy(b,{get(t,k,r){
+@@ -23,6 +32,7 @@ function snapshot(b){
+    return Reflect.get(t,k,r);
+  }});
+  const state=clean.toJSON();
++ for(const side of state.sides)side.choice.actions=[]; // recreate unavoidable passes natively, never supply submitted choices
+  return JSON.stringify(state);
+ }
+ function load(bytes,seed){const s=JSON.parse(bytes);s.prng=s.prngSeed=vector(seed).join(',');let b=sim.Battle.fromJSON(s);b.send=()=>{};return b;}
+@@ -76,11 +86,38 @@ function portfolio(b,i,menu,rng,anchor){
+  for(let n=0;n<10;n++){const c=command(b,s,rng,style(rng));if(set.has(c))vote.set(c,(vote.get(c)||0)+1);}
+  const boosted=s.foe.active.filter(alive).some(m=>Object.values(m.boosts).some(x=>x>=2));
+  const needTempo=!s.sideConditions.tailwind&&!b.field.pseudoWeather.trickroom&&s.active.filter(alive).some(p=>s.foe.active.filter(alive).some(q=>p.getStat('spe')<q.getStat('spe')));
+- const records=menu.map(c=>{const d=info(s,c);let observed=0;for(let j=0;j<d.ids.length;j++)observed+=Math.min(2,hist.get((s.active[j]?.species.id||'')+':'+d.ids[j])||0);
++ // V2.1 DEVELOPMENT ONLY. Native legal menu remains exhaustive. Avoid wasting the
++ // four-strategy slate on failed explicit attacks into an empty ally or a known
++ // swallowed partner. Retain intentional friendly fire on a real teammate and
++ // preserve the caller's anchor even when it fails this proposal filter.
++ function grounded(cmd){
++   return cmd.split(', ').every((part,j)=>{
++    const t=/^move (\d+) (-?[12])(?: |$)/.exec(part);if(!t)return true;
++    const n=+t[2],q=(n<0?s:s.foe).active[Math.abs(n)-1];
++    const m=b.dex.moves.get(s.activeRequest.active[j]?.moves[+t[1]-1]?.id);
++    return m.category==='Status'||(alive(q)&&!q.volatiles.commanding);
++   });
++ }
++ const considered=menu.filter(grounded);
++ const records=(considered.length?considered:menu).map(c=>{const d=info(s,c);let observed=0;for(let j=0;j<d.ids.length;j++)observed+=Math.min(2,hist.get((s.active[j]?.species.id||'')+':'+d.ids[j])||0);
+   const omit=d.parts.some((p,j)=>d.ids[j]==='fakeout'&&s.active[j]?.activeMoveActions>0||d.ids[j]==='haze'&&!boosted||p.startsWith('move ')&&p.split(' ').slice(2).some(x=>x==='-1'||x==='-2')&&b.dex.moves.get(d.ids[j]).category!=='Status');
+   return {c,d,score:(score.get(c)||0)+.11*(vote.get(c)||0)+.07*observed+(boosted&&d.family==='haze'?.85:0)+(needTempo&&d.family==='tempo'?.16:0)-(omit?2:0)};
+  }).sort((x,y)=>y.score-x.score||x.c.localeCompare(y.c));
+  add(records[0].c);
++ // Reserve one alternative around the only living Haze/Clear Smog holder when
++ // the known opposing bench still contains a coordinated setup win condition.
++ // This proposes protection, NOT a score bonus to the final rollout outcome.
++ const resets=p=>p&&['haze','clearsmog'].some(m=>p.hasMove(m));
++ const threats=s.foe.pokemon.filter(alive),hasReserve=threats.some(p=>!p.isActive);
++ const demandsReset=hasReserve&&(threats.some(p=>p.hasAbility('commander'))&&threats.some(p=>p.baseSpecies.id==='dondozo')||
++  threats.some(p=>!p.isActive&&['swordsdance','nastyplot','quiverdance','dragondance','calmmind','irondefense'].some(m=>p.hasMove(m))));
++ const hazer=s.active.findIndex(p=>alive(p)&&resets(p)&&p.hp<=p.maxhp*.6);
++ if(demandsReset&&hazer>=0&&s.pokemon.filter(p=>alive(p)&&resets(p)).length===1){
++  const partner=1-hazer,nonpassive=r=>r.d.parts[partner].startsWith('move ')&&!guard.test(r.d.ids[partner])&&b.dex.moves.get(r.d.ids[partner]).category!=='Status';
++  const guarded=records.filter(r=>guard.test(r.d.ids[hazer])&&nonpassive(r)&&!s.active[hazer].volatiles.stall);
++  const switched=records.filter(r=>r.d.parts[hazer].startsWith('switch ')&&nonpassive(r));
++  if(guarded.length)add(guarded[0].c);if(switched.length)add(switched[0].c);
++ }
+  // Cover actually different policies (pause/attack/switch/tempo), not syntax-only variants.
+  const fam=new Set(ret.map(c=>info(s,c).family));
+  for(const r of records)if(!fam.has(r.d.family)&&r.score>0){fam.add(r.d.family);add(r.c);}
+@@ -100,8 +137,16 @@ function play(bytes,i,choice,reply,seed,budget){
+    }}
+   }
+   apply(i?[reply,choice]:[choice,reply]);
+-  while(!b.ended){if(now()>=budget.end||budget.transitions>=budget.ts)throw STOP;
+-   const cmds=b.sides.map((s,j)=>s.requestState?command(b,s,r[j],styles[j]):null);apply(cmds);
++  let localRevision=0;while(!b.ended){if(now()>=budget.end||budget.transitions>=budget.ts)throw STOP;
++   // Native getters used by a stochastic policy can consume Showdown's PRNG
++   // while it merely considers commands. Give each rollout seat an independent
++   // scratch stream; restore without reading the dynamics stream or its seed.
++   const dynamics=b.prng,rev=localRevision++;
++   let cmds;try{cmds=b.sides.map((s,j)=>{if(!s.requestState)return null;
++    b.prng=new sim.PRNG(vector(mix(seed,0x4597+rev*2+j)));
++    const before=b.prng.getSeed(),c=command(b,s,r[j],styles[j]);
++    if(b.prng.getSeed()!==before)budget.policy_rng_contaminations_prevented++;return c;});
++   }finally{b.prng=dynamics;}apply(cmds);
+   }
+   return !b.winner?0.5:b.winner===b.sides[i].name?1:0;
+  }finally{b.destroy();}
+@@ -112,7 +157,7 @@ function decide(b,i,legal,{actorChoice,seed,deadline,maxTransitions=240,maxNativ
+  const done=reason=>({...r,reason,elapsed_ms:now()-t});
+  if(end<=t||!maxTransitions||!maxNativeCalls)return done('no budget');
+  const bytes=snapshot(b);if(!bytes)return done('pending actions withheld');
+- const root=load(bytes,mix(seed,277)),budget={end,ts:maxTransitions,cap:maxNativeCalls,transitions:0,calls:0,repairs:0};
++ const root=load(bytes,mix(seed,277)),budget={end,ts:maxTransitions,cap:maxNativeCalls,transitions:0,calls:0,repairs:0,policy_rng_contaminations_prevented:0};
+  try{
+   const rng=stream(mix(seed,2111)),own=arenaLegal(owner,root,i),opp=arenaLegal(owner,root,1-i);if(!own.includes(actorChoice))throw Error('Mapped anchor absent');
+   r.opponent_legal=opp.length;
+@@ -133,7 +178,7 @@ function decide(b,i,legal,{actorChoice,seed,deadline,maxTransitions=240,maxNativ
+     for(let a=1;a<rows.length;a++)if(vals[a]>vals[winner]+.00001)winner=a;
+     r.choice=rows[winner];r.stage='completed terminal blocks';}
+   }
+- }catch(e){if(e!==STOP)throw e;}finally{root.destroy();r.transitions=budget.transitions;r.native_calls=budget.calls;r.rollout_repairs=budget.repairs;r.unpaired_terminal_rollouts=r.terminal_rollouts-r.completed_blocks*r.candidates.length;}
++ }catch(e){if(e!==STOP)throw e;}finally{root.destroy();r.transitions=budget.transitions;r.native_calls=budget.calls;r.rollout_repairs=budget.repairs;r.policy_rng_contaminations_prevented=budget.policy_rng_contaminations_prevented;r.unpaired_terminal_rollouts=r.terminal_rollouts-r.completed_blocks*r.candidates.length;}
+  return done(r.completed_blocks?'budgeted terminal comparisons':'no complete comparison');
+ }
+ module.exports={decide,snapshot,load,portfolio};

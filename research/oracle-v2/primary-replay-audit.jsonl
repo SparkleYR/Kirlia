@@ -1,0 +1,12 @@
+{"file":"synthetic-0-0-actor.json","turn":12,"winner":"Focus","public_sha256":"3806cc9ff14c597bd8e01f59375e1cae99d1f7cd24faaddc1cdc01fb535a50b2"}
+{"file":"synthetic-0-0-empirical.json","turn":6,"winner":"Focus","public_sha256":"e7d9c114ccec8d5f0330942b0eef51d755d9362970c077cdb27561d4ede3fcde"}
+{"file":"synthetic-0-0-robust.json","turn":6,"winner":"Focus","public_sha256":"e7d9c114ccec8d5f0330942b0eef51d755d9362970c077cdb27561d4ede3fcde"}
+{"file":"synthetic-0-1-actor.json","turn":12,"winner":"Focus","public_sha256":"b954dd197a2a9e4eeb4015cdf5e01d1657d21fc9218e60f7d7b035e74e895360"}
+{"file":"synthetic-0-1-empirical.json","turn":15,"winner":"Focus","public_sha256":"0ae027570bfafd5f030317e54347074abf2a49c0e3901de1e6481df384b28389"}
+{"file":"synthetic-0-1-robust.json","turn":18,"winner":"Focus","public_sha256":"cf5558bedd6608c17a0b078523064c3a33e29df741687b29aa2fff674dd6021e"}
+{"file":"synthetic-1-0-actor.json","turn":4,"winner":"Focus","public_sha256":"dde225817214a5746a56fa6faf954bf9c0170c0751000f45d60e8fe81232bef9"}
+{"file":"synthetic-1-0-empirical.json","turn":4,"winner":"Focus","public_sha256":"dde225817214a5746a56fa6faf954bf9c0170c0751000f45d60e8fe81232bef9"}
+{"file":"synthetic-1-0-robust.json","turn":4,"winner":"Focus","public_sha256":"0e957342dbe6c7b3171a927ab6f5e5e7e08e72e8064e2758fd4c69b7c2eff44e"}
+{"file":"synthetic-1-1-actor.json","turn":4,"winner":"Focus","public_sha256":"ab2ec522b666db98354c722a724f68d8cdaf5cf4c7e899565110d94db8b4dced"}
+{"file":"synthetic-1-1-empirical.json","turn":4,"winner":"Focus","public_sha256":"ab2ec522b666db98354c722a724f68d8cdaf5cf4c7e899565110d94db8b4dced"}
+{"file":"synthetic-1-1-robust.json","turn":4,"winner":"Focus","public_sha256":"ab2ec522b666db98354c722a724f68d8cdaf5cf4c7e899565110d94db8b4dced"}

@@ -1,0 +1,218 @@
+{
+  "data": {
+    "total_first_attempt_boards": 160,
+    "eligible_by_split": {
+      "train": 92,
+      "calibrate": 23,
+      "evaluate": 37
+    },
+    "roster_pairs_by_split": {
+      "train": 48,
+      "calibrate": 12,
+      "evaluate": 20
+    },
+    "completed_native_interventions": 6804,
+    "cells_by_split": {
+      "train": 1656,
+      "calibrate": 414,
+      "evaluate": 666
+    },
+    "trajectory_counts_by_split": {
+      "train": 3312,
+      "calibrate": 828,
+      "evaluate": 2664
+    },
+    "native_continuation_defaults": 0,
+    "fit_seconds": {
+      "pointwise_q": 0.3511820390049252,
+      "paired_q": 0.25557662999926833
+    }
+  },
+  "held": {
+    "attempts": 40,
+    "eligible": 37,
+    "independent_roster_pairs": 20,
+    "sensitive": 34,
+    "mode_availability": {
+      "attack": 37,
+      "priority": 6,
+      "guard": 19,
+      "switch": 34,
+      "other": 6
+    },
+    "scores": {
+      "native": {
+        "wins": 240,
+        "losses": 204,
+        "draws": 0,
+        "paired_games": 444,
+        "win_score": 0.5405405405405406,
+        "empirical_regret": 0.09234234234234236,
+        "modes": {
+          "attack": 20,
+          "switch": 8,
+          "guard": 7,
+          "other": 1,
+          "priority": 1
+        },
+        "brier": 0.22651572428379607,
+        "logloss": 0.6525001613422804,
+        "pair_brier": 0.08166041915117703,
+        "pair_logloss": 0.7572123931417895,
+        "pair_order_correct_non_tied": 0.6694525933784073
+      },
+      "value": {
+        "wins": 225,
+        "losses": 219,
+        "draws": 0,
+        "paired_games": 444,
+        "win_score": 0.5067567567567568,
+        "empirical_regret": 0.12612612612612614,
+        "modes": {
+          "attack": 19,
+          "switch": 8,
+          "other": 2,
+          "guard": 7,
+          "priority": 1
+        },
+        "brier": 0.18279166103685496,
+        "logloss": 0.5590081636416883,
+        "pair_brier": 0.09242253669821598,
+        "pair_logloss": 0.8053850781931138,
+        "pair_order_correct_non_tied": 0.6725431586776439
+      },
+      "pointwise_q": {
+        "wins": 226,
+        "losses": 218,
+        "draws": 0,
+        "paired_games": 444,
+        "win_score": 0.509009009009009,
+        "empirical_regret": 0.12387387387387387,
+        "modes": {
+          "attack": 22,
+          "priority": 3,
+          "switch": 9,
+          "guard": 1,
+          "other": 2
+        },
+        "brier": 0.19845434027561865,
+        "logloss": 0.5819566276622616,
+        "pair_brier": 0.06856063182819772,
+        "pair_logloss": 0.7036952605518638,
+        "pair_order_correct_non_tied": 0.6719942800895587
+      },
+      "paired_q": {
+        "wins": 228,
+        "losses": 216,
+        "draws": 0,
+        "paired_games": 444,
+        "win_score": 0.5135135135135135,
+        "empirical_regret": 0.11936936936936937,
+        "modes": {
+          "attack": 22,
+          "priority": 3,
+          "switch": 9,
+          "guard": 1,
+          "other": 2
+        },
+        "brier": 0.20525087748600274,
+        "logloss": 0.5959071851150147,
+        "pair_brier": 0.06375138088941806,
+        "pair_logloss": 0.6912263165592114,
+        "pair_order_correct_non_tied": 0.6766467554586022
+      }
+    },
+    "paired": {
+      "paired_q minus native": {
+        "changed": 20,
+        "delta_pooled": -0.02702702702702703,
+        "roster_mean": -0.029166666666666667,
+        "roster_95": [
+          -0.05416666666666666,
+          -0.004166666666666667
+        ],
+        "improved": 19,
+        "worsened": 31,
+        "unchanged": 394
+      },
+      "paired_q minus value": {
+        "changed": 17,
+        "delta_pooled": 0.006756756756756757,
+        "roster_mean": 0.004166666666666667,
+        "roster_95": [
+          -0.029166666666666667,
+          0.039583333333333325
+        ],
+        "improved": 30,
+        "worsened": 27,
+        "unchanged": 387
+      },
+      "paired_q minus pointwise_q": {
+        "changed": 2,
+        "delta_pooled": 0.0045045045045045045,
+        "roster_mean": 0.004166666666666667,
+        "roster_95": [
+          0.0,
+          0.0125
+        ],
+        "improved": 3,
+        "worsened": 1,
+        "unchanged": 440
+      },
+      "pointwise_q minus native": {
+        "changed": 21,
+        "delta_pooled": -0.03153153153153153,
+        "roster_mean": -0.03333333333333333,
+        "roster_95": [
+          -0.05833333333333333,
+          -0.008333333333333331
+        ],
+        "improved": 19,
+        "worsened": 33,
+        "unchanged": 392
+      },
+      "value minus native": {
+        "changed": 21,
+        "delta_pooled": -0.033783783783783786,
+        "roster_mean": -0.03333333333333334,
+        "roster_95": [
+          -0.06666666666666667,
+          -0.002083333333333333
+        ],
+        "improved": 29,
+        "worsened": 44,
+        "unchanged": 371
+      }
+    },
+    "native_planning_children": 1332,
+    "selection_ms_combined": {
+      "median": 684.5140010029281,
+      "p95": 958.0992944037622,
+      "max": 1810.270407997814,
+      "over3s": 0,
+      "generic_fallbacks": 0
+    },
+    "timing_caveat": "Shared grid with native and frozen value deltas, action features, all rank heads; feature preparation measured before labels; no enforced deadline or live inference timing; Python training process readout is not native full engine."
+  },
+  "audit": {
+    "attempts": 160,
+    "all_discovery_prefixes": 233,
+    "eligible_prefixes": 152,
+    "missing": 8,
+    "held_js_choice_and_score_agreement": 37,
+    "independent_source_feature_regenerations": 15,
+    "sampled_additional_terminal_replays": 14
+  },
+  "base": "4988660a70ea60b416a34816a17a4d69d385ec79",
+  "baseline_value_commit": "92feeb3c59c31dfbee0d4e89fb5b4dd25afa5514",
+  "contract_commit": "223cbe21d1dd2a8c738efa8c02769585707b81b9",
+  "source_pre_results_commit": "71fe1cb27edbe14bfa582ff27b431fd5e7b4cc2b",
+  "sha256": {
+    "manifest.json": "f25fd5d3863b2e07464acbf9c20cd1f020162ab83c62410b7e34c1eba2a3fc27",
+    "models/report.json": "25176701e2540536193c58ddef98b6798672521f949667970e7a7d65487ea142",
+    "models/paired_q.json": "5c07694707ea7f4eb02b1f9db9c1d1a4d1e27a424f131220b1b6e1960ea83a3b",
+    "models/pointwise_q.json": "9d1db20f8c9b7ec17226201bca52c7d866738a528d3d3e21cc36e0f537c12f15",
+    "audit.json": "1d34abeae2588b55712fba5f6d7f8370a8131abad1024dc1707188b56875ae49"
+  },
+  "deployment": false
+}

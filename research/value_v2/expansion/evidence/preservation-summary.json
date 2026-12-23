@@ -1,0 +1,100 @@
+{
+  "eligible": 30,
+  "attempted": 32,
+  "eligible_roster_pairs": 16,
+  "policy_inferences": 90,
+  "native_child_cells": 1080,
+  "different_held_root_continuations": 1080,
+  "native_held_replays": 1080,
+  "nominal_held_trajectories_per_arm": 180,
+  "actions_separated_at_least_two_of_six": 17,
+  "generic_fallbacks": 0,
+  "shared_experimental_selection_ms": {
+    "p50": 767.0216989999997,
+    "p95": 1312.3249374500012,
+    "max": 1652.0653209999896,
+    "over3s": 0
+  },
+  "scores": {
+    "native": {
+      "wins": 97,
+      "draws": 0,
+      "losses": 83,
+      "mean": 0.5388888888888889,
+      "empirical_selected_regret": 0.1,
+      "endangered_action": {
+        "guard": 15,
+        "attack": 11,
+        "switch": 2,
+        "other": 1,
+        "priority": 1
+      }
+    },
+    "pilot": {
+      "wins": 95,
+      "draws": 0,
+      "losses": 85,
+      "mean": 0.5277777777777778,
+      "empirical_selected_regret": 0.1111111111111111,
+      "endangered_action": {
+        "attack": 14,
+        "guard": 9,
+        "switch": 5,
+        "other": 1,
+        "priority": 1
+      }
+    },
+    "expanded": {
+      "wins": 93,
+      "draws": 0,
+      "losses": 87,
+      "mean": 0.5166666666666667,
+      "empirical_selected_regret": 0.12222222222222222,
+      "endangered_action": {
+        "attack": 14,
+        "guard": 7,
+        "switch": 6,
+        "other": 2,
+        "priority": 1
+      }
+    }
+  },
+  "pairs": {
+    "expanded minus native": {
+      "changed": 15,
+      "paired_win_score_delta": -0.022222222222222223,
+      "cluster_mean": -0.026041666666666664,
+      "paired_cluster_95": [
+        -0.07291666666666666,
+        0.015625
+      ],
+      "improved": 9,
+      "worsened": 13,
+      "unchanged": 158
+    },
+    "expanded minus pilot": {
+      "changed": 6,
+      "paired_win_score_delta": -0.011111111111111112,
+      "cluster_mean": -0.010416666666666666,
+      "paired_cluster_95": [
+        -0.026041666666666664,
+        0.0
+      ],
+      "improved": 2,
+      "worsened": 4,
+      "unchanged": 174
+    },
+    "pilot minus native": {
+      "changed": 16,
+      "paired_win_score_delta": -0.011111111111111112,
+      "cluster_mean": -0.015625,
+      "paired_cluster_95": [
+        -0.06770833333333333,
+        0.026041666666666664
+      ],
+      "improved": 9,
+      "worsened": 11,
+      "unchanged": 160
+    }
+  }
+}

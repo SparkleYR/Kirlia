@@ -1,0 +1,54 @@
+# Can native counterfactual action labels fix value misranking?
+
+**Decision: do not promote this experiment.** Better state forecasting didn't establish better moves; a direct joint-action outcome model also failed its preregistered tactical win gate. The tests now provide concrete evidence that replacing the native evaluator with calibrated value, or with this small learned ranker, can worsen decision outcomes at the same fixed short-search budget. No actor weights, production policy, default, capture or phone features changed.
+
+## Protocol
+
+See the frozen [study contract](../research/value_v2/qstudy/CONTRACT.md), committed before labels at 223cbe21d1dd2a8c738efa8c02769585707b81b9. Independently generated synthetic pairs of registrations from the same old development-only set pool. The new 160 sixes use no possible four-species subset from either previous value study or other new sixes. 48/12/20 independent training/calibration/evaluation roster pairs, both seats, fresh discovery seeds and independent planning/terminal-continuation random streams. Real species and builds recur; this is not a new-format external or elite holdout.
+
+Take the first ordinary turn-2+-decision board reached from up to three deterministic discoveries, if both own slots live, both sides have at least two survivors, count difference <=1 and at least one own active has <=40% HP. No selecting positions on later outcome. Consider six native legal own joint actions spanning available priority/attack/Protect/switch/other categories and three plausible opponent replies from the frozen tactical portfolios. Two short native RNG planning samples per cell; normalize forced replacements. All candidate selectors receive the same root and reply grid. For EACH action/reply cell, conduct an independent complete game with those root orders forced, followed by the same mixed frozen actor/heuristic continuation-policy construction across candidates. Two terminal sampling repetitions for train/calibration and four for test; common random vectors per board and repeat, distinct from the two planning samples. Replay chosen commands on an untouched native clone, verifying terminal winner and public transcript.
+
+The learned head is privileged, not a deployable partial-information student: 82 columns from the current board, explicit root **and** reply action/resource properties (e.g. endangered actor's priority, guard chain, switching and attack threat), short planning leaf probabilities (native heuristic and frozen expanded value mean/worst across samples), and immediate simulated changes in HP, surviving count, speed control, attacking opportunities, reserve resources and tactical coverage. Terminal planning children use exact payoffs and a material-change saturation code; those are observed within the allowed one-request search, never read from independent continuation labels. Group IDs, seed values, and later trajectory facts do not enter the input. The training target is the observed win score, P(win)+0.5P(draw) under the specific continuation distribution. Standardized logistic ridge .05. Pointwise-only comparison and the primary joint model combining 50% point outcome loss with 50% paired ranking loss. Pair targets compare *different forced actions with the same initial reply and continuation seed*, preferring the one that wins, with equal outcomes tied. Train group-balanced; positive sigmoid calibration uses only separate calibration pairs. No model/feature/budget selected from test outcomes.
+
+## Data and actual decisions
+
+| | Training | Calibration | Evaluation |
+|---|---:|---:|---:|
+| Roster pairs | 48 | 12 | 20 |
+| Eligible decision boards | 92/96 | 23/24 | 37/40 |
+| Grid cells | 1,656 | 414 | 666 |
+| Independently replayed complete intervention trajectories | 3,312 | 828 | 2,664 |
+
+All 160 prescribed board-seat attempts accounted for. Eight could not reach a qualifying board within the sealed discoveries; these are not timeouts. No eligible continuation censored, omitted, or defaulted. **6,804 actual completed native root interventions.** On the 37 independently held decision boards, 34 had at least a 2/12 empirical win separation between available roots, so the study did not merely score already-decided states. The endangered actor's candidates included ordinary attack 37/37, priority 6/37, guard 19/37, and switch 34/37; lack of another mode can reflect either native legality or limited portfolio.
+
+All four selectors use the same 666 action/reply cells × two planning RNG samples (1,332 common native child-state evaluations; required forced replacements also normalized identically). Root score is .65 times mean over replies + .35 times worst reply. Compare each committed root against the same three reply choices × four final continuation seeds. This yields 444 matched actual complete-game continuations per selector, from 37 roots (not 444 independent rosters).
+
+| Method | Held wins / 444 | Cell Brier | Cell log loss | Matched-pair ranking Brier |
+|---|---:|---:|---:|---:|
+| Calibrated native | 240 (54.05%) | .22652 | .65250 | .08166 |
+| Expanded learned state value | 225 (50.68%) | .18279 | .55901 | .09242 |
+| Direct pointwise Q | 226 (50.90%) | .19845 | .58196 | .06856 |
+| Direct pointwise + matched-pair Q | 228 (51.35%) | .20525 | .59591 | .06375 |
+
+Primary paired-Q **changed 20/37** selected roots compared with the native heuristic; 19 individual paired outcomes improved and 31 worsened (394 unchanged). Pooled difference −2.70 percentage points; equal whole-pair difference −2.92 pp, descriptive 95% interval [−5.42, −0.42] using 4,000 bootstrap resamples of the 20 entire roster-pair clusters. Versus expanded value, paired-Q +0.42 pp equal-pair [−2.92,+3.96]; versus the pointwise Q, only two decisions changed, +0.42 pp [0,+1.25]. Pointwise/action-pair improvements therefore do not establish better strategic play. Expanded value still has better cell-outcome probability scoring than the action learners. No ties in measured continuations.
+
+Exploratory examples (not universally optimal plays): In group 70, seat 1, turn 2, Basculegion at 32.5%, Wave Crash plus partner Draco Meteor (native) produced 10/12 wins; the learned head retained Wave Crash but changed the partner to Muddy Water, producing 5/12. In group 60, seat 2, turn 4, switching a 24.9%-HP Rillaboom alongside Earthquake (native) won 8/12, compared with Grassy Glide alongside the same Earthquake 5/12. In group 62, seat 1, turn 3, Armor Cannon and Power Gem (learned) won 8/12 versus Armor Cannon and Earth Power 6/12. The Q model reduced endangered-Pokémon guard choices from 7 to 1, and chose priority 3 instead of 1; the model's greater aggression was not a proven advantage. Pairwise comparison can improve the fit to intervention preferences and still miss the highest-win joint action because of sparse labels, finite stochastic samples, weak reply coverage or policy-conditioned continuation bias.
+
+## Time, integrity and reproduction
+
+Six one-core deterministic workers on CPU IDs 0–2 and 6–8 completed generation and matching per-branch replay in about 162s wall; total ~12.6 CPU-minutes. Fit/calibration/report about 1.5s wall (the two heads fit/calibrate in .35s and .26s). Shared root/reply prep, short common grid, feature encoding and both learned heads' readout had median .685s / p95 .958s / max 1.810s, zero over 3s. No generic fallback on 37 eligible held decisions. This is not a deadline-controlled whole-planner or hardware benchmark; the time counters include common simulator work plus both scoring heads (the final readout measured in the report process), exclude complete continuation labels and live input. Eight misses are explicit discovery coverage limitations. Same pinned M-D native simulator revision 362d3972f02ecc7a1cf69de7d4415e37754202df, base main 4988660a70ea60b416a34816a17a4d69d385ec79, Node v24.24.0, NumPy 2.3.5; CPU-only and portable with project prerequisites, no measured PC/GPU performance.
+
+From a checkout with the project's pinned simulator and NumPy available:
+
+    python research/value_v2/qstudy/run.py --output out/value-v2-counterfactual --workers 6
+    node --test research/value_v2/qstudy/test.cjs
+    python -m unittest discover -s research/value_v2/qstudy -p test_q.py
+    node research/value_v2/qstudy/audit.cjs out/value-v2-counterfactual
+
+The runner writes exact generated registrations, action commands, per-continuation public transcript digests/results, planning feature vectors, model weights and comparison report. The audit independently reconstructed all 233 attempted discovery command prefixes, verified 152 eligible boards and eight missing board-seats, regenerated 15 complete source-feature grids, replayed 14 extra stored root interventions, and reproduced all 37 held selected actions and scores using the Node readout. The source/aggregate evidence (not thousands of transcript rows) is retained in Git; full synthetic command/feature/label evidence is archived separately. No human replays, private team sheets, elite test families, live sessions or actor weights added to the artifact. Tests: three deterministic JS controls for panel/seed separation, independent future stream, and schema/robust ranking; two Python fit/metric controls.
+
+## What this means for the next generation
+
+These are conditional returns for a small fixed root/reply portfolio under unoptimized continuation policies. This is NOT a proof that action-conditioned learning cannot work at a larger scale. It establishes that a small, portable joint outcome head with 3,312 training continuations, 92 eligible training boards and 48 independent training roster pairs does not solve preservation logic sufficiently to replace the existing native heuristic. Do not train or distil the frozen actor from these labels. Next, if a stronger offline teacher actually wins against independent opponents at fixed budget, accumulate intervention data from **decision-sensitive alternative actions under multiple strong continuation policies**, preserve rare winning branches, and split by truly new registration families. Consider value-of-information and selective expensive search only after actual match evidence. Avoid hand-adding rules to always guard, always switch, or always use priority on a nearly fainted slot: which action preserves the match is a joint tactical decision, not a slogan.
+
+These lightweight research controls are also registered through the existing test entrypoints: `node --test tests/js/research-value-v2.test.cjs` and `python -m unittest discover -s tests/python -p test_research_value_v2.py`. CI's existing `.[live]` optional dependency extra supplies NumPy and its M-D simulator setup supplies the native fixtures. No new CI dependencies, full-training campaign or replay archive downloads are required.
