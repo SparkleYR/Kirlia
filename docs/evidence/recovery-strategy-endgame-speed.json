@@ -1,0 +1,1812 @@
+[
+  {
+    "case": "mega-normal",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": 167,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 0,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p1b: Primarina",
+        "Protect"
+      ],
+      [
+        "p1a: Salamence",
+        "Draco Meteor"
+      ]
+    ],
+    "first": [
+      "p1a: Salamence",
+      "Draco Meteor"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p1a: Salamence|Salamence|Salamencite",
+      "|faint|p2a: Regidrago"
+    ]
+  },
+  {
+    "case": "mega-normal",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": 167,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 0,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p2b: Primarina",
+        "Protect"
+      ],
+      [
+        "p2a: Salamence",
+        "Draco Meteor"
+      ]
+    ],
+    "first": [
+      "p2a: Salamence",
+      "Draco Meteor"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p2a: Salamence|Salamence|Salamencite",
+      "|faint|p1a: Regidrago"
+    ]
+  },
+  {
+    "case": "mega-scarf",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": 167,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 217,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 0,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 217,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p1b: Primarina",
+        "Protect"
+      ],
+      [
+        "p2a: Regidrago",
+        "Dragon Energy"
+      ]
+    ],
+    "first": [
+      "p2a: Regidrago",
+      "Dragon Energy"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p1a: Salamence|Salamence|Salamencite",
+      "|-activate|p1b: Primarina|move: Protect",
+      "|faint|p1a: Salamence"
+    ]
+  },
+  {
+    "case": "mega-scarf",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": 167,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 217,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 0,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 217,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p2b: Primarina",
+        "Protect"
+      ],
+      [
+        "p1a: Regidrago",
+        "Dragon Energy"
+      ]
+    ],
+    "first": [
+      "p1a: Regidrago",
+      "Dragon Energy"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p2a: Salamence|Salamence|Salamencite",
+      "|-activate|p2b: Primarina|move: Protect",
+      "|faint|p2a: Salamence"
+    ]
+  },
+  {
+    "case": "mega-scarf-paralysed",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": 167,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 108,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 0,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p1b: Primarina",
+        "Protect"
+      ],
+      [
+        "p1a: Salamence",
+        "Draco Meteor"
+      ]
+    ],
+    "first": [
+      "p1a: Salamence",
+      "Draco Meteor"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p1a: Salamence|Salamence|Salamencite",
+      "|faint|p2a: Regidrago"
+    ]
+  },
+  {
+    "case": "mega-scarf-paralysed",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": 167,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 108,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 0,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p2b: Primarina",
+        "Protect"
+      ],
+      [
+        "p2a: Salamence",
+        "Draco Meteor"
+      ]
+    ],
+    "first": [
+      "p2a: Salamence",
+      "Draco Meteor"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p2a: Salamence|Salamence|Salamencite",
+      "|faint|p1a: Regidrago"
+    ]
+  },
+  {
+    "case": "mega-scarf-lost",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": 167,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 0,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p1b: Primarina",
+        "Protect"
+      ],
+      [
+        "p1a: Salamence",
+        "Draco Meteor"
+      ]
+    ],
+    "first": [
+      "p1a: Salamence",
+      "Draco Meteor"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p1a: Salamence|Salamence|Salamencite",
+      "|faint|p2a: Regidrago"
+    ]
+  },
+  {
+    "case": "mega-scarf-lost",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": 167,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 0,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p2b: Primarina",
+        "Protect"
+      ],
+      [
+        "p2a: Salamence",
+        "Draco Meteor"
+      ]
+    ],
+    "first": [
+      "p2a: Salamence",
+      "Draco Meteor"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p2a: Salamence|Salamence|Salamencite",
+      "|faint|p1a: Regidrago"
+    ]
+  },
+  {
+    "case": "mega-scarf-room",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": -167,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": -217,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 0,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p1b: Primarina",
+        "Protect"
+      ],
+      [
+        "p1a: Salamence",
+        "Draco Meteor"
+      ]
+    ],
+    "first": [
+      "p1a: Salamence",
+      "Draco Meteor"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p1a: Salamence|Salamence|Salamencite",
+      "|faint|p2a: Regidrago",
+      "|-fieldend|move: Trick Room"
+    ]
+  },
+  {
+    "case": "mega-scarf-room",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": -167,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": -217,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 0,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p2b: Primarina",
+        "Protect"
+      ],
+      [
+        "p2a: Salamence",
+        "Draco Meteor"
+      ]
+    ],
+    "first": [
+      "p2a: Salamence",
+      "Draco Meteor"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p2a: Salamence|Salamence|Salamencite",
+      "|faint|p1a: Regidrago",
+      "|-fieldend|move: Trick Room"
+    ]
+  },
+  {
+    "case": "mega-scarf-wind-range",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": 167,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 217,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 0,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 217,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p1b: Primarina",
+        "Protect"
+      ],
+      [
+        "p2a: Regidrago",
+        "Dragon Energy"
+      ]
+    ],
+    "first": [
+      "p2a: Regidrago",
+      "Dragon Energy"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p1a: Salamence|Salamence|Salamencite",
+      "|-activate|p1b: Primarina|move: Protect",
+      "|faint|p1a: Salamence"
+    ]
+  },
+  {
+    "case": "mega-scarf-wind-range",
+    "seat": 1,
+    "world": 1,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": 334,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 217,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 0,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p1b: Primarina",
+        "Protect"
+      ],
+      [
+        "p1a: Salamence",
+        "Draco Meteor"
+      ]
+    ],
+    "first": [
+      "p1a: Salamence",
+      "Draco Meteor"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p1a: Salamence|Salamence|Salamencite",
+      "|faint|p2a: Regidrago"
+    ]
+  },
+  {
+    "case": "mega-scarf-wind-range",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": 167,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 217,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 0,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 217,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p2b: Primarina",
+        "Protect"
+      ],
+      [
+        "p1a: Regidrago",
+        "Dragon Energy"
+      ]
+    ],
+    "first": [
+      "p1a: Regidrago",
+      "Dragon Energy"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p2a: Salamence|Salamence|Salamencite",
+      "|-activate|p2b: Primarina|move: Protect",
+      "|faint|p2a: Salamence"
+    ]
+  },
+  {
+    "case": "mega-scarf-wind-range",
+    "seat": 2,
+    "world": 1,
+    "before": [
+      {
+        "species": "salamence",
+        "item": "salamencite",
+        "ability": "intimidate",
+        "speed": 334,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 217,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "salamencemega",
+        "item": "salamencite",
+        "ability": "aerilate",
+        "speed": 189,
+        "hp": 172,
+        "maxhp": 172
+      },
+      {
+        "species": "regidrago",
+        "item": "choicescarf",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 0,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Farigiraf",
+        "Helping Hand"
+      ],
+      [
+        "p2b: Primarina",
+        "Protect"
+      ],
+      [
+        "p2a: Salamence",
+        "Draco Meteor"
+      ]
+    ],
+    "first": [
+      "p2a: Salamence",
+      "Draco Meteor"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-mega|p2a: Salamence|Salamence|Salamencite",
+      "|faint|p1a: Regidrago"
+    ]
+  },
+  {
+    "case": "rain-switch-on",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "garchomp",
+        "item": "",
+        "ability": "roughskin",
+        "speed": 169,
+        "hp": 185,
+        "maxhp": 185
+      },
+      {
+        "species": "basculegion",
+        "item": "",
+        "ability": "swiftswim",
+        "speed": 130,
+        "hp": 197,
+        "maxhp": 197
+      }
+    ],
+    "after": [
+      {
+        "species": "garchomp",
+        "item": "",
+        "ability": "roughskin",
+        "speed": 169,
+        "hp": 1,
+        "maxhp": 185
+      },
+      {
+        "species": "basculegion",
+        "item": "",
+        "ability": "swiftswim",
+        "speed": 260,
+        "hp": 12,
+        "maxhp": 197
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Heatran",
+        "Protect"
+      ],
+      [
+        "p2a: Basculegion",
+        "Wave Crash"
+      ],
+      [
+        "p1a: Garchomp",
+        "Dragon Claw"
+      ]
+    ],
+    "first": [
+      "p2a: Basculegion",
+      "Wave Crash"
+    ],
+    "weather": "raindance",
+    "terrain": "",
+    "effects": [
+      "|-weather|RainDance|[from] ability: Drizzle|[of] p2b: Pelipper",
+      "|-weather|RainDance|[upkeep]"
+    ]
+  },
+  {
+    "case": "rain-switch-on",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "garchomp",
+        "item": "",
+        "ability": "roughskin",
+        "speed": 169,
+        "hp": 185,
+        "maxhp": 185
+      },
+      {
+        "species": "basculegion",
+        "item": "",
+        "ability": "swiftswim",
+        "speed": 130,
+        "hp": 197,
+        "maxhp": 197
+      }
+    ],
+    "after": [
+      {
+        "species": "garchomp",
+        "item": "",
+        "ability": "roughskin",
+        "speed": 169,
+        "hp": 1,
+        "maxhp": 185
+      },
+      {
+        "species": "basculegion",
+        "item": "",
+        "ability": "swiftswim",
+        "speed": 260,
+        "hp": 12,
+        "maxhp": 197
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Heatran",
+        "Protect"
+      ],
+      [
+        "p1a: Basculegion",
+        "Wave Crash"
+      ],
+      [
+        "p2a: Garchomp",
+        "Dragon Claw"
+      ]
+    ],
+    "first": [
+      "p1a: Basculegion",
+      "Wave Crash"
+    ],
+    "weather": "raindance",
+    "terrain": "",
+    "effects": [
+      "|-weather|RainDance|[from] ability: Drizzle|[of] p1b: Pelipper",
+      "|-weather|RainDance|[upkeep]"
+    ]
+  },
+  {
+    "case": "rain-switch-sun",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "garchomp",
+        "item": "",
+        "ability": "roughskin",
+        "speed": 169,
+        "hp": 185,
+        "maxhp": 185
+      },
+      {
+        "species": "basculegion",
+        "item": "",
+        "ability": "swiftswim",
+        "speed": 260,
+        "hp": 197,
+        "maxhp": 197
+      }
+    ],
+    "after": [
+      {
+        "species": "garchomp",
+        "item": "",
+        "ability": "roughskin",
+        "speed": 169,
+        "hp": 131,
+        "maxhp": 185
+      },
+      {
+        "species": "basculegion",
+        "item": "",
+        "ability": "swiftswim",
+        "speed": 130,
+        "hp": 43,
+        "maxhp": 197
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Heatran",
+        "Protect"
+      ],
+      [
+        "p1a: Garchomp",
+        "Dragon Claw"
+      ],
+      [
+        "p2a: Basculegion",
+        "Wave Crash"
+      ]
+    ],
+    "first": [
+      "p1a: Garchomp",
+      "Dragon Claw"
+    ],
+    "weather": "sunnyday",
+    "terrain": "",
+    "effects": [
+      "|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Torkoal",
+      "|-weather|SunnyDay|[upkeep]"
+    ]
+  },
+  {
+    "case": "rain-switch-sun",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "garchomp",
+        "item": "",
+        "ability": "roughskin",
+        "speed": 169,
+        "hp": 185,
+        "maxhp": 185
+      },
+      {
+        "species": "basculegion",
+        "item": "",
+        "ability": "swiftswim",
+        "speed": 260,
+        "hp": 197,
+        "maxhp": 197
+      }
+    ],
+    "after": [
+      {
+        "species": "garchomp",
+        "item": "",
+        "ability": "roughskin",
+        "speed": 169,
+        "hp": 131,
+        "maxhp": 185
+      },
+      {
+        "species": "basculegion",
+        "item": "",
+        "ability": "swiftswim",
+        "speed": 130,
+        "hp": 43,
+        "maxhp": 197
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Heatran",
+        "Protect"
+      ],
+      [
+        "p2a: Garchomp",
+        "Dragon Claw"
+      ],
+      [
+        "p1a: Basculegion",
+        "Wave Crash"
+      ]
+    ],
+    "first": [
+      "p2a: Garchomp",
+      "Dragon Claw"
+    ],
+    "weather": "sunnyday",
+    "terrain": "",
+    "effects": [
+      "|-weather|SunnyDay|[from] ability: Drought|[of] p1b: Torkoal",
+      "|-weather|SunnyDay|[upkeep]"
+    ]
+  },
+  {
+    "case": "rain-switch-neutral",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "garchomp",
+        "item": "",
+        "ability": "roughskin",
+        "speed": 169,
+        "hp": 185,
+        "maxhp": 185
+      },
+      {
+        "species": "basculegion",
+        "item": "",
+        "ability": "swiftswim",
+        "speed": 130,
+        "hp": 197,
+        "maxhp": 197
+      }
+    ],
+    "after": [
+      {
+        "species": "garchomp",
+        "item": "",
+        "ability": "roughskin",
+        "speed": 169,
+        "hp": 76,
+        "maxhp": 185
+      },
+      {
+        "species": "basculegion",
+        "item": "",
+        "ability": "swiftswim",
+        "speed": 130,
+        "hp": 32,
+        "maxhp": 197
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Heatran",
+        "Protect"
+      ],
+      [
+        "p1a: Garchomp",
+        "Dragon Claw"
+      ],
+      [
+        "p2a: Basculegion",
+        "Wave Crash"
+      ]
+    ],
+    "first": [
+      "p1a: Garchomp",
+      "Dragon Claw"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": []
+  },
+  {
+    "case": "rain-switch-neutral",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "garchomp",
+        "item": "",
+        "ability": "roughskin",
+        "speed": 169,
+        "hp": 185,
+        "maxhp": 185
+      },
+      {
+        "species": "basculegion",
+        "item": "",
+        "ability": "swiftswim",
+        "speed": 130,
+        "hp": 197,
+        "maxhp": 197
+      }
+    ],
+    "after": [
+      {
+        "species": "garchomp",
+        "item": "",
+        "ability": "roughskin",
+        "speed": 169,
+        "hp": 76,
+        "maxhp": 185
+      },
+      {
+        "species": "basculegion",
+        "item": "",
+        "ability": "swiftswim",
+        "speed": 130,
+        "hp": 32,
+        "maxhp": 197
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Heatran",
+        "Protect"
+      ],
+      [
+        "p2a: Garchomp",
+        "Dragon Claw"
+      ],
+      [
+        "p1a: Basculegion",
+        "Wave Crash"
+      ]
+    ],
+    "first": [
+      "p2a: Garchomp",
+      "Dragon Claw"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": []
+  },
+  {
+    "case": "grassy-kept",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "rillaboom",
+        "item": "",
+        "ability": "grassysurge",
+        "speed": 137,
+        "hp": 177,
+        "maxhp": 177
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "rillaboom",
+        "item": "",
+        "ability": "grassysurge",
+        "speed": 137,
+        "hp": 64,
+        "maxhp": 177
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 234,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Primarina",
+        "Protect"
+      ],
+      [
+        "p1a: Rillaboom",
+        "Grassy Glide"
+      ],
+      [
+        "p2a: Regidrago",
+        "Dragon Pulse"
+      ]
+    ],
+    "first": [
+      "p1a: Rillaboom",
+      "Grassy Glide"
+    ],
+    "weather": "",
+    "terrain": "grassyterrain",
+    "effects": []
+  },
+  {
+    "case": "grassy-kept",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "rillaboom",
+        "item": "",
+        "ability": "grassysurge",
+        "speed": 137,
+        "hp": 177,
+        "maxhp": 177
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "rillaboom",
+        "item": "",
+        "ability": "grassysurge",
+        "speed": 137,
+        "hp": 64,
+        "maxhp": 177
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 234,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Primarina",
+        "Protect"
+      ],
+      [
+        "p2a: Rillaboom",
+        "Grassy Glide"
+      ],
+      [
+        "p1a: Regidrago",
+        "Dragon Pulse"
+      ]
+    ],
+    "first": [
+      "p2a: Rillaboom",
+      "Grassy Glide"
+    ],
+    "weather": "",
+    "terrain": "grassyterrain",
+    "effects": []
+  },
+  {
+    "case": "grassy-overwrite",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "rillaboom",
+        "item": "",
+        "ability": "grassysurge",
+        "speed": 137,
+        "hp": 177,
+        "maxhp": 177
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "rillaboom",
+        "item": "",
+        "ability": "grassysurge",
+        "speed": 137,
+        "hp": 36,
+        "maxhp": 177
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 232,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Primarina",
+        "Protect"
+      ],
+      [
+        "p2a: Regidrago",
+        "Dragon Pulse"
+      ],
+      [
+        "p1a: Rillaboom",
+        "Grassy Glide"
+      ]
+    ],
+    "first": [
+      "p2a: Regidrago",
+      "Dragon Pulse"
+    ],
+    "weather": "",
+    "terrain": "psychicterrain",
+    "effects": [
+      "|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee"
+    ]
+  },
+  {
+    "case": "grassy-overwrite",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "rillaboom",
+        "item": "",
+        "ability": "grassysurge",
+        "speed": 137,
+        "hp": 177,
+        "maxhp": 177
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 277,
+        "maxhp": 277
+      }
+    ],
+    "after": [
+      {
+        "species": "rillaboom",
+        "item": "",
+        "ability": "grassysurge",
+        "speed": 137,
+        "hp": 36,
+        "maxhp": 177
+      },
+      {
+        "species": "regidrago",
+        "item": "",
+        "ability": "dragonsmaw",
+        "speed": 145,
+        "hp": 232,
+        "maxhp": 277
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Primarina",
+        "Protect"
+      ],
+      [
+        "p1a: Regidrago",
+        "Dragon Pulse"
+      ],
+      [
+        "p2a: Rillaboom",
+        "Grassy Glide"
+      ]
+    ],
+    "first": [
+      "p1a: Regidrago",
+      "Dragon Pulse"
+    ],
+    "weather": "",
+    "terrain": "psychicterrain",
+    "effects": [
+      "|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee"
+    ]
+  },
+  {
+    "case": "dozo-absent",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "heatran",
+        "item": "",
+        "ability": "flashfire",
+        "speed": 99,
+        "hp": 198,
+        "maxhp": 198
+      },
+      {
+        "species": "dondozo",
+        "item": "",
+        "ability": "unaware",
+        "speed": 87,
+        "hp": 227,
+        "maxhp": 227
+      }
+    ],
+    "after": [
+      {
+        "species": "heatran",
+        "item": "",
+        "ability": "flashfire",
+        "speed": 99,
+        "hp": 198,
+        "maxhp": 198
+      },
+      {
+        "species": "dondozo",
+        "item": "",
+        "ability": "unaware",
+        "speed": 87,
+        "hp": 134,
+        "maxhp": 227
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Tatsugiri",
+        "Protect"
+      ],
+      [
+        "p1b: Primarina",
+        "Protect"
+      ],
+      [
+        "p1a: Heatran",
+        "Earth Power"
+      ],
+      [
+        "p2a: Dondozo",
+        "Wave Crash"
+      ]
+    ],
+    "first": [
+      "p1a: Heatran",
+      "Earth Power"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-activate|p2b: Tatsugiri|ability: Storm Drain",
+      "|-activate|p2b: Tatsugiri|move: Protect"
+    ]
+  },
+  {
+    "case": "dozo-absent",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "heatran",
+        "item": "",
+        "ability": "flashfire",
+        "speed": 99,
+        "hp": 198,
+        "maxhp": 198
+      },
+      {
+        "species": "dondozo",
+        "item": "",
+        "ability": "unaware",
+        "speed": 87,
+        "hp": 227,
+        "maxhp": 227
+      }
+    ],
+    "after": [
+      {
+        "species": "heatran",
+        "item": "",
+        "ability": "flashfire",
+        "speed": 99,
+        "hp": 198,
+        "maxhp": 198
+      },
+      {
+        "species": "dondozo",
+        "item": "",
+        "ability": "unaware",
+        "speed": 87,
+        "hp": 134,
+        "maxhp": 227
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Tatsugiri",
+        "Protect"
+      ],
+      [
+        "p2b: Primarina",
+        "Protect"
+      ],
+      [
+        "p2a: Heatran",
+        "Earth Power"
+      ],
+      [
+        "p1a: Dondozo",
+        "Wave Crash"
+      ]
+    ],
+    "first": [
+      "p2a: Heatran",
+      "Earth Power"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|-activate|p1b: Tatsugiri|ability: Storm Drain",
+      "|-activate|p1b: Tatsugiri|move: Protect"
+    ]
+  },
+  {
+    "case": "dozo-confirmed",
+    "seat": 1,
+    "world": 0,
+    "before": [
+      {
+        "species": "heatran",
+        "item": "",
+        "ability": "flashfire",
+        "speed": 99,
+        "hp": 198,
+        "maxhp": 198
+      },
+      {
+        "species": "dondozo",
+        "item": "",
+        "ability": "unaware",
+        "speed": 174,
+        "hp": 227,
+        "maxhp": 227
+      }
+    ],
+    "after": [
+      {
+        "species": "heatran",
+        "item": "",
+        "ability": "flashfire",
+        "speed": 99,
+        "hp": 0,
+        "maxhp": 198
+      },
+      {
+        "species": "dondozo",
+        "item": "",
+        "ability": "unaware",
+        "speed": 174,
+        "hp": 162,
+        "maxhp": 227
+      }
+    ],
+    "moves": [
+      [
+        "p1b: Primarina",
+        "Protect"
+      ],
+      [
+        "p2a: Dondozo",
+        "Wave Crash"
+      ]
+    ],
+    "first": [
+      "p2a: Dondozo",
+      "Wave Crash"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|faint|p1a: Heatran"
+    ]
+  },
+  {
+    "case": "dozo-confirmed",
+    "seat": 2,
+    "world": 0,
+    "before": [
+      {
+        "species": "heatran",
+        "item": "",
+        "ability": "flashfire",
+        "speed": 99,
+        "hp": 198,
+        "maxhp": 198
+      },
+      {
+        "species": "dondozo",
+        "item": "",
+        "ability": "unaware",
+        "speed": 174,
+        "hp": 227,
+        "maxhp": 227
+      }
+    ],
+    "after": [
+      {
+        "species": "heatran",
+        "item": "",
+        "ability": "flashfire",
+        "speed": 99,
+        "hp": 0,
+        "maxhp": 198
+      },
+      {
+        "species": "dondozo",
+        "item": "",
+        "ability": "unaware",
+        "speed": 174,
+        "hp": 162,
+        "maxhp": 227
+      }
+    ],
+    "moves": [
+      [
+        "p2b: Primarina",
+        "Protect"
+      ],
+      [
+        "p1a: Dondozo",
+        "Wave Crash"
+      ]
+    ],
+    "first": [
+      "p1a: Dondozo",
+      "Wave Crash"
+    ],
+    "weather": "",
+    "terrain": "",
+    "effects": [
+      "|faint|p2a: Heatran"
+    ]
+  }
+]

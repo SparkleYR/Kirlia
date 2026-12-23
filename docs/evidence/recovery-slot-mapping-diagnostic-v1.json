@@ -1,0 +1,675 @@
+{
+  "schema": "recovery-slot-mapping-diagnostic-v1",
+  "availability_archive_sha256": "2f52682d630daf253a822f636dce8237f5264e5555ccae9a056d4c3003de678f",
+  "all_48_game_counts": {
+    "stock": {
+      "decisions": 123,
+      "computed": 115,
+      "first_p50_ms": 130.94898300000023,
+      "first_p95_ms": 468.9089160000003,
+      "fallback": 8,
+      "complete_positive_native": 7,
+      "complete_fallback_min_ms": 19.476717000000463,
+      "complete_fallback_max_ms": 53.54072400000223,
+      "timeout_fallback": 1,
+      "zero_native_fallback": 0,
+      "warm_complete_fallback": 7
+    },
+    "stable": {
+      "decisions": 125,
+      "computed": 118,
+      "first_p50_ms": 139.25529500000084,
+      "first_p95_ms": 402.89783499999976,
+      "fallback": 7,
+      "complete_positive_native": 7,
+      "complete_fallback_min_ms": 24.473432000000685,
+      "complete_fallback_max_ms": 39.53870900000038,
+      "timeout_fallback": 0,
+      "zero_native_fallback": 0,
+      "warm_complete_fallback": 7
+    }
+  },
+  "direct_stock_positions": 5,
+  "matched_archived_stable_positions": 5,
+  "diagnostics": [
+    {
+      "schema": "recovery-availability-no-map-diagnostic-v1",
+      "arm": "stock",
+      "roster": "recovery-top-3",
+      "seed": 61031,
+      "role": "trainer",
+      "bring": "3456",
+      "terminal_transcript_sha": "ab1f95a7585d6901b8fcd114d29582e47c3983ee442627e8cc32f506eefb6820",
+      "archived_transcript_sha": "ab1f95a7585d6901b8fcd114d29582e47c3983ee442627e8cc32f506eefb6820",
+      "entire_archived_transcript_and_actor_commands_match": true,
+      "independent_replay_verified": true,
+      "unscored": true,
+      "observations": [
+        {
+          "revision": 6,
+          "turn": 4,
+          "command_sha": "70f2e129d7d434208eb05485ebcfc378dcce5f52ec39eee6704b0b10c4ea438d",
+          "actual_own_slots": [
+            {
+              "slot": 0,
+              "species": "incineroar",
+              "fainted": true
+            },
+            {
+              "slot": 1,
+              "species": "primarina",
+              "fainted": false
+            }
+          ],
+          "perceived_foe": [
+            {
+              "slot": 0,
+              "species": "whimsicott",
+              "hp": "100/100"
+            },
+            {
+              "slot": 1,
+              "species": "staraptormega",
+              "hp": "0 fnt"
+            }
+          ],
+          "legal_count": 6,
+          "public_unsupported": null,
+          "projected_own_slots": [
+            {
+              "slot": 0,
+              "species": "primarina"
+            }
+          ],
+          "actual_unique_mapped_keys": 4,
+          "actual_semantic_keys": 4,
+          "native_calls": 2,
+          "worker_stage": "public-actor",
+          "worker_reason": null,
+          "worker_error_sha": null,
+          "worker_emitted": true,
+          "worker_complete": true,
+          "slate_len": 4,
+          "exact_legal_rows": 0,
+          "rows_matching_for_diagnosis_if_slot_ignored": 4,
+          "sampled_slate": [
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "primarina",
+                "move": "moonblast",
+                "target_side": "foe",
+                "target": "whimsicott",
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "primarina",
+                "move": "hypervoice",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "primarina",
+                "move": "haze",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ]
+          ],
+          "actual_sample_keys": [
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "primarina",
+                "move": "hypervoice",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "primarina",
+                "move": "moonblast",
+                "target_side": "foe",
+                "target": "whimsicott",
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "primarina",
+                "move": "haze",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ]
+          ]
+        },
+        {
+          "revision": 7,
+          "turn": 5,
+          "command_sha": "70f2e129d7d434208eb05485ebcfc378dcce5f52ec39eee6704b0b10c4ea438d",
+          "actual_own_slots": [
+            {
+              "slot": 0,
+              "species": "incineroar",
+              "fainted": true
+            },
+            {
+              "slot": 1,
+              "species": "primarina",
+              "fainted": false
+            }
+          ],
+          "perceived_foe": [
+            {
+              "slot": 0,
+              "species": "whimsicott",
+              "hp": "53/100"
+            },
+            {
+              "slot": 1,
+              "species": "staraptormega",
+              "hp": "0 fnt"
+            }
+          ],
+          "legal_count": 6,
+          "public_unsupported": null,
+          "projected_own_slots": [
+            {
+              "slot": 0,
+              "species": "primarina"
+            }
+          ],
+          "actual_unique_mapped_keys": 4,
+          "actual_semantic_keys": 4,
+          "native_calls": 2,
+          "worker_stage": "public-actor",
+          "worker_reason": null,
+          "worker_error_sha": null,
+          "worker_emitted": true,
+          "worker_complete": true,
+          "slate_len": 4,
+          "exact_legal_rows": 0,
+          "rows_matching_for_diagnosis_if_slot_ignored": 4,
+          "sampled_slate": [
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "primarina",
+                "move": "moonblast",
+                "target_side": "foe",
+                "target": "whimsicott",
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "primarina",
+                "move": "hypervoice",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "primarina",
+                "move": "haze",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ]
+          ],
+          "actual_sample_keys": [
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "primarina",
+                "move": "hypervoice",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "primarina",
+                "move": "moonblast",
+                "target_side": "foe",
+                "target": "whimsicott",
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "primarina",
+                "move": "haze",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ]
+          ]
+        },
+        {
+          "revision": 8,
+          "turn": 6,
+          "command_sha": "70f2e129d7d434208eb05485ebcfc378dcce5f52ec39eee6704b0b10c4ea438d",
+          "actual_own_slots": [
+            {
+              "slot": 0,
+              "species": "incineroar",
+              "fainted": true
+            },
+            {
+              "slot": 1,
+              "species": "primarina",
+              "fainted": false
+            }
+          ],
+          "perceived_foe": [
+            {
+              "slot": 0,
+              "species": "whimsicott",
+              "hp": "22/100"
+            },
+            {
+              "slot": 1,
+              "species": "staraptormega",
+              "hp": "0 fnt"
+            }
+          ],
+          "legal_count": 6,
+          "public_unsupported": null,
+          "projected_own_slots": [
+            {
+              "slot": 0,
+              "species": "primarina"
+            }
+          ],
+          "actual_unique_mapped_keys": 4,
+          "actual_semantic_keys": 4,
+          "native_calls": 2,
+          "worker_stage": "public-actor",
+          "worker_reason": null,
+          "worker_error_sha": null,
+          "worker_emitted": true,
+          "worker_complete": true,
+          "slate_len": 4,
+          "exact_legal_rows": 0,
+          "rows_matching_for_diagnosis_if_slot_ignored": 4,
+          "sampled_slate": [
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "primarina",
+                "move": "moonblast",
+                "target_side": "foe",
+                "target": "whimsicott",
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "primarina",
+                "move": "hypervoice",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "primarina",
+                "move": "haze",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ]
+          ],
+          "actual_sample_keys": [
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "primarina",
+                "move": "hypervoice",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "primarina",
+                "move": "moonblast",
+                "target_side": "foe",
+                "target": "whimsicott",
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "primarina",
+                "move": "haze",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ]
+          ]
+        }
+      ],
+      "stable_archived_same_transcript_and_fallback_fingerprints": true
+    },
+    {
+      "schema": "recovery-availability-no-map-diagnostic-v1",
+      "arm": "stock",
+      "roster": "recovery-top-2",
+      "seed": 60317,
+      "role": "opponent",
+      "bring": "3456",
+      "terminal_transcript_sha": "3d467615192b97535d21f41705e8321067bacb4797a7baabfa3e4e6337c32cf9",
+      "archived_transcript_sha": "3d467615192b97535d21f41705e8321067bacb4797a7baabfa3e4e6337c32cf9",
+      "entire_archived_transcript_and_actor_commands_match": true,
+      "independent_replay_verified": true,
+      "unscored": true,
+      "observations": [
+        {
+          "revision": 12,
+          "turn": 9,
+          "command_sha": "3636eafc0c69acb4d892d3b63ee9dcfda8e27fd589895966d3b8a7838f0d4089",
+          "actual_own_slots": [
+            {
+              "slot": 0,
+              "species": "farigiraf",
+              "fainted": true
+            },
+            {
+              "slot": 1,
+              "species": "camerupt",
+              "fainted": false
+            }
+          ],
+          "perceived_foe": [
+            {
+              "slot": 0,
+              "species": "primarina",
+              "hp": "56/100"
+            },
+            {
+              "slot": 1,
+              "species": "heatran",
+              "hp": "0 fnt"
+            }
+          ],
+          "legal_count": 8,
+          "public_unsupported": null,
+          "projected_own_slots": [
+            {
+              "slot": 0,
+              "species": "camerupt"
+            }
+          ],
+          "actual_unique_mapped_keys": 4,
+          "actual_semantic_keys": 4,
+          "native_calls": 2,
+          "worker_stage": "public-actor",
+          "worker_reason": null,
+          "worker_error_sha": null,
+          "worker_emitted": true,
+          "worker_complete": true,
+          "slate_len": 4,
+          "exact_legal_rows": 0,
+          "rows_matching_for_diagnosis_if_slot_ignored": 4,
+          "sampled_slate": [
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "camerupt",
+                "move": "earthpower",
+                "target_side": "foe",
+                "target": "primarina",
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "camerupt",
+                "move": "heatwave",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "camerupt",
+                "move": "ancientpower",
+                "target_side": "foe",
+                "target": "primarina",
+                "mega": null
+              }
+            ]
+          ],
+          "actual_sample_keys": [
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "camerupt",
+                "move": "protect",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "camerupt",
+                "move": "heatwave",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "camerupt",
+                "move": "earthpower",
+                "target_side": "foe",
+                "target": "primarina",
+                "mega": null
+              }
+            ]
+          ]
+        }
+      ],
+      "stable_archived_same_transcript_and_fallback_fingerprints": true
+    },
+    {
+      "schema": "recovery-availability-no-map-diagnostic-v1",
+      "arm": "stock",
+      "roster": "recovery-top-6",
+      "seed": 61031,
+      "role": "trainer",
+      "bring": "1234",
+      "terminal_transcript_sha": "8973de6ab1a3a636fc410d90c80074c379910d110c62eb890b76af4d6dbaab3e",
+      "archived_transcript_sha": "8973de6ab1a3a636fc410d90c80074c379910d110c62eb890b76af4d6dbaab3e",
+      "entire_archived_transcript_and_actor_commands_match": true,
+      "independent_replay_verified": true,
+      "unscored": true,
+      "observations": [
+        {
+          "revision": 9,
+          "turn": 5,
+          "command_sha": "70f2e129d7d434208eb05485ebcfc378dcce5f52ec39eee6704b0b10c4ea438d",
+          "actual_own_slots": [
+            {
+              "slot": 0,
+              "species": "salamencemega",
+              "fainted": true
+            },
+            {
+              "slot": 1,
+              "species": "primarina",
+              "fainted": false
+            }
+          ],
+          "perceived_foe": [
+            {
+              "slot": 0,
+              "species": "bellibolt",
+              "hp": "100/100"
+            },
+            {
+              "slot": 1,
+              "species": "ceruledge",
+              "hp": "100/100"
+            }
+          ],
+          "legal_count": 6,
+          "public_unsupported": null,
+          "projected_own_slots": [
+            {
+              "slot": 0,
+              "species": "primarina"
+            }
+          ],
+          "actual_unique_mapped_keys": 5,
+          "actual_semantic_keys": 5,
+          "native_calls": 2,
+          "worker_stage": "public-actor",
+          "worker_reason": null,
+          "worker_error_sha": null,
+          "worker_emitted": true,
+          "worker_complete": true,
+          "slate_len": 5,
+          "exact_legal_rows": 0,
+          "rows_matching_for_diagnosis_if_slot_ignored": 5,
+          "sampled_slate": [
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "primarina",
+                "move": "hypervoice",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "primarina",
+                "move": "moonblast",
+                "target_side": "foe",
+                "target": "bellibolt",
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 0,
+                "actor": "primarina",
+                "move": "moonblast",
+                "target_side": "foe",
+                "target": "ceruledge",
+                "mega": null
+              }
+            ]
+          ],
+          "actual_sample_keys": [
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "primarina",
+                "move": "hypervoice",
+                "target_side": null,
+                "target": null,
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "primarina",
+                "move": "moonblast",
+                "target_side": "foe",
+                "target": "bellibolt",
+                "mega": null
+              }
+            ],
+            [
+              {
+                "kind": "move",
+                "slot": 1,
+                "actor": "primarina",
+                "move": "moonblast",
+                "target_side": "foe",
+                "target": "ceruledge",
+                "mega": null
+              }
+            ]
+          ]
+        }
+      ],
+      "stable_archived_same_transcript_and_fallback_fingerprints": true
+    }
+  ],
+  "not_directly_reproduced": "Two distinct complete top4 fallbacks in each route plus one stock late dispatch timeout. No inferred cause for these."
+}

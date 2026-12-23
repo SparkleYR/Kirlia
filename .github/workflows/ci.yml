@@ -43,6 +43,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - run: npm run test:bridge
+      - name: Exercise no-input practice launchers and verify saved replay
+        timeout-minutes: 5
+        run: python tools/recovery_launcher_smoke.py
       - name: Verify public runtime and Python suite (named skip audit)
         run: python tools/run_ci_tests.py
         env:

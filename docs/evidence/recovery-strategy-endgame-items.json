@@ -1,0 +1,1170 @@
+[
+  {
+    "case": "heatran-milotic",
+    "condition": "none",
+    "move": "Earth Power",
+    "native": [
+      33,
+      39
+    ],
+    "analytical": [
+      33,
+      39
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "none",
+    "move": "Stone Edge",
+    "native": [
+      38,
+      45
+    ],
+    "analytical": [
+      38,
+      45
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "specs",
+    "move": "Earth Power",
+    "native": [
+      48,
+      57
+    ],
+    "analytical": [
+      48,
+      57
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "specs",
+    "move": "Stone Edge",
+    "native": [
+      38,
+      45
+    ],
+    "analytical": [
+      38,
+      45
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "vest",
+    "move": "Earth Power",
+    "native": [
+      22,
+      26
+    ],
+    "analytical": [
+      22,
+      26
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "vest",
+    "move": "Stone Edge",
+    "native": [
+      38,
+      45
+    ],
+    "analytical": [
+      38,
+      45
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "both",
+    "move": "Earth Power",
+    "native": [
+      33,
+      39
+    ],
+    "analytical": [
+      33,
+      39
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "both",
+    "move": "Stone Edge",
+    "native": [
+      38,
+      45
+    ],
+    "analytical": [
+      38,
+      45
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "magic-room",
+    "move": "Earth Power",
+    "native": [
+      33,
+      39
+    ],
+    "analytical": [
+      33,
+      39
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "magic-room",
+    "move": "Stone Edge",
+    "native": [
+      38,
+      45
+    ],
+    "analytical": [
+      38,
+      45
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "attacker-item-lost",
+    "move": "Earth Power",
+    "native": [
+      22,
+      26
+    ],
+    "analytical": [
+      22,
+      26
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "attacker-item-lost",
+    "move": "Stone Edge",
+    "native": [
+      38,
+      45
+    ],
+    "analytical": [
+      38,
+      45
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "defender-item-lost",
+    "move": "Earth Power",
+    "native": [
+      48,
+      57
+    ],
+    "analytical": [
+      48,
+      57
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "defender-item-lost",
+    "move": "Stone Edge",
+    "native": [
+      38,
+      45
+    ],
+    "analytical": [
+      38,
+      45
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "both-lost",
+    "move": "Earth Power",
+    "native": [
+      33,
+      39
+    ],
+    "analytical": [
+      33,
+      39
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "heatran-milotic",
+    "condition": "both-lost",
+    "move": "Stone Edge",
+    "native": [
+      38,
+      45
+    ],
+    "analytical": [
+      38,
+      45
+    ],
+    "calculator": null,
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": null
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "none",
+    "move": "Psychic",
+    "native": [
+      47,
+      56
+    ],
+    "analytical": [
+      47,
+      56
+    ],
+    "calculator": [
+      47,
+      56
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "none",
+    "move": "Drain Punch",
+    "native": [
+      22,
+      26
+    ],
+    "analytical": [
+      22,
+      26
+    ],
+    "calculator": [
+      22,
+      26
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "specs",
+    "move": "Psychic",
+    "native": [
+      70,
+      83
+    ],
+    "analytical": [
+      70,
+      83
+    ],
+    "calculator": [
+      47,
+      56
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": false
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "specs",
+    "move": "Drain Punch",
+    "native": [
+      22,
+      26
+    ],
+    "analytical": [
+      22,
+      26
+    ],
+    "calculator": [
+      22,
+      26
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "vest",
+    "move": "Psychic",
+    "native": [
+      32,
+      38
+    ],
+    "analytical": [
+      32,
+      38
+    ],
+    "calculator": [
+      47,
+      56
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": false
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "vest",
+    "move": "Drain Punch",
+    "native": [
+      22,
+      26
+    ],
+    "analytical": [
+      22,
+      26
+    ],
+    "calculator": [
+      22,
+      26
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "both",
+    "move": "Psychic",
+    "native": [
+      47,
+      56
+    ],
+    "analytical": [
+      47,
+      56
+    ],
+    "calculator": [
+      47,
+      56
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "both",
+    "move": "Drain Punch",
+    "native": [
+      22,
+      26
+    ],
+    "analytical": [
+      22,
+      26
+    ],
+    "calculator": [
+      22,
+      26
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "magic-room",
+    "move": "Psychic",
+    "native": [
+      47,
+      56
+    ],
+    "analytical": [
+      47,
+      56
+    ],
+    "calculator": [
+      47,
+      56
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "magic-room",
+    "move": "Drain Punch",
+    "native": [
+      22,
+      26
+    ],
+    "analytical": [
+      22,
+      26
+    ],
+    "calculator": [
+      22,
+      26
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "attacker-item-lost",
+    "move": "Psychic",
+    "native": [
+      32,
+      38
+    ],
+    "analytical": [
+      32,
+      38
+    ],
+    "calculator": [
+      47,
+      56
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": false
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "attacker-item-lost",
+    "move": "Drain Punch",
+    "native": [
+      22,
+      26
+    ],
+    "analytical": [
+      22,
+      26
+    ],
+    "calculator": [
+      22,
+      26
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "defender-item-lost",
+    "move": "Psychic",
+    "native": [
+      70,
+      83
+    ],
+    "analytical": [
+      70,
+      83
+    ],
+    "calculator": [
+      47,
+      56
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": false
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "defender-item-lost",
+    "move": "Drain Punch",
+    "native": [
+      22,
+      26
+    ],
+    "analytical": [
+      22,
+      26
+    ],
+    "calculator": [
+      22,
+      26
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "both-lost",
+    "move": "Psychic",
+    "native": [
+      47,
+      56
+    ],
+    "analytical": [
+      47,
+      56
+    ],
+    "calculator": [
+      47,
+      56
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "gengar-arcanine",
+    "condition": "both-lost",
+    "move": "Drain Punch",
+    "native": [
+      22,
+      26
+    ],
+    "analytical": [
+      22,
+      26
+    ],
+    "calculator": [
+      22,
+      26
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "none",
+    "move": "Focus Blast",
+    "native": [
+      45,
+      53
+    ],
+    "analytical": [
+      45,
+      53
+    ],
+    "calculator": [
+      45,
+      53
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "none",
+    "move": "Brick Break",
+    "native": [
+      31,
+      37
+    ],
+    "analytical": [
+      31,
+      37
+    ],
+    "calculator": [
+      31,
+      37
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "specs",
+    "move": "Focus Blast",
+    "native": [
+      66,
+      78
+    ],
+    "analytical": [
+      66,
+      78
+    ],
+    "calculator": [
+      45,
+      53
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": false
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "specs",
+    "move": "Brick Break",
+    "native": [
+      31,
+      37
+    ],
+    "analytical": [
+      31,
+      37
+    ],
+    "calculator": [
+      31,
+      37
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "vest",
+    "move": "Focus Blast",
+    "native": [
+      30,
+      36
+    ],
+    "analytical": [
+      30,
+      36
+    ],
+    "calculator": [
+      45,
+      53
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": false
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "vest",
+    "move": "Brick Break",
+    "native": [
+      31,
+      37
+    ],
+    "analytical": [
+      31,
+      37
+    ],
+    "calculator": [
+      31,
+      37
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "both",
+    "move": "Focus Blast",
+    "native": [
+      45,
+      53
+    ],
+    "analytical": [
+      45,
+      53
+    ],
+    "calculator": [
+      45,
+      53
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "both",
+    "move": "Brick Break",
+    "native": [
+      31,
+      37
+    ],
+    "analytical": [
+      31,
+      37
+    ],
+    "calculator": [
+      31,
+      37
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "magic-room",
+    "move": "Focus Blast",
+    "native": [
+      45,
+      53
+    ],
+    "analytical": [
+      45,
+      53
+    ],
+    "calculator": [
+      45,
+      53
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "magic-room",
+    "move": "Brick Break",
+    "native": [
+      31,
+      37
+    ],
+    "analytical": [
+      31,
+      37
+    ],
+    "calculator": [
+      31,
+      37
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "attacker-item-lost",
+    "move": "Focus Blast",
+    "native": [
+      30,
+      36
+    ],
+    "analytical": [
+      30,
+      36
+    ],
+    "calculator": [
+      45,
+      53
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": false
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "attacker-item-lost",
+    "move": "Brick Break",
+    "native": [
+      31,
+      37
+    ],
+    "analytical": [
+      31,
+      37
+    ],
+    "calculator": [
+      31,
+      37
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "defender-item-lost",
+    "move": "Focus Blast",
+    "native": [
+      66,
+      78
+    ],
+    "analytical": [
+      66,
+      78
+    ],
+    "calculator": [
+      45,
+      53
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": false
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "defender-item-lost",
+    "move": "Brick Break",
+    "native": [
+      31,
+      37
+    ],
+    "analytical": [
+      31,
+      37
+    ],
+    "calculator": [
+      31,
+      37
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "both-lost",
+    "move": "Focus Blast",
+    "native": [
+      45,
+      53
+    ],
+    "analytical": [
+      45,
+      53
+    ],
+    "calculator": [
+      45,
+      53
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "raichu-arcanine",
+    "condition": "both-lost",
+    "move": "Brick Break",
+    "native": [
+      31,
+      37
+    ],
+    "analytical": [
+      31,
+      37
+    ],
+    "calculator": [
+      31,
+      37
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "none",
+    "move": "Flamethrower",
+    "native": [
+      40,
+      48
+    ],
+    "analytical": [
+      40,
+      48
+    ],
+    "calculator": [
+      40,
+      48
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "none",
+    "move": "Stone Edge",
+    "native": [
+      64,
+      76
+    ],
+    "analytical": [
+      64,
+      76
+    ],
+    "calculator": [
+      64,
+      76
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "specs",
+    "move": "Flamethrower",
+    "native": [
+      60,
+      71
+    ],
+    "analytical": [
+      60,
+      71
+    ],
+    "calculator": [
+      40,
+      48
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": false
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "specs",
+    "move": "Stone Edge",
+    "native": [
+      64,
+      76
+    ],
+    "analytical": [
+      64,
+      76
+    ],
+    "calculator": [
+      64,
+      76
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "vest",
+    "move": "Flamethrower",
+    "native": [
+      27,
+      32
+    ],
+    "analytical": [
+      27,
+      32
+    ],
+    "calculator": [
+      40,
+      48
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": false
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "vest",
+    "move": "Stone Edge",
+    "native": [
+      64,
+      76
+    ],
+    "analytical": [
+      64,
+      76
+    ],
+    "calculator": [
+      64,
+      76
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "both",
+    "move": "Flamethrower",
+    "native": [
+      40,
+      48
+    ],
+    "analytical": [
+      40,
+      48
+    ],
+    "calculator": [
+      40,
+      48
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "both",
+    "move": "Stone Edge",
+    "native": [
+      64,
+      76
+    ],
+    "analytical": [
+      64,
+      76
+    ],
+    "calculator": [
+      64,
+      76
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "magic-room",
+    "move": "Flamethrower",
+    "native": [
+      40,
+      48
+    ],
+    "analytical": [
+      40,
+      48
+    ],
+    "calculator": [
+      40,
+      48
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "magic-room",
+    "move": "Stone Edge",
+    "native": [
+      64,
+      76
+    ],
+    "analytical": [
+      64,
+      76
+    ],
+    "calculator": [
+      64,
+      76
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "attacker-item-lost",
+    "move": "Flamethrower",
+    "native": [
+      27,
+      32
+    ],
+    "analytical": [
+      27,
+      32
+    ],
+    "calculator": [
+      40,
+      48
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": false
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "attacker-item-lost",
+    "move": "Stone Edge",
+    "native": [
+      64,
+      76
+    ],
+    "analytical": [
+      64,
+      76
+    ],
+    "calculator": [
+      64,
+      76
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "defender-item-lost",
+    "move": "Flamethrower",
+    "native": [
+      60,
+      71
+    ],
+    "analytical": [
+      60,
+      71
+    ],
+    "calculator": [
+      40,
+      48
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": false
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "defender-item-lost",
+    "move": "Stone Edge",
+    "native": [
+      64,
+      76
+    ],
+    "analytical": [
+      64,
+      76
+    ],
+    "calculator": [
+      64,
+      76
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "both-lost",
+    "move": "Flamethrower",
+    "native": [
+      40,
+      48
+    ],
+    "analytical": [
+      40,
+      48
+    ],
+    "calculator": [
+      40,
+      48
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  },
+  {
+    "case": "salamence-gengar",
+    "condition": "both-lost",
+    "move": "Stone Edge",
+    "native": [
+      64,
+      76
+    ],
+    "analytical": [
+      64,
+      76
+    ],
+    "calculator": [
+      64,
+      76
+    ],
+    "nativeMatchesAnalytical": true,
+    "nativeMatchesReleasedCalc": true
+  }
+]

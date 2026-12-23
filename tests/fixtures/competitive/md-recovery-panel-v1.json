@@ -1,0 +1,407 @@
+{
+  "schema": 1,
+  "sha256": "b1ed1bdafd02eb54a758ffa2e593bd8ed8260af46bd5299a3c32f065f650cd40",
+  "selection": "Six distinct organizers, highest eligible placing, then designated archetype by final place, event and slug; no outcomes; public fields preserved, 32/32/2 points imputed; exclude exact prior and >=5 species overlap with evaluated public sixes and panel; distinct slugs",
+  "events": [
+    {
+      "name": "donuts",
+      "event": "6b16261613afd1a674545d12",
+      "title": "Donuts Grand Championship Qualifier #2",
+      "entrants": 139,
+      "source_sha256": "a9d966be5753699ada66f99528ac0d113dd92a9b05dab15dc629fefadd35b934",
+      "details_sha256": "c0e03f5024c5cba802108ab94d5007c997e2df1acda71a6fb1403edd52503e48",
+      "details": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/details"
+    },
+    {
+      "name": "bean",
+      "event": "6b22d8e2d3a8bbad6366b340",
+      "title": "Beaniest of the Beans",
+      "entrants": 86,
+      "source_sha256": "c1584ad64627a443c8f077d6719d6ed6e176a9629e3ad663c588f871f149c880",
+      "details_sha256": "742c84f68b1ac06041f9eedb586237b7a0ddcd2dd39a5253ae4f8cdf87582f48",
+      "details": "https://play.limitlesstcg.com/tournament/6b22d8e2d3a8bbad6366b340/details"
+    },
+    {
+      "name": "rookidee",
+      "event": "6ac16eeb245696afb351590c",
+      "title": "RookideeVGC Qualifier",
+      "entrants": 67,
+      "source_sha256": "e36adbe5921b726eaebff34991a4eff6e1e40e80a05cd5c409838355c21a0678",
+      "details_sha256": "869496923deafdda2080a2300d28057c0fdfa29dac56092417b496abdbd88f13",
+      "details": "https://play.limitlesstcg.com/tournament/6ac16eeb245696afb351590c/details"
+    },
+    {
+      "name": "collective",
+      "event": "6b180e3113afd1a674546bc6",
+      "title": "Champions Collective #22",
+      "entrants": 56,
+      "source_sha256": "df7ddc1ccd83f2a1aa9fde8d7ac3c8c31c5cf639c06fb53666edaca22568f134",
+      "details_sha256": "0d9a19b0075830400eb61fec04af1e07b587ecf2e53f13a39653542d11a9c45d",
+      "details": "https://play.limitlesstcg.com/tournament/6b180e3113afd1a674546bc6/details"
+    },
+    {
+      "name": "pokepal",
+      "event": "6b18330913afd1a674546c7e",
+      "title": "Pokepal Smackdown #166",
+      "entrants": 48,
+      "source_sha256": "9134c82f7fd933059064d38b33a0e56ff18e9c74dacbeaa58713a0b3c8296726",
+      "details_sha256": "53fef579156d83cccd53f6217eb9fb24a3902ace04246a1b0c8c3f610a83da6c",
+      "details": "https://play.limitlesstcg.com/tournament/6b18330913afd1a674546c7e/details"
+    },
+    {
+      "name": "indigo",
+      "event": "6b0f1e53ada8eea1c94d6fbf",
+      "title": "VGCJer Indigo Open 3",
+      "entrants": 47,
+      "source_sha256": "06d25ab4970cb1f0a2a94b2be2052d98187d6c32414c200c811e12a70f225865",
+      "details_sha256": "294308de01b9ffdef6875ffe86f84f3ec69bb677b9c694e70155ec563a557fa0",
+      "details": "https://play.limitlesstcg.com/tournament/6b0f1e53ada8eea1c94d6fbf/details"
+    },
+    {
+      "name": "amyverse",
+      "event": "6b20c3070b0fde77631de8ba",
+      "title": "Amyverse Arena #24",
+      "entrants": 41,
+      "source_sha256": "31b323c5dacfa86344151de2351bfea8c19940e9ca31ccefbfbb318cfda96ffd",
+      "details_sha256": "fb1a838ccffd7b02c610bdd029ac54a0d573bbb475e47ab15a5660217d62df7e",
+      "details": "https://play.limitlesstcg.com/tournament/6b20c3070b0fde77631de8ba/details"
+    }
+  ],
+  "eligible": 105,
+  "rosters": [
+    {
+      "id": "recovery-top-1",
+      "event": "6b16261613afd1a674545d12",
+      "place": 1,
+      "entrants": 139,
+      "source": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/player/valerian/teamlist",
+      "registration": "basculegion/froslass/kingambit/rillaboom/salamence/sneasler",
+      "primary": "top",
+      "tags": [
+        "snow",
+        "priority",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "3456"
+      ]
+    },
+    {
+      "id": "recovery-top-2",
+      "event": "6b22d8e2d3a8bbad6366b340",
+      "place": 4,
+      "entrants": 86,
+      "source": "https://play.limitlesstcg.com/tournament/6b22d8e2d3a8bbad6366b340/player/maxadex/teamlist",
+      "registration": "camerupt/cobalion/farigiraf/primarina/raichu/rillaboom",
+      "primary": "top",
+      "tags": [
+        "trickroom",
+        "priority",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "3456"
+      ]
+    },
+    {
+      "id": "recovery-top-3",
+      "event": "6ac16eeb245696afb351590c",
+      "place": 5,
+      "entrants": 67,
+      "source": "https://play.limitlesstcg.com/tournament/6ac16eeb245696afb351590c/player/sitrusc/teamlist",
+      "registration": "gholdengo/glimmora/incineroar/regidrago/staraptor/whimsicott",
+      "primary": "top",
+      "tags": [
+        "tailwind",
+        "setup",
+        "defense"
+      ],
+      "orders": [
+        "1234",
+        "3456"
+      ]
+    },
+    {
+      "id": "recovery-top-4",
+      "event": "6b180e3113afd1a674546bc6",
+      "place": 3,
+      "entrants": 56,
+      "source": "https://play.limitlesstcg.com/tournament/6b180e3113afd1a674546bc6/player/tamarlin/teamlist",
+      "registration": "archaludon/basculegion/grimmsnarl/metagross/politoed/venusaur",
+      "primary": "top",
+      "tags": [
+        "screens"
+      ],
+      "orders": [
+        "1234",
+        "3456"
+      ]
+    },
+    {
+      "id": "recovery-top-5",
+      "event": "6b18330913afd1a674546c7e",
+      "place": 1,
+      "entrants": 48,
+      "source": "https://play.limitlesstcg.com/tournament/6b18330913afd1a674546c7e/player/parker/teamlist",
+      "registration": "annihilape/arcaninehisui/ninetalesalola/raichu/rillaboom/salamence",
+      "primary": "top",
+      "tags": [
+        "snow",
+        "priority",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "3456"
+      ]
+    },
+    {
+      "id": "recovery-top-6",
+      "event": "6b0f1e53ada8eea1c94d6fbf",
+      "place": 3,
+      "entrants": 47,
+      "source": "https://play.limitlesstcg.com/tournament/6b0f1e53ada8eea1c94d6fbf/player/joeythepanda/teamlist",
+      "registration": "bellibolt/ceruledge/ninetalesalola/regidrago/registeel/staraptor",
+      "primary": "top",
+      "tags": [
+        "snow",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "3456"
+      ]
+    },
+    {
+      "id": "recovery-rain",
+      "event": "6b180e3113afd1a674546bc6",
+      "place": 4,
+      "entrants": 56,
+      "source": "https://play.limitlesstcg.com/tournament/6b180e3113afd1a674546bc6/player/readynn/teamlist",
+      "registration": "archaludon/basculegion/floetteeternal/maushold/pelipper/torterra",
+      "primary": "rain",
+      "tags": [
+        "rain",
+        "redirection",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "1256"
+      ]
+    },
+    {
+      "id": "recovery-sun",
+      "event": "6b18330913afd1a674546c7e",
+      "place": 2,
+      "entrants": 48,
+      "source": "https://play.limitlesstcg.com/tournament/6b18330913afd1a674546c7e/player/monkeyt/teamlist",
+      "registration": "charizard/dondozo/rillaboom/sneasler/tatsugiri/venusaur",
+      "primary": "sun",
+      "tags": [
+        "sun",
+        "commander",
+        "priority"
+      ],
+      "orders": [
+        "1234",
+        "1256"
+      ]
+    },
+    {
+      "id": "recovery-snow",
+      "event": "6b0f1e53ada8eea1c94d6fbf",
+      "place": 9,
+      "entrants": 47,
+      "source": "https://play.limitlesstcg.com/tournament/6b0f1e53ada8eea1c94d6fbf/player/urmamasnice/teamlist",
+      "registration": "froslass/garchomp/heatran/regice/rillaboom/sneasler",
+      "primary": "snow",
+      "tags": [
+        "snow",
+        "priority"
+      ],
+      "orders": [
+        "1234",
+        "1256"
+      ]
+    },
+    {
+      "id": "recovery-commander",
+      "event": "6b16261613afd1a674545d12",
+      "place": 7,
+      "entrants": 139,
+      "source": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/player/subspecies/teamlist",
+      "registration": "dondozo/gengar/incineroar/mimikyu/rillaboom/tatsugiri",
+      "primary": "commander",
+      "tags": [
+        "commander",
+        "priority",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "1256"
+      ]
+    },
+    {
+      "id": "recovery-trickroom",
+      "event": "6b20c3070b0fde77631de8ba",
+      "place": 2,
+      "entrants": 41,
+      "source": "https://play.limitlesstcg.com/tournament/6b20c3070b0fde77631de8ba/player/lunarlooser/teamlist",
+      "registration": "farigiraf/primarina/raichu/salamence/taurospaldeablaze/whimsicott",
+      "primary": "trickroom",
+      "tags": [
+        "trickroom"
+      ],
+      "orders": [
+        "1234",
+        "1256"
+      ]
+    },
+    {
+      "id": "recovery-tailwind",
+      "event": "6b0f1e53ada8eea1c94d6fbf",
+      "place": 5,
+      "entrants": 47,
+      "source": "https://play.limitlesstcg.com/tournament/6b0f1e53ada8eea1c94d6fbf/player/unknown6666/teamlist",
+      "registration": "golisopod/heatran/indeedeef/mimikyu/regidrago/whimsicott",
+      "primary": "tailwind",
+      "tags": [
+        "trickroom",
+        "tailwind",
+        "redirection",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "1256"
+      ]
+    },
+    {
+      "id": "recovery-screens",
+      "event": "6b0f1e53ada8eea1c94d6fbf",
+      "place": 5,
+      "entrants": 47,
+      "source": "https://play.limitlesstcg.com/tournament/6b0f1e53ada8eea1c94d6fbf/player/lecehlou/teamlist",
+      "registration": "aegislash/archaludon/charizard/grimmsnarl/pelipper/venusaur",
+      "primary": "screens",
+      "tags": [
+        "rain",
+        "sun",
+        "screens"
+      ],
+      "orders": [
+        "1234",
+        "1256"
+      ]
+    },
+    {
+      "id": "recovery-sand",
+      "event": "6b180e3113afd1a674546bc6",
+      "place": 7,
+      "entrants": 56,
+      "source": "https://play.limitlesstcg.com/tournament/6b180e3113afd1a674546bc6/player/iqogu/teamlist",
+      "registration": "basculegion/excadrill/gholdengo/sinistcha/staraptor/tyranitar",
+      "primary": "sand",
+      "tags": [
+        "sand",
+        "redirection",
+        "setup",
+        "defense"
+      ],
+      "orders": [
+        "1234",
+        "1256"
+      ]
+    },
+    {
+      "id": "recovery-redirection",
+      "event": "6b18330913afd1a674546c7e",
+      "place": 7,
+      "entrants": 48,
+      "source": "https://play.limitlesstcg.com/tournament/6b18330913afd1a674546c7e/player/magnetman/teamlist",
+      "registration": "excadrill/milotic/salamence/sinistcha/sneasler/tyranitar",
+      "primary": "redirection",
+      "tags": [
+        "sand",
+        "redirection",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "1256"
+      ]
+    },
+    {
+      "id": "recovery-priority",
+      "event": "6b20c3070b0fde77631de8ba",
+      "place": 1,
+      "entrants": 41,
+      "source": "https://play.limitlesstcg.com/tournament/6b20c3070b0fde77631de8ba/player/redsilver/teamlist",
+      "registration": "gengar/hippowdon/incineroar/kingambit/rillaboom/sneasler",
+      "primary": "priority",
+      "tags": [
+        "priority",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "1256"
+      ]
+    },
+    {
+      "id": "recovery-setup",
+      "event": "6b16261613afd1a674545d12",
+      "place": 2,
+      "entrants": 139,
+      "source": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/player/bdov/teamlist",
+      "registration": "incineroar/mimikyu/raichu/registeel/rillaboom/tatsugiri",
+      "primary": "setup",
+      "tags": [
+        "priority",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "1256"
+      ]
+    },
+    {
+      "id": "recovery-defense",
+      "event": "6b16261613afd1a674545d12",
+      "place": 18,
+      "entrants": 139,
+      "source": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/player/flaneurx/teamlist",
+      "registration": "basculegion/gardevoir/incineroar/indeedeef/metagross/sinistcha",
+      "primary": "defense",
+      "tags": [
+        "trickroom",
+        "redirection",
+        "priority",
+        "setup",
+        "defense"
+      ],
+      "orders": [
+        "1234",
+        "1256"
+      ]
+    }
+  ],
+  "tags": {
+    "rain": 2,
+    "sun": 2,
+    "snow": 4,
+    "commander": 2,
+    "trickroom": 4,
+    "tailwind": 2,
+    "screens": 2,
+    "sand": 2,
+    "redirection": 5,
+    "priority": 9,
+    "setup": 13,
+    "defense": 3
+  }
+}

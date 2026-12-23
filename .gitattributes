@@ -54,3 +54,18 @@ docs/evidence/elite-phase-v2.jsonl.gz -text
 # Portable randomized M-D research evidence and normalized source records.
 docs/evidence/random-ablation-v3.json.gz -text
 tests/fixtures/competitive/md-ladder-*-v3.json text eol=lf
+
+# Verified offline recovery sources, manifests and Windows launchers.
+*.cmd text eol=crlf
+tools/recovery_*.cjs text eol=lf
+tools/recovery_*.py text eol=lf
+tests/fixtures/competitive/md-recovery-*.json text eol=lf
+tests/fixtures/competitive/md-recovery-*.gz -text
+docs/evidence/recovery-*.gz -text
+docs/evidence/recovery-*.json text eol=lf
+docs/evidence/recovery-*.jsonl text eol=lf
+docs/MD_RECOVERY_*.md text eol=lf
+tests/fixtures/engine/recovery-*.cjs text eol=lf
+tests/js/recovery-*.test.cjs text eol=lf
+tests/python/test_recovery_*.py text eol=lf
+tools/offline_arena.cjs text eol=lf

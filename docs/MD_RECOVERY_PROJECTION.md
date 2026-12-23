@@ -1,0 +1,22 @@
+# Standalone recovery: factual public-state projection
+
+This is a **fresh** implementation on the recovered M-D checkout, not a recovered copy of an unavailable earlier working tree or benchmark archive. The controller uses public spectator protocol and its own native side only. It never reads the opposing native Side, registrations, RNG, a phone session or an external game. The accompanying tests explicitly make the unowned native Side getter throw.
+
+## Reconstructed facts and native controls
+
+| Boundary | Deterministic control |
+|---|---|
+| Commander | Real Dondozo + Tatsugiri opening. Both viewing seats reconstruct the same host and partner; existing native boost stages are preserved (not applied twice) and the linked partner only passes. |
+| Slot and HP identity | Native Ally Switch moves Alakazam and Gengar into the opposite positions. The correction follows slot aliases and restores actual spectator order, without inventing a switch/entry. A separate synthetic combined HP event verifies both percentages; native Pain Split normally emits individual HP updates. |
+| Own Illusion | A native Hisuian Zoroark disguise remains public on the opposite side. The controller's own target labels instead use its known actual allied identity; only these known own labels change for native menu matching. Ambiguous duplicate apparent opposing species fail closed. |
+| Explicit forms and timers | Observed Snow Warning binds to Alolan Ninetales, not a Kanto base assumption. Explicit Tailwind, Trick Room, Magic Room and related room starts count actual residual upkeeps rather than reinitializing duration on each request. Observed field exit and restart are distinct. Unknown Terrain Extender remains an interval; a public revealed extender and active Grassy Surge setter can be exact. |
+| Current-entry item loss and stage clear | Controlled native Sneasler White Herb consumption after Incineroar's Intimidate, then Magic Room starts and one actual residual tick passes. Both projected viewers retain **4** Magic Room ticks, zero Attack stage after visible White Herb clear, and **344** effective Speed in a world whose ability is Unburden. Substituting Poison Touch in the same control yields **172**. The public item event is conditional evidence, never proof of hidden ability. |
+| State invalidation and auxiliary roundtrip | Item regain, re-entry, visible suppression/copy, Neutralizing Gas, and disguise reveal do not retain an invalid old item-loss hypothesis. Source slots, known fields, public HP/item/stages/status and exact own current sets survive the forecast roundtrip; incompatible active identities, order projections and native-form ability hypotheses cannot silently replace the first actor. |
+
+The actual native controls use a small number of deterministic match states or one residual turn, not a competitive benchmark. The Magic Room effect start is controlled directly in the pinned native simulator. The combined HP compatibility case is not claimed as observed retail behavior. Unsupported ability interactions and ambiguous history can retain a legal first decision without optional verification; the helper does not invent certainty about hidden items or unknown opponent builds. Public visibility does not establish actual unrevealed ability or hidden Speed.
+
+## Integration and reproduction
+
+`tools/recovery_projection.cjs`: `buildSample({b,i,ownTeam,revision,lines})` returns `{sample,pub,unsupported}`. The own Side is accessed exclusively at index `i`; lines default to the spectator channel from the local native battle. An ambiguous visible active identity produces no sample. Non-null `unsupported` prevents optional forecasting/refinement for that state. `menuPub(ownSide,pub)` supplies known allied target names for legality mapping only; foe target names remain the public spectator labels. `correctForecast(request,sample)` rejects incompatible returned identities or abilities and restores factual ledger fields before native verification.
+
+Run `node --test tests/js/recovery-projection.test.cjs` after installing the pinned M-D simulator. No private model or personal recording is required for these native controls. They establish boundary correctness only, not competitive superiority, deadline service improvement, general human ladder strength, or a current-device validation. New timed results must come from new complete trials; no earlier unavailable terminal game outcomes are reproduced or assumed here.

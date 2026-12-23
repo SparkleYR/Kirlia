@@ -1,107 +1,21 @@
 # Kirlia
 
-[Manual M-D doubles](docs/MD_MANUAL.md) uses the paired self-play checkpoints for the bring, leads and turn recommendations. The dashboard identifies the model used for each recommendation.
+Kirlia lets you play a complete **offline Pokémon Champions M-D doubles battle**, watch two local policies play, or study a finished replay. The native simulator resolves each move, target, Mega, switch, replacement and result. This edition is for practice and postgame review, not advice or automation during an external ranked or tournament battle. M-D is the current practice format; M-C data below are historical.
 
-[Independent M-D strategy audit](docs/MD_STRATEGY_AUDIT.md) compares the frozen planner against several opponent policies, recent top tournament sheets and held-out public battle positions.
+## Start practicing
 
-[Full-game M-D study and GPU training](docs/MD_GAMES.md) · The 18 December offline runner simulates battles through a terminal result. The learned evaluator can identify a turn to study in a completed game. Try `python -m kirlia.engine.trajectories docs/md-turn-study.log` with the package installed.
+On Windows with the pinned M-D simulator already installed, update the checkout first (`git pull --ff-only origin main`). Then **double-click `Watch and save offline practice.cmd`** in the repository folder. A local frozen actor plays the Trainer seat against a rule opponent using one of six identified high-placing tournament registrations. No repetitive typing, phone, private model folder or internet connection is needed to watch. **`Replay last offline practice.cmd`** verifies and shows the last saved watch match; it does not rerun timed inference.
 
-For offline M-D preparation, see [the 17 December field model](docs/MD_FIELD.md). It ranks public sets using partner context and feeds tournament rosters to the offline team search. The legacy dashboard below has a separate M-C builder.
+Prefer to play yourself? Run `npm.cmd run practice` (macOS/Linux: `npm run practice`). For a new checkout, follow the [first-time setup and play guide](docs/MD_OFFLINE_ARENA.md). The guide also explains using your own team and testing optional actor-first search. Replay files contain your **entire registered six**; they stay on your computer.
 
-A local **Pokémon Champions live match assistant for an Android phone connected by USB**. The browser shows the phone screen and current observations. A separate, always-on-top desktop window shows suggestions, short reasons, and warnings.
+## What has been tested?
 
-The previous decision-study interface has been removed. The simulator and training CLI remain development tools behind the assistant.
+- [Release evidence and reproduction](docs/MD_RECOVERY_RELEASE.md): complete native battles under decision deadlines, cold CLI behavior and remaining limits. These are simulations, not victories over the human registrants.
+- [M-D public-roster panel](tests/fixtures/competitive/md-recovery-panel-v1.json): 18 tournament registrations; shared moves/items and imputed stat spreads are distinguished. The field is not a random ladder sample.
+- [Preview and priority](docs/MD_RECOVERY_STRATEGY.md), [endgame, Speed and item checks](docs/MD_RECOVERY_ENDGAME.md), [public-state reconstruction](docs/MD_RECOVERY_PROJECTION.md). A changed heuristic or a passing test is not evidence of a higher game win rate.
+- [Completed-recording review](docs/MD_COMPLETED_REPLAY_REVIEW.md): analyze historical observations with explicit uncertainty. No connected-device inference, matchmaking or control is used by the offline arena, the launchers or these benchmarks.
 
-**Play a complete offline M-D battle:** `npm run practice` (PowerShell: `npm.cmd run practice`). Choose your four, moves, targets and replacements against a local opponent. [Setup, team import, self-play and verified replays](docs/MD_OFFLINE_ARENA.md). No connected phone or model download is needed for the default opponent.
-
-## Scout matchups without connecting a phone
-
-Run `./tools/run.ps1 serve` and open the local dashboard at `http://127.0.0.1:8765/`. In **My box**, pin any owned core you want to keep. Enter an opposing six to compare against that preview, or leave the field blank to compare against four representative M-C tournament rosters. The alternatives show which opponent each six covers better. Choose a candidate to view or export its exact sets.
-
-The builder shortlists feasible sixes under collection and item constraints. For each finalist, it compares 90 choices of lead pair and reserves against all 15 opposing lead pairs. It scores attack coverage, partner support, reserve exposure and difficult leads. The gap shown for each matchup is the heuristic advantage of the strongest candidate considered for that opponent. The first team minimizes a combination of the largest gap and the submission-weighted mean gap. Alternatives prioritize opponents the displayed teams cover poorly. The field summarizes 556 historical training submissions grouped by species overlap. These scores have no win-probability calibration.
-
-Select **Simulate opening turns** on a matchup to check two candidate lead-and-reserve selections per side in Showdown. The opening starts at team preview and includes switch-in abilities, field effects and both reserves. The simulator tests up to six paired actions per side with two seeds, shows its preferred four and lists a conditional first turn against each opposing lead. The opposing sets and spreads are hypotheses derived from the archived M-C tournament and usage data. Review them alongside the result.
-
-Live Android preview uses the same four-of-six heuristic with the visible rosters. During a turn, the simulator compares a common set of legal own actions across assumed opposing sets, names an adverse reply, and refines its top plans using a shared follow-up when the available observations match. A forced switch can use that next decision. The current format is M-C. M-D needs verified mechanics and new evaluation.
-
-## Run the live assistant
-
-Requirements: Windows, Python 3.10+ with Tkinter, Node.js 22.18+, Git, GitHub CLI, and Android SDK Platform Tools (`adb` on PATH). The phone needs USB debugging enabled and must authorize this PC. The current recognizer targets the **English landscape layout** observed on the connected phone.
-
-```powershell
-npm ci --ignore-scripts --no-audit --no-fund
-python tools/setup_simulator.py
-python -m pip install -e '.[live]'
-python tools/setup_live.py
-./tools/run.ps1 serve --connect
-```
-
-Open **http://127.0.0.1:8765/**. Click **Suggestions window** to open the desktop companion. It stays above other windows by default; its checkbox disables that behavior. Alternatively:
-
-```powershell
-./tools/run.ps1 overlay
-```
-
-For the M-D phone client, use the compiled M-D simulator checkout and the frozen audit bundle. This starts the read-only dashboard with its own profile directory.
-
-```powershell
-$env:NODE_PATH = (Resolve-Path node_modules).Path
-./tools/run.ps1 serve --connect --md-models out/engine/md/audit-v2/validated/models
-```
-
-On Windows, run `./tools/restart_live.ps1 -IfNotRunning` to start the M-D dashboard in the background. To launch it at sign-in, press **Win+R**, enter `shell:startup`, and create a shortcut named **Kirlia**. Set its target to the following command, using your checkout’s full path.
-
-```text
-powershell.exe -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy RemoteSigned -File "C:\path\to\kirlia\tools\restart_live.ps1" -IfNotRunning
-```
-
-Open the dashboard at `http://127.0.0.1:8765/`. If the phone is connected later, open Champions and select **Connect phone**. Starting the dashboard leaves ranked matchmaking under the **Start one ranked match** button. To disable launch at sign-in, remove the **Kirlia** shortcut from `shell:startup`.
-
-The connected-phone test recorder is a separate opt-in tool. It archives timestamped OCR, engine outputs, frame identifiers, and operator inputs under `out/live/`. Completed traces use gzip-compressed JSON Lines. Server-selected moves carry censored submission labels.
-
-### Ranked Doubles autoplay
-
-Open the **Ranked Doubles** lobby on the phone and wait for the dashboard to recognize it. Select **Load tested Heatran team** or import the complete sets for the six registered Pokémon. **Start one ranked match** queues a single game. **Stop autoplay** hands control back to you on the phone. If the match has started, recording continues through the result or until you select **Stop recording**. Keep Champions in the foreground using the calibrated English landscape layout.
-
-The controller reads each visible menu before tapping. Unreadable controls, changes to the registered roster, a low move clock, or loss of USB focus can pause the run. A completed game leaves the phone on its result screen. Each session writes `trace.jsonl` while it runs and compresses the text to `trace.jsonl.gz` on completion. The dashboard links to the session log under `out/live/md-ranked-<timestamp>-<id>/`.
-
-The M-D dashboard shows up to three alternatives. Each percentage is the option's share of the displayed scores after softmax at temperature 1. The gap is measured in percentage points. These weights express the engine's preference. Game outcome probabilities would require separate calibration. During move selection, a labeled reference can keep the last evaluated turn visible. Autoplay accepts only the first executable joint plan and holds its commands together across the two slots.
-
-Manual play also opens a session when the reader sees a Ranked Doubles preview. It saves OCR, rankings, frame identifiers, and observed events to the same archive layout. A manual trace records what the screen revealed. The player's taps and any missed events remain unknown.
-
-The same controls are callable from PowerShell while the M-D dashboard is running.
-
-```powershell
-./tools/ranked_autoplay.ps1 Status
-./tools/ranked_autoplay.ps1 LoadTestedTeam
-./tools/ranked_autoplay.ps1 Start
-./tools/ranked_autoplay.ps1 Stop
-```
-
-Start a Doubles match on the phone. Kirlia reads the six-Pokémon preview, then active nameplates, HP and move menus. It requires `jp.pokemon.pokemonchampions` to be resumed and hold window focus before and after capture. Changing apps, opening the notification shade or disconnecting pauses capture and clears current advice. No touch, button, battle choice or other input is sent to the phone.
-
-ADB screenshot streaming is documented by [Android](https://developer.android.com/tools/adb#screencap). OCR runs locally through Windows' English OCR engine. Preview recognition uses alpha-masked Champions icons from [Smogon's official sprite repository](https://github.com/smogon/sprites/tree/9519e66d5cf998fe4453144cf5119c28113234a2/src/champions), pinned by setup. Pokémon graphics belong to Nintendo / Game Freak / The Pokémon Company. See the upstream attribution. Icon recognition requires the optional NumPy/OpenCV dependencies. Enhanced HUD OCR uses Pillow.
-
-USB sampling targets **4 frames per second**, independently of OCR/planning. A persistent OCR worker processes consecutive message crops in chronological batches. The bounded queue reports actual sampling rate, backlog, drops and message latency. The dashboard polls every 500 ms. Hardware and screen activity determine achieved rate; the target is not a measured phone guarantee.
-
-## What the advice means
-
-* Preview suggestions compare known/current-format moves, offensive stats and support roles to shortlist four and a possible lead pair. They do not establish the opponent's chosen four or hidden sets.
-* Live recommendations use the Champions simulator to compare finite paired actions, including confirmed bench switches. The top three plans receive bounded two-turn refinement. Support moves, modeled status/boosts, items/abilities, field effects and possible Mega responses participate. Damage/speed estimates state their assumptions.
-* Opponent moves are considered revealed only when an explicit action message is recognized. Activation banners can reveal items or abilities. Mirror matches keep each side's knowledge separate. New matches clear prior opponent knowledge.
-* Opposing options use recent M-C tournament sets, September usage frequencies and a separate replay move-choice baseline. Revealed information filters correlated tournament hypotheses. Set frequencies describe sets, not the probability of a move this turn. Unknown sets and Mega forms stay labeled as hypotheses.
-* An unreadable numeric enemy HP display can fall back to a **labeled approximation from its health bar**. That estimate is not used to claim a KO.
-* The corrections panel accepts a **full Showdown team export** or JSON with species, moves, item, ability, nature and Champions stat points (`evs`, 0–32 per stat, 66 total). Explicit imports persist locally across matches/restarts. JSON can correct major `status` and `boosts`. Use `{"own_team":[]}` to clear an imported team.
-
-Moves are checked against their Pokémon's resolved learnset at import, menu attribution and recommendation. Merged HUD lines are split by slot. Ambiguous owners and incomplete active fields suppress full paired plans. A repeated OCR message cannot repeatedly apply the same boost within a turn. Missing/unreadable information does not become a known fact.
-
-This remains a screen-reading prototype with **partial observations and bounded search**. Short messages, nicknames, status icons, unseen brought Pokémon, some multi-turn effects and committed partner choices can be missed. Damage intervals cover modeled sets, not every possible spread. Small two-turn shortlists and a heuristic evaluation do not establish optimal play or win probability. A forced replacement uses the continuation budget and accounts for entry effects and immediate typing pressure. See [live models](docs/LIVE_MODELS.md) and [tournament research/evaluation](docs/TOURNAMENT_RESEARCH.md).
-
-The tournament set model trained on **20 events / 556 teams**, with six later test events / 176 teams. Player and identical-team overlap is purged. Held-out four-move set recall improves from **67.99% to 75.44%**. These are community tournament sheets, not action labels or proof of tournament playing strength. A patch-screened older-regulation transfer experiment remains undeployed because top-three action coverage regressed.
-
-The first replay model trained on 398 public uploaded games / 8,052 executed moves and tested on 100 separate games / 2,121 moves. Top-1 / top-3 accuracy was **29.94% / 68.03%**, compared with **26.36% / 63.55%** for the set-frequency baseline. It passed the game-cluster confidence check for log-loss improvement. These are ladder uploads, not verified tournament games; action interruption censors labels, and these numbers do not measure live screen-reading or competitive playing strength.
-
-Game frames, OCR diagnostics and the most recent recognized phase frames stay in ignored `out/live/`; they are not uploaded. Both browser and desktop window use only the loopback service. Capture continues while that service runs; Disconnect stops it.
+The repository also retains earlier simulator, research, capture and dashboard components. They are not required to practice. This release does not enable a phone mode, change the capture pipeline or validate recommendations on a current phone. The [archived setup and capture notes at ac260b1](https://github.com/SparkleYR/Kirlia/blob/ac260b1d2b3c2d7e64881d3c38c36bb9b447a83e/README.md) remain available for maintenance and completed recordings. Historical M-C statistics below do not describe M-D performance.
 
 ## Research and audited data
 
