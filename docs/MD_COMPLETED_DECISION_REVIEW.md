@@ -29,3 +29,22 @@ node --test tests/js/completed-commander-spread.test.cjs
 ```
 
 The published fixtures are synthetic. No personal recordings or model weights are required by these tests.
+
+### Why did the recorded planner choose that?
+
+The same launcher now includes `strategy_evidence` in its local JSON. It explains the **first displayed Fight-or-Switch recommendation**, not all revisions, player inputs, or an independently solved best move.
+
+- A **tactical adjustment reversal** means that among the recorded finalists, another action wins *arithmetically* if just the logged tactical adjustments are removed. The reviewer checks that all component sums reproduce the logged scores, the displayed actions match the top row, and the ranks are consistent. It does not pretend this is a new search or a win-rate ablation.
+- **Actor preference** compares recorded neural weights of those same finalists, when the actor was active. A search-selected Protect can have almost no actor support. Neither weight nor final score is a calibrated probability of winning.
+- **Protect** separates the previous recorded use, previous confirmed success, and tracked chain. A repeated recommendation does not establish that a command was executed, succeeded or was irrational. Consider genuine progress such as a partner attacking, residual damage, or a field effect expiring.
+- **Mega-turn overlay zeros** identify pre-transformation zero-damage cells for the relevant recorded action. They do not prove a transformed move would fail, hit, or KO. Opponents can switch before the move.
+- **Commander identity conflicts** flag a positively linked and visibly active Tatsugiri also described as a reserve in the same analysis. This is a contradiction in the recorded assumptions, not proof that a specific extra Pokémon was simulated.
+
+These checks run only in the closed-journal reviewer. They do not change move choice, search, phone capture, model weights or tournament defaults.
+
+`state_contract_warnings` checks a few narrow inconsistencies without rewriting the battle:
+
+- The same Toxic Debris activation first appears as “oxic spikes” and adds a new ordinary Spikes layer, then a distinct clean capture adds Toxic Spikes within two seconds. Both the ability banner and the before/after states are required.
+- A known, unambiguous White Herb holder had lowered stats, spent the item, and showed a corroborated restoration message, but the same negative stages were still recorded *during the restoration animation*. This is not a blanket reset of all stages at the next turn.
+- A confirmed Mega Stone holder set Aurora Veil. The journal nevertheless kept a possible duration longer than five turns. The item, form, setter, and effect start must agree. This check does not guess a garbled expiry message or assume every screen has a five-turn duration.
+- When an existing postgame guard repair has a corroborated success, identify which next-turn record lacked it. A last move of Protect without a success banner is NOT evidence that the guard succeeded. For ambiguous text, only the recorded facts appear in `strategy_evidence`.

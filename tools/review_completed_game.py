@@ -51,7 +51,9 @@ def review(path, data, review_order=False, *, battle_review=False, species_names
             # Note updates are intentionally not persisted by this aggregate CLI.
             detached = SimpleNamespace(data=data,ledger=ledger,note=lambda *args,**kwargs:None)
             changes = state.apply(detached)
-            if session: session.apply(ledger)
+            if session:
+                session.contracts.guard(turn,changes)
+                session.apply(ledger)
             repaired.update(changes)
             windows.append({'turn':turn,'changes':counts(changes)})
     result=dict(measurement='archived board versus prior corroborated evidence, not battle outcomes',

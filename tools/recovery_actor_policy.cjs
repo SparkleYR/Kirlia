@@ -3,7 +3,8 @@
 // battle is accepted from outside; every root is reconstructed from a sample.
 const {performance}=require('node:perf_hooks');
 const {owner,sim,rankPairs}=require('./strategy_eval.cjs');
-const {createPosition,value}=require('../src/python/kirlia/simulator/live-model.cjs');
+const {value}=require('../src/python/kirlia/simulator/live-model.cjs');
+const {createPosition}=require('./practice_native_position.cjs');
 const {actionWeights}=require('../src/python/kirlia/simulator/manual-policy.cjs');
 const {actions,key,menuMap,privateWorldBoard}=require('./recovery_actions.cjs');
 function replies(b,legal){

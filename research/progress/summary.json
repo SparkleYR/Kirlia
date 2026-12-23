@@ -1,0 +1,359 @@
+{
+  "schema": "offline-tactical-progress-result-v1",
+  "verified": 128,
+  "panel_sha": "f92ae45668798798940db1b733057f760335da675ee5b49c1154f2ec11c20732",
+  "candidate_freeze": "36ad93d88edfc1921dc67aee4618257922ff74a0",
+  "source_manifest_sha": "c09f1fb845edf3f9d6df1c48595db09b4699fe975f24344240ff4f9af8c8aaf5",
+  "arms": {
+    "actor": {
+      "games": 64,
+      "wins": 34,
+      "losses": 30,
+      "draws": 0,
+      "score": 34,
+      "win_pct": 53.12,
+      "policy": {
+        "requested": 372,
+        "fallback": 0,
+        "fallback_zero_native": 0,
+        "expire": 0,
+        "native_calls": 744,
+        "native_lower_bound": 0,
+        "first_ms_p50_p95": [
+          109.6,
+          521.0
+        ],
+        "final_ms_p50_p95": [
+          111.7,
+          522.0
+        ],
+        "return_ms_p95": 522.1,
+        "returns_ge_deadline": 0,
+        "completed_grids": 0,
+        "changed_from_actor": 0
+      },
+      "reference": {
+        "requested": 372,
+        "fallback": 19,
+        "fallback_zero_native": 3,
+        "expire": 7,
+        "native_calls": 5980,
+        "native_lower_bound": 7,
+        "first_ms_p50_p95": [
+          224.5,
+          1148.8
+        ],
+        "final_ms_p50_p95": [
+          242.0,
+          1360.8
+        ],
+        "return_ms_p95": 1361.0,
+        "returns_ge_deadline": 7,
+        "completed_grids": 0,
+        "changed_from_actor": 0
+      },
+      "cpu_game_p50_p95_ms": [
+        7066.3,
+        10392.3
+      ],
+      "wall_game_p50_p95_ms": [
+        8252.7,
+        20149.2
+      ],
+      "boot_p50_p95_ms": [
+        1293.1,
+        3696.3
+      ]
+    },
+    "progress": {
+      "games": 64,
+      "wins": 37,
+      "losses": 27,
+      "draws": 0,
+      "score": 37,
+      "win_pct": 57.81,
+      "policy": {
+        "requested": 378,
+        "fallback": 4,
+        "fallback_zero_native": 3,
+        "expire": 9,
+        "native_calls": 11068,
+        "native_lower_bound": 9,
+        "first_ms_p50_p95": [
+          104.8,
+          550.7
+        ],
+        "final_ms_p50_p95": [
+          203.2,
+          2952.9
+        ],
+        "return_ms_p95": 2952.9,
+        "returns_ge_deadline": 9,
+        "completed_grids": 96,
+        "changed_from_actor": 38
+      },
+      "reference": {
+        "requested": 378,
+        "fallback": 17,
+        "fallback_zero_native": 3,
+        "expire": 6,
+        "native_calls": 6184,
+        "native_lower_bound": 6,
+        "first_ms_p50_p95": [
+          230.9,
+          1162.1
+        ],
+        "final_ms_p50_p95": [
+          234.8,
+          1297.1
+        ],
+        "return_ms_p95": 1297.3,
+        "returns_ge_deadline": 6,
+        "completed_grids": 0,
+        "changed_from_actor": 0
+      },
+      "cpu_game_p50_p95_ms": [
+        8691.5,
+        13280.1
+      ],
+      "wall_game_p50_p95_ms": [
+        11313.7,
+        23388.1
+      ],
+      "boot_p50_p95_ms": [
+        1304.0,
+        4489.5
+      ]
+    }
+  },
+  "paired": {
+    "pairs": 64,
+    "delta_pp": 4.69,
+    "better": 6,
+    "worse": 3,
+    "equal": 55,
+    "roster_interval": [
+      -6.25,
+      15.62
+    ],
+    "event_interval": [
+      0.0,
+      12.5
+    ],
+    "changed_same_context": 25,
+    "comparable": 302,
+    "opening_changed": 4,
+    "same_transcript": 35
+  },
+  "historical_sensitivity_not_primary": {
+    "rosters": 7,
+    "pairs": 56,
+    "baseline_score": 30,
+    "challenger_score": 33,
+    "delta_pp": 5.36,
+    "roster_interval": [
+      -7.14,
+      16.07
+    ],
+    "event_interval": [
+      0.0,
+      14.58
+    ],
+    "excluded_post_seal": [
+      "progress-6"
+    ]
+  },
+  "by_roster": {
+    "progress-1": {
+      "per_arm": 8,
+      "baseline_score": 2,
+      "challenger_score": 4,
+      "better": 2,
+      "worse": 0
+    },
+    "progress-2": {
+      "per_arm": 8,
+      "baseline_score": 5,
+      "challenger_score": 5,
+      "better": 1,
+      "worse": 1
+    },
+    "progress-3": {
+      "per_arm": 8,
+      "baseline_score": 4,
+      "challenger_score": 6,
+      "better": 2,
+      "worse": 0
+    },
+    "progress-4": {
+      "per_arm": 8,
+      "baseline_score": 8,
+      "challenger_score": 8,
+      "better": 0,
+      "worse": 0
+    },
+    "progress-5": {
+      "per_arm": 8,
+      "baseline_score": 4,
+      "challenger_score": 5,
+      "better": 1,
+      "worse": 0
+    },
+    "progress-6": {
+      "per_arm": 8,
+      "baseline_score": 4,
+      "challenger_score": 4,
+      "better": 0,
+      "worse": 0
+    },
+    "progress-7": {
+      "per_arm": 8,
+      "baseline_score": 5,
+      "challenger_score": 3,
+      "better": 0,
+      "worse": 2
+    },
+    "progress-8": {
+      "per_arm": 8,
+      "baseline_score": 2,
+      "challenger_score": 2,
+      "better": 0,
+      "worse": 0
+    }
+  },
+  "by_event": {
+    "6b1eaf4e0b0fde77631dd0b8": {
+      "per_arm": 8,
+      "baseline_score": 4,
+      "challenger_score": 6,
+      "better": 2,
+      "worse": 0
+    },
+    "6b1ef0900b0fde77631dd3c2": {
+      "per_arm": 16,
+      "baseline_score": 6,
+      "challenger_score": 7,
+      "better": 1,
+      "worse": 0
+    },
+    "6b212e910b0fde77631dea2f": {
+      "per_arm": 8,
+      "baseline_score": 8,
+      "challenger_score": 8,
+      "better": 0,
+      "worse": 0
+    },
+    "6b21b651d3a8bbad6366aa95": {
+      "per_arm": 16,
+      "baseline_score": 7,
+      "challenger_score": 7,
+      "better": 2,
+      "worse": 2
+    },
+    "6b283612d5f70d6bd1a1d347": {
+      "per_arm": 8,
+      "baseline_score": 5,
+      "challenger_score": 5,
+      "better": 1,
+      "worse": 1
+    },
+    "6b2a35eeef9304f9b97ab4e4": {
+      "per_arm": 8,
+      "baseline_score": 4,
+      "challenger_score": 4,
+      "better": 0,
+      "worse": 0
+    }
+  },
+  "by_seat": {
+    "1": {
+      "per_arm": 32,
+      "baseline_score": 18,
+      "challenger_score": 19,
+      "better": 3,
+      "worse": 2
+    },
+    "2": {
+      "per_arm": 32,
+      "baseline_score": 16,
+      "challenger_score": 18,
+      "better": 3,
+      "worse": 1
+    }
+  },
+  "by_reference": {
+    "independent": {
+      "per_arm": 32,
+      "baseline_score": 15,
+      "challenger_score": 15,
+      "better": 3,
+      "worse": 3
+    },
+    "public-actor": {
+      "per_arm": 32,
+      "baseline_score": 19,
+      "challenger_score": 22,
+      "better": 3,
+      "worse": 0
+    }
+  },
+  "by_tag_overlapping": {
+    "commander": {
+      "per_arm": 8,
+      "baseline_score": 2,
+      "challenger_score": 4,
+      "better": 2,
+      "worse": 0
+    },
+    "priority": {
+      "per_arm": 48,
+      "baseline_score": 22,
+      "challenger_score": 25,
+      "better": 6,
+      "worse": 3
+    },
+    "rain": {
+      "per_arm": 8,
+      "baseline_score": 4,
+      "challenger_score": 5,
+      "better": 1,
+      "worse": 0
+    },
+    "redirection": {
+      "per_arm": 32,
+      "baseline_score": 17,
+      "challenger_score": 19,
+      "better": 3,
+      "worse": 1
+    },
+    "setup": {
+      "per_arm": 40,
+      "baseline_score": 20,
+      "challenger_score": 25,
+      "better": 5,
+      "worse": 0
+    },
+    "snow": {
+      "per_arm": 8,
+      "baseline_score": 5,
+      "challenger_score": 5,
+      "better": 1,
+      "worse": 1
+    },
+    "tailwind": {
+      "per_arm": 16,
+      "baseline_score": 9,
+      "challenger_score": 9,
+      "better": 1,
+      "worse": 1
+    },
+    "trickroom": {
+      "per_arm": 8,
+      "baseline_score": 5,
+      "challenger_score": 3,
+      "better": 0,
+      "worse": 2
+    }
+  },
+  "strategic_gate_all_lower_bounds_positive_and_no_strata_regression_and_no_service_regression": false
+}

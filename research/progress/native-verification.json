@@ -1,0 +1,34 @@
+{
+  "verified": 128,
+  "details": "All stored command contexts, phase counts, winner and complete transcript digests reproduced on the pinned native simulator. Conditions checked before the trainer move request. Counts Protect strict move selections on successive turns by the same native creature, not necessarily executions, and not proof any guard was mistaken.",
+  "subsets": {
+    "commander": {
+      "actor": {
+        "games": 4,
+        "wins": 0,
+        "active_decisions": 18,
+        "repeated_protect_commands": 0
+      },
+      "progress": {
+        "games": 4,
+        "wins": 2,
+        "active_decisions": 18,
+        "repeated_protect_commands": 0
+      }
+    },
+    "snow": {
+      "actor": {
+        "games": 8,
+        "wins": 5,
+        "active_decisions": 22,
+        "repeated_protect_commands": 0
+      },
+      "progress": {
+        "games": 8,
+        "wins": 5,
+        "active_decisions": 22,
+        "repeated_protect_commands": 0
+      }
+    }
+  }
+}

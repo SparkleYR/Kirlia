@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "format": "gen9championsvgc2026regmd",
+  "source_events": [
+    {
+      "short": "pomelo",
+      "event": "6b2a35eeef9304f9b97ab4e4",
+      "title": "Pomelo Late Night Practice",
+      "players": 24,
+      "detail": "https://play.limitlesstcg.com/tournament/6b2a35eeef9304f9b97ab4e4/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b2a35eeef9304f9b97ab4e4/standings",
+      "source_sha": "df887982aa0e290ddaea79bd4cb481aa8d1a9bf67e062cf8bdea2e255c5f8bbc",
+      "details_sha": "b0b78af29172c815b89a4a6b5f67dad7c91636df406fd4b7e9580a53b9098926",
+      "excluded": null
+    },
+    {
+      "short": "fanatics",
+      "event": "6b283612d5f70d6bd1a1d347",
+      "title": "Tuesday Throwdowns #6",
+      "players": 24,
+      "detail": "https://play.limitlesstcg.com/tournament/6b283612d5f70d6bd1a1d347/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b283612d5f70d6bd1a1d347/standings",
+      "source_sha": "8a88b84695c59510281946327f6b21c6bc50fe0d67374e4729918578f6731466",
+      "details_sha": "f7bfd46bf1f52d054522fd821ece105138415ee8004c611afc986e954710118d",
+      "excluded": null
+    },
+    {
+      "short": "navidad",
+      "event": "6b24196dd3a8bbad6366bf15",
+      "title": "VGC Especial de Navidad",
+      "players": 27,
+      "detail": "https://play.limitlesstcg.com/tournament/6b24196dd3a8bbad6366bf15/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b24196dd3a8bbad6366bf15/standings",
+      "source_sha": "afa667673078ccc0f8e47427d274b04ff46b701dd7b24e621ade2f89f2566b65",
+      "details_sha": "947cf14cdcca4e093e6a9f9a9ee7a4803d379d1e3510c243ac4534562acb0672",
+      "excluded": "Organizer requires gifted Pokémon to be fielded"
+    },
+    {
+      "short": "neme",
+      "event": "6b212e910b0fde77631dea2f",
+      "title": "Neme Weekly M-D Tour #79",
+      "players": 51,
+      "detail": "https://play.limitlesstcg.com/tournament/6b212e910b0fde77631dea2f/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b212e910b0fde77631dea2f/standings",
+      "source_sha": "6902555a938fd941bcb496c921a61eb8d8b4f46adbca31a2c1285d035fdda55a",
+      "details_sha": "46b94d7f4400e15a6247ec65a47d7f8bd578dfed774a55f883470d8eb4d1190b",
+      "excluded": null
+    },
+    {
+      "short": "umbre",
+      "event": "6b21b651d3a8bbad6366aa95",
+      "title": "VGC UmbreNews #45",
+      "players": 46,
+      "detail": "https://play.limitlesstcg.com/tournament/6b21b651d3a8bbad6366aa95/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b21b651d3a8bbad6366aa95/standings",
+      "source_sha": "7310c240eef484b22c1439a640361b1a188a5a8874798d357cc0e27f85bb05da",
+      "details_sha": "a378c1c3a7a38d80176d4fba1a3e7db1ec69dd577f9bb1589b5b3ec0cd152d2e",
+      "excluded": null
+    },
+    {
+      "short": "valkrix",
+      "event": "6b1ef0900b0fde77631dd3c2",
+      "title": "Valkrix Rising Champions League #16",
+      "players": 49,
+      "detail": "https://play.limitlesstcg.com/tournament/6b1ef0900b0fde77631dd3c2/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b1ef0900b0fde77631dd3c2/standings",
+      "source_sha": "eab629be0e4b0d1babcd791f52ee9e7b1ebdf79b566c96789ec7ae648d63cc37",
+      "details_sha": "0915ff0ff206c1e5ba21afb255c0a6a48f01f3bfca7c8a08f140a27200359d45",
+      "excluded": null
+    },
+    {
+      "short": "chaos",
+      "event": "6b1eaf4e0b0fde77631dd0b8",
+      "title": "Chaos League Sunday Slam #123",
+      "players": 22,
+      "detail": "https://play.limitlesstcg.com/tournament/6b1eaf4e0b0fde77631dd0b8/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b1eaf4e0b0fde77631dd0b8/standings",
+      "source_sha": "507333db70720537cfbfe420eead0f0d4eadbc6b888bab63dde198559db1fdb6",
+      "details_sha": "86a59da6a68e103143097b1e90d6254c1b178c36429f6e9f433e43919d9a50fa",
+      "excluded": null
+    }
+  ],
+  "eligibility": {
+    "pomelo": {
+      "top8": 8,
+      "prior_exact": 4,
+      "eligible": 2,
+      "prior_five_family": 2
+    },
+    "fanatics": {
+      "top8": 8,
+      "prior_exact": 5,
+      "eligible": 3
+    },
+    "navidad": {},
+    "neme": {
+      "top8": 8,
+      "eligible": 2,
+      "prior_exact": 4,
+      "prior_five_family": 2
+    },
+    "umbre": {
+      "top8": 8,
+      "prior_exact": 4,
+      "prior_player": 1,
+      "eligible": 3
+    },
+    "valkrix": {
+      "top8": 8,
+      "prior_exact": 3,
+      "eligible": 3,
+      "prior_five_family": 2
+    },
+    "chaos": {
+      "top8": 8,
+      "eligible": 3,
+      "prior_five_family": 2,
+      "prior_exact": 2,
+      "incomplete_build": 1
+    }
+  },
+  "exclusion": {
+    "prior_exact": 1853,
+    "prior_competitive_six": 208,
+    "known_prior_slugs": 28,
+    "ladder_sixes": 4,
+    "own_private_incidents_excluded_without_saving_identity": true
+  },
+  "registrations": [
+    {
+      "id": "progress-1",
+      "event": "6b21b651d3a8bbad6366aa95",
+      "title": "VGC UmbreNews #45",
+      "place": 4,
+      "players": 46,
+      "source": "https://play.limitlesstcg.com/tournament/6b21b651d3a8bbad6366aa95/player/ment0lines/teamlist",
+      "family": "delphox/dondozo/kingambit/sinistcha/sneasler/tatsugiri",
+      "tags": [
+        "commander",
+        "redirection",
+        "priority",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "5316"
+      ]
+    },
+    {
+      "id": "progress-2",
+      "event": "6b283612d5f70d6bd1a1d347",
+      "title": "Tuesday Throwdowns #6",
+      "place": 2,
+      "players": 24,
+      "source": "https://play.limitlesstcg.com/tournament/6b283612d5f70d6bd1a1d347/player/gaergaeaf/teamlist",
+      "family": "basculegion/froslass/regidrago/scovillain/sneasler/whimsicott",
+      "tags": [
+        "snow",
+        "tailwind",
+        "redirection",
+        "priority"
+      ],
+      "orders": [
+        "1234",
+        "5316"
+      ]
+    },
+    {
+      "id": "progress-3",
+      "event": "6b1eaf4e0b0fde77631dd0b8",
+      "title": "Chaos League Sunday Slam #123",
+      "place": 1,
+      "players": 22,
+      "source": "https://play.limitlesstcg.com/tournament/6b1eaf4e0b0fde77631dd0b8/player/revelsinsleep/teamlist",
+      "family": "glimmora/metagross/primarina/rillaboom/salamence/sneasler",
+      "tags": [
+        "priority",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "5316"
+      ]
+    },
+    {
+      "id": "progress-4",
+      "event": "6b212e910b0fde77631dea2f",
+      "title": "Neme Weekly M-D Tour #79",
+      "place": 1,
+      "players": 51,
+      "source": "https://play.limitlesstcg.com/tournament/6b212e910b0fde77631dea2f/player/alexiannonevgc/teamlist",
+      "family": "floette/heatran/latias/sinistcha/sneasler/tyranitar",
+      "tags": [
+        "redirection",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "5316"
+      ]
+    },
+    {
+      "id": "progress-5",
+      "event": "6b1ef0900b0fde77631dd3c2",
+      "title": "Valkrix Rising Champions League #16",
+      "place": 2,
+      "players": 49,
+      "source": "https://play.limitlesstcg.com/tournament/6b1ef0900b0fde77631dd3c2/player/cybertroll/teamlist",
+      "family": "archaludon/hawlucha/overqwil/pelipper/raichu/scizor",
+      "tags": [
+        "rain",
+        "priority",
+        "setup"
+      ],
+      "orders": [
+        "1324",
+        "5216"
+      ]
+    },
+    {
+      "id": "progress-6",
+      "event": "6b2a35eeef9304f9b97ab4e4",
+      "title": "Pomelo Late Night Practice",
+      "place": 3,
+      "players": 24,
+      "source": "https://play.limitlesstcg.com/tournament/6b2a35eeef9304f9b97ab4e4/player/blazekick/teamlist",
+      "family": "heatran/indeedee/metagross/regidrago/staraptor/whimsicott",
+      "tags": [
+        "tailwind"
+      ],
+      "orders": [
+        "1523",
+        "4216"
+      ]
+    },
+    {
+      "id": "progress-7",
+      "event": "6b21b651d3a8bbad6366aa95",
+      "title": "VGC UmbreNews #45",
+      "place": 3,
+      "players": 46,
+      "source": "https://play.limitlesstcg.com/tournament/6b21b651d3a8bbad6366aa95/player/amethyst_sys/teamlist",
+      "family": "camerupt/farigiraf/rillaboom/sneasler/sylveon/zoroark",
+      "tags": [
+        "trickroom",
+        "priority"
+      ],
+      "orders": [
+        "3124",
+        "5236"
+      ]
+    },
+    {
+      "id": "progress-8",
+      "event": "6b1ef0900b0fde77631dd3c2",
+      "title": "Valkrix Rising Champions League #16",
+      "place": 5,
+      "players": 49,
+      "source": "https://play.limitlesstcg.com/tournament/6b1ef0900b0fde77631dd3c2/player/person7/teamlist",
+      "family": "delphox/floette/garchomp/incineroar/indeedee/rillaboom",
+      "tags": [
+        "redirection",
+        "priority",
+        "setup"
+      ],
+      "orders": [
+        "1234",
+        "5316"
+      ]
+    }
+  ],
+  "sha256": "f92ae45668798798940db1b733057f760335da675ee5b49c1154f2ec11c20732"
+}

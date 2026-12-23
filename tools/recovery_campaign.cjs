@@ -153,5 +153,5 @@ async function main(){
   catch(e){append({...c,attempt,status:'failed',...(e.attempt||{error_hash:sha(String(e.message)).slice(0,16)})});throw e;}
  }
 }
-module.exports={plan,cellKey,contract,mapLegacy,compact,game,arms,seeds,refs,clocks,cap};
+module.exports={plan,cellKey,contract,mapLegacy,compact,game,arms,seeds,refs,clocks,cap,comparator};
 if(require.main===module)main().catch(e=>{console.error(e.stack||e.message);process.exitCode=1;});

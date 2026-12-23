@@ -1,0 +1,130 @@
+{
+  "known_overlap_games": 21,
+  "overlap_by_arm": {
+    "actor": 10,
+    "progress": 11
+  },
+  "pairs_neither_arm_in_known_intervals": 51,
+  "both_clear_subset": {
+    "actor": {
+      "games": 51,
+      "wins": 25,
+      "losses": 26,
+      "draws": 0,
+      "score": 25,
+      "win_pct": 49.02,
+      "policy": {
+        "requested": 305,
+        "fallback": 0,
+        "fallback_zero_native": 0,
+        "expire": 0,
+        "native_calls": 610,
+        "native_lower_bound": 0,
+        "first_ms_p50_p95": [
+          101.4,
+          383.4
+        ],
+        "final_ms_p50_p95": [
+          102.0,
+          384.5
+        ],
+        "return_ms_p95": 384.6,
+        "returns_ge_deadline": 0,
+        "completed_grids": 0,
+        "changed_from_actor": 0
+      },
+      "reference": {
+        "requested": 305,
+        "fallback": 12,
+        "fallback_zero_native": 0,
+        "expire": 3,
+        "native_calls": 5084,
+        "native_lower_bound": 3,
+        "first_ms_p50_p95": [
+          219.2,
+          1150.3
+        ],
+        "final_ms_p50_p95": [
+          225.3,
+          1204.9
+        ],
+        "return_ms_p95": 1205.1,
+        "returns_ge_deadline": 3,
+        "completed_grids": 0,
+        "changed_from_actor": 0
+      },
+      "cpu_game_p50_p95_ms": [
+        7222.0,
+        10672.5
+      ],
+      "wall_game_p50_p95_ms": [
+        7696.2,
+        19270.3
+      ],
+      "boot_p50_p95_ms": [
+        1281.9,
+        3696.3
+      ]
+    },
+    "progress": {
+      "games": 51,
+      "wins": 29,
+      "losses": 22,
+      "draws": 0,
+      "score": 29,
+      "win_pct": 56.86,
+      "policy": {
+        "requested": 309,
+        "fallback": 0,
+        "fallback_zero_native": 0,
+        "expire": 0,
+        "native_calls": 9209,
+        "native_lower_bound": 0,
+        "first_ms_p50_p95": [
+          88.8,
+          386.6
+        ],
+        "final_ms_p50_p95": [
+          180.4,
+          2386.4
+        ],
+        "return_ms_p95": 2386.5,
+        "returns_ge_deadline": 0,
+        "completed_grids": 84,
+        "changed_from_actor": 33
+      },
+      "reference": {
+        "requested": 309,
+        "fallback": 9,
+        "fallback_zero_native": 0,
+        "expire": 2,
+        "native_calls": 5230,
+        "native_lower_bound": 2,
+        "first_ms_p50_p95": [
+          225.9,
+          1128.0
+        ],
+        "final_ms_p50_p95": [
+          227.4,
+          1163.4
+        ],
+        "return_ms_p95": 1163.6,
+        "returns_ge_deadline": 2,
+        "completed_grids": 0,
+        "changed_from_actor": 0
+      },
+      "cpu_game_p50_p95_ms": [
+        8941.1,
+        13280.1
+      ],
+      "wall_game_p50_p95_ms": [
+        10043.5,
+        19643.9
+      ],
+      "boot_p50_p95_ms": [
+        1257.4,
+        3878.9
+      ]
+    }
+  }
+}

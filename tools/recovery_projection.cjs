@@ -40,7 +40,7 @@ function reduce(dex,lines,seat,ownTeam){
  let turn=0,last=null,foeMega=false;
  const native=sp=>new Set(Object.values(dex.species.get(sp).abilities||{}).map(id));
  const get=x=>slots[slot(x)],gas=()=>Object.values(slots).some(r=>r?.gas);
- const fresh=(r,entry)=>Object.assign(r,{entry,used:false,active:true,boosts:{},volatiles:{},lost:null,suppressed:false,replaced:false,gas:false,embargo:false,guardTurn:null,guardChain:0,last_move:null});
+ const fresh=(r,entry)=>Object.assign(r,{entry,used:false,active:true,boosts:{},volatiles:{},lost:null,suppressed:false,replaced:false,gas:false,embargo:false,guardTurn:null,guardChain:0,last_move:null,actionTurn:null});
  const setAbility=(r,a,proof,replaced=false)=>{
   if(!r||!a||!dex.abilities.get(a).exists)return;
   a=id(a);if(r.ability&&r.ability!==a)r.lost=null;
@@ -62,7 +62,14 @@ function reduce(dex,lines,seat,ownTeam){
  };
  for(const line of lines){
   const f=line.split('|'),[,k,who,what,extra,...tail]=f,pos=slot(who),side=pos?.slice(0,2);let r=slots[pos];
-  if(k==='turn'){turn=+who;last=null;continue;}if(k==='upkeep'){tick();last=null;continue;}
+  if(k==='turn'){turn=+who;last=null;continue;}if(k==='upkeep'){
+   tick();last=null;
+   for(const rec of new Set(Object.values(slots))){
+    const lock=rec?.volatiles?.encore;
+    if(lock?.remaining)lock.remaining=lock.remaining.map(x=>Math.max(0,x-1));
+   }
+   continue;
+  }
   if(pos&&['switch','drag','replace','detailschange','-formechange'].includes(k)){
    const species=id(what?.split(',')[0]);if(!species||!dex.species.get(species).exists){issues.push('unknown public form');continue;}
    const ours=side===own,known=ours?roster.get(species):null;
@@ -86,7 +93,14 @@ function reduce(dex,lines,seat,ownTeam){
    }
   }
   if(r&&k==='move'&&!line.includes('|[from]')){r.used=true;r.last_move=id(what);r.moveTurn=turn;if(!r.moves.includes(r.last_move))r.moves.push(r.last_move);last={r,move:r.last_move};}
-  if(r&&k==='cant')r.used=true;
+  if(r&&(k==='cant'||k==='move'&&!line.includes('|[from]'))){
+   const lock=r.volatiles.encore;
+   // A natural action or denial after the activation corroborates that a
+   // move was queued; a zero lower bound later remains conditional on the
+   // absence of a public end. Don't infer this from called moves.
+   if(lock?.turn===turn&&r.actionTurn!==turn)lock.remaining=[3,3];
+   r.actionTurn=turn;r.used=true;
+  }
   if(r&&['-damage','-heal','-sethp'].includes(k))health(r,what);
   if(r&&k==='faint'){r.hp=0;r.fainted=true;depart(r,side);}
   if(r&&k==='-status')r.status=what;if(r&&k==='-curestatus')r.status=null;
@@ -108,7 +122,10 @@ function reduce(dex,lines,seat,ownTeam){
    if(n==='gastroacid'){r.suppressed=k==='-start';r.lost=null;}
    else if(n==='embargo')r.embargo=k==='-start';
    if(n==='abilityneutralizinggas'&&k==='-end')r.gas=false;
-   if(k==='-start')r.volatiles[n]={turn};else delete r.volatiles[n];
+   if(k==='-start'){
+    r.volatiles[n]=n==='encore'?{turn,source:'spectator-lock',move:r.last_move,
+     remaining:r.actionTurn===turn?[4,4]:[3,4]}:{turn};
+   }else delete r.volatiles[n];
   }
   if(r&&k==='-activate'&&['skillswap','moveskillswap','abilitymummy','abilitylingeringaroma','abilitywanderingspirit'].includes(id(what))){
    const of=f.slice(4).find(x=>x.startsWith('[of] ')),target=of?get(of.slice(5)):get(extra);
@@ -156,7 +173,13 @@ function reduce(dex,lines,seat,ownTeam){
   if(k==='-sidestart'||k==='-sideend'){
    const key=who?.slice(0,2),name=id(what?.replace(/^move: /,''));if(!sides[key])continue;
    if(k==='-sideend')delete sides[key][name];else if(name==='tailwind'){const n=4+(f.includes('[persistent]')?2:0);sides[key][name]={id:name,ticks:0,remaining:[n,n]};}
-   else if(['reflect','lightscreen','auroraveil'].includes(name))sides[key][name]={id:name,ticks:0,remaining:[5,8]};
+   else if(['reflect','lightscreen','auroraveil'].includes(name)){
+    const setter=last?.move===name&&Object.entries(slots).some(([pos,v])=>pos.startsWith(key)&&v===last.r)?last.r:null;
+    const disabled=!!effects.magicroom||setter?.embargo||setter?.ability==='klutz'&&!setter.suppressed&&!gas();
+    const duration=setter&&(disabled||setter.item!=null&&setter.item!=='lightclay')?[5,5]:
+     setter?.item==='lightclay'&&(setter.suppressed||gas()||setter.ability&&setter.ability!=='klutz')?[8,8]:[5,8];
+    sides[key][name]={id:name,ticks:0,remaining:duration};
+   }
    else if(['safeguard','mist','luckychant'].includes(name))sides[key][name]={id:name,ticks:0,remaining:[5,5]};
    else if(['stealthrock','spikes','toxicspikes','stickyweb'].includes(name))sides[key][name]={id:name,layers:Math.min(name==='spikes'?3:name==='toxicspikes'?2:1,(sides[key][name]?.layers||0)+1)};
   }
@@ -203,6 +226,10 @@ function buildSample({b,i,ownTeam,revision,lines=publicLines(b)}){
   if(!allowed.has(id(out.ability))&&!r.suppressed&&out.ability!==r.ability)throw Error('Unverified opponent native ability');
   return out;
  };
+ // An alternate form cannot be an extra independent member under M-D
+ // Species Clause. Never fabricate a switch or erase a real seen record.
+ const families=foeSeen.map(r=>id(dex.species.get(r.species).baseSpecies));
+ if(new Set(families).size!==families.length)return {sample:null,pub,unsupported:'ambiguous same-species roster identities'};
  const opponent=visible.map(sp=>hypothetical(oppRecords[sp]));
  let reserves=foeSeen.filter(r=>!r.fainted&&!visible.includes(r.species));
  if(reserves.length>4-visible.length){unsupported.push('ambiguous seen-four history');reserves=reserves.slice(0,4-visible.length);}
@@ -211,6 +238,10 @@ function buildSample({b,i,ownTeam,revision,lines=publicLines(b)}){
  const ownRec=Object.fromEntries(own.pokemon.map(m=>{
   const r={hp:m.hp/m.maxhp,status:m.status,boosts:{...m.boosts},fainted:m.fainted,confirmed_faint:m.fainted,last_move:m.lastMove?.id,active_turns:m.activeMoveActions,
    item_active:!!m.item,volatiles:Object.fromEntries(Object.keys(m.volatiles||{}).map(k=>[k,{}]))};
+  if(m.volatiles?.encore){
+   const lock=m.volatiles.encore;
+   r.volatiles.encore={move:lock.move,remaining:[lock.duration,lock.duration],source:'native-own'};
+  }
   if(!m.item&&m.isActive&&!m.fainted&&m.volatiles?.unburden)r.volatiles.itemlost={turn:view.turn,source:'own active native Unburden'};
   if(m.ignoringAbility?.()&&m.volatiles?.gastroacid){unsupported.push('own public ability suppression: retain actor only');const row=[...scenario.own,...scenario.bench.own].find(x=>x.species===m.species.id);if(row)row.ability='noability';}
   const state=view.records[ownID][m.species.id];
@@ -223,6 +254,12 @@ function buildSample({b,i,ownTeam,revision,lines=publicLines(b)}){
    item_active:r.item===null?null:r.item!==''};
   if(r.item!==null)x.item=r.item;if(r.ability&&r.ability_evidence){x.ability=r.ability;x.ability_evidence=r.ability_evidence;}
   if(r.suppressed)x.ability_suppressed=true;if(r.replaced)x.ability_replaced=true;
+  const lock=x.volatiles.encore;
+  if(lock?.remaining){
+   const [lo,hi]=lock.remaining;
+   if(!hi||!lock.move)unsupported.push('unverified public Encore lock');
+   x.volatiles.encore={...lock,remaining:[Math.max(1,lo),hi]};
+  }
   if(r.lost&&r.active&&!r.fainted)x.volatiles.itemlost={...r.lost};
   if(r.guardTurn===view.turn-1){x.protected_turn=r.guardTurn;x.protect_chain=r.guardChain;}
   return [r.species,x];
@@ -236,7 +273,8 @@ function buildSample({b,i,ownTeam,revision,lines=publicLines(b)}){
  }
  const ledger={turn:view.turn,field:view.field,sides:view.sides,pokemon:{own:ownRec,opponent:oppRec},interactions};
  const public_ability_options=Object.fromEntries([...new Set([...preview,...Object.keys(oppRec)])].map(sp=>[sp,[...spAllowed(sp)]]));
- const sample={id:'offline-recovery-'+revision,scenario,ledger,own_team:ownTeam,opponent_preview:preview,seconds_remaining:18,public_ability_options};
+ const public_species_families=Object.fromEntries(Object.keys(public_ability_options).map(sp=>[sp,id(dex.species.get(sp).baseSpecies)]));
+ const sample={public_species_families,id:'offline-recovery-'+revision,scenario,ledger,own_team:ownTeam,opponent_preview:preview,seconds_remaining:18,public_ability_options};
  return {sample,pub,unsupported:unsupported.length?[...new Set(unsupported)].join('; '):null};
 }
 function correctForecast(request,sample){
@@ -254,6 +292,7 @@ function correctForecast(request,sample){
    else{
     for(const k of ['hp','status','boosts','fainted','confirmed_faint','was_active','last_move','active_turns','protected_turn','protect_chain','item_active','ability','ability_evidence','ability_suppressed','ability_replaced'])if(known[k]!==undefined&&known[k]!==null)row[k]=structuredClone(known[k]);
     row.status=known.status??null;
+    for(const k of ['protected_turn','protect_chain'])if(known[k]===undefined)delete row[k];
     if(known.volatiles)row.volatiles=structuredClone(known.volatiles);
     if(known.item!==undefined)row.item=known.item;
     if(known.item_active===false)row.item_active=false;
@@ -277,8 +316,15 @@ function correctForecast(request,sample){
       if(known?.ability_evidence&&known.ability)out.ability=known.ability;if(known?.item_active===false)out.item='';
       else if(known?.item_active===true&&known.item)out.item=known.item;return out;};
     fixed.opponent=expected.opponent.map(sp=>fix(rows.find(x=>id(x.species)===sp)));fixed.bench.opponent=(world.bench?.opponent||[]).map(fix);
+    const modeled=[...fixed.opponent,...fixed.bench.opponent],ids=new Set(modeled.map(row=>id(row.species)));
+    const seen=Object.keys(sample.ledger.pokemon.opponent);
+    if(new Set([...seen,...ids]).size>4||sample.scenario.bench.opponent.some(row=>!ids.has(id(row.species))))return null;
+    const used=new Set(Object.entries(sample.ledger.pokemon.opponent).filter(([,v])=>v.fainted).map(([sp])=>sample.public_species_families?.[sp]));
     for(const row of [...fixed.opponent,...fixed.bench.opponent]){
      const sp=id(row.species),allowed=sample.public_ability_options?.[sp];
+     const family=sample.public_species_families?.[sp];
+     if(!family||used.has(family)||sample.ledger.pokemon.opponent[sp]?.fainted)return null;
+     used.add(family);
      if(!Array.isArray(allowed)||!allowed.includes(id(row.ability)))return null;
     }
    }

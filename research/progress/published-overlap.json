@@ -1,0 +1,59 @@
+{
+  "docs_sixes": 172,
+  "checks": [
+    {
+      "id": "progress-1",
+      "maximum": 4,
+      "hits": []
+    },
+    {
+      "id": "progress-2",
+      "maximum": 4,
+      "hits": []
+    },
+    {
+      "id": "progress-3",
+      "maximum": 4,
+      "hits": []
+    },
+    {
+      "id": "progress-4",
+      "maximum": 3,
+      "hits": []
+    },
+    {
+      "id": "progress-5",
+      "maximum": 3,
+      "hits": []
+    },
+    {
+      "id": "progress-6",
+      "maximum": 5,
+      "hits": [
+        {
+          "n": 5,
+          "k": "gardevoir/heatran/indeedeef/regidrago/staraptor/whimsicott",
+          "src": [
+            "md-1220-sp.json",
+            "md-actor-main.json",
+            "md-actor-stress.json",
+            "md-box-main.json",
+            "md-box-stress.json",
+            "md-preview-main.json",
+            "md-preview-stress.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "progress-7",
+      "maximum": 4,
+      "hits": []
+    },
+    {
+      "id": "progress-8",
+      "maximum": 4,
+      "hits": []
+    }
+  ]
+}

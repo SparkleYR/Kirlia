@@ -4,10 +4,14 @@ try:
     from .completed_commander import CommanderReview, PARTNERS
     from .completed_species_hud import SpeciesHUD
     from .completed_item_loss import ItemLossEvidence
+    from .completed_strategy_evidence import ArchivedStrategy
+    from .completed_state_contracts import ClosedStateContracts
 except ImportError:
     from completed_commander import CommanderReview, PARTNERS
     from completed_species_hud import SpeciesHUD
     from completed_item_loss import ItemLossEvidence
+    from completed_strategy_evidence import ArchivedStrategy
+    from completed_state_contracts import ClosedStateContracts
 
 
 class SessionReview:
@@ -23,9 +27,12 @@ class SessionReview:
         self.items = ItemLossEvidence(data)
         self.item_changes = set()
         self.current = {}
+        self.strategy = ArchivedStrategy()
+        self.contracts = ClosedStateContracts(data)
 
     def feed(self,row):
         self.commander.feed(row)
+        self.contracts.feed(row)
         self.items.feed(row)
         if self.species:
             self.species.feed(row)
@@ -36,6 +43,7 @@ class SessionReview:
             self.end = row
         v = row.get('observation') or {}
         self.current = v
+        self.strategy.feed(v)
         snap = v.get('battle_state') or {}
         turn = snap.get('turn')
         if type(turn) is not int or turn<=0 or v.get('controls',{}).get('choice')!='fight_or_switch':
@@ -110,7 +118,9 @@ class SessionReview:
                    availability_counts=dict(Counter(w['availability'] for w in windows)),
                    item_reconstructions=[dict(kind=p.kind,side=p.side,species=p.actor,evidence_turn=p.turn,value=p.value)
                                          for p in sorted(self.item_changes,key=lambda p:(p.turn,p.kind,p.side,p.actor,p.value))],
-                   decisions=windows)
+                   decisions=windows,
+                   strategy_evidence=self.strategy.report(),
+                   state_contract_warnings=self.contracts.report())
         if self.species:
             out['verified_species_nameplates'] = self.species.report()
         return out

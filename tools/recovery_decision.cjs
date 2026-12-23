@@ -16,7 +16,7 @@ async function bounded(f,deadline){
  try{return await Promise.race([Promise.resolve().then(f).then(v=>now()<deadline?{ok:true,value:v}:{ok:false,timeout:true},e=>({ok:false,timeout:/clock|timeout|deadline/.test(e.message||'')})),new Promise(r=>{timer=setTimeout(()=>r({ok:false,timeout:true}),Math.ceil(ms));})]);}
  finally{clearTimeout(timer);}
 }
-async function decide({b,i,ownTeam,revision,watchdog:w,forecast:f=null,refine=false,deadlineMs=3000,budget=480,turnStart=now(),legal=owner.legal(b,i),onFirst=null}){
+async function decide({b,i,ownTeam,revision,watchdog:w,forecast:f=null,refine=false,deadlineMs=3000,budget=480,turnStart=now(),legal=owner.legal(b,i),onFirst=null,excludeUnsupported=false}){
  if(![0,1].includes(i)||!Array.isArray(ownTeam)||!legal?.length||!Number.isInteger(budget)||budget<2||!Number.isFinite(deadlineMs)||deadlineMs<=0)throw Error('Invalid offline decision contract');
  const side=b.sides[i],foeId='p'+(2-i),deadlineAt=turnStart+deadlineMs,softAt=deadlineAt-Math.max(30,Math.min(180,deadlineMs*.06));
  w.invalidate(revision);const current=()=>{if(!w.isCurrent(revision))throw Error('Superseded offline decision');};current();
@@ -52,7 +52,7 @@ async function decide({b,i,ownTeam,revision,watchdog:w,forecast:f=null,refine=fa
   rec[tag+'_worker_cold']=!!r.worker_cold;rec[tag+'_worker_ready_ms']=r.worker_ready_ms??null;rec[tag+'_exit']=r.reason;rec[tag+'_completion']=r.completion?.reason??null;
   if(rec.native_calls>budget)throw Error('Shared offline native ceiling exceeded');mark(tag);
  }
- await submit({joint:true,scenarios:[sample.scenario],ledger:sample.ledger},'recovery-seed',false);
+ await submit({joint:true,scenarios:[sample.scenario],ledger:sample.ledger,...(excludeUnsupported&&unsupported?{verification_unsupported:true}:{})},'recovery-seed',false);
  if(!early)return finish('actor unavailable');if(!refine)return finish('actor only');if(unsupported||!f)return finish('unverified forecast boundary');
  if(proposals.length<2||rec.cutoff_lower_bound||rec.native_calls+6>budget||now()+30>=softAt){rec.soft_stop=true;return finish('no verification budget');}
  // A prior Python retirement is auxiliary. It cannot block this turn's seed.

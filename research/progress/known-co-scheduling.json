@@ -1,0 +1,41 @@
+{
+  "basis": "Known CPU-pinned synthetic development processes on the shared host (not the holdout), output creation to final write +/-1s; this is not a complete scheduler trace. Times in POSIX epoch seconds, keyed by development campaign then CPU.",
+  "intervals": {
+    "v1": {
+      "0": [
+        1798045257.502,
+        1798045306.126
+      ],
+      "1": [
+        1798045257.442,
+        1798045299.97
+      ],
+      "2": [
+        1798045257.558,
+        1798045312.714
+      ],
+      "3": [
+        1798045257.546,
+        1798045302.726
+      ]
+    },
+    "v2": {
+      "0": [
+        1798045546.699,
+        1798045637.856
+      ],
+      "1": [
+        1798045546.795,
+        1798045636.92
+      ],
+      "2": [
+        1798045546.011,
+        1798045596.196
+      ],
+      "3": [
+        1798045545.963,
+        1798045599.952
+      ]
+    }
+  }
+}
