@@ -55,11 +55,15 @@ class LivePlanner:
     def close(self):
         self.client.close()
 
+    @property
+    def review_mode(self):
+        return os.environ.get('KIRLIA_LIVE_REVIEW','switch-entry')
+
     def evaluate_position(self, scenarios, state, joint, depth=2):
         budget = {}
         if getattr(self.client,'live_md',False) and joint:
             budget['budget_ms'] = getattr(self,'budget_ms',8000)
-            budget['review'] = os.environ.get('KIRLIA_LIVE_REVIEW','standard')
+            budget['review'] = self.review_mode
         try:
             return self.client.request('live-model', scenarios=scenarios, ledger=state, joint=joint,
                                        depth=depth, **budget)

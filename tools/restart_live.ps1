@@ -1,6 +1,6 @@
 param([int]$Port = 8765, [switch]$NoCapture, [switch]$LegacyMC, [switch]$IfNotRunning,
       [ValidateSet('standard','survival','switch-entry','winpath','broader')]
-      [string]$Review = 'standard')
+      [string]$Review = 'switch-entry')
 $ErrorActionPreference = 'Stop'
 $env:KIRLIA_LIVE_REVIEW = $Review.ToLowerInvariant()
 $kirliaRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path

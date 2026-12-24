@@ -13,17 +13,17 @@ Kirlia reads the English landscape screen of an Android phone running Champions.
 
 The default M-D advisor allows one personal Protect-style move across your pair per turn. The same Pokémon can try Protect again next turn. A confirmed success reduces its next chance. Endure, Wide Guard and Quick Guard are separate choices. Kirlia still simulates opposing double Protect. If both of your slots are forced to use personal guards, Kirlia withholds the joint plan. Snow uses the simulator's Snowscape condition with the observed duration.
 
-To enable an experimental second check, finish any active match and run one of these commands from PowerShell.
+The Windows launcher, PowerShell script and M-D service default to `switch-entry`. Kirlia checks early survival and the risk to an incoming Pokémon on turns 1–3. To change modes, finish any active match and run one of these commands from PowerShell.
 
 | Launcher | Additional search |
 | --- | --- |
-| `.\tools\restart_live.ps1` | Standard live search |
+| `.\tools\restart_live.ps1` | Early survival and switch-in checks (default) |
 | `.\tools\restart_live.ps1 -Review survival` | Check unanswered double knockouts on turns 1–3 |
-| `.\tools\restart_live.ps1 -Review switch-entry` | Add switch-in checks for the incoming Pokémon on those turns |
+| `.\tools\restart_live.ps1 -Review standard` | Run the primary search alone |
 | `.\tools\restart_live.ps1 -Review winpath` | Compare completed endgames with all four known per side, up to three survivors each and five in total |
 | `.\tools\restart_live.ps1 -Review broader` | Try more endgame actions and targets in the same paired evaluation |
 
-The worker keeps the completed primary advice during review. An override requires a complete comparison and agreement across the simulated sets. The dashboard exposes the selected mode at `/api/live/model` under `live_policy`. An ordinary restart returns to standard search. The practice trials did not establish a consistent win-rate gain for the challengers.
+The worker keeps the completed primary advice during review. An override requires a complete comparison and agreement across the simulated sets. The dashboard exposes the selected mode at `/api/live/model` under `live_policy`. An ordinary restart restores `switch-entry`. The practice trials did not establish a consistent win-rate gain for the challengers.
 
 After a manually played Ranked Doubles recording closes, Kirlia cross-checks earlier announcements against later visible menus. Two independent frames must agree on the exact opposing species and move. Recovered legal executions count once per game in local move history. They do not establish a permanent moveslot or alter earlier decisions. The completed-session tools also report whether the displayed simulations included those moves.
 

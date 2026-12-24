@@ -172,6 +172,15 @@ function reviewBoard(req,anchor,mode,deadline=performance.now()+8000) {
     createPosition,liveChoices,value,ownChoiceKey});
 }
 
+native('phone defaults to switch review and honors a standard override',()=>{
+  const fixture=snowFixture();
+  const primary=analyzeLive(owner,{...fixture,depth:1});
+  assert.equal(primary.search.review.mode,'switch-entry');
+  assert(primary.search.review.complete,primary.search.review.reason);
+  const plain=analyzeLive(owner,{...fixture,depth:1,review:'standard'});
+  assert.equal(plain.search.review,undefined);
+});
+
 native('live native snow and optional switch review follow the entrant in either slot',()=>{
   for (const reverse of [false,true]) {
     const req=snowFixture(reverse);

@@ -786,7 +786,7 @@ function guardAlternatives(battle,commands,table) {
 }
 
 function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=null,
-                            review='standard',budget_ms=8000}, publishFallback) {
+                            review='switch-entry',budget_ms=8000}, publishFallback) {
   const deadline=performance.now()+Math.min(10000,Math.max(100,budget_ms))-100;
   if (!Array.isArray(scenarios) || scenarios.length<1 || scenarios.length>5) throw new Error('Require one to five live set scenarios');
   if (![1,2].includes(depth)) throw new Error('Live search depth must be one or two turns');
