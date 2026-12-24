@@ -1,0 +1,42 @@
+{
+  "native": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "panel_sha256": "4a964c68c1b7ea45c62b3da9cf35c433823168a22a60f60cf78b36311fdf24cf",
+  "selection": "Places 5\u20138, both events. Entirely outside 25-event prior; fresh registrants and seeds; events already observed in discovery, so not fresh event-level replication.",
+  "events": [
+    "vr-dec26",
+    "vr-dec26-2"
+  ],
+  "pastes": [
+    "uLLv1wCQ",
+    "KFO9F63b",
+    "nSE6pcFj",
+    "UngatXoH",
+    "NiMjs7EL",
+    "q9cCVvmy",
+    "FAwEOlpi",
+    "CqqIF7hF"
+  ],
+  "prior_sha256": "e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55",
+  "seed": [
+    36473,
+    47269
+  ],
+  "ownOrders": [
+    "6135",
+    "4312"
+  ],
+  "oppOrders": [
+    "3516",
+    "6243"
+  ],
+  "seats": [
+    0,
+    1
+  ],
+  "checkTurns": [
+    1,
+    4
+  ],
+  "limit": 160,
+  "notes": "Two matched own/opponent order pairs, not all permutations. One observation per specified turn per game (first move phase, never replacement menus). If game ends earlier, no replacement position. Rule-controlled games; fixed teams and imputed 32/32/2 SP. No access to model forecasts during choice."
+}

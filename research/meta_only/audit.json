@@ -1,0 +1,295 @@
+{
+  "schema": "kirlia.md.prior-audit.v1",
+  "familyCount": 188,
+  "uniqueJointSets": 2720,
+  "acceptedTeams": 1824,
+  "registeredPokemon": 10944,
+  "topEightTeams": 196,
+  "garchompItems": {
+    "Garchompite Z": 118,
+    "Life Orb": 98,
+    "Choice Scarf": 72,
+    "Choice Band": 15,
+    "Assault Vest": 11,
+    "Sitrus Berry": 4,
+    "Choice Specs": 1,
+    "Garchompite": 1,
+    "Roseli Berry": 1
+  },
+  "garchompItemsTopEight": {
+    "Life Orb": 10,
+    "Garchompite Z": 8,
+    "Choice Scarf": 6,
+    "Choice Band": 2,
+    "Assault Vest": 2,
+    "Sitrus Berry": 0,
+    "Garchompite": 0,
+    "Choice Specs": 0,
+    "Roseli Berry": 0
+  },
+  "garchompByPeriod": {
+    "Dec 2–8": {
+      "z": 51,
+      "n": 163,
+      "events": 13
+    },
+    "Dec 9–15": {
+      "z": 38,
+      "n": 89,
+      "events": 8
+    },
+    "Dec 16–23": {
+      "z": 29,
+      "n": 69,
+      "events": 4
+    }
+  },
+  "garchompByEvent": [
+    {
+      "id": "6ad8f1978a8383117e3f0c28",
+      "date": "2026-12-02",
+      "sourceAgeDays": 21,
+      "garchompRegistrations": 15,
+      "z": 5,
+      "share": 0.3333,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6b0ccc55ada8eea1c94d5c33",
+      "date": "2026-12-03",
+      "sourceAgeDays": 20,
+      "garchompRegistrations": 7,
+      "z": 1,
+      "share": 0.1429,
+      "support": "fewer than 10 Garchomp"
+    },
+    {
+      "id": "6b0ce453ada8eea1c94d5d7f",
+      "date": "2026-12-03",
+      "sourceAgeDays": 20,
+      "garchompRegistrations": 13,
+      "z": 4,
+      "share": 0.3077,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6b0ae445ada8eea1c94d4ca6",
+      "date": "2026-12-04",
+      "sourceAgeDays": 19,
+      "garchompRegistrations": 6,
+      "z": 1,
+      "share": 0.1667,
+      "support": "fewer than 10 Garchomp"
+    },
+    {
+      "id": "6b020ccde0b5cca158bbacdc",
+      "date": "2026-12-05",
+      "sourceAgeDays": 18,
+      "garchompRegistrations": 24,
+      "z": 2,
+      "share": 0.0833,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6b0ed74bada8eea1c94d6d9d",
+      "date": "2026-12-05",
+      "sourceAgeDays": 18,
+      "garchompRegistrations": 12,
+      "z": 4,
+      "share": 0.3333,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6b0cc4d0e0b5cca158bc0701",
+      "date": "2026-12-06",
+      "sourceAgeDays": 17,
+      "garchompRegistrations": 13,
+      "z": 5,
+      "share": 0.3846,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6b0cca30ada8eea1c94d5c1d",
+      "date": "2026-12-06",
+      "sourceAgeDays": 17,
+      "garchompRegistrations": 11,
+      "z": 3,
+      "share": 0.2727,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6b0d71a9ada8eea1c94d5fa8",
+      "date": "2026-12-06",
+      "sourceAgeDays": 17,
+      "garchompRegistrations": 17,
+      "z": 5,
+      "share": 0.2941,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6ac16df185920e4d25363417",
+      "date": "2026-12-07",
+      "sourceAgeDays": 16,
+      "garchompRegistrations": 8,
+      "z": 5,
+      "share": 0.625,
+      "support": "fewer than 10 Garchomp"
+    },
+    {
+      "id": "6b0e28fee0b5cca158bc15e7",
+      "date": "2026-12-07",
+      "sourceAgeDays": 16,
+      "garchompRegistrations": 14,
+      "z": 4,
+      "share": 0.2857,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6b15a32dc7486bd27a15f315",
+      "date": "2026-12-07",
+      "sourceAgeDays": 16,
+      "garchompRegistrations": 9,
+      "z": 5,
+      "share": 0.5556,
+      "support": "fewer than 10 Garchomp"
+    },
+    {
+      "id": "6b16c9a913afd1a674545fdf",
+      "date": "2026-12-08",
+      "sourceAgeDays": 15,
+      "garchompRegistrations": 14,
+      "z": 7,
+      "share": 0.5,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6afff366ada8eea1c94ce8ca",
+      "date": "2026-12-09",
+      "sourceAgeDays": 14,
+      "garchompRegistrations": 16,
+      "z": 9,
+      "share": 0.5625,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6b17385210f9412be58b825a",
+      "date": "2026-12-09",
+      "sourceAgeDays": 14,
+      "garchompRegistrations": 10,
+      "z": 6,
+      "share": 0.6,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6aeb39360c463890f304b1c9",
+      "date": "2026-12-10",
+      "sourceAgeDays": 13,
+      "garchompRegistrations": 10,
+      "z": 7,
+      "share": 0.7,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6b171d6613afd1a6745463e2",
+      "date": "2026-12-12",
+      "sourceAgeDays": 11,
+      "garchompRegistrations": 9,
+      "z": 3,
+      "share": 0.3333,
+      "support": "fewer than 10 Garchomp"
+    },
+    {
+      "id": "6b175cf213afd1a6745467a2",
+      "date": "2026-12-12",
+      "sourceAgeDays": 11,
+      "garchompRegistrations": 6,
+      "z": 1,
+      "share": 0.1667,
+      "support": "fewer than 10 Garchomp"
+    },
+    {
+      "id": "6b0698daada8eea1c94d233d",
+      "date": "2026-12-13",
+      "sourceAgeDays": 10,
+      "garchompRegistrations": 12,
+      "z": 2,
+      "share": 0.1667,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6b16324a10f9412be58b7a34",
+      "date": "2026-12-13",
+      "sourceAgeDays": 10,
+      "garchompRegistrations": 8,
+      "z": 2,
+      "share": 0.25,
+      "support": "fewer than 10 Garchomp"
+    },
+    {
+      "id": "6b1e01250b0fde77631dcba8",
+      "date": "2026-12-13",
+      "sourceAgeDays": 10,
+      "garchompRegistrations": 18,
+      "z": 8,
+      "share": 0.4444,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6afff3f6e0b5cca158bb96d1",
+      "date": "2026-12-16",
+      "sourceAgeDays": 7,
+      "garchompRegistrations": 21,
+      "z": 11,
+      "share": 0.5238,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6b232b570b0fde77631dfa92",
+      "date": "2026-12-18",
+      "sourceAgeDays": 5,
+      "garchompRegistrations": 11,
+      "z": 3,
+      "share": 0.2727,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6afff40aada8eea1c94ce8cc",
+      "date": "2026-12-23",
+      "sourceAgeDays": 0,
+      "garchompRegistrations": 23,
+      "z": 14,
+      "share": 0.6087,
+      "support": "10+ Garchomp (single event)"
+    },
+    {
+      "id": "6b240ad7d3a8bbad6366be01",
+      "date": "2026-12-23",
+      "sourceAgeDays": 0,
+      "garchompRegistrations": 14,
+      "z": 1,
+      "share": 0.0714,
+      "support": "10+ Garchomp (single event)"
+    }
+  ],
+  "resampling": {
+    "metric": "share of observed Garchomp registrations carrying Garchompite Z; descriptive sensitivity only, not a random-sample ladder interval",
+    "replicates": 10000,
+    "seed": 240122,
+    "eventClusters": 25,
+    "eventPercentile95": [
+      0.2888,
+      0.4441
+    ],
+    "organizerClusters": 19,
+    "organizerPercentile95": [
+      0.2634,
+      0.4459
+    ]
+  },
+  "leaveOneEventOut": {
+    "exactJointRegistrationAlsoSeenInAnotherEvent": 9086,
+    "registeredPokemon": 10944,
+    "share": 0.8302,
+    "meaning": "Retrospective exact-build support across events; excludes SP absent from all sheets. Recurring players/teams and future dates can overlap; not prospective or win-rate validation."
+  }
+}

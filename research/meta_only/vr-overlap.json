@@ -1,0 +1,427 @@
+{
+  "schema": "kirlia.vr-registration-overlap.v1",
+  "priorSha256": "e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55",
+  "scope": "Exact unordered six joint species,item,ability,nature,four moves; no spreads. Organizer account display name agreement is suggestive, not a verified identity. VR event URLs excluded from model; account and team repetition not ruled out.",
+  "rows": [
+    {
+      "event": "vr-dec26",
+      "place": 1,
+      "paste": "https://www.vrpastes.com/OFyyU86n",
+      "date": "2026-12-12",
+      "sha256": "7c8aee27bfc015d454439d98f63b8d558d0bf7e303bfc3b0ddc74cc7442f620e",
+      "priorRawMatches": 4,
+      "priorAcceptedMatches": 4,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6afff3f6e0b5cca158bb96d1",
+          "date": "2026-12-16",
+          "raw": 2,
+          "accepted": 2,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6afff40aada8eea1c94ce8cc",
+          "date": "2026-12-23",
+          "raw": 2,
+          "accepted": 2,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26",
+      "place": 2,
+      "paste": "https://www.vrpastes.com/FdpCFchZ",
+      "date": "2026-12-12",
+      "sha256": "6e966ad85745d03a4276d8b7eb3865255f2957fe0e06904c4efa646e1d023760",
+      "priorRawMatches": 2,
+      "priorAcceptedMatches": 2,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6b020ccde0b5cca158bbacdc",
+          "date": "2026-12-05",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b16324a10f9412be58b7a34",
+          "date": "2026-12-13",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26",
+      "place": 3,
+      "paste": "https://www.vrpastes.com/EvUq566f",
+      "date": "2026-12-12",
+      "sha256": "d9b939bf5c0fd6a9be517792fbdb43ec92e1195b7ff4e5408926e6abbc456ae5",
+      "priorRawMatches": 13,
+      "priorAcceptedMatches": 13,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6afff3f6e0b5cca158bb96d1",
+          "date": "2026-12-16",
+          "raw": 4,
+          "accepted": 4,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6afff40aada8eea1c94ce8cc",
+          "date": "2026-12-23",
+          "raw": 2,
+          "accepted": 2,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b020ccde0b5cca158bbacdc",
+          "date": "2026-12-05",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b0698daada8eea1c94d233d",
+          "date": "2026-12-13",
+          "raw": 2,
+          "accepted": 2,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b16c9a913afd1a674545fdf",
+          "date": "2026-12-08",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b17385210f9412be58b825a",
+          "date": "2026-12-09",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b232b570b0fde77631dfa92",
+          "date": "2026-12-18",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b240ad7d3a8bbad6366be01",
+          "date": "2026-12-23",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26",
+      "place": 4,
+      "paste": "https://www.vrpastes.com/JWxLBWZc",
+      "date": "2026-12-12",
+      "sha256": "51738fd478578a25fdc6f96a26cd4685bd61df633a2f5f69c66a4638391e7905",
+      "priorRawMatches": 1,
+      "priorAcceptedMatches": 1,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6b240ad7d3a8bbad6366be01",
+          "date": "2026-12-23",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 1,
+      "paste": "https://www.vrpastes.com/eMTikqkV",
+      "date": "2026-12-19",
+      "sha256": "892d3c09e432c3b69bc0a1fb1b803f6c873c164644ae163ee91dabb7c191aeb9",
+      "priorRawMatches": 1,
+      "priorAcceptedMatches": 1,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6afff40aada8eea1c94ce8cc",
+          "date": "2026-12-23",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 2,
+      "paste": "https://www.vrpastes.com/ZjZhFRqY",
+      "date": "2026-12-19",
+      "sha256": "736984fd9b39fc853db4179d6d007a5d52ed3efb63b389f0467a8383f2701521",
+      "priorRawMatches": 1,
+      "priorAcceptedMatches": 1,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6afff40aada8eea1c94ce8cc",
+          "date": "2026-12-23",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 3,
+      "paste": "https://www.vrpastes.com/eG5Js0hX",
+      "date": "2026-12-19",
+      "sha256": "c316acc05eaabd683aa3f639b403dc5df67ef31fad37d50b7544880a49dbe2c3",
+      "priorRawMatches": 1,
+      "priorAcceptedMatches": 1,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6afff40aada8eea1c94ce8cc",
+          "date": "2026-12-23",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 4,
+      "paste": "https://www.vrpastes.com/bcKIkppV",
+      "date": "2026-12-19",
+      "sha256": "261ee3d04c50a91978fc2cba13bd58b25a53a7f1a90ee5bacb11b06158859a08",
+      "priorRawMatches": 5,
+      "priorAcceptedMatches": 5,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6afff40aada8eea1c94ce8cc",
+          "date": "2026-12-23",
+          "raw": 3,
+          "accepted": 3,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b232b570b0fde77631dfa92",
+          "date": "2026-12-18",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b240ad7d3a8bbad6366be01",
+          "date": "2026-12-23",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26",
+      "place": 5,
+      "paste": "https://www.vrpastes.com/uLLv1wCQ",
+      "date": "2026-12-12",
+      "sha256": "261ee3d04c50a91978fc2cba13bd58b25a53a7f1a90ee5bacb11b06158859a08",
+      "priorRawMatches": 5,
+      "priorAcceptedMatches": 5,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6afff40aada8eea1c94ce8cc",
+          "date": "2026-12-23",
+          "raw": 3,
+          "accepted": 3,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b232b570b0fde77631dfa92",
+          "date": "2026-12-18",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b240ad7d3a8bbad6366be01",
+          "date": "2026-12-23",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26",
+      "place": 6,
+      "paste": "https://www.vrpastes.com/KFO9F63b",
+      "date": "2026-12-12",
+      "sha256": "c20debdec7a3f2025354ed61a9dee8d702114bb376cb51ef5f5b6ffef2581e55",
+      "priorRawMatches": 1,
+      "priorAcceptedMatches": 1,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6afff3f6e0b5cca158bb96d1",
+          "date": "2026-12-16",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26",
+      "place": 7,
+      "paste": "https://www.vrpastes.com/nSE6pcFj",
+      "date": "2026-12-12",
+      "sha256": "876582aef69320a6326bf9c827e77db98a02ca586c66378a13e8abd4d50910c8",
+      "priorRawMatches": 0,
+      "priorAcceptedMatches": 0,
+      "sameDisplayOrAccountKey": 0,
+      "matches": []
+    },
+    {
+      "event": "vr-dec26",
+      "place": 8,
+      "paste": "https://www.vrpastes.com/UngatXoH",
+      "date": "2026-12-12",
+      "sha256": "0a1d5bcf5546ff5b3b65e588e94a7c728bd0144c20d8e106f7ce5400155795d7",
+      "priorRawMatches": 1,
+      "priorAcceptedMatches": 1,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6b0698daada8eea1c94d233d",
+          "date": "2026-12-13",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 5,
+      "paste": "https://www.vrpastes.com/NiMjs7EL",
+      "date": "2026-12-19",
+      "sha256": "2246a10543571d281ed790ab647243899aa5eaeb3164f7f436653a503a39b5b1",
+      "priorRawMatches": 0,
+      "priorAcceptedMatches": 0,
+      "sameDisplayOrAccountKey": 0,
+      "matches": []
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 6,
+      "paste": "https://www.vrpastes.com/q9cCVvmy",
+      "date": "2026-12-19",
+      "sha256": "d9b939bf5c0fd6a9be517792fbdb43ec92e1195b7ff4e5408926e6abbc456ae5",
+      "priorRawMatches": 13,
+      "priorAcceptedMatches": 13,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6afff3f6e0b5cca158bb96d1",
+          "date": "2026-12-16",
+          "raw": 4,
+          "accepted": 4,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6afff40aada8eea1c94ce8cc",
+          "date": "2026-12-23",
+          "raw": 2,
+          "accepted": 2,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b020ccde0b5cca158bbacdc",
+          "date": "2026-12-05",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b0698daada8eea1c94d233d",
+          "date": "2026-12-13",
+          "raw": 2,
+          "accepted": 2,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b16c9a913afd1a674545fdf",
+          "date": "2026-12-08",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b17385210f9412be58b825a",
+          "date": "2026-12-09",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b232b570b0fde77631dfa92",
+          "date": "2026-12-18",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        },
+        {
+          "event": "6b240ad7d3a8bbad6366be01",
+          "date": "2026-12-23",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 7,
+      "paste": "https://www.vrpastes.com/FAwEOlpi",
+      "date": "2026-12-19",
+      "sha256": "9674c23c3e541ad4b9b145b0cffa63e31a734c0ee9201cf78cda7b0e0d6532b7",
+      "priorRawMatches": 1,
+      "priorAcceptedMatches": 1,
+      "sameDisplayOrAccountKey": 0,
+      "matches": [
+        {
+          "event": "6b240ad7d3a8bbad6366be01",
+          "date": "2026-12-23",
+          "raw": 1,
+          "accepted": 1,
+          "displayOrAccountNameMatches": 0
+        }
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 8,
+      "paste": "https://www.vrpastes.com/CqqIF7hF",
+      "date": "2026-12-19",
+      "sha256": "1af8546ce8620417a9a037479d69d49a7cf4df29f5ce4061e36f47ce2c60f5b5",
+      "priorRawMatches": 0,
+      "priorAcceptedMatches": 0,
+      "sameDisplayOrAccountKey": 0,
+      "matches": []
+    }
+  ]
+}

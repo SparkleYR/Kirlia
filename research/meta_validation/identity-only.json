@@ -1,0 +1,198 @@
+[
+  [
+    {
+      "event": "vr-dec26",
+      "place": 1,
+      "species": [
+        "Basculegion",
+        "Floette-Eternal",
+        "Garchomp",
+        "Incineroar",
+        "Rillaboom",
+        "Sneasler"
+      ]
+    },
+    {
+      "event": "vr-dec26",
+      "place": 2,
+      "species": [
+        "Gengar",
+        "Incineroar",
+        "Kommo-o",
+        "Primarina",
+        "Raichu",
+        "Rillaboom"
+      ]
+    },
+    {
+      "event": "vr-dec26",
+      "place": 3,
+      "species": [
+        "Excadrill",
+        "Gholdengo",
+        "Milotic",
+        "Sinistcha",
+        "Staraptor",
+        "Tyranitar"
+      ]
+    },
+    {
+      "event": "vr-dec26",
+      "place": 4,
+      "species": [
+        "Excadrill",
+        "Primarina",
+        "Rillaboom",
+        "Salamence",
+        "Sneasler",
+        "Tyranitar"
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 1,
+      "species": [
+        "Archaludon",
+        "Basculegion",
+        "Kingambit",
+        "Primarina",
+        "Salamence",
+        "Sneasler"
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 2,
+      "species": [
+        "Excadrill",
+        "Milotic",
+        "Salamence",
+        "Sinistcha",
+        "Sneasler",
+        "Tyranitar"
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 3,
+      "species": [
+        "Excadrill",
+        "Primarina",
+        "Rillaboom",
+        "Salamence",
+        "Sneasler",
+        "Tyranitar"
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 4,
+      "species": [
+        "Basculegion",
+        "Floette-Eternal",
+        "Incineroar",
+        "Raichu",
+        "Rillaboom",
+        "Volcarona"
+      ]
+    }
+  ],
+  [
+    {
+      "event": "vr-dec26",
+      "place": 5,
+      "species": [
+        "Basculegion",
+        "Floette-Eternal",
+        "Incineroar",
+        "Raichu",
+        "Rillaboom",
+        "Volcarona"
+      ]
+    },
+    {
+      "event": "vr-dec26",
+      "place": 6,
+      "species": [
+        "Basculegion",
+        "Charizard",
+        "Incineroar",
+        "Regidrago",
+        "Sneasler",
+        "Whimsicott"
+      ]
+    },
+    {
+      "event": "vr-dec26",
+      "place": 7,
+      "species": [
+        "Armarouge",
+        "Indeedee-F",
+        "Primarina",
+        "Regidrago",
+        "Salamence",
+        "Sneasler"
+      ]
+    },
+    {
+      "event": "vr-dec26",
+      "place": 8,
+      "species": [
+        "Basculegion",
+        "Floette-Eternal",
+        "Heatran",
+        "Rillaboom",
+        "Salamence",
+        "Sneasler"
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 5,
+      "species": [
+        "Floette-Eternal",
+        "Garchomp",
+        "Incineroar",
+        "Kingambit",
+        "Rillaboom",
+        "Sneasler"
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 6,
+      "species": [
+        "Excadrill",
+        "Gholdengo",
+        "Milotic",
+        "Sinistcha",
+        "Staraptor",
+        "Tyranitar"
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 7,
+      "species": [
+        "Charizard",
+        "Garchomp",
+        "Incineroar",
+        "Sylveon",
+        "Toxapex",
+        "Venusaur"
+      ]
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 8,
+      "species": [
+        "Farigiraf",
+        "Gardevoir",
+        "Incineroar",
+        "Indeedee-F",
+        "Kingambit",
+        "Torkoal"
+      ]
+    }
+  ]
+]

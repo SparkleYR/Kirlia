@@ -1,0 +1,47 @@
+{
+  "schema": "kirlia.external-garchomp-items.v1",
+  "scope": "Visible pairs of species and item only; dated source-specific tournament rows, never direct inputs to set frequencies; registrations may overlap other sources. No moves or EVs imputed from icons.",
+  "events": {
+    "vr-1": {
+      "source": "https://circuit.victoryroad.pro/tournament/vr-dec26",
+      "date": "2026-12-12",
+      "sha256": "5fdb8abe2672da32357a640ac2906ce183315159abe11128134bef93b6a753b2",
+      "sourceRows": 280,
+      "sixVisible": 279,
+      "visibleGarchomp": 43,
+      "items": {
+        "Assault Vest": 6,
+        "Choice Scarf": 4,
+        "Expert Belt": 1,
+        "Garchompite": 2,
+        "Garchompite Z": 21,
+        "Leftovers": 1,
+        "Life Orb": 8
+      },
+      "firstEightVisibleGarchompItems": {
+        "Garchompite Z": 1
+      },
+      "firstRowGarchompItem": "Garchompite Z"
+    },
+    "vr-2": {
+      "source": "https://circuit.victoryroad.pro/tournament/vr-dec26-2",
+      "date": "2026-12-19",
+      "sha256": "0458229bed9e57599f3afc173d7e6c7fd06e1851f43040f1b73a296a4138001b",
+      "sourceRows": 252,
+      "sixVisible": 252,
+      "visibleGarchomp": 45,
+      "items": {
+        "Assault Vest": 7,
+        "Choice Scarf": 6,
+        "Garchompite": 2,
+        "Garchompite Z": 24,
+        "Life Orb": 6
+      },
+      "firstEightVisibleGarchompItems": {
+        "Choice Scarf": 1,
+        "Garchompite": 1
+      },
+      "firstRowGarchompItem": null
+    }
+  }
+}

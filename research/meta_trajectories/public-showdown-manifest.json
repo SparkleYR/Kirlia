@@ -1,0 +1,799 @@
+{
+  "schema": "kirlia.md.public-trajectory-manifest.v1",
+  "source": "https://github.com/smogon/pokemon-showdown-client/blob/master/WEB-API.md",
+  "scope": "Public rated Showdown uploads, fixed one 51-row listing per three UTC days, plus ONE noon test listing only if late test yields fewer than two games. First four qualifying completed games in listing order; reject any repeated provider account or exact unordered six across all selected games. No actual cartridge histories, no judged best action, no team SP, hidden choices or denominator for ladder.",
+  "minimumRating": 1500,
+  "maximumPerDay": 4,
+  "records": [
+    {
+      "split": "development",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2732111602",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2732111602.json",
+      "sourceSha256": "55d3ee3b18f4655c019c5ed9498a5c8432ef9f7a9ceadfc16a9c9296c7512874",
+      "uploadedUtc": "2026-12-20T23:58:37+00:00",
+      "playedUtc": "2026-12-20T23:56:56+00:00",
+      "lastLogUtc": "2026-12-20T23:58:36+00:00",
+      "rating": 1664,
+      "playerKeys": [
+        "ce39fd274166dc84fe0ffc6dc267da77",
+        "7fa8868444970970cebaed410bf4a9da"
+      ],
+      "previewSpecies": [
+        [
+          "basculegion",
+          "charizard",
+          "incineroar",
+          "regidrago",
+          "sneasler",
+          "whimsicott"
+        ],
+        [
+          "basculegion",
+          "delphox",
+          "kingambit",
+          "salamence",
+          "sneasler",
+          "sylveon"
+        ]
+      ],
+      "winner": "p2",
+      "visibleCounts": {
+        "turn": 7,
+        "move": 23,
+        "cant": 1,
+        "switch": 9,
+        "drag": 0,
+        "-mega": 2,
+        "detailschange": 2,
+        "-damage": 16,
+        "faint": 6,
+        "-ability": 1,
+        "-enditem": 2,
+        "-fieldstart": 0,
+        "-fieldend": 0,
+        "-weather": 6
+      },
+      "openSheetMarker": false,
+      "inputLogPresent": false,
+      "requestMarkerPresent": false,
+      "platform": "Showdown public simulation"
+    },
+    {
+      "split": "development",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2732110253",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2732110253.json",
+      "sourceSha256": "536df8494f952e22f0b3f7c66a8e1ba8f3b60628851c40b3e247eb37671d372f",
+      "uploadedUtc": "2026-12-20T23:58:20+00:00",
+      "playedUtc": "2026-12-20T23:53:11+00:00",
+      "lastLogUtc": "2026-12-20T23:58:14+00:00",
+      "rating": 1659,
+      "playerKeys": [
+        "4d8fd021869bd484540097babd34cac2",
+        "7796534368055470f33671ee2b43e4ed"
+      ],
+      "previewSpecies": [
+        [
+          "gengar",
+          "hawlucha",
+          "kingambit",
+          "regidrago",
+          "rillaboom",
+          "scovillain"
+        ],
+        [
+          "excadrill",
+          "gholdengo",
+          "milotic",
+          "sinistcha",
+          "staraptor",
+          "tyranitar"
+        ]
+      ],
+      "winner": "p1",
+      "visibleCounts": {
+        "turn": 11,
+        "move": 35,
+        "cant": 0,
+        "switch": 12,
+        "drag": 0,
+        "-mega": 2,
+        "detailschange": 2,
+        "-damage": 26,
+        "faint": 5,
+        "-ability": 0,
+        "-enditem": 3,
+        "-fieldstart": 1,
+        "-fieldend": 1,
+        "-weather": 10
+      },
+      "openSheetMarker": false,
+      "inputLogPresent": false,
+      "requestMarkerPresent": false,
+      "platform": "Showdown public simulation"
+    },
+    {
+      "split": "development",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2732111654",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2732111654.json",
+      "sourceSha256": "91d88e0b0b5dbf53b06875774af0bcb9647a4c58c0ebbdf7acea479e28162fac",
+      "uploadedUtc": "2026-12-20T23:58:13+00:00",
+      "playedUtc": "2026-12-20T23:57:05+00:00",
+      "lastLogUtc": "2026-12-20T23:58:13+00:00",
+      "rating": 1760,
+      "playerKeys": [
+        "c4a123be4d34aaf15deeb932969e2842",
+        "1d608307e9180a0d2511e719c6671bd8"
+      ],
+      "previewSpecies": [
+        [
+          "basculegion",
+          "charizard",
+          "farigiraf",
+          "regidrago",
+          "rillaboom",
+          "whimsicott"
+        ],
+        [
+          "dragonite",
+          "gengar",
+          "kingambit",
+          "metagross",
+          "regidrago",
+          "whimsicott"
+        ]
+      ],
+      "winner": "p2",
+      "visibleCounts": {
+        "turn": 8,
+        "move": 26,
+        "cant": 2,
+        "switch": 11,
+        "drag": 0,
+        "-mega": 1,
+        "detailschange": 1,
+        "-damage": 23,
+        "faint": 6,
+        "-ability": 0,
+        "-enditem": 1,
+        "-fieldstart": 0,
+        "-fieldend": 0,
+        "-weather": 8
+      },
+      "openSheetMarker": false,
+      "inputLogPresent": false,
+      "requestMarkerPresent": false,
+      "platform": "Showdown public simulation"
+    },
+    {
+      "split": "calibration",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2733094316",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2733094316.json",
+      "sourceSha256": "6baa20271b68ff7d90741e522730e0daad029c52c55ddd739c16da15f546379a",
+      "uploadedUtc": "2026-12-22T23:59:23+00:00",
+      "playedUtc": "2026-12-22T23:58:56+00:00",
+      "lastLogUtc": "2026-12-22T23:59:23+00:00",
+      "rating": 1655,
+      "playerKeys": [
+        "4fe828527938564d66e2259155719c01",
+        "80c5606f36c6cf0ce4e4581eca62038d"
+      ],
+      "previewSpecies": [
+        [
+          "archaludon",
+          "basculegionf",
+          "charizard",
+          "garchomp",
+          "golisopod",
+          "pelipper"
+        ],
+        [
+          "ceruledge",
+          "glimmora",
+          "kingambit",
+          "ninetalesalola",
+          "raichu",
+          "staraptor"
+        ]
+      ],
+      "winner": "p2",
+      "visibleCounts": {
+        "turn": 6,
+        "move": 16,
+        "cant": 1,
+        "switch": 9,
+        "drag": 0,
+        "-mega": 2,
+        "detailschange": 2,
+        "-damage": 17,
+        "faint": 5,
+        "-ability": 3,
+        "-enditem": 2,
+        "-fieldstart": 0,
+        "-fieldend": 0,
+        "-weather": 7
+      },
+      "openSheetMarker": false,
+      "inputLogPresent": false,
+      "requestMarkerPresent": false,
+      "platform": "Showdown public simulation"
+    },
+    {
+      "split": "calibration",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2733092244",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2733092244.json",
+      "sourceSha256": "00b6cf6fd9172e0c3cceb276598ab77b9c949d424bcc8f0304647531b1bdf1b5",
+      "uploadedUtc": "2026-12-22T23:56:49+00:00",
+      "playedUtc": "2026-12-22T23:53:15+00:00",
+      "lastLogUtc": "2026-12-22T23:56:47+00:00",
+      "rating": 1566,
+      "playerKeys": [
+        "ee7c289190e1bb9612ec28861e887c6c",
+        "1d5dc13491f6a994db5f1db6fb09a5cb"
+      ],
+      "previewSpecies": [
+        [
+          "basculegion",
+          "floetteeternal",
+          "incineroar",
+          "raichu",
+          "rillaboom",
+          "volcarona"
+        ],
+        [
+          "delphox",
+          "dondozo",
+          "dragapult",
+          "kingambit",
+          "sneasler",
+          "tatsugiristretchy"
+        ]
+      ],
+      "winner": "p2",
+      "visibleCounts": {
+        "turn": 6,
+        "move": 15,
+        "cant": 0,
+        "switch": 12,
+        "drag": 0,
+        "-mega": 2,
+        "detailschange": 2,
+        "-damage": 14,
+        "faint": 6,
+        "-ability": 3,
+        "-enditem": 1,
+        "-fieldstart": 1,
+        "-fieldend": 1,
+        "-weather": 0
+      },
+      "openSheetMarker": false,
+      "inputLogPresent": false,
+      "requestMarkerPresent": false,
+      "platform": "Showdown public simulation"
+    },
+    {
+      "split": "calibration",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2733091170",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2733091170.json",
+      "sourceSha256": "455fe0d619456dd167c3107789451857457d93f96a230bf790185875fa0a9ba3",
+      "uploadedUtc": "2026-12-22T23:52:28+00:00",
+      "playedUtc": "2026-12-22T23:50:14+00:00",
+      "lastLogUtc": "2026-12-22T23:52:28+00:00",
+      "rating": 1517,
+      "playerKeys": [
+        "de2a276c01095478ca91a75f4392e5eb",
+        "9cf9bc577b5d2e4c97c8b774d6aedba7"
+      ],
+      "previewSpecies": [
+        [
+          "charizard",
+          "indeedeef",
+          "regidrago",
+          "sneasler",
+          "staraptor",
+          "whimsicott"
+        ],
+        [
+          "incineroar",
+          "indeedeef",
+          "metagross",
+          "primarina",
+          "rillaboom",
+          "staraptor"
+        ]
+      ],
+      "winner": "p2",
+      "visibleCounts": {
+        "turn": 5,
+        "move": 13,
+        "cant": 1,
+        "switch": 8,
+        "drag": 0,
+        "-mega": 1,
+        "detailschange": 1,
+        "-damage": 13,
+        "faint": 5,
+        "-ability": 1,
+        "-enditem": 2,
+        "-fieldstart": 2,
+        "-fieldend": 0,
+        "-weather": 0
+      },
+      "openSheetMarker": false,
+      "inputLogPresent": false,
+      "requestMarkerPresent": false,
+      "platform": "Showdown public simulation"
+    },
+    {
+      "split": "supplemental-test",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2733299559",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmd-2733299559.json",
+      "sourceSha256": "bd151edbb795b66e4f5cd2dee7395cdb96178d9afa70721cbf4207320e1cb4c2",
+      "uploadedUtc": "2026-12-23T11:59:25+00:00",
+      "playedUtc": "2026-12-23T11:58:59+00:00",
+      "lastLogUtc": "2026-12-23T11:59:24+00:00",
+      "rating": 1834,
+      "playerKeys": [
+        "751def2a976c5d0d42b52731c37e8d8c",
+        "068696ff54a7a11f8273a11edfc11dad"
+      ],
+      "previewSpecies": [
+        [
+          "basculegion",
+          "dragonite",
+          "farigiraf",
+          "indeedeef",
+          "kingambit",
+          "sneasler"
+        ],
+        [
+          "farigiraf",
+          "golisopod",
+          "primarina",
+          "regidrago",
+          "sneasler",
+          "torkoal"
+        ]
+      ],
+      "winner": "p1",
+      "visibleCounts": {
+        "turn": 6,
+        "move": 19,
+        "cant": 0,
+        "switch": 8,
+        "drag": 0,
+        "-mega": 2,
+        "detailschange": 2,
+        "-damage": 14,
+        "faint": 5,
+        "-ability": 0,
+        "-enditem": 1,
+        "-fieldstart": 1,
+        "-fieldend": 0,
+        "-weather": 5
+      },
+      "openSheetMarker": false,
+      "inputLogPresent": false,
+      "requestMarkerPresent": false,
+      "platform": "Showdown public simulation"
+    }
+  ],
+  "indexes": [
+    {
+      "day": "2026-12-20",
+      "cutoffUtc": "23:59:59",
+      "split": "development",
+      "url": "https://replay.pokemonshowdown.com/search.json?format=gen9championsvgc2026regmd&before=1797811199",
+      "sourceSha256": "5c33c6cc7c98ea640808394de5c5304758e4d2ac90155936b72394130a410b60",
+      "listed": 51,
+      "eligibleListed": 8,
+      "accepted": 3,
+      "rejections": {
+        "repeatedPlayerInIndex": 5
+      },
+      "attempted": [
+        {
+          "id": "gen9championsvgc2026regmd-2732111602",
+          "sha256": "55d3ee3b18f4655c019c5ed9498a5c8432ef9f7a9ceadfc16a9c9296c7512874",
+          "excluded": null
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2732110253",
+          "sha256": "536df8494f952e22f0b3f7c66a8e1ba8f3b60628851c40b3e247eb37671d372f",
+          "excluded": null
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2732111654",
+          "sha256": "91d88e0b0b5dbf53b06875774af0bcb9647a4c58c0ebbdf7acea479e28162fac",
+          "excluded": null
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2732110828",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2732110996",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2732109021",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2732109048",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2732108304",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        }
+      ]
+    },
+    {
+      "day": "2026-12-22",
+      "cutoffUtc": "23:59:59",
+      "split": "calibration",
+      "url": "https://replay.pokemonshowdown.com/search.json?format=gen9championsvgc2026regmd&before=1797983999",
+      "sourceSha256": "86431deb004a4c1c413af6c7bfb78297b6199e8179ae829a621bedde69df235d",
+      "listed": 51,
+      "eligibleListed": 34,
+      "accepted": 3,
+      "rejections": {
+        "repeatedPlayerInIndex": 29,
+        "ambiguousSeats": 1,
+        "repeatedPlayerOrExactSix": 1
+      },
+      "attempted": [
+        {
+          "id": "gen9championsvgc2026regmd-2733094439",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733094316",
+          "sha256": "6baa20271b68ff7d90741e522730e0daad029c52c55ddd739c16da15f546379a",
+          "excluded": null
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733093698",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733094243",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733093442",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733093956",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733093624",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733093400",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733093015",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092446",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092244",
+          "sha256": "00b6cf6fd9172e0c3cceb276598ab77b9c949d424bcc8f0304647531b1bdf1b5",
+          "excluded": null
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092897",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092643",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092021",
+          "sha256": "c082ba258b0d82b9b4ec7b7589881c7a5856cd5a564fa880aaa31da41e8b5741",
+          "excluded": "ambiguousSeats"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733091208",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092247",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092911",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092723",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092271",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092590",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092396",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092028",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092333",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733092346",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733091807",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733090960",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733091349",
+          "sha256": "37cfb45ce6e86555139d9c3a9d4740048ade86a80d85d656f3cc2ada39336b23",
+          "excluded": "repeatedPlayerOrExactSix"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733091811",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733091302",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733091824",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733091170",
+          "sha256": "455fe0d619456dd167c3107789451857457d93f96a230bf790185875fa0a9ba3",
+          "excluded": null
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733091324",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733091487",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733091111",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        }
+      ]
+    },
+    {
+      "day": "2026-12-23",
+      "cutoffUtc": "23:59:59",
+      "split": "test",
+      "url": "https://replay.pokemonshowdown.com/search.json?format=gen9championsvgc2026regmd&before=1798070399",
+      "sourceSha256": "7faae520d8825c2278c325aa009c7b3781b1aa099742bceb0b4a70414176a8b3",
+      "listed": 51,
+      "eligibleListed": 6,
+      "accepted": 0,
+      "rejections": {
+        "repeatedPlayerInIndex": 6
+      },
+      "attempted": [
+        {
+          "id": "gen9championsvgc2026regmd-2733577224",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733574945",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733574352",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733574193",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733573261",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733571288",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        }
+      ]
+    },
+    {
+      "day": "2026-12-23",
+      "cutoffUtc": "11:59:59",
+      "split": "supplemental-test",
+      "url": "https://replay.pokemonshowdown.com/search.json?format=gen9championsvgc2026regmd&before=1798027199",
+      "sourceSha256": "78920199d2d56eae1b47ae24afd7c9ec075ffdcfe09268392663d2e3189e7620",
+      "listed": 51,
+      "eligibleListed": 23,
+      "accepted": 1,
+      "rejections": {
+        "repeatedPlayerInIndex": 22
+      },
+      "attempted": [
+        {
+          "id": "gen9championsvgc2026regmd-2733299605",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733299471",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733299563",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733299559",
+          "sha256": "bd151edbb795b66e4f5cd2dee7395cdb96178d9afa70721cbf4207320e1cb4c2",
+          "excluded": null
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733299552",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733298899",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733298892",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733298729",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733298635",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733298418",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733297977",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733297896",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733297970",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733297867",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733297794",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733297719",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733297726",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733297460",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733297444",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733297239",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733296548",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733297226",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        },
+        {
+          "id": "gen9championsvgc2026regmd-2733296752",
+          "sha256": null,
+          "excluded": "repeatedPlayerInIndex"
+        }
+      ]
+    }
+  ]
+}

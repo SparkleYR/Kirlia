@@ -1,0 +1,154 @@
+{
+  "priorCompleteTeamsExamined": 1904,
+  "events": 25,
+  "rows": [
+    [
+      {
+        "event": "vr-dec26",
+        "place": 1,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      },
+      {
+        "event": "vr-dec26",
+        "place": 2,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      },
+      {
+        "event": "vr-dec26",
+        "place": 3,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      },
+      {
+        "event": "vr-dec26",
+        "place": 4,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      },
+      {
+        "event": "vr-dec26-2",
+        "place": 1,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      },
+      {
+        "event": "vr-dec26-2",
+        "place": 2,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      },
+      {
+        "event": "vr-dec26-2",
+        "place": 3,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      },
+      {
+        "event": "vr-dec26-2",
+        "place": 4,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      }
+    ],
+    [
+      {
+        "event": "vr-dec26",
+        "place": 5,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": true,
+        "otherPanelExact": true
+      },
+      {
+        "event": "vr-dec26",
+        "place": 6,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      },
+      {
+        "event": "vr-dec26",
+        "place": 7,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": false,
+        "priorIndividualBuild": 5,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      },
+      {
+        "event": "vr-dec26",
+        "place": 8,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      },
+      {
+        "event": "vr-dec26-2",
+        "place": 5,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": false,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      },
+      {
+        "event": "vr-dec26-2",
+        "place": 6,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": true,
+        "otherPanelExact": true
+      },
+      {
+        "event": "vr-dec26-2",
+        "place": 7,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": true,
+        "priorIndividualBuild": 6,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      },
+      {
+        "event": "vr-dec26-2",
+        "place": 8,
+        "priorSixSpecies": true,
+        "priorExactSixBuild": false,
+        "priorIndividualBuild": 4,
+        "otherPanelSix": false,
+        "otherPanelExact": false
+      }
+    ]
+  ]
+}

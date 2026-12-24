@@ -1,0 +1,20 @@
+{
+  "schema": "kirlia.md.ranked-item-context.v1",
+  "species": "Garchomp",
+  "format": "Pokémon Champions Ranked Doubles",
+  "season": "M-9",
+  "regulation": "M-D",
+  "date": "2026-12-23",
+  "sampleSize": null,
+  "speciesRank": 11,
+  "itemUnit": "Displayed percentage of Garchomp item entries; four selected entries, not an exhaustive item distribution.",
+  "itemsPercent": {"Life Orb": 28.2, "Garchompite Z": 27.8, "Choice Scarf": 19.2, "Garchompite": 2.6},
+  "itemRanks": {"Life Orb": 1, "Garchompite Z": 2, "Choice Scarf": 3, "Garchompite": 7},
+  "jointBuildEvidence": false,
+  "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Garchomp.csv",
+  "sourceSha256": "c736386da134a8476576eed66f009b6493537a1d7eb6b9e0d4ae9de2293a69e0",
+  "upstreamPopulation": "pokemon-champions-in-game-ranked-doubles-M9",
+  "attribution": "Battle data provided by Pokémon Champions Battle Data (https://championsbattledata.com/), an unofficial provider.",
+  "officialSeason": "https://champions-news.pokemon-home.com/en/page/884.html",
+  "scope": "Item marginals only, not player or event counts, paired move/spread observations, or odds the player Mega Evolves. Related mirrors of the in-game ranked population are not independent observations. Do not renormalize, multiply, or blend these shares into the tournament sets."
+}

@@ -1,0 +1,202 @@
+{
+  "originalPriorSha256": "e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55",
+  "purgedPriorSha256": "138bd522a6d5b3b722d211e04c14c0ed62545c79f4121c78134c8bc2b9adba45",
+  "cutoffExclusive": "2026-12-12",
+  "priorEvents": 25,
+  "retainedEvents": 16,
+  "teams": {
+    "all": 1824,
+    "timeExcluded": 712,
+    "sixExcludedAfterTimeFilter": 13,
+    "retained": 1099
+  },
+  "distinctHeldoutSix": 13,
+  "acceptedRowComparison": [
+    {
+      "event": "vr-dec26",
+      "place": 1,
+      "exactTraining": 4,
+      "sixTraining": 15,
+      "matchingEvents": {
+        "6afff3f6e0b5cca158bb96d1": 2,
+        "6afff40aada8eea1c94ce8cc": 2
+      }
+    },
+    {
+      "event": "vr-dec26",
+      "place": 2,
+      "exactTraining": 2,
+      "sixTraining": 5,
+      "matchingEvents": {
+        "6b020ccde0b5cca158bbacdc": 1,
+        "6b16324a10f9412be58b7a34": 1
+      }
+    },
+    {
+      "event": "vr-dec26",
+      "place": 3,
+      "exactTraining": 13,
+      "sixTraining": 27,
+      "matchingEvents": {
+        "6afff3f6e0b5cca158bb96d1": 4,
+        "6afff40aada8eea1c94ce8cc": 2,
+        "6b020ccde0b5cca158bbacdc": 1,
+        "6b0698daada8eea1c94d233d": 2,
+        "6b16c9a913afd1a674545fdf": 1,
+        "6b17385210f9412be58b825a": 1,
+        "6b232b570b0fde77631dfa92": 1,
+        "6b240ad7d3a8bbad6366be01": 1
+      }
+    },
+    {
+      "event": "vr-dec26",
+      "place": 4,
+      "exactTraining": 1,
+      "sixTraining": 6,
+      "matchingEvents": {
+        "6b240ad7d3a8bbad6366be01": 1
+      }
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 1,
+      "exactTraining": 1,
+      "sixTraining": 1,
+      "matchingEvents": {
+        "6afff40aada8eea1c94ce8cc": 1
+      }
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 2,
+      "exactTraining": 1,
+      "sixTraining": 1,
+      "matchingEvents": {
+        "6afff40aada8eea1c94ce8cc": 1
+      }
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 3,
+      "exactTraining": 1,
+      "sixTraining": 6,
+      "matchingEvents": {
+        "6afff40aada8eea1c94ce8cc": 1
+      }
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 4,
+      "exactTraining": 5,
+      "sixTraining": 10,
+      "matchingEvents": {
+        "6afff40aada8eea1c94ce8cc": 3,
+        "6b232b570b0fde77631dfa92": 1,
+        "6b240ad7d3a8bbad6366be01": 1
+      }
+    },
+    {
+      "event": "vr-dec26",
+      "place": 5,
+      "exactTraining": 5,
+      "sixTraining": 10,
+      "matchingEvents": {
+        "6afff40aada8eea1c94ce8cc": 3,
+        "6b232b570b0fde77631dfa92": 1,
+        "6b240ad7d3a8bbad6366be01": 1
+      }
+    },
+    {
+      "event": "vr-dec26",
+      "place": 6,
+      "exactTraining": 1,
+      "sixTraining": 3,
+      "matchingEvents": {
+        "6afff3f6e0b5cca158bb96d1": 1
+      }
+    },
+    {
+      "event": "vr-dec26",
+      "place": 7,
+      "exactTraining": 0,
+      "sixTraining": 1,
+      "matchingEvents": {}
+    },
+    {
+      "event": "vr-dec26",
+      "place": 8,
+      "exactTraining": 1,
+      "sixTraining": 4,
+      "matchingEvents": {
+        "6b0698daada8eea1c94d233d": 1
+      }
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 5,
+      "exactTraining": 0,
+      "sixTraining": 3,
+      "matchingEvents": {}
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 6,
+      "exactTraining": 13,
+      "sixTraining": 27,
+      "matchingEvents": {
+        "6afff3f6e0b5cca158bb96d1": 4,
+        "6afff40aada8eea1c94ce8cc": 2,
+        "6b020ccde0b5cca158bbacdc": 1,
+        "6b0698daada8eea1c94d233d": 2,
+        "6b16c9a913afd1a674545fdf": 1,
+        "6b17385210f9412be58b825a": 1,
+        "6b232b570b0fde77631dfa92": 1,
+        "6b240ad7d3a8bbad6366be01": 1
+      }
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 7,
+      "exactTraining": 1,
+      "sixTraining": 3,
+      "matchingEvents": {
+        "6b240ad7d3a8bbad6366be01": 1
+      }
+    },
+    {
+      "event": "vr-dec26-2",
+      "place": 8,
+      "exactTraining": 0,
+      "sixTraining": 1,
+      "matchingEvents": {}
+    }
+  ],
+  "replicationIdenticalBuildToDiscovery": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+  ],
+  "identityClusterByRow": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "3",
+    "7",
+    "7",
+    "9",
+    "10",
+    "11",
+    "12",
+    "2",
+    "14",
+    "15"
+  ]
+}

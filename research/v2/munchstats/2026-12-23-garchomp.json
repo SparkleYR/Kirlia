@@ -1,0 +1,81 @@
+{
+  "schema": "kirlia.source-audit.marginals.v1",
+  "source": "MunchStats",
+  "source_url": "https://www.munchstats.com/champions/doubles/Garchomp",
+  "method_url": "https://www.munchstats.com/about/",
+  "population": "Pokémon Champions ranked in-game Doubles; not a tournament-only or top-ladder-only sample",
+  "upstream_population_id": "pokemon-champions:ingame-battle-data:doubles:M-9",
+  "observed_label": "[Champions] In-Game Doubles",
+  "season_context": "M-9",
+  "regulation_context": "M-D",
+  "season_source": "https://champions-news.pokemon-home.com/en/page/884.html",
+  "capture_timestamp_utc": "2026-12-23T14:05:00Z",
+  "read_date": "2026-12-24",
+  "aggregation_start_utc": null,
+  "denominator": null,
+  "species": "Garchomp",
+  "species_usage_rank": 11,
+  "species_usage_percent": null,
+  "units": "percent among Garchomp shown by the game for each category; item possession does not report actual transformations",
+  "joinable": false,
+  "point_order": [
+    "HP",
+    "Attack",
+    "Defense",
+    "Special Attack",
+    "Special Defense",
+    "Speed"
+  ],
+  "marginals_percent": {
+    "items": {
+      "Life Orb": 28.3,
+      "Garchompite Z": 27.8,
+      "Choice Scarf": 19.1,
+      "Assault Vest": 6.9,
+      "Choice Band": 4.3,
+      "Rocky Helmet": 2.7,
+      "Garchompite": 2.6,
+      "Sitrus Berry": 1.5,
+      "Focus Sash": 1.3,
+      "Haban Berry": 0.8
+    },
+    "moves": {
+      "Protect": 64,
+      "Dragon Claw": 63.3,
+      "Rock Slide": 61.7,
+      "Stomping Tantrum": 52.9,
+      "Earthquake": 37.6,
+      "Earth Power": 26.5,
+      "Power Gem": 21.6,
+      "Draco Meteor": 15.6,
+      "Poison Jab": 15.3,
+      "Dragon Pulse": 12.7
+    },
+    "natures": {
+      "Jolly": 37.1,
+      "Adamant": 32.5,
+      "Modest": 21.3,
+      "Timid": 5.8,
+      "Brave": 0.7,
+      "Impish": 0.4,
+      "Naive": 0.4,
+      "Careful": 0.4,
+      "Hasty": 0.3,
+      "Lonely": 0.2
+    },
+    "point_spreads_excerpt": {
+      "2/32/0/0/0/32": 32.9,
+      "2/0/0/32/0/32": 15.3,
+      "6/25/3/0/0/32": 3.9
+    },
+    "base_abilities": {
+      "Rough Skin": 97.1,
+      "Sand Veil": 2.9
+    }
+  },
+  "constraints": [
+    "Rounded, truncated display; not zero for omitted entries. Never normalize the displayed top items as if exhaustive.",
+    "The 6 stat-point fields in each listed spread belong together. Cross-category joins are not published.",
+    "No player/game records, confidence interval, deployment rate or individual hidden set can be recovered. This is not an independent sample of the same upstream screen from another site."
+  ]
+}
