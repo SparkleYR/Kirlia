@@ -1,0 +1,3069 @@
+{
+  "protocolSha": "6500266b48af8cbedcc1818d99402388583922711435f9501137c6c93f4825dc",
+  "beliefSha": "c29ceaac77af8d86231227ea9fae76f3925fed66a9ab9dea1eb38b8a08787748",
+  "campaigns": {
+    "jointCopyPurged": {
+      "testEvents": [
+        "6afff40aada8eea1c94ce8cc",
+        "6b240ad7d3a8bbad6366be01",
+        "6b232b570b0fde77631dfa92"
+      ],
+      "calEvents": [
+        "6afff3f6e0b5cca158bb96d1",
+        "6b0698daada8eea1c94d233d",
+        "6b16324a10f9412be58b7a34",
+        "6b1e01250b0fde77631dcba8"
+      ],
+      "counts": {
+        "train": 832,
+        "cal": 252,
+        "test": 275,
+        "removedTrain": 376,
+        "removedCal": 89
+      },
+      "cal": {
+        "wholeUnknown": 0.8333333333333334,
+        "memberUnknown": 0.3394530958265277,
+        "events": [
+          [
+            "6afff3f6e0b5cca158bb96d1",
+            {
+              "team": 0,
+              "nt": 75,
+              "member": 354,
+              "nm": 450
+            }
+          ],
+          [
+            "6b0698daada8eea1c94d233d",
+            {
+              "team": 0,
+              "nt": 61,
+              "member": 283,
+              "nm": 366
+            }
+          ],
+          [
+            "6b16324a10f9412be58b7a34",
+            {
+              "team": 0,
+              "nt": 45,
+              "member": 178,
+              "nm": 270
+            }
+          ],
+          [
+            "6b1e01250b0fde77631dcba8",
+            {
+              "team": 0,
+              "nt": 71,
+              "member": 317,
+              "nm": 426
+            }
+          ]
+        ]
+      },
+      "summary": {
+        "frequency": {
+          "p": 0.1773850211313635,
+          "logloss": 2.483128002128707,
+          "brier": 0.8427314955244245,
+          "credible90": 0.8431372549019608,
+          "unknown": 0.3394530958265211,
+          "actualUnknown": 0.22408963585434175,
+          "known": 0.7759103641456583,
+          "knownRecall": 0.7759103641456583,
+          "top3": 0.4803921568627451,
+          "top1": 0.28291316526610644,
+          "prefixes": 119,
+          "members": 714,
+          "knownCount": 554,
+          "falseRemoved": 0,
+          "orderPointCoverage": 1,
+          "comparablePoints": 554,
+          "pointN": 33,
+          "wholeUnknown": 0.9775910364145659,
+          "wholeLogloss": 0.024513822762212378,
+          "orderPrefixes": 0,
+          "latencyMs": {
+            "median": 1.396494999999959,
+            "p95": 7.675184000000172
+          },
+          "sixMatch": 16,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            },
+            {
+              "lo": 0.2,
+              "n": 714,
+              "predicted": 0.3394530958265211,
+              "observed": 0.22408963585434175
+            },
+            {
+              "lo": 0.4,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            },
+            {
+              "lo": 0.6,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            },
+            {
+              "lo": 0.8,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            }
+          ]
+        },
+        "reveals": {
+          "p": 0.1972797428664304,
+          "logloss": 2.405846299849955,
+          "brier": 0.855331298222691,
+          "credible90": 0.8431372549019608,
+          "unknown": 0.38780477283295905,
+          "actualUnknown": 0.22408963585434175,
+          "known": 0.7759103641456583,
+          "knownRecall": 0.7759103641456583,
+          "top3": 0.4831932773109244,
+          "top1": 0.2773109243697479,
+          "prefixes": 119,
+          "members": 714,
+          "knownCount": 554,
+          "falseRemoved": 0,
+          "orderPointCoverage": 1,
+          "comparablePoints": 554,
+          "pointN": 33,
+          "wholeUnknown": 0.9805433431745096,
+          "wholeLogloss": 0.02119027285544171,
+          "orderPrefixes": 0,
+          "latencyMs": {
+            "median": 2.0253629999999703,
+            "p95": 3.2064450000000306
+          },
+          "sixMatch": 16,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            },
+            {
+              "lo": 0.2,
+              "n": 635,
+              "predicted": 0.3443622322579713,
+              "observed": 0.2204724409448819
+            },
+            {
+              "lo": 0.4,
+              "n": 9,
+              "predicted": 0.5052256708098459,
+              "observed": 0
+            },
+            {
+              "lo": 0.6,
+              "n": 51,
+              "predicted": 0.6998907771858601,
+              "observed": 0.0784313725490196
+            },
+            {
+              "lo": 0.8,
+              "n": 19,
+              "predicted": 0.9463752444818097,
+              "observed": 0.8421052631578947
+            }
+          ]
+        },
+        "team": {
+          "p": 0.2120943549321805,
+          "logloss": 2.3036839547728474,
+          "brier": 0.8313538799271697,
+          "credible90": 0.8403361344537815,
+          "unknown": 0.38780477283295905,
+          "actualUnknown": 0.22408963585434175,
+          "known": 0.7759103641456583,
+          "knownRecall": 0.7759103641456583,
+          "top3": 0.5196078431372549,
+          "top1": 0.35294117647058826,
+          "prefixes": 119,
+          "members": 714,
+          "knownCount": 554,
+          "falseRemoved": 0,
+          "orderPointCoverage": 1,
+          "comparablePoints": 554,
+          "pointN": 33,
+          "wholeUnknown": 0.9805433431745096,
+          "wholeLogloss": 0.02119027285544171,
+          "orderPrefixes": 0,
+          "latencyMs": {
+            "median": 2.042554999999993,
+            "p95": 6.18216799999982
+          },
+          "sixMatch": 16,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            },
+            {
+              "lo": 0.2,
+              "n": 635,
+              "predicted": 0.3443622322579713,
+              "observed": 0.2204724409448819
+            },
+            {
+              "lo": 0.4,
+              "n": 9,
+              "predicted": 0.5052256708098459,
+              "observed": 0
+            },
+            {
+              "lo": 0.6,
+              "n": 51,
+              "predicted": 0.6998907771858601,
+              "observed": 0.0784313725490196
+            },
+            {
+              "lo": 0.8,
+              "n": 19,
+              "predicted": 0.9463752444818097,
+              "observed": 0.8421052631578947
+            }
+          ]
+        },
+        "order": {
+          "p": 0.2120943549321805,
+          "logloss": 2.3036839547728474,
+          "brier": 0.8313538799271697,
+          "credible90": 0.8403361344537815,
+          "unknown": 0.38780477283295905,
+          "actualUnknown": 0.22408963585434175,
+          "known": 0.7759103641456583,
+          "knownRecall": 0.7759103641456583,
+          "top3": 0.5196078431372549,
+          "top1": 0.35294117647058826,
+          "prefixes": 119,
+          "members": 714,
+          "knownCount": 554,
+          "falseRemoved": 0,
+          "orderPointCoverage": 1,
+          "comparablePoints": 554,
+          "pointN": 33,
+          "wholeUnknown": 0.9805433431745096,
+          "wholeLogloss": 0.02119027285544171,
+          "orderPrefixes": 0,
+          "latencyMs": {
+            "median": 2.08175899999992,
+            "p95": 5.522070999999869
+          },
+          "sixMatch": 16,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            },
+            {
+              "lo": 0.2,
+              "n": 635,
+              "predicted": 0.3443622322579713,
+              "observed": 0.2204724409448819
+            },
+            {
+              "lo": 0.4,
+              "n": 9,
+              "predicted": 0.5052256708098459,
+              "observed": 0
+            },
+            {
+              "lo": 0.6,
+              "n": 51,
+              "predicted": 0.6998907771858601,
+              "observed": 0.0784313725490196
+            },
+            {
+              "lo": 0.8,
+              "n": 19,
+              "predicted": 0.9463752444818097,
+              "observed": 0.8421052631578947
+            }
+          ]
+        }
+      },
+      "perEvent": {
+        "6afff40aada8eea1c94ce8cc": {
+          "frequency": {
+            "p": 0.1647938145272868,
+            "logloss": 2.557324538352362,
+            "brier": 0.8528863949983934,
+            "credible90": 0.8148148148148148,
+            "unknown": 0.3394530958265278,
+            "actualUnknown": 0.18518518518518517,
+            "known": 0.8148148148148148,
+            "knownRecall": 0.8148148148148148,
+            "top3": 0.48148148148148145,
+            "top1": 0.24074074074074073,
+            "prefixes": 36,
+            "members": 216,
+            "knownCount": 176,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 176,
+            "pointN": 33,
+            "wholeUnknown": 0.925925925925926,
+            "wholeLogloss": 0.08103180301953536,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.4520899999999983,
+              "p95": 10.873824000000013
+            },
+            "sixMatch": 16,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 216,
+                "predicted": 0.3394530958265278,
+                "observed": 0.18518518518518517
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "reveals": {
+            "p": 0.17941353322141051,
+            "logloss": 2.4839467275467135,
+            "brier": 0.8727870259079393,
+            "credible90": 0.8148148148148148,
+            "unknown": 0.3861470615776085,
+            "actualUnknown": 0.18518518518518517,
+            "known": 0.8148148148148148,
+            "knownRecall": 0.8148148148148148,
+            "top3": 0.46296296296296297,
+            "top1": 0.25925925925925924,
+            "prefixes": 36,
+            "members": 216,
+            "knownCount": 176,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 176,
+            "pointN": 33,
+            "wholeUnknown": 0.9356849399379623,
+            "wholeLogloss": 0.07004562416104343,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 2.1377729999999247,
+              "p95": 3.2509880000000067
+            },
+            "sixMatch": 16,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 191,
+                "predicted": 0.34526942760377166,
+                "observed": 0.18848167539267016
+              },
+              {
+                "lo": 0.4,
+                "n": 9,
+                "predicted": 0.5052256708098459,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 12,
+                "predicted": 0.76885248836247,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 4,
+                "predicted": 0.9220109327011992,
+                "observed": 1
+              }
+            ]
+          },
+          "team": {
+            "p": 0.22838405643875154,
+            "logloss": 2.1462434202085006,
+            "brier": 0.7935283376532977,
+            "credible90": 0.8055555555555556,
+            "unknown": 0.3861470615776085,
+            "actualUnknown": 0.18518518518518517,
+            "known": 0.8148148148148148,
+            "knownRecall": 0.8148148148148148,
+            "top3": 0.5833333333333334,
+            "top1": 0.5092592592592593,
+            "prefixes": 36,
+            "members": 216,
+            "knownCount": 176,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 176,
+            "pointN": 33,
+            "wholeUnknown": 0.9356849399379623,
+            "wholeLogloss": 0.07004562416104343,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 2.53550899999982,
+              "p95": 8.345189000000119
+            },
+            "sixMatch": 16,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 191,
+                "predicted": 0.34526942760377166,
+                "observed": 0.18848167539267016
+              },
+              {
+                "lo": 0.4,
+                "n": 9,
+                "predicted": 0.5052256708098459,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 12,
+                "predicted": 0.76885248836247,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 4,
+                "predicted": 0.9220109327011992,
+                "observed": 1
+              }
+            ]
+          },
+          "order": {
+            "p": 0.22838405643875154,
+            "logloss": 2.1462434202085006,
+            "brier": 0.7935283376532977,
+            "credible90": 0.8055555555555556,
+            "unknown": 0.3861470615776085,
+            "actualUnknown": 0.18518518518518517,
+            "known": 0.8148148148148148,
+            "knownRecall": 0.8148148148148148,
+            "top3": 0.5833333333333334,
+            "top1": 0.5092592592592593,
+            "prefixes": 36,
+            "members": 216,
+            "knownCount": 176,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 176,
+            "pointN": 33,
+            "wholeUnknown": 0.9356849399379623,
+            "wholeLogloss": 0.07004562416104343,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 2.298823999999968,
+              "p95": 6.965915999999879
+            },
+            "sixMatch": 16,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 191,
+                "predicted": 0.34526942760377166,
+                "observed": 0.18848167539267016
+              },
+              {
+                "lo": 0.4,
+                "n": 9,
+                "predicted": 0.5052256708098459,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 12,
+                "predicted": 0.76885248836247,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 4,
+                "predicted": 0.9220109327011992,
+                "observed": 1
+              }
+            ]
+          }
+        },
+        "6b240ad7d3a8bbad6366be01": {
+          "frequency": {
+            "p": 0.21199245187445973,
+            "logloss": 2.2319956045869445,
+            "brier": 0.7856093179724805,
+            "credible90": 0.9,
+            "unknown": 0.3394530958265278,
+            "actualUnknown": 0.4,
+            "known": 0.6,
+            "knownRecall": 0.6,
+            "top3": 0.4,
+            "top1": 0.26666666666666666,
+            "prefixes": 40,
+            "members": 240,
+            "knownCount": 144,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 144,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.4372110000003886,
+              "p95": 3.7139459999998508
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 240,
+                "predicted": 0.3394530958265278,
+                "observed": 0.4
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "reveals": {
+            "p": 0.23716994173891848,
+            "logloss": 2.1764944637510775,
+            "brier": 0.7758258086159208,
+            "credible90": 0.9,
+            "unknown": 0.37182820749163903,
+            "actualUnknown": 0.4,
+            "known": 0.6,
+            "knownRecall": 0.6,
+            "top3": 0.4083333333333333,
+            "top1": 0.26666666666666666,
+            "prefixes": 40,
+            "members": 240,
+            "knownCount": 144,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 144,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 2.0531850000002123,
+              "p95": 2.5817149999998037
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 226,
+                "predicted": 0.34127372165998227,
+                "observed": 0.37168141592920356
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 4,
+                "predicted": 0.6033130101490762,
+                "observed": 1
+              },
+              {
+                "lo": 0.8,
+                "n": 10,
+                "predicted": 0.9697656662241053,
+                "observed": 0.8
+              }
+            ]
+          },
+          "team": {
+            "p": 0.23716994173891848,
+            "logloss": 2.1764944637510775,
+            "brier": 0.7758258086159208,
+            "credible90": 0.9,
+            "unknown": 0.37182820749163903,
+            "actualUnknown": 0.4,
+            "known": 0.6,
+            "knownRecall": 0.6,
+            "top3": 0.4083333333333333,
+            "top1": 0.26666666666666666,
+            "prefixes": 40,
+            "members": 240,
+            "knownCount": 144,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 144,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.9847070000000713,
+              "p95": 3.109632999999576
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 226,
+                "predicted": 0.34127372165998227,
+                "observed": 0.37168141592920356
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 4,
+                "predicted": 0.6033130101490762,
+                "observed": 1
+              },
+              {
+                "lo": 0.8,
+                "n": 10,
+                "predicted": 0.9697656662241053,
+                "observed": 0.8
+              }
+            ]
+          },
+          "order": {
+            "p": 0.23716994173891848,
+            "logloss": 2.1764944637510775,
+            "brier": 0.7758258086159208,
+            "credible90": 0.9,
+            "unknown": 0.37182820749163903,
+            "actualUnknown": 0.4,
+            "known": 0.6,
+            "knownRecall": 0.6,
+            "top3": 0.4083333333333333,
+            "top1": 0.26666666666666666,
+            "prefixes": 40,
+            "members": 240,
+            "knownCount": 144,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 144,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.9727649999999812,
+              "p95": 3.293257000000267
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 226,
+                "predicted": 0.34127372165998227,
+                "observed": 0.37168141592920356
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 4,
+                "predicted": 0.6033130101490762,
+                "observed": 1
+              },
+              {
+                "lo": 0.8,
+                "n": 10,
+                "predicted": 0.9697656662241053,
+                "observed": 0.8
+              }
+            ]
+          }
+        },
+        "6b232b570b0fde77631dfa92": {
+          "frequency": {
+            "p": 0.1557335375970106,
+            "logloss": 2.654621504398907,
+            "brier": 0.8873666285712803,
+            "credible90": 0.813953488372093,
+            "unknown": 0.3394530958265278,
+            "actualUnknown": 0.09302325581395349,
+            "known": 0.9069767441860465,
+            "knownRecall": 0.9069767441860465,
+            "top3": 0.5542635658914729,
+            "top1": 0.3333333333333333,
+            "prefixes": 43,
+            "members": 258,
+            "knownCount": 234,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 234,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.237898999999743,
+              "p95": 2.640385000000151
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 258,
+                "predicted": 0.3394530958265278,
+                "observed": 0.09302325581395349
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "reveals": {
+            "p": 0.1751303380366888,
+            "logloss": 2.5538104404748454,
+            "brier": 0.9146757956087843,
+            "credible90": 0.813953488372093,
+            "unknown": 0.40405454536425967,
+            "actualUnknown": 0.09302325581395349,
+            "known": 0.9069767441860465,
+            "knownRecall": 0.9069767441860465,
+            "top3": 0.5697674418604651,
+            "top1": 0.3023255813953488,
+            "prefixes": 43,
+            "members": 258,
+            "knownCount": 234,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 234,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.5127929999998742,
+              "p95": 2.3995230000000447
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 218,
+                "predicted": 0.3467692464052182,
+                "observed": 0.09174311926605505
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 35,
+                "predicted": 0.6872842210152262,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 5,
+                "predicted": 0.919085850421707,
+                "observed": 0.8
+              }
+            ]
+          },
+          "team": {
+            "p": 0.1751303380366888,
+            "logloss": 2.5538104404748454,
+            "brier": 0.9146757956087843,
+            "credible90": 0.813953488372093,
+            "unknown": 0.40405454536425967,
+            "actualUnknown": 0.09302325581395349,
+            "known": 0.9069767441860465,
+            "knownRecall": 0.9069767441860465,
+            "top3": 0.5697674418604651,
+            "top1": 0.3023255813953488,
+            "prefixes": 43,
+            "members": 258,
+            "knownCount": 234,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 234,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.7765560000002552,
+              "p95": 3.139610000000175
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 218,
+                "predicted": 0.3467692464052182,
+                "observed": 0.09174311926605505
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 35,
+                "predicted": 0.6872842210152262,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 5,
+                "predicted": 0.919085850421707,
+                "observed": 0.8
+              }
+            ]
+          },
+          "order": {
+            "p": 0.1751303380366888,
+            "logloss": 2.5538104404748454,
+            "brier": 0.9146757956087843,
+            "credible90": 0.813953488372093,
+            "unknown": 0.40405454536425967,
+            "actualUnknown": 0.09302325581395349,
+            "known": 0.9069767441860465,
+            "knownRecall": 0.9069767441860465,
+            "top3": 0.5697674418604651,
+            "top1": 0.3023255813953488,
+            "prefixes": 43,
+            "members": 258,
+            "knownCount": 234,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 234,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.9254759999998896,
+              "p95": 3.7166809999998804
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 218,
+                "predicted": 0.3467692464052182,
+                "observed": 0.09174311926605505
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 35,
+                "predicted": 0.6872842210152262,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 5,
+                "predicted": 0.919085850421707,
+                "observed": 0.8
+              }
+            ]
+          }
+        }
+      },
+      "matchedSix": {
+        "frequency": {
+          "matched": {
+            "p": 0.14774475314052835,
+            "logloss": 2.2661954409955265,
+            "brier": 0.8926145159851285,
+            "credible90": 1,
+            "unknown": 0.3394530958265278,
+            "actualUnknown": 0,
+            "known": 1,
+            "knownRecall": 1,
+            "top3": 0.6666666666666666,
+            "top1": 0.3333333333333333,
+            "prefixes": 16,
+            "members": 96,
+            "knownCount": 96,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 96,
+            "pointN": 33,
+            "wholeUnknown": 0.8333333333333335,
+            "wholeLogloss": 0.18232155679395456,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.2913579999999456,
+              "p95": 10.873824000000013
+            },
+            "sixMatch": 16,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 96,
+                "predicted": 0.3394530958265278,
+                "observed": 0
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "unmatched": {
+            "p": 0.181989334605668,
+            "logloss": 2.5168262640523063,
+            "brier": 0.83498267681208,
+            "credible90": 0.8187702265372169,
+            "unknown": 0.3394530958265223,
+            "actualUnknown": 0.2588996763754045,
+            "known": 0.7411003236245954,
+            "knownRecall": 0.7411003236245954,
+            "top3": 0.45145631067961167,
+            "top1": 0.2750809061488673,
+            "prefixes": 103,
+            "members": 618,
+            "knownCount": 458,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 458,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.396494999999959,
+              "p95": 6.1980980000003
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 618,
+                "predicted": 0.3394530958265223,
+                "observed": 0.2588996763754045
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          }
+        },
+        "reveals": {
+          "matched": {
+            "p": 0.1428186891360269,
+            "logloss": 2.2896042539491748,
+            "brier": 0.9266551362472795,
+            "credible90": 1,
+            "unknown": 0.36631486473630487,
+            "actualUnknown": 0,
+            "known": 1,
+            "knownRecall": 1,
+            "top3": 0.7083333333333334,
+            "top1": 0.375,
+            "prefixes": 16,
+            "members": 96,
+            "knownCount": 96,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 96,
+            "pointN": 33,
+            "wholeUnknown": 0.8552911148604152,
+            "wholeLogloss": 0.15760265436234772,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 2.0253629999999703,
+              "p95": 4.653122999999823
+            },
+            "sixMatch": 16,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 90,
+                "predicted": 0.3446786874912761,
+                "observed": 0
+              },
+              {
+                "lo": 0.4,
+                "n": 2,
+                "predicted": 0.5741995330097891,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 4,
+                "predicted": 0.7491865186127121,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "unmatched": {
+            "p": 0.20573971237794939,
+            "logloss": 2.4239033166889037,
+            "brier": 0.8442518670732423,
+            "credible90": 0.8187702265372169,
+            "unknown": 0.39114301098389714,
+            "actualUnknown": 0.2588996763754045,
+            "known": 0.7411003236245954,
+            "knownRecall": 0.7411003236245954,
+            "top3": 0.4482200647249191,
+            "top1": 0.2621359223300971,
+            "prefixes": 103,
+            "members": 618,
+            "knownCount": 458,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 458,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 2.0173979999999574,
+              "p95": 2.889951999999994
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 545,
+                "predicted": 0.34430997359559207,
+                "observed": 0.25688073394495414
+              },
+              {
+                "lo": 0.4,
+                "n": 7,
+                "predicted": 0.48551885303843373,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 47,
+                "predicted": 0.6956953949367665,
+                "observed": 0.0851063829787234
+              },
+              {
+                "lo": 0.8,
+                "n": 19,
+                "predicted": 0.9463752444818097,
+                "observed": 0.8421052631578947
+              }
+            ]
+          }
+        },
+        "team": {
+          "matched": {
+            "p": 0.25300236637504436,
+            "logloss": 1.529771812438198,
+            "brier": 0.7483230876743351,
+            "credible90": 0.9791666666666666,
+            "unknown": 0.36631486473630487,
+            "actualUnknown": 0,
+            "known": 1,
+            "knownRecall": 1,
+            "top3": 0.9791666666666666,
+            "top1": 0.9375,
+            "prefixes": 16,
+            "members": 96,
+            "knownCount": 96,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 96,
+            "pointN": 33,
+            "wholeUnknown": 0.8552911148604152,
+            "wholeLogloss": 0.15760265436234772,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 2.93100000000004,
+              "p95": 8.719530000000077
+            },
+            "sixMatch": 16,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 90,
+                "predicted": 0.3446786874912761,
+                "observed": 0
+              },
+              {
+                "lo": 0.4,
+                "n": 2,
+                "predicted": 0.5741995330097891,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 4,
+                "predicted": 0.7491865186127121,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "unmatched": {
+            "p": 0.20573971237794939,
+            "logloss": 2.4239033166889037,
+            "brier": 0.8442518670732423,
+            "credible90": 0.8187702265372169,
+            "unknown": 0.39114301098389714,
+            "actualUnknown": 0.2588996763754045,
+            "known": 0.7411003236245954,
+            "knownRecall": 0.7411003236245954,
+            "top3": 0.4482200647249191,
+            "top1": 0.2621359223300971,
+            "prefixes": 103,
+            "members": 618,
+            "knownCount": 458,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 458,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.9813810000000558,
+              "p95": 3.3242549999999937
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 545,
+                "predicted": 0.34430997359559207,
+                "observed": 0.25688073394495414
+              },
+              {
+                "lo": 0.4,
+                "n": 7,
+                "predicted": 0.48551885303843373,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 47,
+                "predicted": 0.6956953949367665,
+                "observed": 0.0851063829787234
+              },
+              {
+                "lo": 0.8,
+                "n": 19,
+                "predicted": 0.9463752444818097,
+                "observed": 0.8421052631578947
+              }
+            ]
+          }
+        },
+        "order": {
+          "matched": {
+            "p": 0.25300236637504436,
+            "logloss": 1.529771812438198,
+            "brier": 0.7483230876743351,
+            "credible90": 0.9791666666666666,
+            "unknown": 0.36631486473630487,
+            "actualUnknown": 0,
+            "known": 1,
+            "knownRecall": 1,
+            "top3": 0.9791666666666666,
+            "top1": 0.9375,
+            "prefixes": 16,
+            "members": 96,
+            "knownCount": 96,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 96,
+            "pointN": 33,
+            "wholeUnknown": 0.8552911148604152,
+            "wholeLogloss": 0.15760265436234772,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 2.4656680000000506,
+              "p95": 6.17465900000002
+            },
+            "sixMatch": 16,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 90,
+                "predicted": 0.3446786874912761,
+                "observed": 0
+              },
+              {
+                "lo": 0.4,
+                "n": 2,
+                "predicted": 0.5741995330097891,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 4,
+                "predicted": 0.7491865186127121,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "unmatched": {
+            "p": 0.20573971237794939,
+            "logloss": 2.4239033166889037,
+            "brier": 0.8442518670732423,
+            "credible90": 0.8187702265372169,
+            "unknown": 0.39114301098389714,
+            "actualUnknown": 0.2588996763754045,
+            "known": 0.7411003236245954,
+            "knownRecall": 0.7411003236245954,
+            "top3": 0.4482200647249191,
+            "top1": 0.2621359223300971,
+            "prefixes": 103,
+            "members": 618,
+            "knownCount": 458,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 458,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 2.0405319999999847,
+              "p95": 4.621836000000258
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 545,
+                "predicted": 0.34430997359559207,
+                "observed": 0.25688073394495414
+              },
+              {
+                "lo": 0.4,
+                "n": 7,
+                "predicted": 0.48551885303843373,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 47,
+                "predicted": 0.6956953949367665,
+                "observed": 0.0851063829787234
+              },
+              {
+                "lo": 0.8,
+                "n": 19,
+                "predicted": 0.9463752444818097,
+                "observed": 0.8421052631578947
+              }
+            ]
+          }
+        }
+      },
+      "leaveOne": [
+        {
+          "omitted": "6afff40aada8eea1c94ce8cc",
+          "diff": 0
+        },
+        {
+          "omitted": "6b240ad7d3a8bbad6366be01",
+          "diff": -0.16885165366910648
+        },
+        {
+          "omitted": "6b232b570b0fde77631dfa92",
+          "diff": -0.16885165366910648
+        }
+      ],
+      "falseOrder": [],
+      "orderActualPointRemoved": [],
+      "groupOverlap": {
+        "sameSixPrefixes": 16,
+        "nearFiveOrSixJointSetsPrefixes": 16,
+        "affectedDistinctAccounts": 1,
+        "ambiguousPrefixes": 0
+      },
+      "eventMacroLoss": {
+        "frequency": 2.4813138824460714,
+        "reveals": 2.4047505439242123,
+        "team": 2.2921827748114745,
+        "order": 2.2921827748114745
+      }
+    },
+    "strictSix": {
+      "testEvents": [
+        "6afff40aada8eea1c94ce8cc",
+        "6b240ad7d3a8bbad6366be01",
+        "6b232b570b0fde77631dfa92"
+      ],
+      "calEvents": [
+        "6afff3f6e0b5cca158bb96d1",
+        "6b0698daada8eea1c94d233d",
+        "6b16324a10f9412be58b7a34",
+        "6b1e01250b0fde77631dcba8"
+      ],
+      "counts": {
+        "train": 612,
+        "cal": 192,
+        "test": 275,
+        "removedTrain": 596,
+        "removedCal": 149
+      },
+      "cal": {
+        "wholeUnknown": 0.8333333333333334,
+        "memberUnknown": 0.37471244536461934,
+        "events": [
+          [
+            "6afff3f6e0b5cca158bb96d1",
+            {
+              "team": 0,
+              "nt": 51,
+              "member": 221,
+              "nm": 306
+            }
+          ],
+          [
+            "6b0698daada8eea1c94d233d",
+            {
+              "team": 0,
+              "nt": 46,
+              "member": 202,
+              "nm": 276
+            }
+          ],
+          [
+            "6b16324a10f9412be58b7a34",
+            {
+              "team": 0,
+              "nt": 42,
+              "member": 159,
+              "nm": 252
+            }
+          ],
+          [
+            "6b1e01250b0fde77631dcba8",
+            {
+              "team": 0,
+              "nt": 53,
+              "member": 212,
+              "nm": 318
+            }
+          ]
+        ]
+      },
+      "summary": {
+        "frequency": {
+          "p": 0.18563154620134617,
+          "logloss": 2.368892106712225,
+          "brier": 0.8357635203069854,
+          "credible90": 0.9103641456582633,
+          "unknown": 0.3747124453646206,
+          "actualUnknown": 0.25770308123249297,
+          "known": 0.742296918767507,
+          "knownRecall": 0.742296918767507,
+          "top3": 0.5140056022408963,
+          "top1": 0.28291316526610644,
+          "prefixes": 119,
+          "members": 714,
+          "knownCount": 530,
+          "falseRemoved": 0,
+          "orderPointCoverage": 1,
+          "comparablePoints": 530,
+          "pointN": 33,
+          "wholeUnknown": 1,
+          "wholeLogloss": 0,
+          "orderPrefixes": 0,
+          "latencyMs": {
+            "median": 0.8988129999997909,
+            "p95": 4.76698800000031
+          },
+          "sixMatch": 0,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            },
+            {
+              "lo": 0.2,
+              "n": 714,
+              "predicted": 0.3747124453646206,
+              "observed": 0.25770308123249297
+            },
+            {
+              "lo": 0.4,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            },
+            {
+              "lo": 0.6,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            },
+            {
+              "lo": 0.8,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            }
+          ]
+        },
+        "reveals": {
+          "p": 0.2133041309477464,
+          "logloss": 2.3057622208841764,
+          "brier": 0.8371550462546896,
+          "credible90": 0.876750700280112,
+          "unknown": 0.42386248083729966,
+          "actualUnknown": 0.25770308123249297,
+          "known": 0.742296918767507,
+          "knownRecall": 0.742296918767507,
+          "top3": 0.5168067226890757,
+          "top1": 0.28851540616246496,
+          "prefixes": 119,
+          "members": 714,
+          "knownCount": 530,
+          "falseRemoved": 0,
+          "orderPointCoverage": 1,
+          "comparablePoints": 530,
+          "pointN": 33,
+          "wholeUnknown": 1,
+          "wholeLogloss": 0,
+          "orderPrefixes": 0,
+          "latencyMs": {
+            "median": 1.254530000000159,
+            "p95": 3.9933179999998174
+          },
+          "sixMatch": 0,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            },
+            {
+              "lo": 0.2,
+              "n": 579,
+              "predicted": 0.3768199461060095,
+              "observed": 0.23488773747841105
+            },
+            {
+              "lo": 0.4,
+              "n": 63,
+              "predicted": 0.426713585660294,
+              "observed": 0.19047619047619047
+            },
+            {
+              "lo": 0.6,
+              "n": 45,
+              "predicted": 0.7224047851220514,
+              "observed": 0.4444444444444444
+            },
+            {
+              "lo": 0.8,
+              "n": 27,
+              "predicted": 0.928440418346805,
+              "observed": 0.5925925925925926
+            }
+          ]
+        },
+        "team": {
+          "p": 0.2133041309477464,
+          "logloss": 2.3057622208841764,
+          "brier": 0.8371550462546896,
+          "credible90": 0.876750700280112,
+          "unknown": 0.42386248083729966,
+          "actualUnknown": 0.25770308123249297,
+          "known": 0.742296918767507,
+          "knownRecall": 0.742296918767507,
+          "top3": 0.5168067226890757,
+          "top1": 0.28851540616246496,
+          "prefixes": 119,
+          "members": 714,
+          "knownCount": 530,
+          "falseRemoved": 0,
+          "orderPointCoverage": 1,
+          "comparablePoints": 530,
+          "pointN": 33,
+          "wholeUnknown": 1,
+          "wholeLogloss": 0,
+          "orderPrefixes": 0,
+          "latencyMs": {
+            "median": 1.2902260000000751,
+            "p95": 3.369320000000698
+          },
+          "sixMatch": 0,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            },
+            {
+              "lo": 0.2,
+              "n": 579,
+              "predicted": 0.3768199461060095,
+              "observed": 0.23488773747841105
+            },
+            {
+              "lo": 0.4,
+              "n": 63,
+              "predicted": 0.426713585660294,
+              "observed": 0.19047619047619047
+            },
+            {
+              "lo": 0.6,
+              "n": 45,
+              "predicted": 0.7224047851220514,
+              "observed": 0.4444444444444444
+            },
+            {
+              "lo": 0.8,
+              "n": 27,
+              "predicted": 0.928440418346805,
+              "observed": 0.5925925925925926
+            }
+          ]
+        },
+        "order": {
+          "p": 0.2133041309477464,
+          "logloss": 2.3057622208841764,
+          "brier": 0.8371550462546896,
+          "credible90": 0.876750700280112,
+          "unknown": 0.42386248083729966,
+          "actualUnknown": 0.25770308123249297,
+          "known": 0.742296918767507,
+          "knownRecall": 0.742296918767507,
+          "top3": 0.5168067226890757,
+          "top1": 0.28851540616246496,
+          "prefixes": 119,
+          "members": 714,
+          "knownCount": 530,
+          "falseRemoved": 0,
+          "orderPointCoverage": 1,
+          "comparablePoints": 530,
+          "pointN": 33,
+          "wholeUnknown": 1,
+          "wholeLogloss": 0,
+          "orderPrefixes": 0,
+          "latencyMs": {
+            "median": 1.2498610000002373,
+            "p95": 3.0494210000006206
+          },
+          "sixMatch": 0,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 0,
+              "predicted": 0,
+              "observed": 0
+            },
+            {
+              "lo": 0.2,
+              "n": 579,
+              "predicted": 0.3768199461060095,
+              "observed": 0.23488773747841105
+            },
+            {
+              "lo": 0.4,
+              "n": 63,
+              "predicted": 0.426713585660294,
+              "observed": 0.19047619047619047
+            },
+            {
+              "lo": 0.6,
+              "n": 45,
+              "predicted": 0.7224047851220514,
+              "observed": 0.4444444444444444
+            },
+            {
+              "lo": 0.8,
+              "n": 27,
+              "predicted": 0.928440418346805,
+              "observed": 0.5925925925925926
+            }
+          ]
+        }
+      },
+      "perEvent": {
+        "6afff40aada8eea1c94ce8cc": {
+          "frequency": {
+            "p": 0.15010441822796086,
+            "logloss": 2.5992868221932346,
+            "brier": 0.892010800894682,
+            "credible90": 0.8148148148148148,
+            "unknown": 0.3747124453646209,
+            "actualUnknown": 0.18518518518518517,
+            "known": 0.8148148148148148,
+            "knownRecall": 0.8148148148148148,
+            "top3": 0.48148148148148145,
+            "top1": 0.24074074074074073,
+            "prefixes": 36,
+            "members": 216,
+            "knownCount": 176,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 176,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 0.9093429999998079,
+              "p95": 4.76698800000031
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 216,
+                "predicted": 0.3747124453646209,
+                "observed": 0.18518518518518517
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "reveals": {
+            "p": 0.1666933929186831,
+            "logloss": 2.5262486280077665,
+            "brier": 0.9164671121371877,
+            "credible90": 0.8148148148148148,
+            "unknown": 0.42421073645257806,
+            "actualUnknown": 0.18518518518518517,
+            "known": 0.8148148148148148,
+            "knownRecall": 0.8148148148148148,
+            "top3": 0.5555555555555556,
+            "top1": 0.2962962962962963,
+            "prefixes": 36,
+            "members": 216,
+            "knownCount": 176,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 176,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.4857130000000325,
+              "p95": 2.6643999999996595
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 171,
+                "predicted": 0.3769711433940342,
+                "observed": 0.14035087719298245
+              },
+              {
+                "lo": 0.4,
+                "n": 27,
+                "predicted": 0.44443750051229564,
+                "observed": 0.4444444444444444
+              },
+              {
+                "lo": 0.6,
+                "n": 6,
+                "predicted": 0.7260570181215643,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 12,
+                "predicted": 0.9009415775679636,
+                "observed": 0.3333333333333333
+              }
+            ]
+          },
+          "team": {
+            "p": 0.1666933929186831,
+            "logloss": 2.5262486280077665,
+            "brier": 0.9164671121371877,
+            "credible90": 0.8148148148148148,
+            "unknown": 0.42421073645257806,
+            "actualUnknown": 0.18518518518518517,
+            "known": 0.8148148148148148,
+            "knownRecall": 0.8148148148148148,
+            "top3": 0.5555555555555556,
+            "top1": 0.2962962962962963,
+            "prefixes": 36,
+            "members": 216,
+            "knownCount": 176,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 176,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.4940269999997327,
+              "p95": 4.907489999999598
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 171,
+                "predicted": 0.3769711433940342,
+                "observed": 0.14035087719298245
+              },
+              {
+                "lo": 0.4,
+                "n": 27,
+                "predicted": 0.44443750051229564,
+                "observed": 0.4444444444444444
+              },
+              {
+                "lo": 0.6,
+                "n": 6,
+                "predicted": 0.7260570181215643,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 12,
+                "predicted": 0.9009415775679636,
+                "observed": 0.3333333333333333
+              }
+            ]
+          },
+          "order": {
+            "p": 0.1666933929186831,
+            "logloss": 2.5262486280077665,
+            "brier": 0.9164671121371877,
+            "credible90": 0.8148148148148148,
+            "unknown": 0.42421073645257806,
+            "actualUnknown": 0.18518518518518517,
+            "known": 0.8148148148148148,
+            "knownRecall": 0.8148148148148148,
+            "top3": 0.5555555555555556,
+            "top1": 0.2962962962962963,
+            "prefixes": 36,
+            "members": 216,
+            "knownCount": 176,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 176,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.4341360000003078,
+              "p95": 2.5792499999997744
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 171,
+                "predicted": 0.3769711433940342,
+                "observed": 0.14035087719298245
+              },
+              {
+                "lo": 0.4,
+                "n": 27,
+                "predicted": 0.44443750051229564,
+                "observed": 0.4444444444444444
+              },
+              {
+                "lo": 0.6,
+                "n": 6,
+                "predicted": 0.7260570181215643,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 12,
+                "predicted": 0.9009415775679636,
+                "observed": 0.3333333333333333
+              }
+            ]
+          }
+        },
+        "6b240ad7d3a8bbad6366be01": {
+          "frequency": {
+            "p": 0.22078809114523257,
+            "logloss": 2.187933303957587,
+            "brier": 0.775568281698764,
+            "credible90": 0.9,
+            "unknown": 0.37471244536462106,
+            "actualUnknown": 0.4,
+            "known": 0.6,
+            "knownRecall": 0.6,
+            "top3": 0.4,
+            "top1": 0.26666666666666666,
+            "prefixes": 40,
+            "members": 240,
+            "knownCount": 144,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 144,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 0.668601999999737,
+              "p95": 1.2689970000001267
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 240,
+                "predicted": 0.37471244536462106,
+                "observed": 0.4
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "reveals": {
+            "p": 0.24500312723063347,
+            "logloss": 2.1415607037376536,
+            "brier": 0.7693680873812578,
+            "credible90": 0.9,
+            "unknown": 0.407074812807383,
+            "actualUnknown": 0.4,
+            "known": 0.6,
+            "knownRecall": 0.6,
+            "top3": 0.4083333333333333,
+            "top1": 0.26666666666666666,
+            "prefixes": 40,
+            "members": 240,
+            "knownCount": 144,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 144,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 0.9845139999997627,
+              "p95": 1.7682420000001002
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 218,
+                "predicted": 0.37581667639951566,
+                "observed": 0.3853211009174312
+              },
+              {
+                "lo": 0.4,
+                "n": 8,
+                "predicted": 0.4116317870644418,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 4,
+                "predicted": 0.6791221845210874,
+                "observed": 1
+              },
+              {
+                "lo": 0.8,
+                "n": 10,
+                "predicted": 0.976037658407759,
+                "observed": 0.8
+              }
+            ]
+          },
+          "team": {
+            "p": 0.24500312723063347,
+            "logloss": 2.1415607037376536,
+            "brier": 0.7693680873812578,
+            "credible90": 0.9,
+            "unknown": 0.407074812807383,
+            "actualUnknown": 0.4,
+            "known": 0.6,
+            "knownRecall": 0.6,
+            "top3": 0.4083333333333333,
+            "top1": 0.26666666666666666,
+            "prefixes": 40,
+            "members": 240,
+            "knownCount": 144,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 144,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.0429330000006303,
+              "p95": 1.974207999999635
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 218,
+                "predicted": 0.37581667639951566,
+                "observed": 0.3853211009174312
+              },
+              {
+                "lo": 0.4,
+                "n": 8,
+                "predicted": 0.4116317870644418,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 4,
+                "predicted": 0.6791221845210874,
+                "observed": 1
+              },
+              {
+                "lo": 0.8,
+                "n": 10,
+                "predicted": 0.976037658407759,
+                "observed": 0.8
+              }
+            ]
+          },
+          "order": {
+            "p": 0.24500312723063347,
+            "logloss": 2.1415607037376536,
+            "brier": 0.7693680873812578,
+            "credible90": 0.9,
+            "unknown": 0.407074812807383,
+            "actualUnknown": 0.4,
+            "known": 0.6,
+            "knownRecall": 0.6,
+            "top3": 0.4083333333333333,
+            "top1": 0.26666666666666666,
+            "prefixes": 40,
+            "members": 240,
+            "knownCount": 144,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 144,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.0522399999999834,
+              "p95": 1.8557249999994383
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 218,
+                "predicted": 0.37581667639951566,
+                "observed": 0.3853211009174312
+              },
+              {
+                "lo": 0.4,
+                "n": 8,
+                "predicted": 0.4116317870644418,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 4,
+                "predicted": 0.6791221845210874,
+                "observed": 1
+              },
+              {
+                "lo": 0.8,
+                "n": 10,
+                "predicted": 0.976037658407759,
+                "observed": 0.8
+              }
+            ]
+          }
+        },
+        "6b232b570b0fde77631dfa92": {
+          "frequency": {
+            "p": 0.1826714254870754,
+            "logloss": 2.3443372777091738,
+            "brier": 0.8446683445668127,
+            "credible90": 1,
+            "unknown": 0.3747124453646211,
+            "actualUnknown": 0.18604651162790697,
+            "known": 0.813953488372093,
+            "knownRecall": 0.813953488372093,
+            "top3": 0.6472868217054264,
+            "top1": 0.3333333333333333,
+            "prefixes": 43,
+            "members": 258,
+            "knownCount": 210,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 210,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.0916839999999866,
+              "p95": 8.061639000000469
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 258,
+                "predicted": 0.3747124453646211,
+                "observed": 0.18604651162790697
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "reveals": {
+            "p": 0.2228396360112511,
+            "logloss": 2.2739145471495763,
+            "brier": 0.8338118830725347,
+            "credible90": 0.9069767441860465,
+            "unknown": 0.43918735337327486,
+            "actualUnknown": 0.18604651162790697,
+            "known": 0.813953488372093,
+            "knownRecall": 0.813953488372093,
+            "top3": 0.5852713178294574,
+            "top1": 0.3023255813953488,
+            "prefixes": 43,
+            "members": 258,
+            "knownCount": 210,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 210,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.67087999999967,
+              "p95": 5.58639200000016
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 190,
+                "predicted": 0.37783498852581454,
+                "observed": 0.14736842105263157
+              },
+              {
+                "lo": 0.4,
+                "n": 28,
+                "predicted": 0.41393175308039265,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 35,
+                "predicted": 0.7267252709622449,
+                "observed": 0.45714285714285713
+              },
+              {
+                "lo": 0.8,
+                "n": 5,
+                "predicted": 0.8992431560941171,
+                "observed": 0.8
+              }
+            ]
+          },
+          "team": {
+            "p": 0.2228396360112511,
+            "logloss": 2.2739145471495763,
+            "brier": 0.8338118830725347,
+            "credible90": 0.9069767441860465,
+            "unknown": 0.43918735337327486,
+            "actualUnknown": 0.18604651162790697,
+            "known": 0.813953488372093,
+            "knownRecall": 0.813953488372093,
+            "top3": 0.5852713178294574,
+            "top1": 0.3023255813953488,
+            "prefixes": 43,
+            "members": 258,
+            "knownCount": 210,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 210,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.6163669999996273,
+              "p95": 5.004783000000316
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 190,
+                "predicted": 0.37783498852581454,
+                "observed": 0.14736842105263157
+              },
+              {
+                "lo": 0.4,
+                "n": 28,
+                "predicted": 0.41393175308039265,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 35,
+                "predicted": 0.7267252709622449,
+                "observed": 0.45714285714285713
+              },
+              {
+                "lo": 0.8,
+                "n": 5,
+                "predicted": 0.8992431560941171,
+                "observed": 0.8
+              }
+            ]
+          },
+          "order": {
+            "p": 0.2228396360112511,
+            "logloss": 2.2739145471495763,
+            "brier": 0.8338118830725347,
+            "credible90": 0.9069767441860465,
+            "unknown": 0.43918735337327486,
+            "actualUnknown": 0.18604651162790697,
+            "known": 0.813953488372093,
+            "knownRecall": 0.813953488372093,
+            "top3": 0.5852713178294574,
+            "top1": 0.3023255813953488,
+            "prefixes": 43,
+            "members": 258,
+            "knownCount": 210,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 210,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.7042719999999463,
+              "p95": 7.601846999999907
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 190,
+                "predicted": 0.37783498852581454,
+                "observed": 0.14736842105263157
+              },
+              {
+                "lo": 0.4,
+                "n": 28,
+                "predicted": 0.41393175308039265,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 35,
+                "predicted": 0.7267252709622449,
+                "observed": 0.45714285714285713
+              },
+              {
+                "lo": 0.8,
+                "n": 5,
+                "predicted": 0.8992431560941171,
+                "observed": 0.8
+              }
+            ]
+          }
+        }
+      },
+      "matchedSix": {
+        "frequency": {
+          "matched": {
+            "p": 0,
+            "logloss": 0,
+            "brier": 0,
+            "credible90": 0,
+            "unknown": 0,
+            "actualUnknown": 0,
+            "known": 0,
+            "knownRecall": 0,
+            "top3": 0,
+            "top1": 0,
+            "prefixes": 0,
+            "members": 0,
+            "knownCount": 0,
+            "falseRemoved": 0,
+            "orderPointCoverage": 0,
+            "comparablePoints": 0,
+            "pointN": 0,
+            "wholeUnknown": 0,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": null,
+              "p95": null
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "unmatched": {
+            "p": 0.18563154620134617,
+            "logloss": 2.368892106712225,
+            "brier": 0.8357635203069854,
+            "credible90": 0.9103641456582633,
+            "unknown": 0.3747124453646206,
+            "actualUnknown": 0.25770308123249297,
+            "known": 0.742296918767507,
+            "knownRecall": 0.742296918767507,
+            "top3": 0.5140056022408963,
+            "top1": 0.28291316526610644,
+            "prefixes": 119,
+            "members": 714,
+            "knownCount": 530,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 530,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 0.8988129999997909,
+              "p95": 4.76698800000031
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 714,
+                "predicted": 0.3747124453646206,
+                "observed": 0.25770308123249297
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          }
+        },
+        "reveals": {
+          "matched": {
+            "p": 0,
+            "logloss": 0,
+            "brier": 0,
+            "credible90": 0,
+            "unknown": 0,
+            "actualUnknown": 0,
+            "known": 0,
+            "knownRecall": 0,
+            "top3": 0,
+            "top1": 0,
+            "prefixes": 0,
+            "members": 0,
+            "knownCount": 0,
+            "falseRemoved": 0,
+            "orderPointCoverage": 0,
+            "comparablePoints": 0,
+            "pointN": 0,
+            "wholeUnknown": 0,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": null,
+              "p95": null
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "unmatched": {
+            "p": 0.2133041309477464,
+            "logloss": 2.3057622208841764,
+            "brier": 0.8371550462546896,
+            "credible90": 0.876750700280112,
+            "unknown": 0.42386248083729966,
+            "actualUnknown": 0.25770308123249297,
+            "known": 0.742296918767507,
+            "knownRecall": 0.742296918767507,
+            "top3": 0.5168067226890757,
+            "top1": 0.28851540616246496,
+            "prefixes": 119,
+            "members": 714,
+            "knownCount": 530,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 530,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.254530000000159,
+              "p95": 3.9933179999998174
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 579,
+                "predicted": 0.3768199461060095,
+                "observed": 0.23488773747841105
+              },
+              {
+                "lo": 0.4,
+                "n": 63,
+                "predicted": 0.426713585660294,
+                "observed": 0.19047619047619047
+              },
+              {
+                "lo": 0.6,
+                "n": 45,
+                "predicted": 0.7224047851220514,
+                "observed": 0.4444444444444444
+              },
+              {
+                "lo": 0.8,
+                "n": 27,
+                "predicted": 0.928440418346805,
+                "observed": 0.5925925925925926
+              }
+            ]
+          }
+        },
+        "team": {
+          "matched": {
+            "p": 0,
+            "logloss": 0,
+            "brier": 0,
+            "credible90": 0,
+            "unknown": 0,
+            "actualUnknown": 0,
+            "known": 0,
+            "knownRecall": 0,
+            "top3": 0,
+            "top1": 0,
+            "prefixes": 0,
+            "members": 0,
+            "knownCount": 0,
+            "falseRemoved": 0,
+            "orderPointCoverage": 0,
+            "comparablePoints": 0,
+            "pointN": 0,
+            "wholeUnknown": 0,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": null,
+              "p95": null
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "unmatched": {
+            "p": 0.2133041309477464,
+            "logloss": 2.3057622208841764,
+            "brier": 0.8371550462546896,
+            "credible90": 0.876750700280112,
+            "unknown": 0.42386248083729966,
+            "actualUnknown": 0.25770308123249297,
+            "known": 0.742296918767507,
+            "knownRecall": 0.742296918767507,
+            "top3": 0.5168067226890757,
+            "top1": 0.28851540616246496,
+            "prefixes": 119,
+            "members": 714,
+            "knownCount": 530,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 530,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.2902260000000751,
+              "p95": 3.369320000000698
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 579,
+                "predicted": 0.3768199461060095,
+                "observed": 0.23488773747841105
+              },
+              {
+                "lo": 0.4,
+                "n": 63,
+                "predicted": 0.426713585660294,
+                "observed": 0.19047619047619047
+              },
+              {
+                "lo": 0.6,
+                "n": 45,
+                "predicted": 0.7224047851220514,
+                "observed": 0.4444444444444444
+              },
+              {
+                "lo": 0.8,
+                "n": 27,
+                "predicted": 0.928440418346805,
+                "observed": 0.5925925925925926
+              }
+            ]
+          }
+        },
+        "order": {
+          "matched": {
+            "p": 0,
+            "logloss": 0,
+            "brier": 0,
+            "credible90": 0,
+            "unknown": 0,
+            "actualUnknown": 0,
+            "known": 0,
+            "knownRecall": 0,
+            "top3": 0,
+            "top1": 0,
+            "prefixes": 0,
+            "members": 0,
+            "knownCount": 0,
+            "falseRemoved": 0,
+            "orderPointCoverage": 0,
+            "comparablePoints": 0,
+            "pointN": 0,
+            "wholeUnknown": 0,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": null,
+              "p95": null
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.4,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.6,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.8,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              }
+            ]
+          },
+          "unmatched": {
+            "p": 0.2133041309477464,
+            "logloss": 2.3057622208841764,
+            "brier": 0.8371550462546896,
+            "credible90": 0.876750700280112,
+            "unknown": 0.42386248083729966,
+            "actualUnknown": 0.25770308123249297,
+            "known": 0.742296918767507,
+            "knownRecall": 0.742296918767507,
+            "top3": 0.5168067226890757,
+            "top1": 0.28851540616246496,
+            "prefixes": 119,
+            "members": 714,
+            "knownCount": 530,
+            "falseRemoved": 0,
+            "orderPointCoverage": 1,
+            "comparablePoints": 530,
+            "pointN": 33,
+            "wholeUnknown": 1,
+            "wholeLogloss": 0,
+            "orderPrefixes": 0,
+            "latencyMs": {
+              "median": 1.2498610000002373,
+              "p95": 3.0494210000006206
+            },
+            "sixMatch": 0,
+            "bins": [
+              {
+                "lo": 0,
+                "n": 0,
+                "predicted": 0,
+                "observed": 0
+              },
+              {
+                "lo": 0.2,
+                "n": 579,
+                "predicted": 0.3768199461060095,
+                "observed": 0.23488773747841105
+              },
+              {
+                "lo": 0.4,
+                "n": 63,
+                "predicted": 0.426713585660294,
+                "observed": 0.19047619047619047
+              },
+              {
+                "lo": 0.6,
+                "n": 45,
+                "predicted": 0.7224047851220514,
+                "observed": 0.4444444444444444
+              },
+              {
+                "lo": 0.8,
+                "n": 27,
+                "predicted": 0.928440418346805,
+                "observed": 0.5925925925925926
+              }
+            ]
+          }
+        }
+      },
+      "leaveOne": [
+        {
+          "omitted": "6afff40aada8eea1c94ce8cc",
+          "diff": 0
+        },
+        {
+          "omitted": "6b240ad7d3a8bbad6366be01",
+          "diff": 0
+        },
+        {
+          "omitted": "6b232b570b0fde77631dfa92",
+          "diff": 0
+        }
+      ],
+      "falseOrder": [],
+      "orderActualPointRemoved": [],
+      "groupOverlap": {
+        "sameSixPrefixes": 0,
+        "nearFiveOrSixJointSetsPrefixes": 0,
+        "affectedDistinctAccounts": 0,
+        "ambiguousPrefixes": 0
+      },
+      "eventMacroLoss": {
+        "frequency": 2.377185801286665,
+        "reveals": 2.3139079596316656,
+        "team": 2.3139079596316656,
+        "order": 2.3139079596316656
+      }
+    }
+  },
+  "games": 48,
+  "prefixes": 119,
+  "inputSha256": {
+    "observed-sets.json": "e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55",
+    "registration-teams.json": "1267faacc31813bf410e3dd68e1def796ec56d05b3eded8886ffd4bbcac981d3",
+    "belief-heldout.json.gz": "62d818595ae33acb48d3058fefdc7b19aadd6ebbe22f7f3592b34d2c24d139f6"
+  },
+  "independentReplay": {
+    "verifiedGames": 48,
+    "verifiedPrefixes": 119
+  }
+}

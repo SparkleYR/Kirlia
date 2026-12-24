@@ -1,0 +1,70 @@
+{
+  "sourceFrameEvents": 9,
+  "populationPrior": 1824,
+  "eligible": 5,
+  "rejected": {
+    "familiar four": 11,
+    "familiar six": 22,
+    "familiar provider account": 3
+  },
+  "boardReady": false,
+  "gamePanelReady": false,
+  "eventExclusions": [
+    {
+      "event": "6b1d5f7b0b0fde77631dc402",
+      "reason": "cannot confirm unrestricted M-D"
+    }
+  ],
+  "retained": 5,
+  "sourceSha256": {
+    "6b18311f13afd1a674546c75.json": "9b35a8bc8a9087ee73193ad7773d89fa66ad81a247819e9e7704e3038863e437",
+    "index.json": "bb60e9883a9f15ab112322a76a71f94bf96c977fe4ce66b968734a7b03c8e716",
+    "6b180d6110f9412be58b899a.json": "263f1914a82fcccb844a45e99ce711d1a8b843514df756b78929181a29f99bcd",
+    "6b180d6110f9412be58b899a.details.html": "4ac5d095b408b49fab55d733a8be5e3cdeca64d7c3e990239363324e92b6a3ef",
+    "6b264090d5f70d6bd1a1c112.json": "1e1d3d25ae56cfd3409026a1d0e5211e1b3f39b231246c334a3b2efdfa538e94",
+    "6b1d9ccc0b0fde77631dc7e8.details.html": "9e7e9a6b1c87ddb641f7936a352005979d4d467344bb110e4a3ea0ee56a09fa4",
+    "6b29a18c5f0cd3586df6093c.details.html": "958607f5b978067a62ccb8338f2b4929ae6291c46dab8d49d5f21d3cc0b0ee73",
+    "6b1d5f7b0b0fde77631dc402.json": "20d96dc9e75c0338ae08a268d08530a8dbcb9a5dc8032180c0d74d8279e78ba9",
+    "6b29a18c5f0cd3586df6093c.json": "ced516f76bce13f9b8a682d882657320288a9c615d70799aff45c3d6f081b699",
+    "6b2200c30b0fde77631df13b.json": "814cdf204f3a750077dbed80c7583a4f8a4c21a5acd28193d95aa4c76aa9baa1",
+    "6b226e980b0fde77631df22f.json": "fe362be47ad822707f6587767ac3a1eaf4ba4af36b4e3858b52cca14328c368f",
+    "6b1d5f7b0b0fde77631dc402.details.html": "a4f7bbc2eb89386c42e79dd66c71b488dcb52a8e48c31669f46e90dd7fca4802",
+    "6b2200c30b0fde77631df13b.details.html": "61309b1d1510e82e3351dc715b3f6e9421e4757f94adf78af7f4e0f8ea121754",
+    "6b05129cada8eea1c94d1966.json": "0a31b819704211ea319dba72781079ec4194f3ada8946a77f23e15fd97434ee3",
+    "6b226e980b0fde77631df22f.details.html": "f0e8b35fe77af907087476a0806b94a790d3d4a02e144e70a912b81aafcb1661",
+    "6b264090d5f70d6bd1a1c112.details.html": "1301eada908d66afe31743a43fe398d8a2f9cb2a58a768f6c6a633fdc4b1295f",
+    "6b18311f13afd1a674546c75.details.html": "bb941ecb1cb969ce564e1d426fd1ba9840904af49207bab31fce94ab43c00f52",
+    "6b05129cada8eea1c94d1966.details.html": "25c99074366811fe41bb9378a754f60de4fcd270421f0f5680643002812f7cc1",
+    "6b1d9ccc0b0fde77631dc7e8.json": "75fd03d52ac777bedf7b27502f15ca6147e1d1c77b1650c4fe28547c45c42346"
+  },
+  "registrationWitnesses": [
+    {
+      "event": "6b29a18c5f0cd3586df6093c",
+      "place": 2,
+      "normalizedSetDigest": "6af11ada7a83bdf244a10ca7ca680cd0626de4b6f030b6e6194a97ee868768a9"
+    },
+    {
+      "event": "6b18311f13afd1a674546c75",
+      "place": 2,
+      "normalizedSetDigest": "b02e2a4975a4b5957137b5b509e40fccb66d86cb4cc59863895571733ea268a0"
+    },
+    {
+      "event": "6b2200c30b0fde77631df13b",
+      "place": 4,
+      "normalizedSetDigest": "57a1d1d5f492063b79fee9043c5024c957eda8165bf4bce1068fc9124b076a4e"
+    },
+    {
+      "event": "6b180d6110f9412be58b899a",
+      "place": 7,
+      "normalizedSetDigest": "e7337e09212e051bd8171f1809c64657ba8fc8ee3756d02a710fd210eb918ad3"
+    },
+    {
+      "event": "6b226e980b0fde77631df22f",
+      "place": 2,
+      "normalizedSetDigest": "502c503287f0f398477f3f40f6ee03b4b9c54d35a7120c8ec9152b1ac80e494e"
+    }
+  ],
+  "frozenTrainRows": "1267faacc31813bf410e3dd68e1def796ec56d05b3eded8886ffd4bbcac981d3",
+  "devPanelRawSHA": "6bfef702e974380ef2523cdc7c36f4167e566601c6b6deb9f171fc49f868e21d",
+  "frozenIndexCommit": "27db281"
+}

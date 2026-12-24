@@ -1,0 +1,119 @@
+{
+  "status": "complete",
+  "expected": 64,
+  "started": 64,
+  "written": 64,
+  "successfulReplayVerified": 64,
+  "failures": [],
+  "arms": {
+    "actor": {
+      "games": 32,
+      "wins": 16,
+      "losses": 16,
+      "decisions": 172,
+      "fallbacks": 0,
+      "expired": 0,
+      "late": 0,
+      "nativeChoose": 344,
+      "nativeLowerBounds": 0,
+      "firstP50": 88.05860299999767,
+      "firstP95": 340.51035800000045,
+      "finalP50": 88.68096999999761,
+      "finalP95": 340.9498710000007,
+      "max": 661.7851390000014,
+      "eligible": 0,
+      "attempted": 0,
+      "completed": 0,
+      "changed": 0,
+      "timeoutGrid": 0,
+      "reasons": {},
+      "nativeRollsCompletedGrid": 0,
+      "terminalRollsCompletedGrid": 0
+    },
+    "racer": {
+      "games": 32,
+      "wins": 16,
+      "losses": 16,
+      "decisions": 172,
+      "fallbacks": 0,
+      "expired": 0,
+      "late": 0,
+      "nativeChoose": 2700,
+      "nativeLowerBounds": 0,
+      "firstP50": 84.35794899999746,
+      "firstP95": 325.9899999999907,
+      "finalP50": 142.29747599999973,
+      "finalP95": 1396.5229620000027,
+      "max": 2257.5018139999884,
+      "eligible": 44,
+      "attempted": 36,
+      "completed": 36,
+      "changed": 0,
+      "timeoutGrid": 0,
+      "reasons": {
+        "not fully accounted terminal material": 128,
+        "complete": 36,
+        "insufficient compatible registered support": 6,
+        "incompatible alternatives": 2
+      },
+      "nativeRollsCompletedGrid": 648,
+      "terminalRollsCompletedGrid": 646
+    }
+  },
+  "gridDiagnostic": {
+    "allCandidateTerminalOutcomesIdentical": 26,
+    "alternativeBetterInAtLeastOneCell": 10,
+    "terminalRaceGridCount": 36
+  },
+  "matching": 32,
+  "pairedSwings": {
+    "unchanged": 32
+  },
+  "roster": {
+    "0": {
+      "n": 8,
+      "actor": 4,
+      "racer": 4,
+      "pairedPlus": 0,
+      "pairedMinus": 0
+    },
+    "1": {
+      "n": 8,
+      "actor": 6,
+      "racer": 6,
+      "pairedPlus": 0,
+      "pairedMinus": 0
+    },
+    "2": {
+      "n": 8,
+      "actor": 4,
+      "racer": 4,
+      "pairedPlus": 0,
+      "pairedMinus": 0
+    },
+    "3": {
+      "n": 8,
+      "actor": 2,
+      "racer": 2,
+      "pairedPlus": 0,
+      "pairedMinus": 0
+    }
+  },
+  "reference": {
+    "actor": {
+      "n": 16,
+      "actor": 12,
+      "racer": 12
+    },
+    "independent": {
+      "n": 16,
+      "actor": 4,
+      "racer": 4
+    }
+  },
+  "descriptiveRosterMeanDeltaPP": 0.0,
+  "descriptiveRosterBootstrap95PP": [
+    0.0,
+    0.0
+  ]
+}

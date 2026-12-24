@@ -1,0 +1,144 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),{performance}=require('node:perf_hooks');
+const {owner,sim,ours}=require('../../tools/strategy_eval.cjs'),{arenaLegal}=require('../../tools/recovery_menu.cjs');
+const {publicLines,board,ruleCmd}=require('../../tools/offline_arena.cjs'),{menuPub}=require('../../tools/recovery_projection.cjs');
+const {actions}=require('../../tools/recovery_actions.cjs'),{ClockWatchdog}=require('../../tools/clock_watchdog.cjs');
+const {comparator}=require('../../tools/recovery_campaign.cjs'),stock=require('../../tools/recovery_slot_remap_bot.cjs');
+const {makePublicContext}=require('../shared_student_v2/features.cjs'),{encodeContext,state}=require('../distillation_v2/encoder.cjs');
+const {slateFromEncoded}=require('../shared_slate_v2/slate.cjs'),panel=require('./panel.json');
+const hash=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
+const now=()=>performance.now();
+function grid(){
+ const out=[];for(const [r,roster] of panel.rosters.entries())for(const ref of ['actor','independent'])for(const seat of [0,1])for(const variant of [0,1]){
+  const ord=(r+seat)%2;out.push({r,id:roster.id,ref,seat,variant,prefixSeed:panel.seeds.prefix[ord],own:['1645','3154'][ord],lead:['1234','1256'][ord]});
+ }return out;
+}
+function make(c){
+ const opp=panel.rosters[c.r].variant[c.variant].team,reg=c.seat?[opp,ours]:[ours,opp];
+ return {reg,b:new sim.Battle({formatid:owner.format().id,seed:[719,c.prefixSeed,2113,c.prefixSeed*133%65536],send(){},p1:{name:c.seat?'Reference':'Practice',team:structuredClone(reg[0])},p2:{name:c.seat?'Practice':'Reference',team:structuredClone(reg[1])}})};
+}
+async function bot(i,kind){
+ if(kind==='actor')return stock.start({'bot-side':i?'opponent':'trainer'});
+ const w=new ClockWatchdog({policyModule:require.resolve('../../tools/recovery_campaign_policy.cjs')});await w.warm();
+ return {journal:[],close:()=>w.close(),async choose(b,reg,rev,t,l){
+  const z=await comparator({b,i,ownTeam:reg[i],revision:rev,watchdog:w,forecast:null,deadlineMs:3000,turnStart:t,legal:l,arm:'ref-independent'});this.journal.push(z.record);await w.drain();return z.choice;
+ }};
+}
+function setContinuationSeed(w,k){w.prng=new sim.PRNG([1423,k,2677,(k*293)%65536]);}
+function resolve(b,phase,cmds){
+ for(let i=0;i<2;i++)if(phase[i]&&(!cmds[i]||!b.choose(b.sides[i].id,cmds[i])))throw Error('Native rejects joint choice');
+}
+function phaseOf(b){return b.sides.map(s=>s.requestState||'');}
+function verification(c,prefix,row){
+ const {b}=make(c);
+ try{
+  for(const s of prefix){if(JSON.stringify(phaseOf(b))!==JSON.stringify(s.phase))throw Error('Prefix replay phase');resolve(b,s.phase,s.cmds);}
+  setContinuationSeed(b,row.seed);
+  for(const s of row.steps){if(JSON.stringify(phaseOf(b))!==JSON.stringify(s.phase))throw Error('Continuation replay phase');resolve(b,s.phase,s.cmds);}
+  if(!b.ended||b.winner!==row.terminal.winner||b.turn!==row.terminal.turns||hash(publicLines(b))!==row.terminal.hash)throw Error('Replay terminal differs');
+ }finally{b.destroy();}
+}
+async function nominate(w,i,reg,legal,anchor,t,revision,r,nominator){
+ const soft=t+2850,rec={reason:null,native:r.native_calls,first_ms:r.first_valid_ms,elapsed:0,accepted:[]};
+ const finish=()=>({...rec,elapsed:now()-t});
+ nominator.invalidate(revision);
+ if(r.generic_fallback||r.cutoff_lower_bound||r.native_calls>=470||now()>=soft){rec.reason='actor unavailable or no nomination budget';return finish();}
+ const lines=publicLines(w),ctx=makePublicContext(w.sides[i],reg[i],i,lines),v=encodeContext(w.dex,ctx,legal,anchor),slate=slateFromEncoded(v,anchor),pub=menuPub(w.sides[i],board(lines));
+ const bs=state(w.dex,ctx),f=x=>w.dex.toID(w.dex.species.get(x).baseSpecies);
+ const rows=slate.commands.map(cmd=>({cmd,actions:actions(w.sides[i],cmd,pub),features:v.x[v.commands.indexOf(cmd)]}));
+ if(rows.length<2||rows.some(a=>!a.actions)){rec.reason='insufficient native public slate';return finish();}
+ rec.publicKey=hash({ctx,slate:rows});
+ const hp={own:Object.fromEntries(bs.slots.filter(m=>m?.alive).map(m=>[f(m.species),m.hp])),foe:Object.fromEntries(bs.foe.filter(m=>m?.alive).map(m=>[f(m.species),m.hp]))};
+ if(now()+40>=soft){rec.reason='public preparation deadline';return finish();}
+ const result=await nominator.decide({request:{publicLines:lines,ownRegistration:reg[i],ownRequest:structuredClone(w.sides[i].activeRequest),seat:i,rows,hp},
+  arm:'public-fork-nominator',stateRevision:revision,decisionStartedAt:t,deadlineAt:soft,legal,fallback:anchor,options:{maxChoose:480-r.native_calls,softMs:Math.max(0,soft-now())},
+  map(a){return a?.[0]?.slate?.[0]??null;},
+  onIncumbent(e){if(nominator.isCurrent(revision)&&e.state_revision===revision&&e.incumbent.complete===true&&e.incumbent.stage==='public-disagreement'&&now()<soft){
+   const z=e.incumbent.nomination;
+   if(z.chosen.every(s=>s.cmd!==anchor&&rows.some(r=>r.cmd===s.cmd))){rec.nomination=z;rec.accepted=z.chosen;}
+  }}});
+ if(result.stale)throw Error('Stale nomination');
+ rec.native+=result.nodes_observed_at_cutoff??0;rec.lower_bound=!!result.node_count_lower_bound;rec.clock_timeout=!!result.timed_out;
+ if(rec.native>480)throw Error('Nomination combined native cap exceeded');
+ if(now()>=t+3000)rec.accepted=[];
+ rec.reason=rec.accepted.length?'public disagreement':result.completion?.reason??result.reason;
+ return finish();
+}
+async function play(c){
+ const begin=now(),{b,reg}=make(c),prefix=[],prefixDecisions=[],nominationAttempts=[],branches=[],bots=[];
+ let fork=null,nominator,revision=0;
+ async function choosePair(x,nom=false){
+  const phase=phaseOf(x),cmds=[null,null],decisions=[];let proposal=null;
+  // Ask both policies before either native action is submitted.
+  for(let i=0;i<2;i++){
+   if(!phase[i])continue;
+   const t=now(),w=owner.clone(x);w.prng=new sim.PRNG([123,456,789,1011]);
+   try{
+    const l=arenaLegal(owner,w,i),focal=i===c.seat;if(!l.length)throw Error('No native menu');
+    if(phase[i]==='teampreview')cmds[i]='team '+(focal?c.own:c.lead);
+    else if(phase[i]==='switch'){const z=ruleCmd(w,i,l,board(publicLines(w)));cmds[i]=l.includes(z)?z:l[0];}
+    else if(phase[i]==='move'){
+     const rv=++revision,dict=[null,null];dict[i]=reg[i];
+     const z=await bots[i].choose(w,dict,rv,t,l),r=bots[i].journal.at(-1);
+     cmds[i]=z;if(!Number.isInteger(r.native_calls)||r.native_calls>480)throw Error('Invalid native count');
+     if(nom&&focal){
+      try{proposal=await nominate(w,i,reg,l,z,t,rv,r,nominator);}
+      catch(e){proposal={reason:'unsupported public reconstruction: '+String(e.message).slice(0,110),accepted:[],elapsed:now()-t,native:r.native_calls};}
+      nominationAttempts.push({turn:x.turn,...proposal});
+     }
+     const elapsed=now()-t;
+     decisions.push({turn:x.turn,seat:i,focal,choice:z,elapsed,first_ms:r.first_valid_ms??null,fallback:!!r.generic_fallback,late:elapsed>=3000,native:nom&&focal?proposal.native:r.native_calls,lower_bound:!!r.cutoff_lower_bound||!!r.count_lower_bound||(nom&&focal&&proposal.lower_bound)});
+    }else throw Error('Unexpected request');
+    if(!l.includes(cmds[i]))throw Error('Choice not native legal');
+   }finally{w.destroy();}
+  }
+  return {phase,cmds,decisions,proposal};
+ }
+ try{
+  for(let i=0;i<2;i++)bots.push(await bot(i,i===c.seat?'actor':c.ref));
+  nominator=new ClockWatchdog({policyModule:require.resolve('./nominate.cjs')});await nominator.warm();
+  const setupMs=now()-begin;
+  while(!b.ended&&b.turn<=4&&prefix.length<40){
+   const step=await choosePair(b,b.turn>=1);
+   prefixDecisions.push(...step.decisions);
+   if(step.proposal?.accepted?.length){fork={turn:b.turn,phase:step.phase,cmds:step.cmds,nomination:step.proposal};break;}
+   resolve(b,step.phase,step.cmds);prefix.push({phase:step.phase,cmds:step.cmds});
+  }
+  if(!fork)return {c,status:'no-fork',setupMs,prefix,prefixDecisions,nominationAttempts,elapsed:now()-begin};
+  const cand=[{cmd:fork.cmds[c.seat],source:'anchor'},...fork.nomination.accepted];
+  for(const [j,seed] of panel.seeds.continuations.entries()){
+   const order=(c.r+c.seat+c.variant+j)%2?[...cand].reverse():cand;
+   for(const root of order){
+    const w=owner.clone(b),row={candidate:root,seed,steps:[],decisions:[],status:'started'},start=now();setContinuationSeed(w,seed);
+    try{
+     const first=[...fork.cmds];first[c.seat]=root.cmd;resolve(w,fork.phase,first);row.steps.push({phase:fork.phase,cmds:first});
+     while(!w.ended&&row.steps.length<360){
+      const s=await choosePair(w,false);resolve(w,s.phase,s.cmds);row.steps.push({phase:s.phase,cmds:s.cmds});row.decisions.push(...s.decisions);
+     }
+     if(!w.ended)throw Error('Registered continuation request cap');
+     row.terminal={winner:w.winner,turns:w.turn,hash:hash(publicLines(w))};verification(c,prefix,row);row.status='complete';
+    }catch(e){row.status='failed';row.reason=e.stack;}
+    finally{w.destroy();}
+    row.elapsed=now()-start;branches.push(row);
+   }
+  }
+  return {c,status:'fork',setupMs,prefix,prefixDecisions,nominationAttempts,fork,branches,elapsed:now()-begin};
+ }finally{b.destroy();await Promise.allSettled([...bots.map(b=>b.close()),nominator?.close()]);}
+}
+async function main(){
+ const [op,a,b,c]=process.argv.slice(2),g=grid();
+ if(op==='grid')return console.log(JSON.stringify(g,null,2));
+ if(op==='demo'){return console.log(JSON.stringify(await play(g[+a||0])));}
+ if(op==='verify'){
+  const r=JSON.parse(fs.readFileSync(a));for(const z of r.branches||[])if(z.status==='complete')verification(r.c,r.prefix,z);return console.log('verified');
+ }
+ if(op!=='shard'||+a<0||+a>=+b||!c)throw Error('shard START STRIDE DIR');
+ fs.mkdirSync(c,{recursive:true});
+ for(let i=+a;i<g.length;i+=+b){
+  const dest=path.join(c,String(i).padStart(3,'0')+'.json'),fd=fs.openSync(dest+'.started','wx');fs.closeSync(fd);let z;
+  try{z=await play(g[i]);}catch(e){z={c:g[i],status:'failed',reason:e.stack};}
+  fs.writeFileSync(dest,JSON.stringify(z)+'\n',{flag:'wx'});console.error(i,z.status,z.fork?.turn,z.branches?.length||0,z.nominationAttempts?.map(r=>r.reason).join('/'));
+ }
+}
+if(require.main===module)main().catch(e=>{console.error(e.stack);process.exitCode=1;});
+module.exports={grid,play,verification};

@@ -1,0 +1,188 @@
+{
+  "archives": [
+    {
+      "board": "0/0",
+      "turn": 4,
+      "n": 8,
+      "actualActor": 4,
+      "checkAfterFullNomination": 4,
+      "checkAfterSlateNomination": 4,
+      "checkHindsightUpper": 4,
+      "ordinaryNominationGain": 0
+    },
+    {
+      "board": "0/1",
+      "turn": 4,
+      "n": 8,
+      "actualActor": 4,
+      "checkAfterFullNomination": 4,
+      "checkAfterSlateNomination": 4,
+      "checkHindsightUpper": 4,
+      "ordinaryNominationGain": 0
+    },
+    {
+      "board": "1/0",
+      "turn": 8,
+      "n": 6,
+      "actualActor": 0,
+      "checkAfterFullNomination": 0,
+      "checkAfterSlateNomination": 0,
+      "checkHindsightUpper": 1,
+      "ordinaryNominationGain": 0
+    },
+    {
+      "board": "1/1",
+      "turn": 8,
+      "n": 6,
+      "actualActor": 0,
+      "checkAfterFullNomination": 0,
+      "checkAfterSlateNomination": 0,
+      "checkHindsightUpper": 1,
+      "ordinaryNominationGain": 0
+    },
+    {
+      "board": "2/0",
+      "turn": 4,
+      "n": 6,
+      "actualActor": 0,
+      "checkAfterFullNomination": 0,
+      "checkAfterSlateNomination": 0,
+      "checkHindsightUpper": 0,
+      "ordinaryNominationGain": 0
+    },
+    {
+      "board": "2/1",
+      "turn": 4,
+      "n": 6,
+      "actualActor": 0,
+      "checkAfterFullNomination": 0,
+      "checkAfterSlateNomination": 0,
+      "checkHindsightUpper": 0,
+      "ordinaryNominationGain": 0
+    },
+    {
+      "board": "3/0",
+      "turn": 5,
+      "n": 6,
+      "actualActor": 0,
+      "checkAfterFullNomination": 0,
+      "checkAfterSlateNomination": 0,
+      "checkHindsightUpper": 0,
+      "ordinaryNominationGain": 0
+    },
+    {
+      "board": "3/1",
+      "turn": 5,
+      "n": 6,
+      "actualActor": 0,
+      "checkAfterFullNomination": 0,
+      "checkAfterSlateNomination": 0,
+      "checkHindsightUpper": 0,
+      "ordinaryNominationGain": 0
+    }
+  ],
+  "totalNativeArchivedContinuations": 416,
+  "controls": [
+    {
+      "id": "immunity",
+      "fullMenu": 5,
+      "controlledAnchorCheck": [
+        0,
+        8,
+        8
+      ],
+      "selectedCheck": [
+        8,
+        8,
+        8
+      ],
+      "nativeSubmissions": 52,
+      "replacementRule": null,
+      "fullMenuBestCheck": 8
+    },
+    {
+      "id": "room-expiry",
+      "fullMenu": 5,
+      "controlledAnchorCheck": [
+        0,
+        8,
+        8
+      ],
+      "selectedCheck": [
+        8,
+        8,
+        8
+      ],
+      "nativeSubmissions": 52,
+      "replacementRule": null,
+      "fullMenuBestCheck": 8
+    },
+    {
+      "id": "guard-chain",
+      "fullMenu": 7,
+      "controlledAnchorCheck": [
+        0,
+        8,
+        8
+      ],
+      "selectedCheck": [
+        8,
+        8,
+        8
+      ],
+      "nativeSubmissions": 44,
+      "replacementRule": null,
+      "fullMenuBestCheck": 8
+    },
+    {
+      "id": "commander",
+      "fullMenu": 5,
+      "controlledAnchorCheck": [
+        0,
+        8,
+        8
+      ],
+      "selectedCheck": [
+        8,
+        8,
+        8
+      ],
+      "nativeSubmissions": 78,
+      "replacementRule": null,
+      "fullMenuBestCheck": 8
+    },
+    {
+      "id": "forced-replacement",
+      "fullMenu": 2,
+      "controlledAnchorCheck": [
+        8,
+        8,
+        8
+      ],
+      "selectedCheck": null,
+      "nativeSubmissions": null,
+      "replacementRule": [
+        "switch 3, switch 4",
+        "switch 3, switch 4"
+      ],
+      "fullMenuBestCheck": 8
+    },
+    {
+      "id": "single-forced-slot",
+      "fullMenu": 2,
+      "controlledAnchorCheck": [
+        0,
+        8,
+        8
+      ],
+      "selectedCheck": null,
+      "nativeSubmissions": null,
+      "replacementRule": [
+        "switch 3, pass",
+        "switch 3, pass"
+      ],
+      "fullMenuBestCheck": 8
+    }
+  ],
+  "totalNativeDrillContinuations": 416
+}

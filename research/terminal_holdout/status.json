@@ -1,0 +1,20 @@
+{
+  "boardReady": false,
+  "wholeGameReady": false,
+  "sources": {
+    "count": 5,
+    "events": 5,
+    "organizers": 5,
+    "strict": true
+  },
+  "blockedBoard": [
+    "fewer than twelve independent registrations for held board stage",
+    "no accepted frozen development result"
+  ],
+  "blockedWhole": [
+    "fewer than twelve independent registrations for held board stage",
+    "no accepted frozen development result",
+    "fewer than twelve further held full-game sources",
+    "held board intervention/outcome gate unmet"
+  ]
+}

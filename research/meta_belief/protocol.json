@@ -1,0 +1,17 @@
+{
+  "schema": "kirlia.meta-belief.holdout.v1",
+  "frozen_2026_12_24": true,
+  "native": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "event_selection": "Most recent three frozen Limitless events by date, tie by ascending event ID, test; next four by same ordering, calibration. All others train. No Victory Road rows. Drop every test/calibration account key and exact unordered joint-six registration signature from train, and test accounts/signatures from calibration.",
+  "strict_six": "Repeat after dropping any unordered base-species-six shared by heldout test/calibration from train, and test sixes from calibration. Primary allows same species-six but no identical sets/team or same accounts; report support vs OOD six. Exact lookup use is not held-out transfer.",
+  "test_rows": "Per test event first two legal retained highest placing distinct accounts; do not select by model outcome. 6 registrations total. Report overlap strata and event clustered uncertainty (descriptive; only three events).",
+  "seed": [18583, 27353],
+  "own_orders": ["1645","3154"],
+  "opponent_orders": ["1345","2463"],
+  "seats": [0,1],
+  "prefix_turns": [1,3,5],
+  "limit": 160,
+  "modes": ["frequency","reveals","team","order"],
+  "scoring": "Every published prefix; all six true set signatures for whole/slot log loss and Brier; top-1/3 known-set recall, true-set support on all slots, true set support before/after order on the same prefix; unknown category correct iff exact true set absent in trained pre-evidence pool (report false-removal separately rather than reclassify it as unknown). Upper-bound unknown likelihood under evidence, 50% contextual mixture fixed, never tuned on test. Report per-event and six-overlap strata, leave-one-event-out range of macro loss differences; timings median/p95, no win metric.",
+  "limitations": "SP not on OTS; truth SP from imputed native games only, not historical players. Set support is not calibrated win/action likelihood. No true opponent registration at runtime. One test event may have correlated players/teams; 3 events insufficient tight uncertainty."
+}

@@ -1,0 +1,170 @@
+{
+  "status": "complete",
+  "baseAttempts": 32,
+  "started": 32,
+  "written": 32,
+  "selectedForks": 32,
+  "noFork": 0,
+  "failedBaseAttempts": [],
+  "forkTurns": {
+    "1": 32
+  },
+  "branchAttempts": 184,
+  "branchesReplayVerified": 184,
+  "failedBranches": [],
+  "candidateProfiles": {
+    "pressure": {
+      "matchedCells": 56,
+      "anchorWins": 28,
+      "alternativeWins": 28,
+      "better": 11,
+      "worse": 11,
+      "matchedTwoSeedForks": 28,
+      "twoSeedBetter": 7,
+      "twoSeedWorse": 7
+    },
+    "preservation-tempo": {
+      "matchedCells": 64,
+      "anchorWins": 32,
+      "alternativeWins": 30,
+      "better": 13,
+      "worse": 15,
+      "matchedTwoSeedForks": 32,
+      "twoSeedBetter": 10,
+      "twoSeedWorse": 9
+    }
+  },
+  "rosterComparisons": {
+    "speed-tailwind": {
+      "matchedCells": 24,
+      "anchorWins": 18,
+      "alternativeWins": 18,
+      "better": 4,
+      "worse": 4
+    },
+    "snow-pressure": {
+      "matchedCells": 32,
+      "anchorWins": 18,
+      "alternativeWins": 2,
+      "better": 1,
+      "worse": 17
+    },
+    "hard-room": {
+      "matchedCells": 32,
+      "anchorWins": 2,
+      "alternativeWins": 14,
+      "better": 13,
+      "worse": 1
+    },
+    "commander-rain": {
+      "matchedCells": 32,
+      "anchorWins": 22,
+      "alternativeWins": 24,
+      "better": 6,
+      "worse": 4
+    }
+  },
+  "referenceComparisons": {
+    "actor": {
+      "matchedCells": 60,
+      "anchorWins": 36,
+      "alternativeWins": 33,
+      "better": 10,
+      "worse": 13
+    },
+    "independent": {
+      "matchedCells": 60,
+      "anchorWins": 24,
+      "alternativeWins": 25,
+      "better": 14,
+      "worse": 13
+    }
+  },
+  "oracleOpportunity": {
+    "eligibleFullSeedForks": 32,
+    "anchorWins": 32,
+    "bestFixedRootWins": 49,
+    "seedHindsightBestWins": 51,
+    "strictlyImprovedForks": 12,
+    "oracleSeed0Selected": 11,
+    "seed1AnchorWinsForSeed0Selected": 2,
+    "seed1SelectedWins": 5,
+    "seed1SelectedBetter": 4,
+    "seed1SelectedWorse": 1
+  },
+  "transfer": {
+    "hidden-build": {
+      "pairedForkGroups": 16,
+      "identicalPublicAnchorContexts": 16,
+      "identicalNominations": 16,
+      "contrasts": 30,
+      "winsInA": 9,
+      "stillPositiveInB": 3,
+      "reversesInB": 2,
+      "seed0PositiveA": 9,
+      "seed1AnchorB": 5,
+      "seed1AlternativeB": 6,
+      "oppositeSigns": 3
+    },
+    "opposing-policy": {
+      "pairedForkGroups": 16,
+      "identicalPublicAnchorContexts": 16,
+      "identicalNominations": 16,
+      "contrasts": 30,
+      "oppositeSigns": 1,
+      "winsInA": 8,
+      "stillPositiveInB": 4,
+      "reversesInB": 0,
+      "seed0PositiveA": 5,
+      "seed1AnchorB": 0,
+      "seed1AlternativeB": 2
+    }
+  },
+  "descriptivePooledRosterAverageDeltaPP": -1.5625,
+  "descriptiveRosterBootstrap95PP": [
+    -35.9375,
+    28.125
+  ],
+  "nomination": {
+    "attempts": 32,
+    "accepted": 32,
+    "reasons": {
+      "public disagreement": 32
+    },
+    "median_ms": 1408.9359560000012,
+    "p95_ms": 2173.8685319999995,
+    "max_ms": 2549.4600339999997,
+    "native_calls": 3120,
+    "acceptedDamageWorlds": 160,
+    "acceptedSpeedProjections": 3288,
+    "acceptedCandidateCount": 60,
+    "clockTimeouts": 0
+  },
+  "prefixPolicy": {
+    "decisions": 64,
+    "fallbacks": 0,
+    "late": 0,
+    "native_calls": 3720,
+    "lowerBounds": 0,
+    "median_ms": 998.6599600000045,
+    "p95_ms": 2038.0734789999997
+  },
+  "continuationFocalPolicy": {
+    "decisions": 897,
+    "fallbacks": 0,
+    "late": 0,
+    "native_calls": 1794,
+    "lowerBounds": 0,
+    "median_ms": 48.68980100000044,
+    "p95_ms": 119.10178499999165
+  },
+  "continuationReferencePolicy": {
+    "decisions": 897,
+    "fallbacks": 33,
+    "late": 0,
+    "native_calls": 14802,
+    "lowerBounds": 0,
+    "median_ms": 112.58846400000039,
+    "p95_ms": 493.93558399999165
+  }
+}
