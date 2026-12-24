@@ -59,7 +59,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       - name: Verify corrected native mechanics, proof hydration and bounded next actor
         timeout-minutes: 6
-        run: node --test --test-concurrency=1 research/native_migration/migration.test.cjs research/md_rule_audit/flashfire_adapter.test.cjs research/md_rule_audit/audit-results.test.cjs research/reserve_support/support.test.cjs research/meta_marginal/extension.test.cjs research/meta_ui_next/controls.test.cjs research/meta_ui_next/fireboost.test.cjs research/meta_actor_next/worker-controller.test.cjs
+        run: node --test --test-concurrency=1 research/native_migration/migration.test.cjs research/md_rule_audit/flashfire_adapter.test.cjs research/md_rule_audit/audit-results.test.cjs research/reserve_support/support.test.cjs research/meta_marginal/extension.test.cjs research/meta_ui_next/controls.test.cjs research/meta_ui_next/fireboost.test.cjs research/meta_actor_next/worker-controller.test.cjs research/meta_ui_next/request-boundary/controls.test.cjs research/meta_ui_next/request-boundary/directed-ui.test.cjs
         env:
           KIRLIA_NATIVE_7AA: out/engine/md-next/upstream
       - name: Verify frozen data freshness guard without network

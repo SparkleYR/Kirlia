@@ -1,11 +1,12 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),zlib=require('node:zlib'),crypto=require('node:crypto'),{EventEmitter}=require('node:events');
-const U=require('../meta_ui_next/runtime.cjs'),N=require('../meta_ui_next/arena.cjs'),S=require('../meta_ui_next/scripted.cjs'),{boardState,policyBoard}=require('../meta_ui_next/annotations.cjs'),{arenaLegal}=require('../../tools/recovery_menu.cjs'),R=require('./actor-fireboost.cjs'),{Controller}=require('./worker-controller.cjs');
+const U=require('../meta_ui_next/runtime.cjs'),N=require('../meta_ui_next/arena.cjs'),S=require('../meta_ui_next/scripted.cjs'),{boardState,policyBoard}=require('../meta_ui_next/annotations.cjs'),{arenaLegal}=require('../../tools/recovery_menu.cjs'),R=require('./actor-visible-request.cjs'),{Controller}=require('./worker-controller.cjs');
+const {menu,ownRequest}=require('../meta_ui_next/request-boundary/raw-menu.cjs');
 const o=U.runtime(),archive=Object.values(JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(__dirname,'evidence/fireboost-first-attempts.json.gz')))));
 const sha=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
 function make(c,teams){const rows=teams.map((team,i)=>({name:i?'Opponent':'Focal',team:structuredClone(team)}));if(c.swap)rows.reverse();return new o.sim.Battle({formatid:U.FORMAT,p1:rows[0],p2:rows[1],seed:[1093,c.seed,541,Math.imul(c.seed,1719)&65535],send(){}});}
 function input(b,i,own,budgetMs=3000){
- const lines=U.publicLines(b),legal=arenaLegal(o,b,i),{pub,swallowed}=boardState(o,lines,own,i),fallback=S.choose(b,i,legal,policyBoard(pub,swallowed));
+ const lines=U.publicLines(b),legal=menu(ownRequest(b.sides[i].activeRequest,i)),{pub,swallowed}=boardState(o,lines,own,i),fallback=S.choose(b,i,legal,policyBoard(pub,swallowed));
  return {owner:o,b,i,ownTeam:own,publicLines:lines,legal,fallback,budgetMs};
 }
 test('worker actual 7aa slate matches independently qualified direct frozen raw actor on both seats, Fire Boost and Commander prefixes',async t=>{

@@ -1,7 +1,7 @@
 import copy,datetime as dt,json,pathlib,tempfile,unittest
 from guard import HERE,ROOT,POP,DIGEST,date,instant,date_window,window,label_state,evaluate,latest_status,raw_cache_checks
 from check_latest import metadata
-M=json.loads((HERE/'manifest.json').read_text());L=json.loads((HERE/'latest-observation.json').read_text())
+M=json.loads((HERE/'manifest.json').read_text(encoding='utf-8'));L=json.loads((HERE/'latest-observation.json').read_text(encoding='utf-8'))
 def run(now='2026-12-24T04:24:00Z',latest=L,m=M,root=ROOT):return evaluate(m,instant(now),root=root,latest=latest)
 class GuardTests(unittest.TestCase):
     def test_frozen_manifest_current_sampled_gate(self):
@@ -71,9 +71,28 @@ class GuardTests(unittest.TestCase):
             self.assertTrue(any('source artifact hash mismatch' in s for s in r['integrity']['errors']))
             self.assertFalse(r['rankedSnapshotPassesRecencyAndSampledMetadataGate'])
         with tempfile.TemporaryDirectory() as t:
-            cache=pathlib.Path(t);prior=json.loads((ROOT/'research/meta_only/observed-sets.json').read_text())
-            eid=next(iter(prior['events']));(cache/(eid+'.json')).write_text('changed')
+            cache=pathlib.Path(t);prior=json.loads((ROOT/'research/meta_only/observed-sets.json').read_text(encoding='utf-8'))
+            eid=next(iter(prior['events']));(cache/(eid+'.json')).write_text('changed',encoding='utf-8',newline='\n')
             r=raw_cache_checks(prior,cache);self.assertIn('raw source hash mismatch '+eid+'.json',r['errors'])
+    def test_legacy_cp1252_default_does_not_alter_unicode_evidence_or_report_bytes(self):
+        from unittest.mock import patch
+        import guard
+        # Emulate Windows legacy text-file encoding when callers omit encoding.
+        # The actual non-ASCII frozen corpus and manifest are not replaced.
+        read_original=pathlib.Path.read_text;write_original=pathlib.Path.write_text
+        def legacy_read(self,encoding=None,errors=None):
+            return read_original(self,encoding=encoding or 'cp1252',errors=errors)
+        def legacy_write(self,data,encoding=None,errors=None,newline=None):
+            return write_original(self,data,encoding=encoding or 'cp1252',errors=errors,newline=newline)
+        with tempfile.TemporaryDirectory() as t:
+            out=pathlib.Path(t)/'report.json'
+            argv=['guard.py','--now','2026-12-24T04:24:00Z','--latest',str(HERE/'latest-observation.json'),'--output',str(out),'--require-current']
+            with patch.object(pathlib.Path,'read_text',legacy_read),patch.object(pathlib.Path,'write_text',legacy_write),patch('sys.argv',argv):
+                guard.main()
+            raw=out.read_bytes();r=json.loads(raw.decode('utf-8'))
+            self.assertIn('Pokéginer',r['sourceGroups'][0]['presentations'])
+            self.assertTrue(r['rankedSnapshotPassesRecencyAndSampledMetadataGate'])
+            self.assertNotIn(b'\r\n',raw)
     def test_optional_metadata_parser_fails_closed_no_network_needed(self):
         s=b'<p>Ranked Battles Season M-9 will follow Regulation Set M-D</p><p>Wednesday, December 2, 2026, at 02:00 UTC to Wednesday, January 6, 2027, at 01:59 UTC</p>'
         reg=b'<p>Regulation Set M-D</p><p>Wednesday, December 2, 2026, at 02:00 UTC to Wednesday, March 3, 2027, at 01:59 UTC</p>'

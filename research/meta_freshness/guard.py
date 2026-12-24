@@ -2,7 +2,7 @@
 No network, no writes to data, no observer import. Stale historical data remains
 usable for explicitly versioned offline study; never call it current silently.
 """
-import argparse, datetime as dt, hashlib, json, math, pathlib, re
+import argparse, datetime as dt, hashlib, json, math, pathlib, re, sys
 HERE=pathlib.Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 UTC=dt.timezone.utc
@@ -47,7 +47,7 @@ def exact_paths(root,m):
         except OSError:errors.append('missing corpus file: '+rel);continue
         actual=DIGEST(b);hashes[rel]=actual
         if actual!=wanted:errors.append('source artifact hash mismatch: '+rel);continue
-        try:docs[rel]=json.loads(b)
+        try:docs[rel]=json.loads(b.decode('utf-8'))
         except (ValueError,UnicodeError):errors.append('invalid corpus JSON: '+rel)
     return docs,hashes,errors
 def semantic_checks(m,docs,hashes):
@@ -172,12 +172,13 @@ def main():
     a=argparse.ArgumentParser(description=__doc__);a.add_argument('--now');a.add_argument('--latest',type=pathlib.Path)
     a.add_argument('--manifest',type=pathlib.Path,default=HERE/'manifest.json');a.add_argument('--raw-limitless-cache',type=pathlib.Path)
     a.add_argument('--output',type=pathlib.Path);a.add_argument('--require-current',action='store_true');args=a.parse_args()
-    m=json.loads(args.manifest.read_text());now=instant(args.now) if args.now else dt.datetime.now(UTC)
-    latest=json.loads(args.latest.read_text()) if args.latest else None
+    m=json.loads(args.manifest.read_text(encoding='utf-8'));now=instant(args.now) if args.now else dt.datetime.now(UTC)
+    latest=json.loads(args.latest.read_text(encoding='utf-8')) if args.latest else None
     report=evaluate(m,now,latest=latest,cache=args.raw_limitless_cache)
     result=json.dumps(report,ensure_ascii=False,indent=2)+'\n'
-    if args.output:args.output.write_text(result)
-    else:print(result,end='')
+    if args.output:args.output.write_text(result,encoding='utf-8',newline='\n')
+    elif hasattr(sys.stdout,'buffer'):sys.stdout.buffer.write(result.encode('utf-8'))
+    else:sys.stdout.write(result)
     if not report['historicalOfflineCorpusIntegrityOK']:raise SystemExit(2)
     if args.require_current and not report['rankedSnapshotPassesRecencyAndSampledMetadataGate']:raise SystemExit(3)
 if __name__=='__main__':main()

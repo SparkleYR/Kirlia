@@ -229,11 +229,21 @@ function analyze({publicLines,ownRegistration,ownRequest={},seat=0,prior,owner}=
     out.ruledOut.push(name+' cannot successfully use Fake Out on this unchanged field; it has spent its first action opportunity after entry.');
   }
  }
+ for(const [k,q] of (ownRequest.active||[]).entries()){
+  if(!q)continue;const withheld=(q.moves||[]).filter(m=>m.disabled).map(m=>dex.moves.get(m.id||m.move).name);
+  if(withheld.length){const row=ownRequest.side?.pokemon?.[k],label=row?.details?.split(',')[0]||'Own slot '+(k+1);
+   out.confirmed.unshift(label+' current own request marks unavailable: '+withheld.join(', ')+'.');}
+ }
  out.headline=out.phase==='replacement'?'A replacement is required before the next attack.':'Possible lines for this practice turn';
  if(out.phase==='replacement')return end();
  if(out.unknown.length&&norm.issues.concat(view.issues).length){out.unknown.push('Native ranges withheld on an ambiguous public reconstruction.');return end();}
  const unsafe=activeRows.flatMap(side=>side.flatMap(({r})=>Object.keys(r.volatiles).filter(k=>['typechange','typeadd','powertrick','slowstart','embargo','transform','autotomize','speedSwap','powersplit','guardsplit','magnetrise','telekinesis','smackdown'].includes(k)).map(k=>prettyName(dex,r.species)+': '+k)));
  if(unsafe.length){out.unknown.push('Unverified active modifiers; numerical projections withheld: '+unsafe.join(', '));return end();}
+ const ownOffered=activeRows[0].map(({slot})=>{
+  const q=ownRequest.active?.[slot.endsWith('b')?1:0];
+  return q?.moves?new Set(q.moves.filter(m=>!m.disabled).map(m=>id(m.id||m.move))):null;
+ });
+ const offered=(team,slot,mid)=>team!==0||ownOffered[slot]===null||ownOffered[slot]===undefined||ownOffered[slot].has(mid);
  const ownSets=activeRows[0].map(({r})=>{
   const row=ownRegistration.find(x=>id(x.species)===r.species||dex.species.get(r.species).isMega&&base(dex,x.species)===base(dex,r.species));
   if(!row)return null;const req=ownRequest.side?.pokemon?.find(x=>x.active&&id(x.details?.split(',')[0])===r.species);
@@ -361,7 +371,7 @@ function analyze({publicLines,ownRegistration,ownRequest={},seat=0,prior,owner}=
    for(const team of [1,0])for(const [slot,m] of b.sides[team].active.entries()){
     if(!active(m))continue;
     for(const mid of m.moveSlots.map(s=>s.id)){
-     if(!canUse(b,m,mid))continue;
+     if(!offered(team,slot,mid)||!canUse(b,m,mid))continue;
      for(const [ts,t] of b.sides[1-team].active.entries()){
       if(!active(t))continue;
       const ally=b.sides[team].active.find(a=>a!==m&&active(a));

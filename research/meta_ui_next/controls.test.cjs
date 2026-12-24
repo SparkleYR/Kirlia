@@ -19,7 +19,7 @@ test('source-labelled marginal sidecar shows at most three conditionally materia
 });
 function checkLog(r){
  assert.equal(r.complete,true);assert.equal(r.unavailable,0);const l=JSON.parse(fs.readFileSync(r.log));
- assert.equal(l.schema,'kirlia-meta-next-public-1');assert.equal(l.native_revision,U.PIN);assert.equal(l.sparring_policy,'basic-scripted-v1');assert.equal(l.public_transcript_sha256,crypto.createHash('sha256').update(JSON.stringify(l.public_lines)).digest('hex'));
+ assert.equal(l.schema,'kirlia-meta-next-public-2');assert.equal(l.native_revision,U.PIN);assert.equal(l.sparring_policy,'basic-scripted-request-v2');assert.equal(l.public_transcript_sha256,crypto.createHash('sha256').update(JSON.stringify(l.public_lines)).digest('hex'));
  assert.doesNotMatch(l.public_lines.join('\n'),/^\|(?:choice|request|split)\|/m);return l;
 }
 test('actual corrected Garchomp-Z whole game: current meta forecasts, separate marginals, native replay',async t=>{
@@ -45,7 +45,7 @@ test('actual experimental actor Watch and student modes use corrected public wor
  for(const student of [false,true]){
   const flags=['--commander-example','--experimental-actor',...(student?['--play']:[])],frames=[],r=await N.run(play(...flags),{dir:temp(t),print:()=>{},ask:async p=>p.startsWith('Choose four')?'4516':'1',onPage:f=>frames.push(f)});
   assert.equal(r.complete,true);assert.equal(r.unavailable,0);assert.ok(r.actorStats.decisions>0);assert.ok(r.actorStats.computed>0);assert.equal(r.actorStats.decisions,r.actorStats.computed+r.actorStats.fallbacks);
-  const log=JSON.parse(fs.readFileSync(r.log));assert.equal(log.native_revision,U.PIN);assert.equal(log.sparring_policy,'experimental-direct-frozen-actor-v1');assert.equal(log.actor_computed,r.actorStats.computed);
+  const log=JSON.parse(fs.readFileSync(r.log));assert.equal(log.native_revision,U.PIN);assert.equal(log.sparring_policy,'experimental-direct-frozen-actor-request-v2');assert.equal(log.actor_computed,r.actorStats.computed);
   assert.ok(frames.every(f=>f.experimentalActor&&f.sparring==='Experimental frozen move actor'));assert.match(fs.readFileSync(r.page,'utf8'),/Experimental frozen move actor on 7aa/);
   assert.doesNotMatch(log.public_lines.join('\n'),/^\|(?:split|request|choice)\|/m);
  }

@@ -2,7 +2,8 @@
 // Candidate-only async decision service for one owned native match. Valid
 // scripted fallback already exists before the worker is dispatched. Expired,
 // superseded or wrong-version replies can never become a selected action.
-const {Worker}=require('node:worker_threads'),path=require('node:path'),{PIN}=require('../meta_ui_next/runtime.cjs'),{buildSample,menuPub}=require('../../tools/recovery_projection.cjs'),{menuMap,key}=require('../../tools/recovery_actions.cjs'),{plan,projectionMatches,remapRow}=require('../../tools/recovery_slot_remap.cjs');
+const {Worker}=require('node:worker_threads'),path=require('node:path'),{PIN,publicLines:extractPublic}=require('../meta_ui_next/runtime.cjs'),{buildSample,menuPub}=require('../../tools/recovery_projection.cjs'),{menuMap,key}=require('../../tools/recovery_actions.cjs'),{plan,projectionMatches,remapRow}=require('../../tools/recovery_slot_remap.cjs');
+const {menu:rawMenu,ownRequest}=require('../meta_ui_next/request-boundary/raw-menu.cjs');
 const clock=()=>performance.now();
 class Controller{
  constructor({worker=()=>new Worker(path.join(__dirname,'actor-worker.cjs'),{workerData:{kind:'kirlia-7aa-offline-actor'}}),now=clock}={}){
@@ -28,6 +29,9 @@ class Controller{
  choose({owner,b,i,ownTeam,publicLines,legal,fallback,budgetMs=3000}){
   if(this.closed)throw Error('Closed corrected actor controller');
   if(owner.runtime.revision!==PIN||!(b instanceof owner.sim.Battle)||![0,1].includes(i)||!Array.isArray(ownTeam)||ownTeam.length!==6||!Array.isArray(publicLines)||publicLines.some(x=>typeof x!=='string'||/^\|(?:split|request|choice|sideupdate)\|/.test(x))||!Array.isArray(legal)||!legal.includes(fallback)||!Number.isSafeInteger(budgetMs)||budgetMs<50||budgetMs>3000)throw Error('Invalid owned corrected actor contract');
+  if(JSON.stringify(extractPublic(b))!==JSON.stringify(publicLines))throw Error('Stale or non-native public prefix rejected');
+  const offered=rawMenu(ownRequest(b.sides[i].activeRequest,i));
+  if(JSON.stringify([...legal].sort())!==JSON.stringify(offered))throw Error('Actor requires exact own-request raw menu; authoritative oracle masks rejected');
   this.cancel();const revision=++this.serial,start=this.now(),deadlineAt=start+budgetMs,side=b.sides[i];
   const result=(choice,reason,extra={})=>({revision,choice:choice||fallback,status:choice?'computed':'fallback',reason,elapsedMs:this.now()-start,...extra});
   if(this.retiring)return Promise.resolve(result(null,'previous worker retirement'));

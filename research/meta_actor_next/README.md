@@ -1,5 +1,7 @@
 # Frozen public actor portability and proof hydration (development only)
 
+**Subsequent information-boundary correction:** the original portability, parity, Fire Boost outcome and initial worker controls used an authoritative-clone native legal mask. The 7aa native Imprison twin witness now demonstrates that probing can remove hidden unavailable choices (88 vs 98) even when the visible request is identical (98 vs 98). Thus all prior actor win/availability/worker parity metrics here describe historical oracle-menu-constrained studies, not fully public-only policy qualification. Exact native replay and mechanics/proof findings still hold for those recorded runs. The corrected product uses a new own-request raw menu, preserves raw aliases, accepts a real actor-only unavailable update at most once under original deadline, and has separate native controls. New strict research adapter: actor-visible-request.cjs::rank; see ../meta_ui_next/request-boundary/README.md.
+
 The corrected trainer does not silently load the legacy native actor workers. This directory contains direct public-sample portability adapters, explicit proof hydration, and a dedicated 7aa-only async worker/controller. Every experiment is an owned native simulation with only the acting side's known registration/request and public spectator prefix used for hypothetical roots. The authoritative native battle is not changed by analysis. Existing source version and weight manifests are preserved.
 
 ## Evidence and limits
