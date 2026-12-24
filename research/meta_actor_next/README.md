@@ -42,3 +42,8 @@ node --test research/meta_actor_next/worker-controller.test.cjs
 ```
 
 Manifests identify exact source files and model checksums from the frozen attempts. The recorded pre-integration arena source snapshots in evidence match the historical manifests; the final optional experiment launchers add only a later product route. These versioned source snapshots are archived provenance, not current launchers. Replaying saved tapes does not repeat timed decisions. No captured/live user match record appears in these files.
+
+
+### Separate effects-v3 offline-only actor adapter
+
+The earlier worker, actor-visible-request.cjs, source locks and outcome records remain unchanged. The next candidate uses worker-effects-controller.cjs (same frozen raw-choice/deadline controller with a separate worker factory), effects-sample.cjs and actor-effects-worker.cjs. The public-proof helper restores verified same-entry type and the spent Protean/Libero flag, and only singleton source-linked binding support; it never selects a latent duration/divisor world from multiple states. On ambiguity the current product falls back to the current visible raw menu, and the worker independently rejects ambiguous support. actor-effects-visible.cjs is a separate synchronous diagnostic for matching the new actual worker, not validated new policy labels. See [PUBLIC_EFFECTS.md](../meta_ui_next/PUBLIC_EFFECTS.md).

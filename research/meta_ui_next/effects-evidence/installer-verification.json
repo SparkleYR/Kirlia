@@ -1,0 +1,58 @@
+{
+  "sourceHead": "744a1f54af0cd31887915c86c124136606ed2e25",
+  "sourcePackageSha256": "f1e576d7864bba37fa794c6e164c596ba6db0f000c1c377f14e1f6d0e90e7488",
+  "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "tree": "4c5179a0fd7ab997152641023848163a1b4d5f1e",
+  "localInstallerTests": 12,
+  "localAggregateTest": 1,
+  "freshDistributedZipImport": "verified exact native build and idempotent reuse",
+  "independentNetworkDeniedImport": "passed Linux, 28.23 seconds (separate source worker)",
+  "launcherInstallerSmoke": {
+    "linuxEquivalent": true,
+    "badZipRejected": true,
+    "freshPackImport": true,
+    "generatedPackSha256": "f1e576d7864bba37fa794c6e164c596ba6db0f000c1c377f14e1f6d0e90e7488",
+    "originalPreserved": true
+  },
+  "freshGameplayLauncherRows": [
+    {
+      "mode": "basic-scripted-effects-v3",
+      "turns": 6,
+      "computed": 0,
+      "decisions": 0,
+      "fallbacks": 0,
+      "complete": true,
+      "publicHash": "83ffc9d3a09cd7eeab9ed95390db125685d93f7204c12efaa278d78513f7fd5c"
+    },
+    {
+      "mode": "basic-scripted-effects-v3",
+      "turns": 4,
+      "computed": 0,
+      "decisions": 0,
+      "fallbacks": 0,
+      "complete": true,
+      "publicHash": "c6385d201e69276372d9e2bb0ba33e28fc6da4db6beba9dddd919753d302c3a5"
+    },
+    {
+      "mode": "experimental-direct-frozen-actor-effects-v3",
+      "turns": 4,
+      "computed": 8,
+      "decisions": 8,
+      "fallbacks": 0,
+      "complete": true,
+      "publicHash": "823429bb45ce23b1f70ffbdf67dd41c8099dc8e0b0fdc793a191b24086a0cc32"
+    },
+    {
+      "mode": "experimental-direct-frozen-actor-effects-v3",
+      "turns": 4,
+      "computed": 4,
+      "decisions": 4,
+      "fallbacks": 0,
+      "complete": true,
+      "publicHash": "be67b4a66c87cb88f6542c36914449fcc2fe1f332dc3c58f56e1104023b8d1ff"
+    }
+  ],
+  "localActualWindowsOrBrowserClaim": false,
+  "directFreshHttpsLocallyVerified": false,
+  "scope": "local clean offline source build and complete native games on that installed runtime; actual Windows and fresh direct Git HTTPS separately gated in hosted CI; no strategic/phone claims"
+}

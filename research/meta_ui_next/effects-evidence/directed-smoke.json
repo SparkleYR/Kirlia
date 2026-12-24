@@ -1,0 +1,7131 @@
+{
+  "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "policy": "experimental-direct-frozen-actor-effects-v3",
+  "scope": "Fixed directed native effects product smoke, not strategic efficacy; actual public binding uncertainty intentionally uses own-request fallback",
+  "rows": [
+    {
+      "case": {
+        "kind": "protean",
+        "mirror": false,
+        "id": "protean-0",
+        "seed": 318
+      },
+      "status": "complete",
+      "nativeComplete": true,
+      "turns": 11,
+      "verified": true,
+      "hash": "02f29db50999c1a118f98a1dd871b5e519499d281f1ba05adaec5c3acc85dbe9",
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "winner": "Student",
+      "unavailable": 0,
+      "seen": true,
+      "ownGate": true,
+      "noNumericAmbiguous": true,
+      "actorStats": {
+        "decisions": 20,
+        "computed": 20,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1170.1224470000002,
+          59.12801199999922,
+          96.60563900000034,
+          60.78060099999948,
+          46.31607500000064,
+          33.280077999999776,
+          47.674197999999706,
+          21.25957600000038,
+          48.07767299999978,
+          29.898707999998805,
+          24.62257899999895,
+          11.391998999999487,
+          25.495583000001716,
+          29.21654000000126,
+          22.524279999999635,
+          38.48798800000077,
+          38.65890399999989,
+          52.39137100000153,
+          21.637877999999546,
+          20.547468999999182
+        ],
+        "decisionWallMs": [
+          1178.3190240000004,
+          66.95719999999983,
+          102.05001100000027,
+          71.1111920000003,
+          50.594003999999586,
+          36.974896000000626,
+          51.71352999999999,
+          24.690889999999854,
+          52.43108299999949,
+          35.925671000000875,
+          36.91928100000041,
+          15.913033000000723,
+          29.584328999999343,
+          42.64279600000009,
+          28.680656999998973,
+          47.439558000000034,
+          47.14251599999989,
+          61.08476800000062,
+          29.879768999999214,
+          31.665725999999268
+        ],
+        "effectDecisions": [
+          {
+            "seat": 0,
+            "turn": 2,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 1178.3190240000004
+          },
+          {
+            "seat": 1,
+            "turn": 2,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 66.95719999999983
+          },
+          {
+            "seat": 0,
+            "turn": 3,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 102.05001100000027
+          },
+          {
+            "seat": 1,
+            "turn": 3,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 71.1111920000003
+          },
+          {
+            "seat": 0,
+            "turn": 4,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 50.594003999999586
+          },
+          {
+            "seat": 1,
+            "turn": 4,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 36.974896000000626
+          },
+          {
+            "seat": 0,
+            "turn": 5,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 51.71352999999999
+          },
+          {
+            "seat": 1,
+            "turn": 5,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 24.690889999999854
+          },
+          {
+            "seat": 0,
+            "turn": 6,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 52.43108299999949
+          },
+          {
+            "seat": 1,
+            "turn": 6,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 35.925671000000875
+          },
+          {
+            "seat": 0,
+            "turn": 7,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 36.91928100000041
+          },
+          {
+            "seat": 1,
+            "turn": 7,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 15.913033000000723
+          },
+          {
+            "seat": 0,
+            "turn": 8,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 29.584328999999343
+          },
+          {
+            "seat": 1,
+            "turn": 8,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 42.64279600000009
+          },
+          {
+            "seat": 0,
+            "turn": 9,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 28.680656999998973
+          },
+          {
+            "seat": 1,
+            "turn": 9,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 47.439558000000034
+          },
+          {
+            "seat": 0,
+            "turn": 10,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 47.14251599999989
+          },
+          {
+            "seat": 1,
+            "turn": 10,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 61.08476800000062
+          },
+          {
+            "seat": 0,
+            "turn": 11,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 29.879768999999214
+          },
+          {
+            "seat": 1,
+            "turn": 11,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 31.665725999999268
+          }
+        ]
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            2966,
+            2971
+          ],
+          [
+            1472,
+            2652
+          ],
+          [
+            2807,
+            2910
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2891,
+            2941
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2914,
+            2966
+          ],
+          [
+            2901,
+            2953
+          ],
+          [
+            2938,
+            2975
+          ],
+          [
+            2917,
+            2947
+          ],
+          [
+            2913,
+            2942
+          ],
+          [
+            2769,
+            2816
+          ],
+          [
+            2929,
+            2959
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "teampreview",
+          "turn": 0,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "teampreview",
+          "turn": 0,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 15.69
+        },
+        {
+          "phase": "move",
+          "turn": 1,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 1,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 10,
+          "damage": 38,
+          "elapsedMs": 1212.48
+        },
+        {
+          "phase": "move",
+          "turn": 2,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 2,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 28,
+          "elapsedMs": 614.82
+        },
+        {
+          "phase": "move",
+          "turn": 3,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 3,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 12,
+          "damage": 32,
+          "elapsedMs": 880.34
+        },
+        {
+          "phase": "wait",
+          "turn": 3,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 4,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 4,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 14,
+          "damage": 34,
+          "elapsedMs": 645.47
+        },
+        {
+          "phase": "wait",
+          "turn": 4,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 5,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 5,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 18,
+          "damage": 36,
+          "elapsedMs": 665.1
+        },
+        {
+          "phase": "move",
+          "turn": 6,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 6,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 17,
+          "elapsedMs": 201.27
+        },
+        {
+          "phase": "move",
+          "turn": 7,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 7,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 14,
+          "elapsedMs": 171.92
+        },
+        {
+          "phase": "move",
+          "turn": 8,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 8,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 14,
+          "elapsedMs": 173.83
+        },
+        {
+          "phase": "move",
+          "turn": 9,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 9,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 14,
+          "elapsedMs": 195.85
+        },
+        {
+          "phase": "move",
+          "turn": 10,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 10,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 14,
+          "elapsedMs": 208.41
+        },
+        {
+          "phase": "move",
+          "turn": 11,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 11,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 14,
+          "elapsedMs": 267.91
+        },
+        {
+          "phase": "complete",
+          "turn": 11,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        }
+      ],
+      "wallMs": 9305.585715
+    },
+    {
+      "case": {
+        "kind": "libero",
+        "mirror": false,
+        "id": "libero-0",
+        "seed": 318
+      },
+      "status": "complete",
+      "nativeComplete": true,
+      "turns": 36,
+      "verified": true,
+      "hash": "bbadca7fb46b798d5c196809ae9e40d6184e3ec20365aeb1f38be890599b6919",
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "winner": "Student",
+      "unavailable": 0,
+      "seen": true,
+      "ownGate": true,
+      "noNumericAmbiguous": true,
+      "actorStats": {
+        "decisions": 70,
+        "computed": 70,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1385.7242330000008,
+          154.36777500000062,
+          78.52385200000026,
+          37.7358030000014,
+          49.9074270000001,
+          30.209562000000005,
+          101.21476099999927,
+          19.762609999999768,
+          15.764655999999377,
+          31.25097900000037,
+          25.39644799999951,
+          16.6216000000004,
+          27.745568999998795,
+          31.982790000000023,
+          35.985226999997394,
+          28.986690000001545,
+          34.4210779999994,
+          17.377386000000115,
+          22.09566099999938,
+          19.15284199999951,
+          16.625267999999778,
+          28.94001600000047,
+          23.03555100000085,
+          18.788157999999385,
+          47.487772000000405,
+          35.856526000003214,
+          18.728115000001708,
+          19.066500000000815,
+          22.102834999997867,
+          34.05534600000101,
+          25.804955999999947,
+          23.438355000002048,
+          27.24873899999875,
+          20.14775400000144,
+          33.233485000000655,
+          14.123744999997143,
+          17.46217600000091,
+          15.277615999999398,
+          25.357042999999976,
+          28.580622999998013,
+          123.16749800000252,
+          49.84415100000115,
+          29.222020000001066,
+          41.23910999999862,
+          29.704885999999533,
+          16.848955000001297,
+          58.145282000001316,
+          40.20093900000211,
+          37.394562999998016,
+          55.38488399999915,
+          22.82688599999892,
+          64.38726300000053,
+          27.045766999999614,
+          21.945967000003293,
+          25.769296000002214,
+          26.45254600000044,
+          24.042222000000038,
+          44.40985300000102,
+          48.74151300000085,
+          15.221414999999979,
+          20.418916999999055,
+          20.683743000001414,
+          13.30631799999901,
+          28.072409000000334,
+          19.062427000000753,
+          26.01811600000292,
+          18.47284999999829,
+          24.322087000000465,
+          18.64446400000088,
+          23.85616399999708
+        ],
+        "decisionWallMs": [
+          1393.570834,
+          180.41449499999908,
+          82.3808339999996,
+          45.45515599999999,
+          53.501766999999745,
+          34.634986999999455,
+          106.82188900000074,
+          23.094607999999425,
+          20.861057000000073,
+          35.384086999998544,
+          29.414150000000518,
+          20.2429000000011,
+          34.53774599999997,
+          36.285446000001684,
+          43.35772100000031,
+          35.703125,
+          38.98246800000197,
+          27.332345999999234,
+          33.25324199999886,
+          29.760020999998233,
+          26.101070000000618,
+          34.30391900000177,
+          31.293553000003158,
+          23.839336000000912,
+          55.41032600000108,
+          55.14725499999986,
+          25.812128000001394,
+          23.753905000001396,
+          27.440127000001667,
+          42.530023999999685,
+          37.59395399999994,
+          33.580275000000256,
+          31.738235000000714,
+          26.863187999999354,
+          40.97710400000142,
+          23.38267100000303,
+          27.608432999997603,
+          26.032461999999214,
+          35.61261399999785,
+          40.596590999997716,
+          128.19904899999892,
+          74.70429499999955,
+          41.558702000002086,
+          55.257572999998956,
+          40.25395500000013,
+          26.150830999999016,
+          144.26770599999873,
+          61.69901899999968,
+          48.85138499999812,
+          66.40789099999893,
+          37.43880800000261,
+          84.27831299999889,
+          38.407013000000006,
+          35.01811400000224,
+          50.90133900000001,
+          34.93816700000025,
+          37.27034300000014,
+          64.1231399999997,
+          66.41544000000067,
+          24.085332999999082,
+          27.180139000000054,
+          27.199845999999525,
+          21.6290590000026,
+          36.71190800000113,
+          26.8051970000015,
+          37.38390699999945,
+          26.477499999997235,
+          38.134031000001414,
+          32.22583800000211,
+          36.4184290000012
+        ],
+        "effectDecisions": [
+          {
+            "seat": 0,
+            "turn": 2,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 1393.570834
+          },
+          {
+            "seat": 1,
+            "turn": 2,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 180.41449499999908
+          },
+          {
+            "seat": 0,
+            "turn": 3,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 82.3808339999996
+          },
+          {
+            "seat": 1,
+            "turn": 3,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 45.45515599999999
+          },
+          {
+            "seat": 0,
+            "turn": 4,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 53.501766999999745
+          },
+          {
+            "seat": 1,
+            "turn": 4,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 34.634986999999455
+          },
+          {
+            "seat": 0,
+            "turn": 5,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 106.82188900000074
+          },
+          {
+            "seat": 1,
+            "turn": 5,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 23.094607999999425
+          }
+        ]
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            2990,
+            2992
+          ],
+          [
+            1393,
+            2787
+          ],
+          [
+            2864,
+            2947
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2907,
+            2960
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2861,
+            2969
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2930,
+            2951
+          ],
+          [
+            2942,
+            2972
+          ],
+          [
+            2918,
+            2952
+          ],
+          [
+            2913,
+            2956
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2924,
+            2963
+          ],
+          [
+            2931,
+            2964
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2931,
+            2958
+          ],
+          [
+            2939,
+            2970
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2862,
+            2917
+          ],
+          [
+            2937,
+            2963
+          ],
+          [
+            2917,
+            2945
+          ],
+          [
+            2910,
+            2947
+          ],
+          [
+            2932,
+            2964
+          ],
+          [
+            2921,
+            2962
+          ],
+          [
+            2930,
+            2958
+          ],
+          [
+            2914,
+            2950
+          ],
+          [
+            2782,
+            2910
+          ],
+          [
+            2887,
+            2928
+          ],
+          [
+            2924,
+            2964
+          ],
+          [
+            2786,
+            2930
+          ],
+          [
+            2872,
+            2921
+          ],
+          [
+            2859,
+            2897
+          ],
+          [
+            2914,
+            2953
+          ],
+          [
+            2901,
+            2952
+          ],
+          [
+            2886,
+            2924
+          ],
+          [
+            2901,
+            2967
+          ],
+          [
+            2941,
+            2968
+          ],
+          [
+            2937,
+            2959
+          ],
+          [
+            2930,
+            2957
+          ],
+          [
+            2926,
+            2952
+          ],
+          [
+            2926,
+            2959
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "teampreview",
+          "turn": 0,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "teampreview",
+          "turn": 0,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 2.34
+        },
+        {
+          "phase": "move",
+          "turn": 1,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 1,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 20,
+          "elapsedMs": 326.3
+        },
+        {
+          "phase": "move",
+          "turn": 2,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 2,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Cinderace is currently Normal-type. Libero has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 32,
+          "elapsedMs": 424.25
+        },
+        {
+          "phase": "move",
+          "turn": 3,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 3,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Cinderace is currently Normal-type. Libero has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 12,
+          "damage": 36,
+          "elapsedMs": 541.25
+        },
+        {
+          "phase": "wait",
+          "turn": 3,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 4,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 4,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Cinderace is currently Normal-type. Libero has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 24,
+          "damage": 20,
+          "elapsedMs": 748.54
+        },
+        {
+          "phase": "switch",
+          "turn": 4,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 4,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 1.6
+        },
+        {
+          "phase": "move",
+          "turn": 5,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 5,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Cinderace is currently Normal-type. Libero has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 23,
+          "damage": 20,
+          "elapsedMs": 631.71
+        },
+        {
+          "phase": "wait",
+          "turn": 5,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 5,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 5,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 1.5
+        },
+        {
+          "phase": "move",
+          "turn": 6,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 6,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 14,
+          "damage": 30,
+          "elapsedMs": 360.03
+        },
+        {
+          "phase": "move",
+          "turn": 7,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 7,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 14,
+          "damage": 30,
+          "elapsedMs": 276.39
+        },
+        {
+          "phase": "move",
+          "turn": 8,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 8,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 23,
+          "damage": 16,
+          "elapsedMs": 399.94
+        },
+        {
+          "phase": "move",
+          "turn": 9,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 9,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 17,
+          "damage": 32,
+          "elapsedMs": 454.88
+        },
+        {
+          "phase": "switch",
+          "turn": 9,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 9,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 2.04
+        },
+        {
+          "phase": "wait",
+          "turn": 9,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 10,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 10,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 8,
+          "damage": 30,
+          "elapsedMs": 344.01
+        },
+        {
+          "phase": "move",
+          "turn": 11,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 11,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 8,
+          "damage": 30,
+          "elapsedMs": 272.46
+        },
+        {
+          "phase": "switch",
+          "turn": 11,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 11,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 2.12
+        },
+        {
+          "phase": "move",
+          "turn": 12,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 12,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 38,
+          "elapsedMs": 449.62
+        },
+        {
+          "phase": "move",
+          "turn": 13,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 13,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 32,
+          "elapsedMs": 235.98
+        },
+        {
+          "phase": "wait",
+          "turn": 13,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "wait",
+          "turn": 13,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 14,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 14,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 26,
+          "elapsedMs": 301.19
+        },
+        {
+          "phase": "move",
+          "turn": 15,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 15,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 22,
+          "elapsedMs": 370.27
+        },
+        {
+          "phase": "move",
+          "turn": 16,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 16,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 24,
+          "elapsedMs": 408
+        },
+        {
+          "phase": "move",
+          "turn": 17,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 17,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 24,
+          "elapsedMs": 491.19
+        },
+        {
+          "phase": "move",
+          "turn": 18,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 18,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 24,
+          "elapsedMs": 325.98
+        },
+        {
+          "phase": "move",
+          "turn": 19,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 19,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 24,
+          "elapsedMs": 337.55
+        },
+        {
+          "phase": "move",
+          "turn": 20,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 20,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 24,
+          "elapsedMs": 290.5
+        },
+        {
+          "phase": "move",
+          "turn": 21,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 21,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 24,
+          "elapsedMs": 402.42
+        },
+        {
+          "phase": "move",
+          "turn": 22,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 22,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 24,
+          "elapsedMs": 331.75
+        },
+        {
+          "phase": "move",
+          "turn": 23,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 23,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 18,
+          "elapsedMs": 619.49
+        },
+        {
+          "phase": "move",
+          "turn": 24,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 24,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 18,
+          "elapsedMs": 385.05
+        },
+        {
+          "phase": "move",
+          "turn": 25,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 25,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 18,
+          "elapsedMs": 417.09
+        },
+        {
+          "phase": "move",
+          "turn": 26,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 26,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 18,
+          "elapsedMs": 477.01
+        },
+        {
+          "phase": "move",
+          "turn": 27,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 27,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 18,
+          "elapsedMs": 333.58
+        },
+        {
+          "phase": "move",
+          "turn": 28,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 28,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 0,
+          "elapsedMs": 128.75
+        },
+        {
+          "phase": "move",
+          "turn": 29,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 29,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 0,
+          "elapsedMs": 64.66
+        },
+        {
+          "phase": "move",
+          "turn": 30,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 30,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 0,
+          "elapsedMs": 63.98
+        },
+        {
+          "phase": "move",
+          "turn": 31,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 31,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 0,
+          "elapsedMs": 119.05
+        },
+        {
+          "phase": "move",
+          "turn": 32,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 32,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 89.53
+        },
+        {
+          "phase": "move",
+          "turn": 33,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 33,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 88.12
+        },
+        {
+          "phase": "move",
+          "turn": 34,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 34,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 75.63
+        },
+        {
+          "phase": "move",
+          "turn": 35,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 35,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 87.46
+        },
+        {
+          "phase": "move",
+          "turn": 36,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 36,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 90.15
+        },
+        {
+          "phase": "complete",
+          "turn": 36,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        }
+      ],
+      "wallMs": 17642.425968000003
+    },
+    {
+      "case": {
+        "kind": "binding",
+        "mirror": false,
+        "id": "binding-0",
+        "seed": 318
+      },
+      "status": "complete",
+      "nativeComplete": true,
+      "turns": 37,
+      "verified": true,
+      "hash": "1d525a8ec6ac5495e193ea537feaea5e673c647e40e7fafa4ed62599986ae12c",
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "winner": "Student",
+      "unavailable": 0,
+      "seen": true,
+      "ownGate": true,
+      "noNumericAmbiguous": true,
+      "actorStats": {
+        "decisions": 72,
+        "computed": 64,
+        "fallbacks": 8,
+        "reasons": {
+          "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states": 8
+        },
+        "elapsedMs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1718.271775000001,
+          117.09531000000061,
+          151.9754090000024,
+          183.89196300000185,
+          65.01612000000023,
+          64.69570999999996,
+          43.347480000004,
+          181.19942900000024,
+          81.84691799999564,
+          135.8546040000001,
+          51.53352499999892,
+          57.987354000004416,
+          22.62068499999441,
+          23.382157000000007,
+          18.65661199999886,
+          26.692387999995844,
+          79.84503899999982,
+          33.18002500000148,
+          38.77081300000282,
+          32.822262999994564,
+          32.926604000000225,
+          24.854131000000052,
+          15.928313999997044,
+          24.395587999999407,
+          24.43321900000592,
+          40.241878000000725,
+          20.869415000001027,
+          24.725847000001522,
+          50.03469100000075,
+          45.409035999997286,
+          16.713558000003104,
+          19.839763000003586,
+          21.289059000002453,
+          22.02884300000005,
+          32.904209000000264,
+          22.786815999999817,
+          29.745576000001165,
+          43.43709300000046,
+          46.829144000003,
+          38.1739080000043,
+          28.9224050000048,
+          20.519400999997742,
+          14.212562000000617,
+          32.85428700000193,
+          21.78419700000086,
+          32.90271799999755,
+          41.440254000001005,
+          38.59006400000362,
+          22.311796000001777,
+          30.583635000002687,
+          25.696927000004507,
+          27.4679810000016,
+          15.660192000003008,
+          40.43421800000215,
+          43.771725999999035,
+          36.1280259999985,
+          42.36389400000189,
+          20.116667000002053,
+          15.74985100000049,
+          15.226850999999442,
+          12.847706000000471,
+          17.818583000000217,
+          20.09110900000087,
+          32.21347699999751
+        ],
+        "decisionWallMs": [
+          7.232754000000568,
+          6.0203440000004775,
+          4.077144999999291,
+          4.387156000000687,
+          8.434320000000298,
+          9.733506000000489,
+          4.590416999999434,
+          5.207390999999916,
+          1730.856732999997,
+          123.83072100000209,
+          194.33118100000138,
+          197.69585799999913,
+          71.15580500000215,
+          73.54446499999904,
+          54.78907299999992,
+          190.46066000000428,
+          93.8272599999982,
+          157.56144700000004,
+          60.729975000002014,
+          73.59314399999857,
+          28.240938000002643,
+          30.425804999998945,
+          23.75860300000204,
+          31.890521000001172,
+          108.88085499999579,
+          50.69997199999489,
+          46.145612000000256,
+          40.149012000001676,
+          39.96783699999651,
+          34.8513199999943,
+          29.16384300000209,
+          30.398366999994323,
+          32.19668500000262,
+          51.425436999998055,
+          26.626635000000533,
+          31.951325000001816,
+          61.81763199999841,
+          55.22866999999678,
+          22.899599999997008,
+          27.785381000001507,
+          27.528511999997136,
+          30.511656000002404,
+          43.3563989999966,
+          34.06764899999689,
+          36.32288100000005,
+          51.58603099999891,
+          61.24455499999749,
+          52.497196000003896,
+          39.5713040000046,
+          27.88693599999533,
+          21.25705200000084,
+          41.499344000003475,
+          30.716441000004124,
+          43.98251399999572,
+          85.70285700000386,
+          48.72043199999462,
+          32.770920999995724,
+          43.88305799999944,
+          40.98495399999956,
+          37.90469400000438,
+          22.91020700000081,
+          50.49816600000486,
+          71.18620599999849,
+          48.46474599999783,
+          49.298737999997684,
+          33.27863100000104,
+          24.613586999999825,
+          22.20269299999927,
+          21.74516600000061,
+          37.459827999999106,
+          36.45423800000572,
+          41.62301599999773
+        ],
+        "effectDecisions": [
+          {
+            "seat": 0,
+            "turn": 2,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 7.232754000000568
+          },
+          {
+            "seat": 1,
+            "turn": 2,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 6.0203440000004775
+          },
+          {
+            "seat": 0,
+            "turn": 3,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 4.077144999999291
+          },
+          {
+            "seat": 1,
+            "turn": 3,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 4.387156000000687
+          },
+          {
+            "seat": 0,
+            "turn": 4,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 8.434320000000298
+          },
+          {
+            "seat": 1,
+            "turn": 4,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 9.733506000000489
+          },
+          {
+            "seat": 0,
+            "turn": 5,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 4.590416999999434
+          },
+          {
+            "seat": 1,
+            "turn": 5,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 5.207390999999916
+          }
+        ]
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            2983,
+            2985
+          ],
+          [
+            2975,
+            2983
+          ],
+          [
+            2979,
+            2983
+          ],
+          [
+            2963,
+            2972
+          ],
+          [
+            2976,
+            2981
+          ],
+          [
+            1133,
+            2864
+          ],
+          [
+            2600,
+            2795
+          ],
+          [
+            2838,
+            2910
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2706,
+            2761
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2732,
+            2827
+          ],
+          [
+            2858,
+            2919
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2930,
+            2958
+          ],
+          [
+            2937,
+            2960
+          ],
+          [
+            2832,
+            2941
+          ],
+          [
+            2904,
+            2951
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2910,
+            2950
+          ],
+          [
+            2926,
+            2955
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2902,
+            2934
+          ],
+          [
+            2934,
+            2961
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2871,
+            2933
+          ],
+          [
+            2943,
+            2966
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2935,
+            2962
+          ],
+          [
+            2913,
+            2957
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2897,
+            2935
+          ],
+          [
+            2850,
+            2923
+          ],
+          [
+            2922,
+            2963
+          ],
+          [
+            2924,
+            2946
+          ],
+          [
+            2908,
+            2939
+          ],
+          [
+            2832,
+            2918
+          ],
+          [
+            2907,
+            2940
+          ],
+          [
+            2913,
+            2954
+          ],
+          [
+            2909,
+            2932
+          ],
+          [
+            2870,
+            2941
+          ],
+          [
+            2910,
+            2959
+          ],
+          [
+            2946,
+            2971
+          ],
+          [
+            2936,
+            2958
+          ],
+          [
+            2908,
+            2945
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "teampreview",
+          "turn": 0,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "teampreview",
+          "turn": 0,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 2.15
+        },
+        {
+          "phase": "move",
+          "turn": 1,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 1,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 24,
+          "elapsedMs": 346.72
+        },
+        {
+          "phase": "move",
+          "turn": 2,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 2,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Milotic is affected by Scovillain’s publicly observed Fire Spin (binding residual).",
+              "Milotic’s own visible request marks it trapped; a voluntary switch is not currently offered."
+            ],
+            "support": [
+              "Milotic: current native expiry counter 4 or 5; residual divisor 8 (floor(base maximum HP / divisor), minimum 1 HP, when residual damage actually applies). Passive damage prevention can block the damage; end or departure can clear the effect before more damage; this counter is not a promised number of damage ticks."
+            ],
+            "limitations": [
+              "Numerical search projections withheld while more than one native binding duration/divisor state remains supported.",
+              "Residual/divisor support is not a held-item identification, probability distribution or exact hidden duration."
+            ],
+            "withheld": true
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 4.63
+        },
+        {
+          "phase": "move",
+          "turn": 3,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 3,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Milotic is affected by Scovillain’s publicly observed Fire Spin (binding residual).",
+              "Milotic’s own visible request marks it trapped; a voluntary switch is not currently offered."
+            ],
+            "support": [
+              "Milotic: current native expiry counter 3 or 4; residual divisor 8 (floor(base maximum HP / divisor), minimum 1 HP, when residual damage actually applies). Passive damage prevention can block the damage; end or departure can clear the effect before more damage; this counter is not a promised number of damage ticks."
+            ],
+            "limitations": [
+              "Numerical search projections withheld while more than one native binding duration/divisor state remains supported.",
+              "Residual/divisor support is not a held-item identification, probability distribution or exact hidden duration."
+            ],
+            "withheld": true
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 1.43
+        },
+        {
+          "phase": "move",
+          "turn": 4,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 4,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Milotic is affected by Scovillain’s publicly observed Fire Spin (binding residual).",
+              "Milotic’s own visible request marks it trapped; a voluntary switch is not currently offered."
+            ],
+            "support": [
+              "Milotic: current native expiry counter 2 or 3; residual divisor 8 (floor(base maximum HP / divisor), minimum 1 HP, when residual damage actually applies). Passive damage prevention can block the damage; end or departure can clear the effect before more damage; this counter is not a promised number of damage ticks."
+            ],
+            "limitations": [
+              "Numerical search projections withheld while more than one native binding duration/divisor state remains supported.",
+              "Residual/divisor support is not a held-item identification, probability distribution or exact hidden duration."
+            ],
+            "withheld": true
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 1.31
+        },
+        {
+          "phase": "move",
+          "turn": 5,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 5,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Milotic is affected by Scovillain’s publicly observed Fire Spin (binding residual).",
+              "Milotic’s own visible request marks it trapped; a voluntary switch is not currently offered."
+            ],
+            "support": [
+              "Milotic: current native expiry counter 1 or 2; residual divisor 8 (floor(base maximum HP / divisor), minimum 1 HP, when residual damage actually applies). Passive damage prevention can block the damage; end or departure can clear the effect before more damage; this counter is not a promised number of damage ticks."
+            ],
+            "limitations": [
+              "Numerical search projections withheld while more than one native binding duration/divisor state remains supported.",
+              "Residual/divisor support is not a held-item identification, probability distribution or exact hidden duration."
+            ],
+            "withheld": true
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 1.31
+        },
+        {
+          "phase": "move",
+          "turn": 6,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 6,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 4,
+          "damage": 22,
+          "elapsedMs": 314.64
+        },
+        {
+          "phase": "move",
+          "turn": 7,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 7,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 12,
+          "damage": 38,
+          "elapsedMs": 1283.25
+        },
+        {
+          "phase": "move",
+          "turn": 8,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 8,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 12,
+          "damage": 36,
+          "elapsedMs": 577.42
+        },
+        {
+          "phase": "switch",
+          "turn": 8,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 8,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 3.13
+        },
+        {
+          "phase": "move",
+          "turn": 9,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 9,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 12,
+          "damage": 36,
+          "elapsedMs": 537.98
+        },
+        {
+          "phase": "wait",
+          "turn": 9,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 10,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 10,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 24,
+          "damage": 16,
+          "elapsedMs": 939.31
+        },
+        {
+          "phase": "move",
+          "turn": 11,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 11,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 17,
+          "damage": 32,
+          "elapsedMs": 1086.14
+        },
+        {
+          "phase": "wait",
+          "turn": 11,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 11,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 11,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 4.28
+        },
+        {
+          "phase": "move",
+          "turn": 12,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 12,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 34,
+          "elapsedMs": 343.18
+        },
+        {
+          "phase": "move",
+          "turn": 13,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 13,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 34,
+          "elapsedMs": 240.59
+        },
+        {
+          "phase": "move",
+          "turn": 14,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 14,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 38,
+          "elapsedMs": 287.95
+        },
+        {
+          "phase": "move",
+          "turn": 15,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 15,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 32,
+          "elapsedMs": 361.86
+        },
+        {
+          "phase": "switch",
+          "turn": 15,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 15,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 2.15
+        },
+        {
+          "phase": "wait",
+          "turn": 15,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 16,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 16,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 34,
+          "elapsedMs": 229.69
+        },
+        {
+          "phase": "move",
+          "turn": 17,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 17,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 34,
+          "elapsedMs": 299.62
+        },
+        {
+          "phase": "switch",
+          "turn": 17,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 17,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 2.34
+        },
+        {
+          "phase": "move",
+          "turn": 18,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 18,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 38,
+          "elapsedMs": 289.73
+        },
+        {
+          "phase": "move",
+          "turn": 19,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 19,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 32,
+          "elapsedMs": 387.53
+        },
+        {
+          "phase": "wait",
+          "turn": 19,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 20,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 20,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 34,
+          "elapsedMs": 298.51
+        },
+        {
+          "phase": "move",
+          "turn": 21,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 21,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 38,
+          "elapsedMs": 481.56
+        },
+        {
+          "phase": "wait",
+          "turn": 21,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 22,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 22,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 34,
+          "elapsedMs": 214.12
+        },
+        {
+          "phase": "move",
+          "turn": 23,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 23,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 38,
+          "elapsedMs": 299.82
+        },
+        {
+          "phase": "wait",
+          "turn": 23,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 24,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 24,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 34,
+          "elapsedMs": 280.02
+        },
+        {
+          "phase": "move",
+          "turn": 25,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 25,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 34,
+          "elapsedMs": 578.23
+        },
+        {
+          "phase": "move",
+          "turn": 26,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 26,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 34,
+          "elapsedMs": 335.48
+        },
+        {
+          "phase": "move",
+          "turn": 27,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 27,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 28,
+          "elapsedMs": 291.65
+        },
+        {
+          "phase": "move",
+          "turn": 28,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 28,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 28,
+          "elapsedMs": 259.64
+        },
+        {
+          "phase": "move",
+          "turn": 29,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 29,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 28,
+          "elapsedMs": 367.07
+        },
+        {
+          "phase": "move",
+          "turn": 30,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 30,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 28,
+          "elapsedMs": 550.43
+        },
+        {
+          "phase": "move",
+          "turn": 31,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 31,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 6,
+          "damage": 28,
+          "elapsedMs": 285.3
+        },
+        {
+          "phase": "move",
+          "turn": 32,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 32,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 2,
+          "damage": 0,
+          "elapsedMs": 18.22
+        },
+        {
+          "phase": "move",
+          "turn": 33,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 33,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 13.78
+        },
+        {
+          "phase": "move",
+          "turn": 34,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 34,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 5.73
+        },
+        {
+          "phase": "move",
+          "turn": 35,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 35,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 5.82
+        },
+        {
+          "phase": "move",
+          "turn": 36,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 36,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 6.75
+        },
+        {
+          "phase": "move",
+          "turn": 37,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 37,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 6.42
+        },
+        {
+          "phase": "complete",
+          "turn": 37,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        }
+      ],
+      "wallMs": 18824.710304000004
+    },
+    {
+      "case": {
+        "kind": "protean",
+        "mirror": true,
+        "id": "protean-1",
+        "seed": 319
+      },
+      "status": "complete",
+      "nativeComplete": true,
+      "turns": 11,
+      "verified": true,
+      "hash": "4a3f88d05aa117e2400c80096c3061c6da3e47a2b5285394f5632ed0215e4b03",
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "winner": "Opponent",
+      "unavailable": 0,
+      "seen": true,
+      "ownGate": true,
+      "noNumericAmbiguous": true,
+      "actorStats": {
+        "decisions": 20,
+        "computed": 20,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1197.9097549999933,
+          96.69605099999899,
+          85.96291000000201,
+          51.44578400000319,
+          32.261843000000226,
+          31.286268000003474,
+          15.207218000003195,
+          77.5927589999992,
+          31.833042000005662,
+          32.72801800000161,
+          16.885431000002427,
+          37.65082599999732,
+          17.913345000000845,
+          23.064565000000584,
+          27.152035999999498,
+          33.07612900000095,
+          15.589933999995992,
+          75.51319199999853,
+          12.205005999996501,
+          36.77667900000233
+        ],
+        "decisionWallMs": [
+          1204.425304999997,
+          101.52493200000026,
+          90.07256400000188,
+          65.12280199999805,
+          38.88199000000168,
+          37.14201200000389,
+          20.325541999998677,
+          82.25153400000272,
+          37.784504000002926,
+          39.3831199999986,
+          20.473879999997735,
+          44.10230700000102,
+          44.68043999999645,
+          29.721690000005765,
+          32.74097599999368,
+          41.05004100000224,
+          20.681830000001355,
+          79.301195,
+          15.985764999997627,
+          43.94192699999985
+        ],
+        "effectDecisions": [
+          {
+            "seat": 0,
+            "turn": 2,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 1204.425304999997
+          },
+          {
+            "seat": 1,
+            "turn": 2,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 101.52493200000026
+          },
+          {
+            "seat": 0,
+            "turn": 3,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 90.07256400000188
+          },
+          {
+            "seat": 1,
+            "turn": 3,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 65.12280199999805
+          },
+          {
+            "seat": 0,
+            "turn": 4,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 38.88199000000168
+          },
+          {
+            "seat": 1,
+            "turn": 4,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 37.14201200000389
+          },
+          {
+            "seat": 0,
+            "turn": 5,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 20.325541999998677
+          },
+          {
+            "seat": 1,
+            "turn": 5,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 82.25153400000272
+          },
+          {
+            "seat": 0,
+            "turn": 6,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 37.784504000002926
+          },
+          {
+            "seat": 1,
+            "turn": 6,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 39.3831199999986
+          },
+          {
+            "seat": 0,
+            "turn": 7,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 20.473879999997735
+          },
+          {
+            "seat": 1,
+            "turn": 7,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 44.10230700000102
+          },
+          {
+            "seat": 0,
+            "turn": 8,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 44.68043999999645
+          },
+          {
+            "seat": 1,
+            "turn": 8,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 29.721690000005765
+          },
+          {
+            "seat": 0,
+            "turn": 9,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 32.74097599999368
+          },
+          {
+            "seat": 1,
+            "turn": 9,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 41.05004100000224
+          },
+          {
+            "seat": 0,
+            "turn": 10,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 20.681830000001355
+          },
+          {
+            "seat": 1,
+            "turn": 10,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 79.301195
+          },
+          {
+            "seat": 0,
+            "turn": 11,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 15.985764999997627
+          },
+          {
+            "seat": 1,
+            "turn": 11,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 43.94192699999985
+          }
+        ]
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            2987,
+            2990
+          ],
+          [
+            1684,
+            2889
+          ],
+          [
+            2833,
+            2924
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2917,
+            2956
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2886,
+            2906
+          ],
+          [
+            2912,
+            2950
+          ],
+          [
+            2924,
+            2945
+          ],
+          [
+            2919,
+            2964
+          ],
+          [
+            2915,
+            2948
+          ],
+          [
+            2884,
+            2905
+          ],
+          [
+            2932,
+            2948
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "teampreview",
+          "turn": 0,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "teampreview",
+          "turn": 0,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 1.49
+        },
+        {
+          "phase": "move",
+          "turn": 1,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 1,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 18,
+          "elapsedMs": 246.48
+        },
+        {
+          "phase": "move",
+          "turn": 2,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 2,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 2,
+          "damage": 16,
+          "elapsedMs": 157.62
+        },
+        {
+          "phase": "move",
+          "turn": 3,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 3,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 2,
+          "damage": 18,
+          "elapsedMs": 175.27
+        },
+        {
+          "phase": "switch",
+          "turn": 3,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 3,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 1.46
+        },
+        {
+          "phase": "move",
+          "turn": 4,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 4,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 15,
+          "damage": 18,
+          "elapsedMs": 392.33
+        },
+        {
+          "phase": "switch",
+          "turn": 4,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 4,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 1.81
+        },
+        {
+          "phase": "move",
+          "turn": 5,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 5,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 38,
+          "elapsedMs": 324
+        },
+        {
+          "phase": "move",
+          "turn": 6,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 6,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 16,
+          "elapsedMs": 189.76
+        },
+        {
+          "phase": "move",
+          "turn": 7,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 7,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 2,
+          "damage": 4,
+          "elapsedMs": 43.35
+        },
+        {
+          "phase": "move",
+          "turn": 8,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 8,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 2,
+          "damage": 4,
+          "elapsedMs": 26.7
+        },
+        {
+          "phase": "move",
+          "turn": 9,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 9,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 1,
+          "damage": 0,
+          "elapsedMs": 5.43
+        },
+        {
+          "phase": "move",
+          "turn": 10,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 10,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 1,
+          "damage": 0,
+          "elapsedMs": 4.51
+        },
+        {
+          "phase": "move",
+          "turn": 11,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 11,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Greninja-Mega is currently Normal-type. Protean has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 1,
+          "damage": 0,
+          "elapsedMs": 5.59
+        },
+        {
+          "phase": "complete",
+          "turn": 11,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        }
+      ],
+      "wallMs": 4050.4802710000004
+    },
+    {
+      "case": {
+        "kind": "libero",
+        "mirror": true,
+        "id": "libero-1",
+        "seed": 319
+      },
+      "status": "complete",
+      "nativeComplete": true,
+      "turns": 32,
+      "verified": true,
+      "hash": "7379a3973e1c6a07f4fd941db2adefbd4d73279e57d9198a4311b0e8f4ea2946",
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "winner": "Opponent",
+      "unavailable": 0,
+      "seen": true,
+      "ownGate": true,
+      "noNumericAmbiguous": true,
+      "actorStats": {
+        "decisions": 62,
+        "computed": 62,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1325.210954000002,
+          227.1189630000008,
+          87.88004300000466,
+          67.87612800000352,
+          29.52023999999801,
+          36.94211799999903,
+          61.491620999993756,
+          126.34132600000157,
+          50.0124119999964,
+          28.69870400000218,
+          32.15050599999813,
+          19.8908139999985,
+          30.886761999994633,
+          22.404246999998577,
+          78.59580999999889,
+          25.710800000000745,
+          39.9999220000027,
+          18.147278000004007,
+          39.70082900000125,
+          16.722209999999905,
+          35.27773999999772,
+          26.408504999999423,
+          43.503514000003634,
+          21.448648999998113,
+          28.350783000001684,
+          19.3252730000022,
+          21.535963000002084,
+          35.7290439999997,
+          53.67134299999452,
+          37.469817000004696,
+          31.775586000003386,
+          25.432307999995828,
+          18.513623999999254,
+          15.848793999997724,
+          16.664521999999124,
+          20.9019230000049,
+          19.726339000000735,
+          23.814127999998163,
+          22.415084000000206,
+          26.0759939999989,
+          17.321672999998555,
+          33.81461199999467,
+          13.574075000004086,
+          22.204984999996668,
+          14.156024999996589,
+          13.6745230000015,
+          24.19117499999993,
+          15.265462000003026,
+          10.181614000000991,
+          13.003897000002326,
+          24.801205999996455,
+          31.577985000003537,
+          25.384378999995533,
+          10.803417999995872,
+          14.766788000000815,
+          18.396138000003702,
+          11.750251000004937,
+          13.391884999997274,
+          17.143088000004354,
+          24.569321999995736,
+          15.487277000000176,
+          33.34133099999599
+        ],
+        "decisionWallMs": [
+          1329.5331680000018,
+          263.6750910000046,
+          91.62208899999678,
+          91.74558000000252,
+          33.1578920000029,
+          41.530078999996476,
+          66.48848700000235,
+          157.15656099999615,
+          59.41956699999719,
+          37.45116200000484,
+          36.31233000000066,
+          25.78005100000155,
+          36.00013699999545,
+          27.668744000002334,
+          84.21809600000415,
+          29.223166000003403,
+          46.32946499999525,
+          23.146488999998837,
+          45.10353500000201,
+          25.896676999997,
+          42.34879899999942,
+          35.59352300000319,
+          48.770564999998896,
+          28.35417800000141,
+          37.79870200000005,
+          26.23676400000113,
+          28.156698999999207,
+          49.32482000000164,
+          62.37474900000234,
+          47.091732000000775,
+          39.86553300000378,
+          34.60145499999635,
+          24.767603000000236,
+          23.48858299999847,
+          37.02433499999461,
+          30.9990289999987,
+          26.388143000003765,
+          34.57978000000003,
+          33.15197199999966,
+          33.71410399999877,
+          24.001775000004272,
+          50.050240999997186,
+          19.037875000001804,
+          29.151051000000734,
+          22.862683999999717,
+          20.01669799999945,
+          31.006294000006164,
+          27.86396199999581,
+          14.790111999995133,
+          18.088988999996218,
+          30.461604000003717,
+          37.99784499999805,
+          31.09566099999938,
+          16.26361100000213,
+          21.841395000003104,
+          24.42491699999664,
+          17.208260000006703,
+          20.316471999998612,
+          23.96242599999823,
+          32.2009309999994,
+          23.177454000004218,
+          63.2814389999985
+        ],
+        "effectDecisions": [
+          {
+            "seat": 0,
+            "turn": 2,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 1329.5331680000018
+          },
+          {
+            "seat": 1,
+            "turn": 2,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 263.6750910000046
+          },
+          {
+            "seat": 0,
+            "turn": 3,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 91.62208899999678
+          },
+          {
+            "seat": 1,
+            "turn": 3,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 91.74558000000252
+          },
+          {
+            "seat": 0,
+            "turn": 4,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 33.1578920000029
+          },
+          {
+            "seat": 1,
+            "turn": 4,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 41.530078999996476
+          },
+          {
+            "seat": 0,
+            "turn": 5,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 66.48848700000235
+          },
+          {
+            "seat": 1,
+            "turn": 5,
+            "typeProofs": 1,
+            "bindingProofs": 0,
+            "withheld": false,
+            "status": "computed",
+            "reason": "frozen actor public projection",
+            "ms": 157.15656099999615
+          }
+        ]
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            2981,
+            2983
+          ],
+          [
+            1381,
+            2710
+          ],
+          [
+            2807,
+            2899
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2877,
+            2911
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2765,
+            2832
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2893,
+            2953
+          ],
+          [
+            2927,
+            2963
+          ],
+          [
+            2925,
+            2961
+          ],
+          [
+            2879,
+            2964
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2919,
+            2966
+          ],
+          [
+            2923,
+            2968
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2911,
+            2954
+          ],
+          [
+            2915,
+            2964
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2928,
+            2966
+          ],
+          [
+            2905,
+            2933
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2878,
+            2940
+          ],
+          [
+            2917,
+            2958
+          ],
+          [
+            2944,
+            2969
+          ],
+          [
+            2919,
+            2956
+          ],
+          [
+            2925,
+            2951
+          ],
+          [
+            2925,
+            2958
+          ],
+          [
+            2921,
+            2945
+          ],
+          [
+            2946,
+            2965
+          ],
+          [
+            2947,
+            2970
+          ],
+          [
+            2934,
+            2965
+          ],
+          [
+            2962,
+            2977
+          ],
+          [
+            2927,
+            2958
+          ],
+          [
+            2946,
+            2977
+          ],
+          [
+            2945,
+            2967
+          ],
+          [
+            2956,
+            2973
+          ],
+          [
+            2937,
+            2961
+          ],
+          [
+            2906,
+            2929
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "teampreview",
+          "turn": 0,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "teampreview",
+          "turn": 0,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 3.22
+        },
+        {
+          "phase": "move",
+          "turn": 1,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 1,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 4,
+          "damage": 12,
+          "elapsedMs": 286.04
+        },
+        {
+          "phase": "move",
+          "turn": 2,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 2,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Cinderace is currently Normal-type. Libero has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 2,
+          "damage": 14,
+          "elapsedMs": 91.35
+        },
+        {
+          "phase": "move",
+          "turn": 3,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 3,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Cinderace is currently Normal-type. Libero has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 2,
+          "damage": 16,
+          "elapsedMs": 73.89
+        },
+        {
+          "phase": "switch",
+          "turn": 3,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 3,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 6.91
+        },
+        {
+          "phase": "move",
+          "turn": 4,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 4,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Cinderace is currently Normal-type. Libero has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 14,
+          "damage": 16,
+          "elapsedMs": 700.15
+        },
+        {
+          "phase": "wait",
+          "turn": 4,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 5,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 5,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Cinderace is currently Normal-type. Libero has already changed its type on this entry; it cannot activate again on this same unchanged entry."
+            ],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 10,
+          "damage": 36,
+          "elapsedMs": 447.5
+        },
+        {
+          "phase": "switch",
+          "turn": 5,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 5,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 1.27
+        },
+        {
+          "phase": "wait",
+          "turn": 5,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 6,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 6,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 38,
+          "elapsedMs": 399.44
+        },
+        {
+          "phase": "move",
+          "turn": 7,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 7,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 38,
+          "elapsedMs": 352.35
+        },
+        {
+          "phase": "move",
+          "turn": 8,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 8,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 10,
+          "damage": 0,
+          "elapsedMs": 70.07
+        },
+        {
+          "phase": "move",
+          "turn": 9,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 9,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 17,
+          "damage": 16,
+          "elapsedMs": 529.54
+        },
+        {
+          "phase": "wait",
+          "turn": 9,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 9,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 9,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 1.22
+        },
+        {
+          "phase": "move",
+          "turn": 10,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 10,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 4,
+          "damage": 0,
+          "elapsedMs": 12.83
+        },
+        {
+          "phase": "move",
+          "turn": 11,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 11,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 4,
+          "damage": 0,
+          "elapsedMs": 17.14
+        },
+        {
+          "phase": "wait",
+          "turn": 11,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 12,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 12,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 17,
+          "damage": 16,
+          "elapsedMs": 566.25
+        },
+        {
+          "phase": "move",
+          "turn": 13,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 13,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 32,
+          "elapsedMs": 320.05
+        },
+        {
+          "phase": "switch",
+          "turn": 13,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 13,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 2.74
+        },
+        {
+          "phase": "move",
+          "turn": 14,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 14,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 32,
+          "elapsedMs": 350.56
+        },
+        {
+          "phase": "move",
+          "turn": 15,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 15,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 32,
+          "elapsedMs": 339.78
+        },
+        {
+          "phase": "switch",
+          "turn": 15,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 15,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 2.63
+        },
+        {
+          "phase": "move",
+          "turn": 16,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 16,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 13,
+          "elapsedMs": 324.58
+        },
+        {
+          "phase": "move",
+          "turn": 17,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 17,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 13,
+          "elapsedMs": 214.23
+        },
+        {
+          "phase": "move",
+          "turn": 18,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 18,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 13,
+          "elapsedMs": 401.89
+        },
+        {
+          "phase": "move",
+          "turn": 19,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 19,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 13,
+          "elapsedMs": 224.12
+        },
+        {
+          "phase": "move",
+          "turn": 20,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 20,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 13,
+          "elapsedMs": 196.89
+        },
+        {
+          "phase": "move",
+          "turn": 21,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 21,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 13,
+          "elapsedMs": 193.05
+        },
+        {
+          "phase": "move",
+          "turn": 22,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 22,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 76.94
+        },
+        {
+          "phase": "move",
+          "turn": 23,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 23,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 101.18
+        },
+        {
+          "phase": "move",
+          "turn": 24,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 24,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 70.17
+        },
+        {
+          "phase": "move",
+          "turn": 25,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 25,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 115.13
+        },
+        {
+          "phase": "move",
+          "turn": 26,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 26,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 67.19
+        },
+        {
+          "phase": "move",
+          "turn": 27,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 27,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 78.95
+        },
+        {
+          "phase": "move",
+          "turn": 28,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 28,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 62.69
+        },
+        {
+          "phase": "move",
+          "turn": 29,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 29,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 103.74
+        },
+        {
+          "phase": "move",
+          "turn": 30,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 30,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 60.65
+        },
+        {
+          "phase": "move",
+          "turn": 31,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 31,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 73.14
+        },
+        {
+          "phase": "move",
+          "turn": 32,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 32,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 7,
+          "damage": 4,
+          "elapsedMs": 71.27
+        },
+        {
+          "phase": "complete",
+          "turn": 32,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        }
+      ],
+      "wallMs": 11937.029087000003
+    },
+    {
+      "case": {
+        "kind": "binding",
+        "mirror": true,
+        "id": "binding-1",
+        "seed": 319
+      },
+      "status": "complete",
+      "nativeComplete": true,
+      "turns": 37,
+      "verified": true,
+      "hash": "e2787eaf16e8c5526a03a0a9bf87fd02463c815d19fefbece70006ea834807b3",
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "winner": "Opponent",
+      "unavailable": 0,
+      "seen": true,
+      "ownGate": true,
+      "noNumericAmbiguous": true,
+      "actorStats": {
+        "decisions": 72,
+        "computed": 64,
+        "fallbacks": 8,
+        "reasons": {
+          "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states": 8
+        },
+        "elapsedMs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1506.395230999995,
+          42.52819499999896,
+          87.3413520000031,
+          88.00754400000005,
+          67.29012499999953,
+          32.19540899999265,
+          26.883904000002076,
+          39.93252400000347,
+          36.620051999998395,
+          59.41757599999255,
+          38.19379800000752,
+          64.55813299999863,
+          33.74866700000712,
+          58.667153000002145,
+          40.24792999999772,
+          39.93728199999896,
+          35.85446200000297,
+          20.344948999991175,
+          62.14570300000196,
+          52.18241799999669,
+          36.60549299999548,
+          36.519946000000346,
+          34.21923799999058,
+          14.977752999999211,
+          25.919819000002462,
+          31.12504299999273,
+          26.462997000009636,
+          56.24687299999641,
+          21.2620780000143,
+          42.05526200000895,
+          26.781753000002936,
+          22.8982410000026,
+          21.288658999998006,
+          41.31866699999955,
+          33.60023399999773,
+          23.518463000000338,
+          35.200863999998546,
+          43.52119400000083,
+          296.84147200000007,
+          47.397028000006685,
+          36.68945100001292,
+          33.21140299999388,
+          16.062477999992552,
+          28.576765999998315,
+          55.845954000003985,
+          45.32359100000758,
+          15.367262999992818,
+          16.277736999996705,
+          38.31048300000839,
+          55.49708099999407,
+          30.480867999998736,
+          20.47716200001014,
+          19.342195999997784,
+          15.284397000010358,
+          14.575158999999985,
+          19.708708000005572,
+          16.47075799999584,
+          31.482462999993004,
+          34.336347000004025,
+          21.701743000012357,
+          14.80971899999713,
+          24.141059999994468,
+          61.04400700000406,
+          19.740630000000237
+        ],
+        "decisionWallMs": [
+          8.281596000000718,
+          22.670041000004858,
+          12.757414000006975,
+          12.648311999997532,
+          4.1453309999997145,
+          3.206122999996296,
+          4.36074699999881,
+          3.0011190000004717,
+          1517.4291400000002,
+          48.84875000000466,
+          95.60363099999813,
+          109.48015699999814,
+          74.36294200000702,
+          36.147137000007206,
+          32.90918200000306,
+          52.40909399998782,
+          43.22399699999369,
+          76.32212599999912,
+          44.23752399999648,
+          71.55695699999342,
+          41.9913019999949,
+          72.51363700001093,
+          53.47216900000058,
+          46.861346999998204,
+          44.19851400000334,
+          29.720813000007183,
+          70.77468899999803,
+          57.881789999999455,
+          48.19703899999149,
+          43.63720200001262,
+          49.22883500000171,
+          23.162335999993957,
+          32.816253000011784,
+          42.30197000000044,
+          33.117706000004546,
+          76.63154999999097,
+          26.59430300000531,
+          50.37888499999826,
+          45.159010000003036,
+          30.547262999985833,
+          34.39985600000364,
+          52.91412600000331,
+          40.55859200000123,
+          45.946062999995775,
+          74.53997699999309,
+          51.98493999999482,
+          333.0436730000074,
+          71.41074800000933,
+          51.99180199998955,
+          41.742866999993566,
+          26.420297999997274,
+          43.53418099999544,
+          77.85760499999742,
+          67.4122689999931,
+          22.265249000003678,
+          23.011323999991873,
+          56.1831119999988,
+          71.50566399999661,
+          39.28336000000127,
+          29.371738000001642,
+          26.93402899999637,
+          23.855584999997518,
+          22.653122999996413,
+          30.674950000000536,
+          25.090426000009757,
+          39.578911000004155,
+          42.72813899999892,
+          71.06300300000294,
+          32.610241000002134,
+          35.42817100000684,
+          69.64952400000766,
+          30.22599099999934
+        ],
+        "effectDecisions": [
+          {
+            "seat": 0,
+            "turn": 2,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 8.281596000000718
+          },
+          {
+            "seat": 1,
+            "turn": 2,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 22.670041000004858
+          },
+          {
+            "seat": 0,
+            "turn": 3,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 12.757414000006975
+          },
+          {
+            "seat": 1,
+            "turn": 3,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 12.648311999997532
+          },
+          {
+            "seat": 0,
+            "turn": 4,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 4.1453309999997145
+          },
+          {
+            "seat": 1,
+            "turn": 4,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 3.206122999996296
+          },
+          {
+            "seat": 0,
+            "turn": 5,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 4.36074699999881
+          },
+          {
+            "seat": 1,
+            "turn": 5,
+            "typeProofs": 0,
+            "bindingProofs": 1,
+            "withheld": true,
+            "status": "fallback",
+            "reason": "Public binding uncertainty: frozen actor abstains from multiple duration/divisor states",
+            "ms": 3.0011190000004717
+          }
+        ]
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            2986,
+            2989
+          ],
+          [
+            2933,
+            2942
+          ],
+          [
+            2956,
+            2969
+          ],
+          [
+            2984,
+            2988
+          ],
+          [
+            2986,
+            2991
+          ],
+          [
+            1425,
+            2943
+          ],
+          [
+            2785,
+            2881
+          ],
+          [
+            2883,
+            2957
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2903,
+            2936
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2871,
+            2915
+          ],
+          [
+            2873,
+            2917
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2846,
+            2889
+          ],
+          [
+            2882,
+            2936
+          ],
+          [
+            2916,
+            2961
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2863,
+            2934
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2899,
+            2947
+          ],
+          [
+            2923,
+            2972
+          ],
+          [
+            2916,
+            2949
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2885,
+            2918
+          ],
+          [
+            2891,
+            2918
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2919,
+            2964
+          ],
+          [
+            2907,
+            2941
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2907,
+            2947
+          ],
+          [
+            2867,
+            2942
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2579,
+            2913
+          ],
+          [
+            2898,
+            2952
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2921,
+            2947
+          ],
+          [
+            2839,
+            2917
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2947,
+            2970
+          ],
+          [
+            2857,
+            2913
+          ],
+          [
+            2923,
+            2963
+          ],
+          [
+            2940,
+            2967
+          ],
+          [
+            2941,
+            2964
+          ],
+          [
+            2930,
+            2955
+          ],
+          [
+            2879,
+            2921
+          ],
+          [
+            2924,
+            2957
+          ],
+          [
+            2891,
+            2961
+          ]
+        ]
+      },
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "teampreview",
+          "turn": 0,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "teampreview",
+          "turn": 0,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 0.9
+        },
+        {
+          "phase": "move",
+          "turn": 1,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 1,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 9,
+          "damage": 24,
+          "elapsedMs": 392.78
+        },
+        {
+          "phase": "move",
+          "turn": 2,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 2,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Milotic is affected by Scovillain’s publicly observed Fire Spin (binding residual)."
+            ],
+            "support": [
+              "Milotic: current native expiry counter 4 or 5; residual divisor 8 (floor(base maximum HP / divisor), minimum 1 HP, when residual damage actually applies). Passive damage prevention can block the damage; end or departure can clear the effect before more damage; this counter is not a promised number of damage ticks.",
+              "Milotic: Binding does not prove trapping: Ghost typing or Shed Shell may permit escape. The opponent’s private switch request is not observed."
+            ],
+            "limitations": [
+              "Numerical search projections withheld while more than one native binding duration/divisor state remains supported.",
+              "Residual/divisor support is not a held-item identification, probability distribution or exact hidden duration."
+            ],
+            "withheld": true
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 1.82
+        },
+        {
+          "phase": "move",
+          "turn": 3,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 3,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Milotic is affected by Scovillain’s publicly observed Fire Spin (binding residual)."
+            ],
+            "support": [
+              "Milotic: current native expiry counter 3 or 4; residual divisor 8 (floor(base maximum HP / divisor), minimum 1 HP, when residual damage actually applies). Passive damage prevention can block the damage; end or departure can clear the effect before more damage; this counter is not a promised number of damage ticks.",
+              "Milotic: Binding does not prove trapping: Ghost typing or Shed Shell may permit escape. The opponent’s private switch request is not observed."
+            ],
+            "limitations": [
+              "Numerical search projections withheld while more than one native binding duration/divisor state remains supported.",
+              "Residual/divisor support is not a held-item identification, probability distribution or exact hidden duration."
+            ],
+            "withheld": true
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 7.25
+        },
+        {
+          "phase": "move",
+          "turn": 4,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 4,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Milotic is affected by Scovillain’s publicly observed Fire Spin (binding residual)."
+            ],
+            "support": [
+              "Milotic: current native expiry counter 2 or 3; residual divisor 8 (floor(base maximum HP / divisor), minimum 1 HP, when residual damage actually applies). Passive damage prevention can block the damage; end or departure can clear the effect before more damage; this counter is not a promised number of damage ticks.",
+              "Milotic: Binding does not prove trapping: Ghost typing or Shed Shell may permit escape. The opponent’s private switch request is not observed."
+            ],
+            "limitations": [
+              "Numerical search projections withheld while more than one native binding duration/divisor state remains supported.",
+              "Residual/divisor support is not a held-item identification, probability distribution or exact hidden duration."
+            ],
+            "withheld": true
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 1.4
+        },
+        {
+          "phase": "move",
+          "turn": 5,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 5,
+          "pending": false,
+          "effects": {
+            "facts": [
+              "Milotic is affected by Scovillain’s publicly observed Fire Spin (binding residual)."
+            ],
+            "support": [
+              "Milotic: current native expiry counter 1 or 2; residual divisor 8 (floor(base maximum HP / divisor), minimum 1 HP, when residual damage actually applies). Passive damage prevention can block the damage; end or departure can clear the effect before more damage; this counter is not a promised number of damage ticks.",
+              "Milotic: Binding does not prove trapping: Ghost typing or Shed Shell may permit escape. The opponent’s private switch request is not observed."
+            ],
+            "limitations": [
+              "Numerical search projections withheld while more than one native binding duration/divisor state remains supported.",
+              "Residual/divisor support is not a held-item identification, probability distribution or exact hidden duration."
+            ],
+            "withheld": true
+          },
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 2.02
+        },
+        {
+          "phase": "move",
+          "turn": 6,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 6,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 3,
+          "damage": 20,
+          "elapsedMs": 126.96
+        },
+        {
+          "phase": "move",
+          "turn": 7,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 7,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 3,
+          "damage": 24,
+          "elapsedMs": 428.71
+        },
+        {
+          "phase": "move",
+          "turn": 8,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 8,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 16,
+          "damage": 26,
+          "elapsedMs": 630.7
+        },
+        {
+          "phase": "wait",
+          "turn": 8,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 9,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 9,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 44,
+          "elapsedMs": 360.4
+        },
+        {
+          "phase": "switch",
+          "turn": 9,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 9,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 2.9
+        },
+        {
+          "phase": "move",
+          "turn": 10,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 10,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 38,
+          "elapsedMs": 367.6
+        },
+        {
+          "phase": "move",
+          "turn": 11,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 11,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 18,
+          "damage": 16,
+          "elapsedMs": 620.63
+        },
+        {
+          "phase": "switch",
+          "turn": 11,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 11,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 2.85
+        },
+        {
+          "phase": "wait",
+          "turn": 11,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 12,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 12,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 5,
+          "damage": 24,
+          "elapsedMs": 289.23
+        },
+        {
+          "phase": "move",
+          "turn": 13,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 13,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 5,
+          "damage": 24,
+          "elapsedMs": 316.85
+        },
+        {
+          "phase": "move",
+          "turn": 14,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 14,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 4,
+          "damage": 0,
+          "elapsedMs": 26.46
+        },
+        {
+          "phase": "switch",
+          "turn": 14,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "switch",
+          "turn": 14,
+          "pending": false,
+          "effects": null,
+          "speed": 0,
+          "damage": 0,
+          "elapsedMs": 5.66
+        },
+        {
+          "phase": "move",
+          "turn": 15,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 15,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 17,
+          "damage": 14,
+          "elapsedMs": 498.19
+        },
+        {
+          "phase": "wait",
+          "turn": 15,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 16,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 16,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 4,
+          "damage": 0,
+          "elapsedMs": 22.17
+        },
+        {
+          "phase": "move",
+          "turn": 17,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 17,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 4,
+          "damage": 0,
+          "elapsedMs": 24.99
+        },
+        {
+          "phase": "move",
+          "turn": 18,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 18,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 13,
+          "damage": 0,
+          "elapsedMs": 99.27
+        },
+        {
+          "phase": "wait",
+          "turn": 18,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 19,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 19,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 4,
+          "damage": 0,
+          "elapsedMs": 40
+        },
+        {
+          "phase": "move",
+          "turn": 20,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 20,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 13,
+          "damage": 0,
+          "elapsedMs": 249.22
+        },
+        {
+          "phase": "wait",
+          "turn": 20,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 21,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 21,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 4,
+          "damage": 0,
+          "elapsedMs": 17.13
+        },
+        {
+          "phase": "move",
+          "turn": 22,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 22,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 13,
+          "damage": 0,
+          "elapsedMs": 144.24
+        },
+        {
+          "phase": "wait",
+          "turn": 22,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 23,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 23,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 4,
+          "damage": 0,
+          "elapsedMs": 18.4
+        },
+        {
+          "phase": "move",
+          "turn": 24,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 24,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 13,
+          "damage": 0,
+          "elapsedMs": 134.4
+        },
+        {
+          "phase": "wait",
+          "turn": 24,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 25,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 25,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 4,
+          "damage": 0,
+          "elapsedMs": 57.47
+        },
+        {
+          "phase": "move",
+          "turn": 26,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 26,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 13,
+          "damage": 0,
+          "elapsedMs": 195.12
+        },
+        {
+          "phase": "wait",
+          "turn": 26,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 27,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 27,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 4,
+          "damage": 0,
+          "elapsedMs": 19.07
+        },
+        {
+          "phase": "move",
+          "turn": 28,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 28,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 13,
+          "damage": 0,
+          "elapsedMs": 118
+        },
+        {
+          "phase": "wait",
+          "turn": 28,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 29,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 29,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 17,
+          "damage": 12,
+          "elapsedMs": 402.16
+        },
+        {
+          "phase": "move",
+          "turn": 30,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 30,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 8,
+          "elapsedMs": 165.59
+        },
+        {
+          "phase": "move",
+          "turn": 31,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 31,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 8,
+          "elapsedMs": 346.15
+        },
+        {
+          "phase": "move",
+          "turn": 32,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 32,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 8,
+          "elapsedMs": 142.27
+        },
+        {
+          "phase": "move",
+          "turn": 33,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 33,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 8,
+          "elapsedMs": 157.1
+        },
+        {
+          "phase": "move",
+          "turn": 34,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 34,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 8,
+          "elapsedMs": 215.6
+        },
+        {
+          "phase": "move",
+          "turn": 35,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 35,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 8,
+          "elapsedMs": 192.12
+        },
+        {
+          "phase": "move",
+          "turn": 36,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 36,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 8,
+          "elapsedMs": 166.69
+        },
+        {
+          "phase": "move",
+          "turn": 37,
+          "pending": true,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        },
+        {
+          "phase": "move",
+          "turn": 37,
+          "pending": false,
+          "effects": {
+            "facts": [],
+            "support": [],
+            "limitations": [],
+            "withheld": false
+          },
+          "speed": 11,
+          "damage": 8,
+          "elapsedMs": 135.79
+        },
+        {
+          "phase": "complete",
+          "turn": 37,
+          "pending": false,
+          "effects": null,
+          "speed": null,
+          "damage": null,
+          "elapsedMs": null
+        }
+      ],
+      "wallMs": 13507.529325000003
+    }
+  ]
+}

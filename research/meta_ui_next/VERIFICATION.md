@@ -1,4 +1,6 @@
-# Next trainer local verification and remaining deploy gates
+# Previous next trainer local verification and remaining deploy gates
+
+For the separately versioned effects-v3 candidate and its own fresh verification, see [PUBLIC_EFFECTS.md](PUBLIC_EFFECTS.md). The earlier request-v2 and oracle-menu runs below retain their distinct original scopes.
 
 **Historical scope correction:** the earlier 7aa end-to-end smoke and actor evaluations below used the authoritative-clone oracle-probed legal mask; a hidden Imprison case subsequently proved it can remove an otherwise identically offered native raw choice. The original archived runs are preserved, not clean public-information qualification. The separate corrected request-boundary tests and fresh completed games supersede that aspect; see request-boundary/README.md.
 

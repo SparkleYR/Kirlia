@@ -22,11 +22,16 @@ function reservePanel(r){
  if(!r)return '';
  return '<section class="block"><h3>Opponent’s reserve possibilities</h3><p>'+escape(r.text)+'</p>'+(r.confirmed?.length?'<small class="note">Confirmed brought: '+escape(r.confirmed.join(', '))+'.</small>':'')+(r.candidates?.length?'<small class="note">Remaining '+escape(r.missing)+' of: '+escape(r.candidates.join(', '))+'.</small>':'')+'</section>';
 }
+function effectsPanel(e){
+ if(!e||!(e.facts?.length||e.support?.length||e.limitations?.length))return '';
+ const rows=[...e.facts||[],...e.support||[]];
+ return '<section class="block"><h3>Current effects</h3><ul>'+rows.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ul>'+(e.limitations||[]).map(x=>'<small class="note">'+escape(x)+'</small>').join('')+'</section>';
+}
 function mainBody(s){
  const a=s.analysis??{},phase=s.phase||'initializing',done=terminal(phase),p=phases[phase]||'Waiting',title=(s.turn?'Turn '+s.turn+' · ':'')+p;
  return '<main data-phase="'+escape(phase)+'" data-revision="'+escape(s.revision)+'"><header><strong>KIRLIA</strong><span>M-D NEXT · 7aa</span><span class="status">'+(done?'':'<i class="dot"></i> ')+(s.playback?'Recorded simulation':escape(s.sparring||'Basic scripted sparring'))+'</span></header><h1>'+escape(title)+'</h1><p class="lead">'+escape(s.message||a.headline||'Following the local practice battle.')+'</p>'+
  ((s.own?.length||s.foe?.length)?'<div class="board">'+side(s.preview?'Student · registered six':'Student',s.own)+side(s.preview?'Opponent · registered six':'Opponent',s.foe)+'</div>':'')+
- list('Confirmed',a.confirmed,'good',5)+list('What can happen',possibilities(a),'conditional',5)+list('Ruled out on these conditions',a.ruledOut,'excluded',4)+
+ effectsPanel(a.currentEffects)+list('Confirmed',a.confirmed,'good',5)+list('What can happen',possibilities(a),'conditional',5)+list('Ruled out on these conditions',a.ruledOut,'excluded',4)+
  ((a.speed?.length||a.damage?.length)?'<div class="split">'+metrics('Conditional Speed examples',pickedSpeed(a.speed),'',8)+metrics('On-hit damage examples',pickedDamage(a.damage),'%',4)+'</div>':'')+
  (s.context?'<section class="block"><h3>Garchomp · two separate samples</h3><p>'+escape(s.context.tournament)+'</p><p>'+escape(s.context.ladder)+'</p><small class="note">These are not this opponent’s item or Mega odds. '+escape(s.context.attribution)+' (championsbattledata.com).</small></section>':'')+
  reservePanel(s.reserve)+marginalPanel(s.marginal)+list('Still unknown',a.unknown,'',3)+

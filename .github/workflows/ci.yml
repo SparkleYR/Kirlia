@@ -53,13 +53,19 @@ jobs:
       - name: Exercise complete offline HTML practice and public replay
         timeout-minutes: 5
         run: node research/meta_ui/completed-example.cjs
-      - name: Build separate corrected M-D offline simulator (7aa)
+      - name: Verify staged exact native installer and offline package safeguards
+        run: python research/meta_ui_next/setup_native_test.py
+      - name: Build separate corrected M-D offline simulator (7aa via direct Git HTTPS)
+        timeout-minutes: 6
         run: python research/meta_ui_next/setup_native.py
+      - name: Verify actual Windows installer or Linux equivalent including a fresh offline ZIP import
+        timeout-minutes: 7
         env:
-          GH_TOKEN: ${{ github.token }}
+          GITHUB_ACTIONS: "true"
+        run: python research/meta_ui_next/installer_launcher_smoke.py
       - name: Verify corrected native mechanics, proof hydration and bounded next actor
         timeout-minutes: 6
-        run: node --test --test-concurrency=1 research/native_migration/migration.test.cjs research/md_rule_audit/flashfire_adapter.test.cjs research/md_rule_audit/audit-results.test.cjs research/reserve_support/support.test.cjs research/meta_marginal/extension.test.cjs research/meta_ui_next/controls.test.cjs research/meta_ui_next/fireboost.test.cjs research/meta_actor_next/worker-controller.test.cjs research/meta_ui_next/request-boundary/controls.test.cjs research/meta_ui_next/request-boundary/directed-ui.test.cjs
+        run: node --test --test-concurrency=1 research/native_migration/migration.test.cjs research/md_rule_audit/flashfire_adapter.test.cjs research/md_rule_audit/audit-results.test.cjs research/reserve_support/support.test.cjs research/meta_marginal/extension.test.cjs research/meta_ui_next/controls.test.cjs research/meta_ui_next/fireboost.test.cjs research/meta_actor_next/worker-controller.test.cjs research/meta_ui_next/request-boundary/controls.test.cjs research/meta_ui_next/request-boundary/directed-ui.test.cjs research/meta_public_effects/standalone.test.cjs research/meta_ui_next/effects.test.cjs research/meta_ui_next/launcher-diagnostic.test.cjs
         env:
           KIRLIA_NATIVE_7AA: out/engine/md-next/upstream
       - name: Verify frozen data freshness guard without network
@@ -67,6 +73,9 @@ jobs:
       - name: Exercise next owned offline fixture and student games
         timeout-minutes: 6
         run: node research/meta_ui_next/campaign.cjs
+      - name: Exercise complete directed public type and binding practice
+        timeout-minutes: 8
+        run: node research/meta_ui_next/effects-campaign.cjs
       - name: Export verified completed actor practice HTML
         timeout-minutes: 3
         run: node research/meta_ui_next/completed-example.cjs
@@ -80,9 +89,9 @@ jobs:
         if: matrix.python == '3.12'
         timeout-minutes: 5
         run: python research/meta_ui/browser_check.py
-      - name: Verify corrected next Garchomp and Commander local HTML in Chromium
+      - name: Verify corrected next Garchomp, Commander, typing and binding local HTML in Chromium
         if: matrix.python == '3.12'
-        timeout-minutes: 6
+        timeout-minutes: 10
         run: python research/meta_ui_next/browser_check.py
       - name: Exercise no-input practice launchers and verify saved replay
         timeout-minutes: 5

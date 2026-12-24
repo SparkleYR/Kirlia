@@ -5,14 +5,15 @@
 const {board}=require('../../tools/offline_arena.cjs');
 const {runtime,PIN}=require('./runtime.cjs');
 // Explicit candidate-only reconstruction and position hydration.
-const {normalize,reduce,createPosition}=require('../md_rule_audit/flashfire_adapter.cjs');
+const {normalize,reduce}=require('../md_rule_audit/flashfire_adapter.cjs');
+const E=require('../meta_public_effects/public-effects.cjs'),EffectView=require('./effects-view.cjs');
 const id=s=>String(s??'').toLowerCase().replace(/[^a-z0-9]/g,'');
 const ST=['hp','atk','def','spa','spd','spe'];
 const freshMoves=new Set(['fakeout','firstimpression']);
 const lastItems=new Set(['laggingtail','fullincense','ironball','quickclaw','custapberry']);
 let defaultOwner;
 function base(dex,s){return id(dex.species.get(s).baseSpecies);}
-function cells(){return {turn:0,phase:'waiting',headline:'Waiting for a local practice position.',confirmed:[],possible:[],ruledOut:[],unknown:[],speed:[],damage:[],scenarios:[],hypotheses:[],coverage:{registrations:{},speedProjected:0,damageWorlds:0,damageCandidates:0}};}
+function cells(){return {turn:0,phase:'waiting',headline:'Waiting for a local practice position.',confirmed:[],possible:[],ruledOut:[],unknown:[],speed:[],damage:[],scenarios:[],hypotheses:[],currentEffects:null,coverage:{registrations:{},speedProjected:0,damageWorlds:0,damageCandidates:0}};}
 function expectedForm(dex,sp,item){const s=dex.species.get(sp);return id(dex.items.get(item).megaStone?.[s.name]);}
 const prettyName=(dex,x)=>dex.species.get(x).name;
 const timed=(arr,ms)=>({...arr,elapsedMs:Math.round((performance.now()-ms)*100)/100});
@@ -149,6 +150,7 @@ function hit(owner,b,team,slot,targetSlot,mid,roll,help=false,h=null){
  try{
   const m=w.sides[team].active[slot],t=w.sides[1-team].active[targetSlot];
   if(!active(m)||!active(t))return null;
+  if(['protean','libero'].includes(m.ability)&&!m.ignoringAbility()&&!m.abilityState[m.ability])return null;
   let v=w.dex.getActiveMove(mid);
   if(v.category==='Status'||!directTargets.has(v.target)||v.multihit||v.ohko||v.damageCallback||
      v.flags.futuremove||v.flags.charge||['counter','mirrorcoat','endeavor','bide','metalburst','finalgambit','beatup','present','magnitude'].includes(mid))return null;
@@ -205,6 +207,15 @@ function analyze({publicLines,ownRegistration,ownRequest={},seat=0,prior,owner}=
   return end();
  }
  if(!activeRows[0].length||!activeRows[1].length){out.headline='Active field not yet identified.';return end();}
+ // Only an ordinary move boundary may establish current type/binding state.
+ // Replacement/finished phases never retain a previous numerical forecast.
+ const effects=out.phase==='turn'?EffectView.get(owner,{publicLines,seat,ownRegistration,ownRequest}):null;
+ if(effects){
+  out.currentEffects=effects.view;
+  if(effects.proof&&!effects.proof.issues.length){
+   for(const t of effects.proof.type){const r=activeRows.flat().find(a=>a.slot===t.slot)?.r;if(r&&r.species===t.species){r.ability=t.ability;r.ability_evidence='public type activation';}}
+  }
+ }
  const hs=activeRows[1].map(({r,slot})=>{
   const h=branches(dex,prior,r,slot,view.foeMega);out.hypotheses.push(...h);
   const sigs=new Map(h.map(x=>[x.registrationId,x.registrationCount]));
@@ -237,13 +248,16 @@ function analyze({publicLines,ownRegistration,ownRequest={},seat=0,prior,owner}=
  out.headline=out.phase==='replacement'?'A replacement is required before the next attack.':'Possible lines for this practice turn';
  if(out.phase==='replacement')return end();
  if(out.unknown.length&&norm.issues.concat(view.issues).length){out.unknown.push('Native ranges withheld on an ambiguous public reconstruction.');return end();}
- const unsafe=activeRows.flatMap(side=>side.flatMap(({r})=>Object.keys(r.volatiles).filter(k=>['typechange','typeadd','powertrick','slowstart','embargo','transform','autotomize','speedSwap','powersplit','guardsplit','magnetrise','telekinesis','smackdown'].includes(k)).map(k=>prettyName(dex,r.species)+': '+k)));
+ if(!effects?.proof||effects.view.withheld){out.unknown.unshift('Numerical projections withheld because current public type/binding state is incomplete or ambiguous.');return end();}
+ const proof=effects.proof,assignment=E.variants(proof)[0];
+ const unsafe=activeRows.flatMap(side=>side.flatMap(({r,slot})=>Object.keys(r.volatiles).filter(k=>(k==='typechange'&&!proof.type.some(t=>t.slot===slot&&t.species===r.species))||(k==='partiallytrapped'&&!proof.binding.some(t=>t.slot===slot&&t.species===r.species))||['typeadd','powertrick','slowstart','embargo','transform','autotomize','speedSwap','powersplit','guardsplit','magnetrise','telekinesis','smackdown'].includes(k)).map(k=>prettyName(dex,r.species)+': '+k)));
  if(unsafe.length){out.unknown.push('Unverified active modifiers; numerical projections withheld: '+unsafe.join(', '));return end();}
  const ownOffered=activeRows[0].map(({slot})=>{
   const q=ownRequest.active?.[slot.endsWith('b')?1:0];
   return q?.moves?new Set(q.moves.filter(m=>!m.disabled).map(m=>id(m.id||m.move))):null;
  });
  const offered=(team,slot,mid)=>team!==0||ownOffered[slot]===null||ownOffered[slot]===undefined||ownOffered[slot].has(mid);
+ if([...activeRows[0].map(({r})=>r),...activeRows[1].map(({r})=>r)].some(r=>Object.values(dex.species.get(r.species).abilities||{}).map(id).some(a=>['protean','libero'].includes(a))&&!proof.type.some(t=>t.species===r.species)))out.unknown.push('Outgoing on-hit ranges are withheld for an unsuppressed, still-unspent Protean/Libero possibility: the move-preparation type change has not been projected.');
  const ownSets=activeRows[0].map(({r})=>{
   const row=ownRegistration.find(x=>id(x.species)===r.species||dex.species.get(r.species).isMega&&base(dex,x.species)===base(dex,r.species));
   if(!row)return null;const req=ownRequest.side?.pokemon?.find(x=>x.active&&id(x.details?.split(',')[0])===r.species);
@@ -277,7 +291,7 @@ function analyze({publicLines,ownRegistration,ownRequest={},seat=0,prior,owner}=
  }
  const make=(hsIn,indices,ownMega=-1)=>{
   const scenario={own:ownSets,opponent:indices.map(i=>foeSet(dex,hsIn[i],activeRows[1][i].r))};
-  const b=createPosition(owner,scenario,ledger);
+  const b=E.createPosition(owner,scenario,ledger,proof,assignment);
   try{
    if(ownMega>=0)applyMegas(b,0,ownSets.map((m,k)=>k===ownMega?expectedForm(dex,m.species,m.item):null));
    applyMegas(b,1,indices.map(i=>hsIn[i].canMega?hsIn[i].form:null));

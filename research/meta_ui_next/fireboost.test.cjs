@@ -14,8 +14,16 @@ function make(heatSeat,activate){
  const b=new o.sim.Battle({formatid:U.FORMAT,p1:{name:'A',team:structuredClone(teams[0])},p2:{name:'B',team:structuredClone(teams[1])},seed:[1,2,3,4],send(){}});
  assert.ok(b.choose('p1','team 1234'));assert.ok(b.choose('p2','team 1234'));
  const h=b.sides[heatSeat].active[0],a=b.sides[1-heatSeat].active[0];
- if(activate){b.actions.useMove('Flare Blitz',a,{target:h});assert.ok(h.volatiles.flashfire);}
- assert.ok(b.actions.runMegaEvo(h));b.makeRequest('move');return {b,h,teams,heatSeat};
+ function advance(heat,foe){const rows=[];rows[heatSeat]=heat;rows[1-heatSeat]=foe;for(let i=0;i<2;i++)assert.ok(b.choose('p'+(i+1),rows[i]),b.sides[i].choice.error);}
+ // Genuine ordinary native turn boundaries, not artificial mid-turn
+ // mutation: Fire Boost activates on base Heatran, then it Mega Evolves
+ // through its actual offered command, so the newer public evidence gate
+ // can verify complete chronology while preserving the exact damage check.
+ advance('move 1 2, move 2',activate?'move 1 1, move 1':'move 2, move 1');
+ if(activate)assert.ok(h.volatiles.flashfire);
+ advance('move 2 mega, move 2','move 2, move 1');
+ assert.equal(h.species.id,'heatranmega');
+ return {b,h,teams,heatSeat,advance};
 }
 function exactRange(f){
  const b=f.b,m=f.h,t=b.sides[1-f.heatSeat].active[1],mx=t.maxhp;
@@ -34,7 +42,9 @@ for(const heatSeat of [0,1])test('next public observer explains actual Mega Fire
    assert.ok(a.out.confirmed.some(x=>x.includes('publicly witnessed Fire Boost')));assert.ok(!z.out.confirmed.some(x=>x.includes('publicly witnessed Fire Boost')));
    assert.match(render({phase:'move',analysis:a.out}),/publicly witnessed Fire Boost/);
   }
-  const bench=boosted.b.sides[heatSeat].pokemon.find(m=>m.species.id==='whimsicott');assert.ok(boosted.b.actions.switchIn(bench,0));assert.ok(boosted.b.actions.switchIn(boosted.h,0));boosted.b.makeRequest('move');
+  boosted.advance('switch 3, move 2','move 2, move 1');
+  boosted.advance('switch 3, move 2','move 2, move 1');
+  assert.equal(boosted.b.sides[heatSeat].active[0],boosted.h);
   const after=read(boosted,1-heatSeat);assert.ok(!after.out.confirmed.some(x=>x.includes('publicly witnessed Fire Boost')));assert.deepEqual([after.row.min,after.row.max],exactRange(boosted));assert.ok(!boosted.h.volatiles.flashfire);
  }finally{boosted.b.destroy();plain.b.destroy();}
 });

@@ -1,0 +1,41 @@
+{
+  "scope": "First directed whole product exploratory runs before explicit main-process binding abstention and decision telemetry, not strategic outcomes or formal frozen campaign. No omissions. All verified by product. Binding 8/72 worker-side deliberate abstentions; two type cases zero fallbacks.",
+  "rows": [
+    {
+      "kind": "protean",
+      "physicalEffectsSeat": 0,
+      "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+      "complete": true,
+      "turns": 11,
+      "schema": "kirlia-meta-next-public-3",
+      "actorDecisions": 20,
+      "actorComputed": 20,
+      "actorFallbacks": 0,
+      "verifiedPublicHash": "02f29db50999c1a118f98a1dd871b5e519499d281f1ba05adaec5c3acc85dbe9"
+    },
+    {
+      "kind": "binding",
+      "physicalEffectsSeat": 0,
+      "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+      "complete": true,
+      "turns": 37,
+      "schema": "kirlia-meta-next-public-3",
+      "actorDecisions": 72,
+      "actorComputed": 64,
+      "actorFallbacks": 8,
+      "verifiedPublicHash": "1d525a8ec6ac5495e193ea537feaea5e673c647e40e7fafa4ed62599986ae12c"
+    },
+    {
+      "kind": "libero",
+      "physicalEffectsSeat": 0,
+      "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+      "complete": true,
+      "turns": 36,
+      "schema": "kirlia-meta-next-public-3",
+      "actorDecisions": 70,
+      "actorComputed": 70,
+      "actorFallbacks": 0,
+      "verifiedPublicHash": "bbadca7fb46b798d5c196809ae9e40d6184e3ec20365aeb1f38be890599b6919"
+    }
+  ]
+}

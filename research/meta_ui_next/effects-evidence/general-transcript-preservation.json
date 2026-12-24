@@ -1,0 +1,199 @@
+{
+  "priorSource": "38559e2",
+  "currentSource": "b215b4b",
+  "scope": "same deterministic reused product smoke fixtures, public digest equality not hidden-state or strategic strength test",
+  "rows": [
+    {
+      "id": "fixture-0",
+      "effectsV3PublicHash": "6d35ef21493fb90b6c50d0ca43dd2f31186be5454972e5226bf804d35298c1f3",
+      "requestV2PublicHash": "6d35ef21493fb90b6c50d0ca43dd2f31186be5454972e5226bf804d35298c1f3",
+      "equal": true,
+      "currentTurns": 4,
+      "priorTurns": 4
+    },
+    {
+      "id": "fixture-1",
+      "effectsV3PublicHash": "2a1277f4a60eb3d1ddb91e24fa2417bac923286aa1a3812cfa65ba89eac70602",
+      "requestV2PublicHash": "2a1277f4a60eb3d1ddb91e24fa2417bac923286aa1a3812cfa65ba89eac70602",
+      "equal": true,
+      "currentTurns": 5,
+      "priorTurns": 5
+    },
+    {
+      "id": "fixture-2",
+      "effectsV3PublicHash": "f6ca9dc3c532e7760f74de71973d9482436d76a0b0d5a3a0393bcde5233ec528",
+      "requestV2PublicHash": "f6ca9dc3c532e7760f74de71973d9482436d76a0b0d5a3a0393bcde5233ec528",
+      "equal": true,
+      "currentTurns": 4,
+      "priorTurns": 4
+    },
+    {
+      "id": "fixture-3",
+      "effectsV3PublicHash": "27a8d3fe8cc121db08a8fabc9bb4144a7f6919459b46cde3bc651a50da124b21",
+      "requestV2PublicHash": "27a8d3fe8cc121db08a8fabc9bb4144a7f6919459b46cde3bc651a50da124b21",
+      "equal": true,
+      "currentTurns": 4,
+      "priorTurns": 4
+    },
+    {
+      "id": "fixture-4",
+      "effectsV3PublicHash": "9d9755dd584cd604d99145da19c14a67e12e31a972bb75bfab5ee8cf210d8360",
+      "requestV2PublicHash": "9d9755dd584cd604d99145da19c14a67e12e31a972bb75bfab5ee8cf210d8360",
+      "equal": true,
+      "currentTurns": 6,
+      "priorTurns": 6
+    },
+    {
+      "id": "fixture-5",
+      "effectsV3PublicHash": "a8c8002fa7278ed272f7214fd95d950466ca6b8aa74d27702369fe91bf76048b",
+      "requestV2PublicHash": "a8c8002fa7278ed272f7214fd95d950466ca6b8aa74d27702369fe91bf76048b",
+      "equal": true,
+      "currentTurns": 4,
+      "priorTurns": 4
+    },
+    {
+      "id": "fixture-6",
+      "effectsV3PublicHash": "e5c590588eda4bdb59364b28a44fd3801fb533d01f81f77b2d9a0c04e9135d67",
+      "requestV2PublicHash": "e5c590588eda4bdb59364b28a44fd3801fb533d01f81f77b2d9a0c04e9135d67",
+      "equal": true,
+      "currentTurns": 6,
+      "priorTurns": 6
+    },
+    {
+      "id": "fixture-7",
+      "effectsV3PublicHash": "8172784d3c3dcff891a40bf5212ab9104d237425dcfa3d926baf5f55c3f499e1",
+      "requestV2PublicHash": "8172784d3c3dcff891a40bf5212ab9104d237425dcfa3d926baf5f55c3f499e1",
+      "equal": true,
+      "currentTurns": 5,
+      "priorTurns": 5
+    },
+    {
+      "id": "fixture-8",
+      "effectsV3PublicHash": "31d4af368386aad09f2ac4aad5ff2a4f8acee6d0e3272b7696dabb81c0464b9f",
+      "requestV2PublicHash": "31d4af368386aad09f2ac4aad5ff2a4f8acee6d0e3272b7696dabb81c0464b9f",
+      "equal": true,
+      "currentTurns": 5,
+      "priorTurns": 5
+    },
+    {
+      "id": "fixture-9",
+      "effectsV3PublicHash": "a17bbc5cb5b0031015426fe7fbb07689caed2f594e5e693d243ae0373da49da7",
+      "requestV2PublicHash": "a17bbc5cb5b0031015426fe7fbb07689caed2f594e5e693d243ae0373da49da7",
+      "equal": true,
+      "currentTurns": 4,
+      "priorTurns": 4
+    },
+    {
+      "id": "fixture-10",
+      "effectsV3PublicHash": "afcf866781e5994a5af3f00642e08e992aaf6f7cbe4a0ffabc15877b9978e325",
+      "requestV2PublicHash": "afcf866781e5994a5af3f00642e08e992aaf6f7cbe4a0ffabc15877b9978e325",
+      "equal": true,
+      "currentTurns": 4,
+      "priorTurns": 4
+    },
+    {
+      "id": "fixture-11",
+      "effectsV3PublicHash": "0acb673b1deff9056f7fef05eaf44442f59d61871fd2a474ca93e979caf68c06",
+      "requestV2PublicHash": "0acb673b1deff9056f7fef05eaf44442f59d61871fd2a474ca93e979caf68c06",
+      "equal": true,
+      "currentTurns": 6,
+      "priorTurns": 6
+    },
+    {
+      "id": "garchomp",
+      "effectsV3PublicHash": "5b9690f8504bfd973befe48670431838b918c6513613974c36c53b24b86fb09e",
+      "requestV2PublicHash": "5b9690f8504bfd973befe48670431838b918c6513613974c36c53b24b86fb09e",
+      "equal": true,
+      "currentTurns": 5,
+      "priorTurns": 5
+    },
+    {
+      "id": "commander",
+      "effectsV3PublicHash": "df2a2e96bc7ac57677e53ab95764ff75fa1f05d0b5b0ce60c9ecc09a9cb51782",
+      "requestV2PublicHash": "df2a2e96bc7ac57677e53ab95764ff75fa1f05d0b5b0ce60c9ecc09a9cb51782",
+      "equal": true,
+      "currentTurns": 5,
+      "priorTurns": 5
+    },
+    {
+      "id": "student",
+      "effectsV3PublicHash": "5015fb6bbdfa1fc85e2b985a29cb9ce83b1e57c2cebbd83ffeeea1e2d1b6349e",
+      "requestV2PublicHash": "5015fb6bbdfa1fc85e2b985a29cb9ce83b1e57c2cebbd83ffeeea1e2d1b6349e",
+      "equal": true,
+      "currentTurns": 5,
+      "priorTurns": 5
+    },
+    {
+      "id": "actor-garchomp",
+      "effectsV3PublicHash": "d53db874146fd6f59750e7626c8add91269f7da1781c31067bc02629ee2a6bf3",
+      "requestV2PublicHash": "d53db874146fd6f59750e7626c8add91269f7da1781c31067bc02629ee2a6bf3",
+      "equal": true,
+      "currentTurns": 6,
+      "priorTurns": 6
+    },
+    {
+      "id": "actor-commander",
+      "effectsV3PublicHash": "4f00bfa0fefd01291c1c12be6baeca0f7174f1550dce5f5acdf1044535557ef0",
+      "requestV2PublicHash": "4f00bfa0fefd01291c1c12be6baeca0f7174f1550dce5f5acdf1044535557ef0",
+      "equal": true,
+      "currentTurns": 7,
+      "priorTurns": 7
+    },
+    {
+      "id": "actor-student",
+      "effectsV3PublicHash": "0298333be77568af58fa340c13120a4f257d01481316d67e77ebfcbf68c5a1a2",
+      "requestV2PublicHash": "0298333be77568af58fa340c13120a4f257d01481316d67e77ebfcbf68c5a1a2",
+      "equal": true,
+      "currentTurns": 7,
+      "priorTurns": 7
+    },
+    {
+      "id": "directed-imprison-0",
+      "effectsV3PublicHash": "6da9b988184da788381c30f64aa85ded56235ae278a734d3d9a344b5a7e472da",
+      "requestV2PublicHash": "6da9b988184da788381c30f64aa85ded56235ae278a734d3d9a344b5a7e472da",
+      "equal": true,
+      "currentTurns": 6,
+      "priorTurns": 6
+    },
+    {
+      "id": "directed-imprison-1",
+      "effectsV3PublicHash": "67b7ff0089da2fafa86680aa485ca55a33fef507f28ec51006a88ad97a7a93f6",
+      "requestV2PublicHash": "67b7ff0089da2fafa86680aa485ca55a33fef507f28ec51006a88ad97a7a93f6",
+      "equal": true,
+      "currentTurns": 6,
+      "priorTurns": 6
+    },
+    {
+      "id": "directed-imprison-2",
+      "effectsV3PublicHash": "d5d4f1aa7ab4fc11d068451c2e1dab6ab8990629fb29b932394880c32c746f7e",
+      "requestV2PublicHash": "d5d4f1aa7ab4fc11d068451c2e1dab6ab8990629fb29b932394880c32c746f7e",
+      "equal": true,
+      "currentTurns": 7,
+      "priorTurns": 7
+    },
+    {
+      "id": "directed-imprison-3",
+      "effectsV3PublicHash": "dbf643d78e5ca338fd3abe418e02bff27f8b589c3215df61a9a0ef823ec156c5",
+      "requestV2PublicHash": "dbf643d78e5ca338fd3abe418e02bff27f8b589c3215df61a9a0ef823ec156c5",
+      "equal": true,
+      "currentTurns": 7,
+      "priorTurns": 7
+    },
+    {
+      "id": "directed-imprison-4",
+      "effectsV3PublicHash": "3d8b8248a97a88064e10942d661ebd4b0519966a652751098c3d774a4e6506f8",
+      "requestV2PublicHash": "3d8b8248a97a88064e10942d661ebd4b0519966a652751098c3d774a4e6506f8",
+      "equal": true,
+      "currentTurns": 6,
+      "priorTurns": 6
+    },
+    {
+      "id": "directed-imprison-5",
+      "effectsV3PublicHash": "0ff4ea306fbd886cb1a131b4e0e1ce8690dc94259c10afe2d39b4073259000d3",
+      "requestV2PublicHash": "0ff4ea306fbd886cb1a131b4e0e1ce8690dc94259c10afe2d39b4073259000d3",
+      "equal": true,
+      "currentTurns": 6,
+      "priorTurns": 6
+    }
+  ]
+}

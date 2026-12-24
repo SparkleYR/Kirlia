@@ -35,10 +35,15 @@ def check(browser,fixture):
         assert any(x[0]=='move' for x in phases)
         assert all(a[1]<b[1] for a,b in zip(phases,phases[1:])),phases
         assert any('Opponent’s reserve possibilities' in t for t in texts),phases
-        assert any('Ranked marginal context' in t for t in texts),phases
+        if fixture in ('--garchomp-example','--commander-example'):
+            assert any('Ranked marginal context' in t for t in texts),phases
         assert any('Basic scripted sparring' in t for t in texts)
         if fixture=='--commander-example':
             assert any('Inside Dondozo' in t and 'no separate action or target' in t for t in texts),phases
+        elif fixture=='--protean-example':
+            assert any('Current effects' in t and 'currently Normal-type' in t and 'cannot activate again' in t for t in texts),phases
+        elif fixture=='--binding-example':
+            assert any('Current effects' in t and 'binding residual' in t and 'expiry counter 4 or 5' in t and 'own visible request marks it trapped' in t and 'Numerical search projections withheld' in t for t in texts),phases
         else:
             assert any('Garchomp-Mega-Z' in t and 'if it Mega Evolves' in t for t in texts),phases
             assert any('Garchomp-Mega-Z is already Mega Evolved' in t for t in texts),phases
@@ -59,6 +64,6 @@ def main():
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True,**({'executable_path':binary} if binary else {}))
         try:
-            for fixture in ('--garchomp-example','--commander-example'):check(browser,fixture)
+            for fixture in ('--garchomp-example','--commander-example','--protean-example','--binding-example'):check(browser,fixture)
         finally:browser.close()
 if __name__=='__main__':main()

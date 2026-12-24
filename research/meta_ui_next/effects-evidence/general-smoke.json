@@ -1,0 +1,7552 @@
+{
+  "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "policy": "basic-scripted-effects-v3 plus experimental-direct-frozen-actor-effects-v3",
+  "scope": "Fresh effects-v3 own request menu completed game smoke; directed hidden/revealed/absent Imprison both seats; not strategic efficacy.",
+  "rows": [
+    {
+      "id": "fixture-0",
+      "status": "complete",
+      "turns": 4,
+      "winner": "Student",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "6d35ef21493fb90b6c50d0ca43dd2f31186be5454972e5226bf804d35298c1f3",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 17.53,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 1494.28,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 2.47,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 955.39,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 799.99,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 1,
+          "reserve": "complete",
+          "ms": 264.04,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 5002.758993
+    },
+    {
+      "id": "fixture-1",
+      "status": "complete",
+      "turns": 5,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "2a1277f4a60eb3d1ddb91e24fa2417bac923286aa1a3812cfa65ba89eac70602",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 2.71,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 650.43,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.42,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 472.57,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 580.83,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 2.45,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 566.12,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 1,
+          "reserve": "complete",
+          "ms": 488.89,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 3219.680487999999
+    },
+    {
+      "id": "fixture-2",
+      "status": "complete",
+      "turns": 4,
+      "winner": "Student",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "f6ca9dc3c532e7760f74de71973d9482436d76a0b0d5a3a0393bcde5233ec528",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 4.06,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 600,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 0.71,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 727.31,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 0.85,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 475.75,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 2,
+          "reserve": "complete",
+          "ms": 74.05,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 2198.913041
+    },
+    {
+      "id": "fixture-3",
+      "status": "complete",
+      "turns": 4,
+      "winner": "Student",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "27a8d3fe8cc121db08a8fabc9bb4144a7f6919459b46cde3bc651a50da124b21",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1.19,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 798.22,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 468.9,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.13,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 2,
+          "reserve": "complete",
+          "ms": 467.5,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 4.01,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 2,
+          "reserve": "complete",
+          "ms": 68.74,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 2211.6933580000004
+    },
+    {
+      "id": "fixture-4",
+      "status": "complete",
+      "turns": 6,
+      "winner": "Student",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "9d9755dd584cd604d99145da19c14a67e12e31a972bb75bfab5ee8cf210d8360",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 2.39,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 986.43,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 642.08,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 530.21,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 4.85,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 670.01,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 239.4,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 2.02,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 6,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 230.75,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 3858.6473270000006
+    },
+    {
+      "id": "fixture-5",
+      "status": "complete",
+      "turns": 4,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "a8c8002fa7278ed272f7214fd95d950466ca6b8aa74d27702369fe91bf76048b",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1.49,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 983.54,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 6.76,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 421.35,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 3.29,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 461.79,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 204.63,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 2365.643204
+    },
+    {
+      "id": "fixture-6",
+      "status": "complete",
+      "turns": 6,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "e5c590588eda4bdb59364b28a44fd3801fb533d01f81f77b2d9a0c04e9135d67",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1.9,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 1105.03,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 499.4,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 3.5,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 500.04,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 2,
+          "reserve": "complete",
+          "ms": 889.21,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 2.48,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 2,
+          "reserve": "complete",
+          "ms": 607.88,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 6,
+          "marginals": 2,
+          "reserve": "complete",
+          "ms": 412.08,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 4574.093722000001
+    },
+    {
+      "id": "fixture-7",
+      "status": "complete",
+      "turns": 5,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "8172784d3c3dcff891a40bf5212ab9104d237425dcfa3d926baf5f55c3f499e1",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1.2,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 351.71,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 0.54,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 509.92,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 0.75,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 389.3,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 365.74,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 208.3,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 2105.0227349999986
+    },
+    {
+      "id": "fixture-8",
+      "status": "complete",
+      "turns": 5,
+      "winner": "Student",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "31d4af368386aad09f2ac4aad5ff2a4f8acee6d0e3272b7696dabb81c0464b9f",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 2.04,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 727.74,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 402.37,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 453.45,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 1.48,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 507.52,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 225.85,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 2733.3201899999985
+    },
+    {
+      "id": "fixture-9",
+      "status": "complete",
+      "turns": 4,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "a17bbc5cb5b0031015426fe7fbb07689caed2f594e5e693d243ae0373da49da7",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1.64,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 662.15,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 442.83,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.65,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 303.23,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 311.2,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 2098.7455279999995
+    },
+    {
+      "id": "fixture-10",
+      "status": "complete",
+      "turns": 4,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "afcf866781e5994a5af3f00642e08e992aaf6f7cbe4a0ffabc15877b9978e325",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 2,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 566.29,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 0.63,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 344.43,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 653.21,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 573.45,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 2386.5180340000006
+    },
+    {
+      "id": "fixture-11",
+      "status": "complete",
+      "turns": 6,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "0acb673b1deff9056f7fef05eaf44442f59d61871fd2a474ca93e979caf68c06",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 2.33,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 1123.36,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 0.82,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 374.78,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.22,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 584.3,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 1,
+          "reserve": "complete",
+          "ms": 525.63,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 102.42,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 76.01,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 3086.981727999999
+    },
+    {
+      "id": "garchomp",
+      "status": "complete",
+      "turns": 5,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "5b9690f8504bfd973befe48670431838b918c6513613974c36c53b24b86fb09e",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1.49,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 730.78,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 0.94,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 386.29,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 2,
+          "reserve": "possible",
+          "ms": 511.49,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 2.25,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 2,
+          "reserve": "possible",
+          "ms": 441.84,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 274.16,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 2633.678129
+    },
+    {
+      "id": "commander",
+      "status": "complete",
+      "turns": 5,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "df2a2e96bc7ac57677e53ab95764ff75fa1f05d0b5b0ce60c9ecc09a9cb51782",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1.48,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 453.63,
+          "swallowed": true,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 376.4,
+          "swallowed": true,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 8.03,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 447.64,
+          "swallowed": true,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.23,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 393.85,
+          "swallowed": true,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 1,
+          "reserve": "complete",
+          "ms": 752.57,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 2757.873032999996
+    },
+    {
+      "id": "student",
+      "status": "complete",
+      "turns": 5,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "basic-scripted-effects-v3",
+      "actorStats": {
+        "decisions": 0,
+        "computed": 0,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [],
+        "decisionWallMs": [],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            3000
+          ]
+        ]
+      },
+      "hash": "5015fb6bbdfa1fc85e2b985a29cb9ce83b1e57c2cebbd83ffeeea1e2d1b6349e",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 8.39,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 487.05,
+          "swallowed": true,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 406.45,
+          "swallowed": true,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 2.6,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 729.19,
+          "swallowed": true,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 497.4,
+          "swallowed": true,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.14,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 417.74,
+          "swallowed": true,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 2856.844815999997
+    },
+    {
+      "id": "actor-garchomp",
+      "status": "complete",
+      "turns": 6,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "actorStats": {
+        "decisions": 12,
+        "computed": 12,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1922.224755999996,
+          198.44405499999993,
+          102.39773100000457,
+          160.32652500000404,
+          175.8634630000015,
+          58.73359899999923,
+          81.93591000000015,
+          73.7009309999994,
+          27.92987400000129,
+          47.56611800000246,
+          31.59552199999598,
+          28.605115999998816
+        ],
+        "decisionWallMs": [
+          1926.9152089999989,
+          208.98674500000197,
+          106.52004899999883,
+          168.62286799999856,
+          187.0870550000036,
+          63.09155699999974,
+          90.06971599999815,
+          78.62610100000165,
+          32.69914699999936,
+          53.41157899999962,
+          34.968941999999515,
+          34.208643000005395
+        ],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            847,
+            2774
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2705,
+            2812
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2735,
+            2922
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2806,
+            2896
+          ],
+          [
+            2906,
+            2939
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2923,
+            2958
+          ]
+        ]
+      },
+      "hash": "d53db874146fd6f59750e7626c8add91269f7da1781c31067bc02629ee2a6bf3",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1.1,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 1023.7,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 2.02,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 622.68,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 2,
+          "reserve": "possible",
+          "ms": 633.19,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 6.27,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 2,
+          "reserve": "possible",
+          "ms": 641.14,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 2,
+          "reserve": "possible",
+          "ms": 356.51,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 6,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 204.01,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 6943.244682000004
+    },
+    {
+      "id": "actor-commander",
+      "status": "complete",
+      "turns": 7,
+      "winner": "Student",
+      "verified": true,
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "actorStats": {
+        "decisions": 14,
+        "computed": 14,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1379.9446199999948,
+          69.31273100000544,
+          99.10680899999716,
+          35.5938410000017,
+          49.81797799999913,
+          52.53041400000075,
+          48.15603099999862,
+          70.71617799999512,
+          38.75079900000128,
+          46.00327500000276,
+          15.257684999996854,
+          18.925531000000774,
+          30.507799999999406,
+          32.39373599999817
+        ],
+        "decisionWallMs": [
+          1387.8971569999994,
+          72.68857399999979,
+          102.9155299999984,
+          39.43564300000435,
+          56.089890000002924,
+          59.83187100000214,
+          54.01816599999438,
+          75.6809030000004,
+          63.93916199999512,
+          51.92384899999888,
+          20.614082000000053,
+          27.165968000001158,
+          35.973492000004626,
+          36.43154399999912
+        ],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            1523,
+            2911
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2840,
+            2943
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2865,
+            2921
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2764,
+            2818
+          ],
+          [
+            2873,
+            2937
+          ],
+          [
+            2944,
+            2964
+          ],
+          [
+            2923,
+            2959
+          ]
+        ]
+      },
+      "hash": "4f00bfa0fefd01291c1c12be6baeca0f7174f1550dce5f5acdf1044535557ef0",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1.01,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 315.11,
+          "swallowed": true,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.34,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": true,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 809.68,
+          "swallowed": true,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 522.19,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.48,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 635.08,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 562.46,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 164.58,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 7,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 7,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 66.05,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 7,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 5556.4652149999965
+    },
+    {
+      "id": "actor-student",
+      "status": "complete",
+      "turns": 7,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "actorStats": {
+        "decisions": 7,
+        "computed": 7,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1384.8767630000002,
+          102.36617000000115,
+          69.15106799999921,
+          72.33297599999787,
+          41.68746000000101,
+          42.51031199999852,
+          63.843871999997646
+        ],
+        "decisionWallMs": [
+          1389.1777860000002,
+          138.38036299999658,
+          73.56687999999849,
+          80.35122799999954,
+          54.334936000006564,
+          59.38475499999913,
+          69.92923499999597
+        ],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            1451
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            2842
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            2917
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            2903
+          ],
+          [
+            3000,
+            2926
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            3000,
+            2930
+          ],
+          [
+            3000,
+            2920
+          ]
+        ]
+      },
+      "hash": "0298333be77568af58fa340c13120a4f257d01481316d67e77ebfcbf68c5a1a2",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1.56,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 688.69,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 1101.8,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.67,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 809.02,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.31,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 2,
+          "reserve": "possible",
+          "ms": 774.34,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 2,
+          "reserve": "possible",
+          "ms": 276.01,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 6,
+          "marginals": 2,
+          "reserve": "complete",
+          "ms": 279.56,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 7,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 7,
+          "marginals": 2,
+          "reserve": "complete",
+          "ms": 234.62,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 7,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 6779.878622000004
+    },
+    {
+      "id": "directed-imprison-0",
+      "status": "complete",
+      "turns": 6,
+      "winner": "Student",
+      "verified": true,
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "actorStats": {
+        "decisions": 9,
+        "computed": 9,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1368.759156,
+          83.63246300000174,
+          67.03565799999342,
+          61.9594180000131,
+          94.96820799999114,
+          30.6338390000019,
+          53.8873489999969,
+          36.98662599999807,
+          31.972827000005054
+        ],
+        "decisionWallMs": [
+          1373.83462899999,
+          89.41771500000323,
+          77.49075400001311,
+          70.88046200000099,
+          145.11871999999858,
+          33.77857799999765,
+          59.48747499998717,
+          41.971460999993724,
+          38.76282000000356
+        ],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          1,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            2978,
+            2982
+          ],
+          [
+            1073,
+            1077
+          ],
+          [
+            2810,
+            2900
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2719,
+            2790
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2898,
+            2932
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2910,
+            2953
+          ]
+        ]
+      },
+      "hash": "6da9b988184da788381c30f64aa85ded56235ae278a734d3d9a344b5a7e472da",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1.87,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 830.67,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 579.11,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 513.85,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 459.08,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 580.1,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 0.93,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 476.06,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 6,
+          "marginals": 1,
+          "reserve": "complete",
+          "ms": 347.09,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 6174.738787000002
+    },
+    {
+      "id": "directed-imprison-1",
+      "status": "complete",
+      "turns": 6,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "actorStats": {
+        "decisions": 9,
+        "computed": 9,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1091.7925930000056,
+          65.8681210000068,
+          45.745143000007374,
+          44.4872769999929,
+          87.06756499999028,
+          50.13188000000082,
+          40.23478199999954,
+          32.163518000001204,
+          27.93211500000325
+        ],
+        "decisionWallMs": [
+          1094.885282999996,
+          69.92705099999148,
+          49.63952500000596,
+          48.34591299999738,
+          91.41068699999596,
+          53.49384499998996,
+          43.60233699998935,
+          35.78849399999308,
+          33.116831999999704
+        ],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          1
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            2991,
+            2992
+          ],
+          [
+            1866,
+            1869
+          ],
+          [
+            2866,
+            2936
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2851,
+            2899
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2895,
+            2949
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2921,
+            2957
+          ]
+        ]
+      },
+      "hash": "67b7ff0089da2fafa86680aa485ca55a33fef507f28ec51006a88ad97a7a93f6",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 5.23,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 487.02,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 681.97,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 822.53,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.02,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 448.9,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 1,
+          "reserve": "complete",
+          "ms": 684.57,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 1.31,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 6,
+          "marginals": 1,
+          "reserve": "complete",
+          "ms": 540.51,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 5528.717093999992
+    },
+    {
+      "id": "directed-imprison-2",
+      "status": "complete",
+      "turns": 7,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "actorStats": {
+        "decisions": 9,
+        "computed": 9,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1241.1701769999927,
+          215.83124800000223,
+          50.2003859999968,
+          68.82705900000292,
+          72.05298700000276,
+          49.2403789999953,
+          37.499884000004386,
+          20.81922800000757,
+          25.119278999991366
+        ],
+        "decisionWallMs": [
+          1245.489652999997,
+          220.21069800000987,
+          59.28925300000992,
+          73.96915599999193,
+          78.07542100000137,
+          54.35899300000165,
+          45.49652900001092,
+          26.24914400000125,
+          30.509195000006002
+        ],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          1,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            2987,
+            2992
+          ],
+          [
+            2980,
+            2985
+          ],
+          [
+            1176,
+            1179
+          ],
+          [
+            2693,
+            2914
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2783,
+            2857
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2893,
+            2948
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2936,
+            2962
+          ]
+        ]
+      },
+      "hash": "d5d4f1aa7ab4fc11d068451c2e1dab6ab8990629fb29b932394880c32c746f7e",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1.47,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 611.27,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 493.73,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 360.09,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 549.81,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 405.49,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.18,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 644.06,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 5.53,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 6,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 235.8,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 7,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 7,
+          "marginals": 1,
+          "reserve": "complete",
+          "ms": 237.57,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 7,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 5840.071591
+    },
+    {
+      "id": "directed-imprison-3",
+      "status": "complete",
+      "turns": 7,
+      "winner": "Student",
+      "verified": true,
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "actorStats": {
+        "decisions": 9,
+        "computed": 9,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1188.3978729999944,
+          76.97723200000473,
+          57.43076300001121,
+          50.71641600001021,
+          55.524949999991804,
+          52.27223099999537,
+          25.55690599999798,
+          26.080765000006068,
+          39.42121100000804
+        ],
+        "decisionWallMs": [
+          1191.4157320000086,
+          82.12039999999979,
+          72.42379299999448,
+          55.07705000000715,
+          60.57069700000284,
+          60.603237999996054,
+          30.370177000004333,
+          29.64184199999727,
+          45.73242099999334
+        ],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          1
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            2991,
+            2993
+          ],
+          [
+            2984,
+            2989
+          ],
+          [
+            1787,
+            1791
+          ],
+          [
+            2831,
+            2913
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2857,
+            2912
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2900,
+            2961
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2919,
+            2949
+          ]
+        ]
+      },
+      "hash": "dbf643d78e5ca338fd3abe418e02bff27f8b589c3215df61a9a0ef823ec156c5",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 16.13,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 469.29,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 653.74,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 594.86,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 785.58,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.24,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 1,
+          "reserve": "possible",
+          "ms": 730.23,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 6,
+          "marginals": 1,
+          "reserve": "complete",
+          "ms": 305.46,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 0.95,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 7,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 7,
+          "marginals": 1,
+          "reserve": "complete",
+          "ms": 234.73,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 7,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 6027.182956000004
+    },
+    {
+      "id": "directed-imprison-4",
+      "status": "complete",
+      "turns": 6,
+      "winner": "Opponent",
+      "verified": true,
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "actorStats": {
+        "decisions": 8,
+        "computed": 8,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1062.8126610000036,
+          76.59985500000766,
+          42.18212699999276,
+          46.02218399998674,
+          44.484513999996125,
+          70.38595300000452,
+          55.70405200000096,
+          35.94777499999327
+        ],
+        "decisionWallMs": [
+          1066.3395840000012,
+          81.73732400000154,
+          46.16419199999655,
+          50.22333000000799,
+          47.40257599999313,
+          87.64716500000213,
+          62.79810300000827,
+          41.50252400001045
+        ],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            2988,
+            2990
+          ],
+          [
+            2985,
+            2989
+          ],
+          [
+            1836,
+            2902
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2896,
+            2942
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2853,
+            2900
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2888,
+            2951
+          ]
+        ]
+      },
+      "hash": "3d8b8248a97a88064e10942d661ebd4b0519966a652751098c3d774a4e6506f8",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 3.42,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 580.33,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 413.17,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 389.77,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 362.84,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 0.6,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 359.38,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 6,
+          "marginals": 3,
+          "reserve": "complete",
+          "ms": 351.45,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 4305.556060999996
+    },
+    {
+      "id": "directed-imprison-5",
+      "status": "complete",
+      "turns": 6,
+      "winner": "Student",
+      "verified": true,
+      "policy": "experimental-direct-frozen-actor-effects-v3",
+      "actorStats": {
+        "decisions": 8,
+        "computed": 8,
+        "fallbacks": 0,
+        "reasons": {},
+        "elapsedMs": [
+          1467.0669219999982,
+          80.93597099999897,
+          90.01373899998725,
+          50.719127999997,
+          74.97631300000648,
+          61.44089199999871,
+          55.035868999999366,
+          18.814253999997163
+        ],
+        "decisionWallMs": [
+          1472.8998699999938,
+          87.91156000000774,
+          95.22249499999452,
+          64.72892500000307,
+          80.58005399999092,
+          66.79823200000101,
+          58.824282999994466,
+          22.217136000006576
+        ],
+        "effectDecisions": []
+      },
+      "retryStats": {
+        "ownUpdates": [
+          0,
+          0
+        ],
+        "phaseBudgets": [
+          [
+            3000,
+            3000
+          ],
+          [
+            2983,
+            2987
+          ],
+          [
+            2981,
+            2986
+          ],
+          [
+            1421,
+            2894
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2833,
+            2928
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2842,
+            2922
+          ],
+          [
+            3000,
+            3000
+          ],
+          [
+            2907,
+            2966
+          ]
+        ]
+      },
+      "hash": "0ff4ea306fbd886cb1a131b4e0e1ce8690dc94259c10afe2d39b4073259000d3",
+      "unavailable": 0,
+      "frames": [
+        {
+          "phase": "initializing",
+          "pending": false,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": true,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "teampreview",
+          "pending": false,
+          "turn": 0,
+          "marginals": 0,
+          "reserve": null,
+          "ms": 1,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 1,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 1,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 701.49,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 2,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 2,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 693.9,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 3,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 701.56,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 3,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": 1.25,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 4,
+          "marginals": 3,
+          "reserve": "possible",
+          "ms": 454.6,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "wait",
+          "pending": false,
+          "turn": 4,
+          "marginals": 0,
+          "reserve": "possible",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 5,
+          "marginals": 1,
+          "reserve": "complete",
+          "ms": 972.61,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": true,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "switch",
+          "pending": false,
+          "turn": 5,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": 1.34,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": true,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": "complete",
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        },
+        {
+          "phase": "move",
+          "pending": false,
+          "turn": 6,
+          "marginals": 1,
+          "reserve": "complete",
+          "ms": 325.93,
+          "swallowed": false,
+          "effects": {
+            "facts": 0,
+            "support": 0,
+            "withheld": false
+          },
+          "unavailable": false
+        },
+        {
+          "phase": "complete",
+          "pending": false,
+          "turn": 6,
+          "marginals": 0,
+          "reserve": null,
+          "ms": null,
+          "swallowed": false,
+          "effects": null,
+          "unavailable": false
+        }
+      ],
+      "wallMs": 6188.572507000004
+    }
+  ]
+}

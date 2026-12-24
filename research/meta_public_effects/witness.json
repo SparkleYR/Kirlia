@@ -1,0 +1,819 @@
+{
+  "schema": "md-public-type-binding-control-witness-v1",
+  "scope": "offline synthetic mechanical controls and replay of archived development prefixes; no policy selection/win claims",
+  "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "source": {
+    "public-effects.cjs": "8b31d1fc95731f08408911bbe2d4bcb2ed14ba7f9bfaf7b8cc6283cdb9842850",
+    "controls.cjs": "0cc7111e12a9549f8e163181fef5f0cc2a72256a1c0bf6e29446a96d5f53ed67",
+    "effects.test.cjs": "d5dcc2bba6a353b541c428e7efd401a95c4d25a2db6a85a0923859e4b042ff34",
+    "witness.cjs": "96d79f90412347935f318d4ba27415625e0a3b947ee85bfaddef19d953564616",
+    "../meta_detached_history/evidence/rust-t2-actual-views.jsonl.gz": "d9508ff408ec007ba8445ca7e3c7e0a804dcc6a96d22af95dd1ffd6e6fe937a7",
+    "../meta_detached_history/project-history.cjs": "5262e1bf03fbf0c468aadf3efc37386b33ebef367053a583473074fffa88b613",
+    "../../tools/recovery_projection.cjs": "8191d03b339b097b30c7ab385cd4ead71fa821e3ea107938588e66aacf225e69",
+    "../../src/python/kirlia/simulator/live-model.cjs": "8264be34c559b2c135a53ba35b2e336a558e371def47d3dafe5fabe327505d43"
+  },
+  "type": [
+    {
+      "seat": 0,
+      "kind": "protean",
+      "actual": {
+        "type": "Normal",
+        "hpLoss": 0,
+        "flags": true,
+        "retypes": []
+      },
+      "legacy": {
+        "type": "Ice",
+        "hpLoss": 81,
+        "flags": true,
+        "retypes": [
+          "|-start|p1a: Greninja|typechange|Ice|[from] ability: Protean"
+        ]
+      },
+      "corrected": {
+        "type": "Normal",
+        "hpLoss": 0,
+        "flags": true,
+        "retypes": []
+      },
+      "reentry": "native reset and second public activation"
+    },
+    {
+      "seat": 0,
+      "kind": "libero",
+      "actual": {
+        "type": "Normal",
+        "hpLoss": 0,
+        "flags": true,
+        "retypes": []
+      },
+      "legacy": {
+        "type": "Fighting",
+        "hpLoss": 87,
+        "flags": true,
+        "retypes": [
+          "|-start|p1a: Cinderace|typechange|Fighting|[from] ability: Libero"
+        ]
+      },
+      "corrected": {
+        "type": "Normal",
+        "hpLoss": 0,
+        "flags": true,
+        "retypes": []
+      },
+      "reentry": "native reset and second public activation"
+    },
+    {
+      "seat": 1,
+      "kind": "protean",
+      "actual": {
+        "type": "Normal",
+        "hpLoss": 0,
+        "flags": true,
+        "retypes": []
+      },
+      "legacy": {
+        "type": "Ice",
+        "hpLoss": 81,
+        "flags": true,
+        "retypes": [
+          "|-start|p1a: Greninja|typechange|Ice|[from] ability: Protean"
+        ]
+      },
+      "corrected": {
+        "type": "Normal",
+        "hpLoss": 0,
+        "flags": true,
+        "retypes": []
+      },
+      "reentry": "native reset and second public activation"
+    },
+    {
+      "seat": 1,
+      "kind": "libero",
+      "actual": {
+        "type": "Normal",
+        "hpLoss": 0,
+        "flags": true,
+        "retypes": []
+      },
+      "legacy": {
+        "type": "Fighting",
+        "hpLoss": 87,
+        "flags": true,
+        "retypes": [
+          "|-start|p1a: Cinderace|typechange|Fighting|[from] ability: Libero"
+        ]
+      },
+      "corrected": {
+        "type": "Normal",
+        "hpLoss": 0,
+        "flags": true,
+        "retypes": []
+      },
+      "reentry": "native reset and second public activation"
+    }
+  ],
+  "binding": [
+    {
+      "seat": 0,
+      "band": false,
+      "ghostTarget": false,
+      "shed": false,
+      "actualDuration": 4,
+      "support": [
+        4,
+        5
+      ],
+      "divisors": [
+        8
+      ],
+      "actualTrapped": true,
+      "actualOffer": false,
+      "legacyOffer": true,
+      "worlds": [
+        {
+          "duration": 4,
+          "damage": 25,
+          "remaining": 3,
+          "offer": false
+        },
+        {
+          "duration": 5,
+          "damage": 25,
+          "remaining": 4,
+          "offer": false
+        }
+      ],
+      "actualResidual": 25,
+      "legacyResidual": 0,
+      "release": "source switched/reentered; public expiry cleared"
+    },
+    {
+      "seat": 0,
+      "band": true,
+      "ghostTarget": false,
+      "shed": false,
+      "actualDuration": 5,
+      "support": [
+        4,
+        5
+      ],
+      "divisors": [
+        6
+      ],
+      "actualTrapped": true,
+      "actualOffer": false,
+      "legacyOffer": true,
+      "worlds": [
+        {
+          "duration": 4,
+          "damage": 33,
+          "remaining": 3,
+          "offer": false
+        },
+        {
+          "duration": 5,
+          "damage": 33,
+          "remaining": 4,
+          "offer": false
+        }
+      ],
+      "actualResidual": 33,
+      "legacyResidual": 0,
+      "release": "source switched/reentered; public expiry cleared"
+    },
+    {
+      "seat": 0,
+      "band": false,
+      "ghostTarget": true,
+      "shed": false,
+      "actualDuration": 4,
+      "support": [
+        4,
+        5
+      ],
+      "divisors": [
+        8
+      ],
+      "actualTrapped": false,
+      "actualOffer": true,
+      "legacyOffer": true,
+      "worlds": [
+        {
+          "duration": 4,
+          "damage": 20,
+          "remaining": 3,
+          "offer": true
+        },
+        {
+          "duration": 5,
+          "damage": 20,
+          "remaining": 4,
+          "offer": true
+        }
+      ],
+      "actualResidual": 20,
+      "legacyResidual": 0,
+      "release": "recipient switched/reentered; no stale effect"
+    },
+    {
+      "seat": 0,
+      "band": false,
+      "ghostTarget": false,
+      "shed": true,
+      "actualDuration": 4,
+      "support": [
+        4,
+        5
+      ],
+      "divisors": [
+        8
+      ],
+      "actualTrapped": false,
+      "actualOffer": true,
+      "legacyOffer": true,
+      "worlds": [
+        {
+          "duration": 4,
+          "damage": 25,
+          "remaining": 3,
+          "offer": true
+        },
+        {
+          "duration": 5,
+          "damage": 25,
+          "remaining": 4,
+          "offer": true
+        }
+      ],
+      "actualResidual": 25,
+      "legacyResidual": 0,
+      "release": "recipient switched/reentered; no stale effect"
+    },
+    {
+      "seat": 1,
+      "band": false,
+      "ghostTarget": false,
+      "shed": false,
+      "actualDuration": 4,
+      "support": [
+        4,
+        5
+      ],
+      "divisors": [
+        8
+      ],
+      "actualTrapped": true,
+      "actualOffer": false,
+      "legacyOffer": true,
+      "worlds": [
+        {
+          "duration": 4,
+          "damage": 25,
+          "remaining": 3,
+          "offer": false
+        },
+        {
+          "duration": 5,
+          "damage": 25,
+          "remaining": 4,
+          "offer": false
+        }
+      ],
+      "actualResidual": 25,
+      "legacyResidual": 0,
+      "release": "source switched/reentered; public expiry cleared"
+    },
+    {
+      "seat": 1,
+      "band": true,
+      "ghostTarget": false,
+      "shed": false,
+      "actualDuration": 5,
+      "support": [
+        4,
+        5
+      ],
+      "divisors": [
+        6
+      ],
+      "actualTrapped": true,
+      "actualOffer": false,
+      "legacyOffer": true,
+      "worlds": [
+        {
+          "duration": 4,
+          "damage": 33,
+          "remaining": 3,
+          "offer": false
+        },
+        {
+          "duration": 5,
+          "damage": 33,
+          "remaining": 4,
+          "offer": false
+        }
+      ],
+      "actualResidual": 33,
+      "legacyResidual": 0,
+      "release": "source switched/reentered; public expiry cleared"
+    },
+    {
+      "seat": 1,
+      "band": false,
+      "ghostTarget": true,
+      "shed": false,
+      "actualDuration": 4,
+      "support": [
+        4,
+        5
+      ],
+      "divisors": [
+        8
+      ],
+      "actualTrapped": false,
+      "actualOffer": true,
+      "legacyOffer": true,
+      "worlds": [
+        {
+          "duration": 4,
+          "damage": 20,
+          "remaining": 3,
+          "offer": true
+        },
+        {
+          "duration": 5,
+          "damage": 20,
+          "remaining": 4,
+          "offer": true
+        }
+      ],
+      "actualResidual": 20,
+      "legacyResidual": 0,
+      "release": "recipient switched/reentered; no stale effect"
+    },
+    {
+      "seat": 1,
+      "band": false,
+      "ghostTarget": false,
+      "shed": true,
+      "actualDuration": 4,
+      "support": [
+        4,
+        5
+      ],
+      "divisors": [
+        8
+      ],
+      "actualTrapped": false,
+      "actualOffer": true,
+      "legacyOffer": true,
+      "worlds": [
+        {
+          "duration": 4,
+          "damage": 25,
+          "remaining": 3,
+          "offer": true
+        },
+        {
+          "duration": 5,
+          "damage": 25,
+          "remaining": 4,
+          "offer": true
+        }
+      ],
+      "actualResidual": 25,
+      "legacyResidual": 0,
+      "release": "recipient switched/reentered; no stale effect"
+    }
+  ],
+  "expiry": [
+    {
+      "seat": 0,
+      "seed": [
+        17,
+        29,
+        76,
+        4
+      ],
+      "first": 4,
+      "history": [
+        {
+          "turn": 2,
+          "duration": 4,
+          "support": [
+            4,
+            5
+          ]
+        },
+        {
+          "turn": 3,
+          "duration": 3,
+          "support": [
+            3,
+            4
+          ]
+        },
+        {
+          "turn": 4,
+          "duration": 2,
+          "support": [
+            2,
+            3
+          ]
+        },
+        {
+          "turn": 5,
+          "duration": 1,
+          "support": [
+            1,
+            2
+          ]
+        }
+      ],
+      "endTurn": 6
+    },
+    {
+      "seat": 0,
+      "seed": [
+        17,
+        29,
+        77,
+        4
+      ],
+      "first": 5,
+      "history": [
+        {
+          "turn": 2,
+          "duration": 5,
+          "support": [
+            4,
+            5
+          ]
+        },
+        {
+          "turn": 3,
+          "duration": 4,
+          "support": [
+            3,
+            4
+          ]
+        },
+        {
+          "turn": 4,
+          "duration": 3,
+          "support": [
+            2,
+            3
+          ]
+        },
+        {
+          "turn": 5,
+          "duration": 2,
+          "support": [
+            1,
+            2
+          ]
+        },
+        {
+          "turn": 6,
+          "duration": 1,
+          "support": [
+            1
+          ]
+        }
+      ],
+      "endTurn": 7
+    },
+    {
+      "seat": 1,
+      "seed": [
+        17,
+        29,
+        76,
+        4
+      ],
+      "first": 4,
+      "history": [
+        {
+          "turn": 2,
+          "duration": 4,
+          "support": [
+            4,
+            5
+          ]
+        },
+        {
+          "turn": 3,
+          "duration": 3,
+          "support": [
+            3,
+            4
+          ]
+        },
+        {
+          "turn": 4,
+          "duration": 2,
+          "support": [
+            2,
+            3
+          ]
+        },
+        {
+          "turn": 5,
+          "duration": 1,
+          "support": [
+            1,
+            2
+          ]
+        }
+      ],
+      "endTurn": 6
+    },
+    {
+      "seat": 1,
+      "seed": [
+        17,
+        29,
+        77,
+        4
+      ],
+      "first": 5,
+      "history": [
+        {
+          "turn": 2,
+          "duration": 5,
+          "support": [
+            4,
+            5
+          ]
+        },
+        {
+          "turn": 3,
+          "duration": 4,
+          "support": [
+            3,
+            4
+          ]
+        },
+        {
+          "turn": 4,
+          "duration": 3,
+          "support": [
+            2,
+            3
+          ]
+        },
+        {
+          "turn": 5,
+          "duration": 2,
+          "support": [
+            1,
+            2
+          ]
+        },
+        {
+          "turn": 6,
+          "duration": 1,
+          "support": [
+            1
+          ]
+        }
+      ],
+      "endTurn": 7
+    }
+  ],
+  "combined": [
+    {
+      "seat": 0,
+      "type": "Ghost",
+      "binding": true,
+      "actualSwitchOffered": true,
+      "worlds": 2,
+      "correctedSwitchOffered": true
+    },
+    {
+      "seat": 1,
+      "type": "Ghost",
+      "binding": true,
+      "actualSwitchOffered": true,
+      "worlds": 2,
+      "correctedSwitchOffered": true
+    }
+  ],
+  "unknown": [
+    {
+      "seat": 0,
+      "identicalPublicPrefixes": true,
+      "actualDivisors": [
+        8,
+        6
+      ],
+      "support": [
+        6,
+        8
+      ],
+      "worlds": 4
+    },
+    {
+      "seat": 1,
+      "identicalPublicPrefixes": true,
+      "actualDivisors": [
+        8,
+        6
+      ],
+      "support": [
+        6,
+        8
+      ],
+      "worlds": 4
+    }
+  ],
+  "archive": [
+    {
+      "row": 97,
+      "seat": 0,
+      "canonicalDirectDetached": true,
+      "details": [
+        {
+          "type": "Normal",
+          "side": "opponent",
+          "ability": "protean"
+        }
+      ]
+    },
+    {
+      "row": 97,
+      "seat": 1,
+      "canonicalDirectDetached": true,
+      "details": [
+        {
+          "type": "Normal",
+          "side": "own",
+          "ability": "protean"
+        }
+      ]
+    },
+    {
+      "row": 98,
+      "seat": 0,
+      "canonicalDirectDetached": true,
+      "details": [
+        {
+          "binding": "firespin",
+          "side": "own",
+          "actualDuration": 5,
+          "remaining": [
+            4,
+            5
+          ],
+          "divisors": [
+            8
+          ],
+          "actualTrapped": true
+        }
+      ]
+    },
+    {
+      "row": 98,
+      "seat": 1,
+      "canonicalDirectDetached": true,
+      "details": [
+        {
+          "binding": "firespin",
+          "side": "opponent",
+          "actualDuration": 5,
+          "remaining": [
+            4,
+            5
+          ],
+          "divisors": [
+            8
+          ],
+          "actualTrapped": true
+        }
+      ]
+    },
+    {
+      "row": 113,
+      "seat": 0,
+      "canonicalDirectDetached": true,
+      "details": [
+        {
+          "type": "Normal",
+          "side": "opponent",
+          "ability": "protean"
+        }
+      ]
+    },
+    {
+      "row": 113,
+      "seat": 1,
+      "canonicalDirectDetached": true,
+      "details": [
+        {
+          "type": "Normal",
+          "side": "own",
+          "ability": "protean"
+        }
+      ]
+    },
+    {
+      "row": 114,
+      "seat": 0,
+      "canonicalDirectDetached": true,
+      "details": [
+        {
+          "binding": "firespin",
+          "side": "own",
+          "actualDuration": 5,
+          "remaining": [
+            4,
+            5
+          ],
+          "divisors": [
+            8
+          ],
+          "actualTrapped": true
+        }
+      ]
+    },
+    {
+      "row": 114,
+      "seat": 1,
+      "canonicalDirectDetached": true,
+      "details": [
+        {
+          "binding": "firespin",
+          "side": "opponent",
+          "actualDuration": 5,
+          "remaining": [
+            4,
+            5
+          ],
+          "divisors": [
+            8
+          ],
+          "actualTrapped": true
+        }
+      ]
+    }
+  ],
+  "negative": {
+    "cases": [
+      {
+        "label": "nonexplicit Reflect Type",
+        "issues": [
+          "p2a: unqualified typechange or hidden ability lifecycle"
+        ]
+      },
+      {
+        "label": "ability lifecycle after consumed type",
+        "issues": [
+          "p2a: ability lifecycle changed since type activation"
+        ]
+      },
+      {
+        "label": "missing binding source action",
+        "issues": [
+          "p1a: binding residual without verified activation"
+        ]
+      },
+      {
+        "label": "missing binding activation",
+        "issues": [
+          "p1a: binding residual without verified activation"
+        ]
+      },
+      {
+        "label": "contradictory binding residual",
+        "issues": [
+          "p1a: public binding residual contradicts item/HP hypotheses"
+        ]
+      },
+      {
+        "label": "midturn prefix",
+        "issues": [
+          "complete ordinary turn boundary required"
+        ]
+      },
+      {
+        "label": "missing upkeep",
+        "issues": [
+          "incomplete turn/upkeep chronology"
+        ]
+      },
+      {
+        "label": "duplicate upkeep",
+        "issues": [
+          "incomplete turn/upkeep chronology"
+        ]
+      }
+    ],
+    "forgedProofRejected": true,
+    "extraInputsRejected": true,
+    "oldPinRejected": true,
+    "mislabelledOldModuleRejected": true
+  }
+}

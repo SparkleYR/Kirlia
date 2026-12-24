@@ -1,0 +1,200 @@
+{
+  "scope": "Four first-attempt Linux launcher equivalents, independently verified actual finished games. Windows/real browser not locally tested. The two Watch actor first-attempt fallbacks do not have a recorded reason in spectator-only export; all twelve ordinary native public effect proof checks had no active supported effect or issues. A separate same-seed diagnostic completed eight computed decisions; does not replace first attempt or prove cause.",
+  "rows": [
+    {
+      "launcher": "Watch next meta practice.cmd",
+      "linuxEquivalent": true,
+      "complete": true,
+      "turns": 6,
+      "actorDecisions": 0,
+      "actorComputed": 0,
+      "actorFallbacks": 0,
+      "verifiedPublicHash": "83ffc9d3a09cd7eeab9ed95390db125685d93f7204c12efaa278d78513f7fd5c"
+    },
+    {
+      "launcher": "Play next meta practice.cmd",
+      "linuxEquivalent": true,
+      "complete": true,
+      "turns": 4,
+      "actorDecisions": 0,
+      "actorComputed": 0,
+      "actorFallbacks": 0,
+      "verifiedPublicHash": "c6385d201e69276372d9e2bb0ba33e28fc6da4db6beba9dddd919753d302c3a5"
+    },
+    {
+      "launcher": "Watch next actor practice.cmd",
+      "linuxEquivalent": true,
+      "complete": true,
+      "turns": 6,
+      "actorDecisions": 12,
+      "actorComputed": 10,
+      "actorFallbacks": 2,
+      "verifiedPublicHash": "b86bb1d948dd9ccca63e944d4e45fcd44c675344d3216a7c62b76f36b98d1586"
+    },
+    {
+      "launcher": "Play next actor practice.cmd",
+      "linuxEquivalent": true,
+      "complete": true,
+      "turns": 4,
+      "actorDecisions": 4,
+      "actorComputed": 4,
+      "actorFallbacks": 0,
+      "verifiedPublicHash": "be67b4a66c87cb88f6542c36914449fcc2fe1f332dc3c58f56e1104023b8d1ff"
+    }
+  ],
+  "firstActorWatchPublicEffectsProof": [
+    {
+      "turn": 1,
+      "seat": 0,
+      "type": 0,
+      "binding": 0,
+      "issues": []
+    },
+    {
+      "turn": 1,
+      "seat": 1,
+      "type": 0,
+      "binding": 0,
+      "issues": []
+    },
+    {
+      "turn": 2,
+      "seat": 0,
+      "type": 0,
+      "binding": 0,
+      "issues": []
+    },
+    {
+      "turn": 2,
+      "seat": 1,
+      "type": 0,
+      "binding": 0,
+      "issues": []
+    },
+    {
+      "turn": 3,
+      "seat": 0,
+      "type": 0,
+      "binding": 0,
+      "issues": []
+    },
+    {
+      "turn": 3,
+      "seat": 1,
+      "type": 0,
+      "binding": 0,
+      "issues": []
+    },
+    {
+      "turn": 4,
+      "seat": 0,
+      "type": 0,
+      "binding": 0,
+      "issues": []
+    },
+    {
+      "turn": 4,
+      "seat": 1,
+      "type": 0,
+      "binding": 0,
+      "issues": []
+    },
+    {
+      "turn": 5,
+      "seat": 0,
+      "type": 0,
+      "binding": 0,
+      "issues": []
+    },
+    {
+      "turn": 5,
+      "seat": 1,
+      "type": 0,
+      "binding": 0,
+      "issues": []
+    },
+    {
+      "turn": 6,
+      "seat": 0,
+      "type": 0,
+      "binding": 0,
+      "issues": []
+    },
+    {
+      "turn": 6,
+      "seat": 1,
+      "type": 0,
+      "binding": 0,
+      "issues": []
+    }
+  ],
+  "separateDiagnostic": {
+    "scope": "separate diagnostic after preserved first-attempt Watch launcher; not a replacement",
+    "complete": true,
+    "turns": 4,
+    "actorStats": {
+      "decisions": 8,
+      "computed": 8,
+      "fallbacks": 0,
+      "reasons": {},
+      "elapsedMs": [
+        1409.874762,
+        90.57862799999975,
+        155.23925699999927,
+        38.77917900000011,
+        60.55293800000072,
+        59.16940799999975,
+        124.35911699999997,
+        159.006711
+      ],
+      "decisionWallMs": [
+        1417.911079,
+        99.2911909999998,
+        163.99348800000007,
+        50.33342300000004,
+        66.43237700000009,
+        65.49238699999933,
+        138.34046600000056,
+        171.35824799999955
+      ],
+      "effectDecisions": []
+    },
+    "retryStats": {
+      "ownUpdates": [
+        0,
+        0
+      ],
+      "phaseBudgets": [
+        [
+          3000,
+          3000
+        ],
+        [
+          1444,
+          2863
+        ],
+        [
+          3000,
+          3000
+        ],
+        [
+          2764,
+          2929
+        ],
+        [
+          2848,
+          2915
+        ],
+        [
+          3000,
+          3000
+        ],
+        [
+          2662,
+          2800
+        ]
+      ]
+    },
+    "hash": "823429bb45ce23b1f70ffbdf67dd41c8099dc8e0b0fdc793a191b24086a0cc32"
+  }
+}
