@@ -40,9 +40,27 @@ Other mechanical checks:
   public reducer already handled these witnesses; this change adds fixtures,
   not a new White Herb rule for phone text.
 
+**Entry and Encore under a conflicting forecast.** An ordinary move or a
+flinch denial spends a first-action opportunity. Switching out and back
+restores it; elapsed battle turns are not an action count (a swallowed
+Commander partner passes). An ambiguous Illusion identity reveal is neither
+a switch nor proof of a spent action. When such uncertainty affects a
+first-action-only move, standalone practice does not verify that world.
+
+In native doubles, an Encored attacker may choose either legal opposing
+slot on a later turn. The M-D start hook can change an already queued move
+if Encore goes first; it does not pin all later moves to the previous
+target. Protect can also go before Prankster Encore and block it. Spectator
+tests cover both orders. For auxiliary offline worlds, proven native
+moves (including a previously revealed Fake Out or a current Encore lock)
+take precedence over guessed filler moves. Copied moves and Struggle are not
+registration evidence. A conflicting zero-PP lock is rejected rather than
+inventing a precise PP value. These are reconstruction and legal-menu
+results, **not** evidence that a particular flinch wins a game.
+
 **Reproduce:** with the repository's pinned Champions M-D simulator installed,
 run `node --test tests/js/practice-native-mechanics.test.cjs` from the root.
-The eight deterministic tests use [Showdown revision
+The deterministic tests use [Showdown revision
 362d397](https://github.com/smogon/pokemon-showdown/tree/362d3972f02ecc7a1cf69de7d4415e37754202df).
 The two viewer projections are checked against the full simulated battle, but
 projection itself cannot read the opposing native Side. This is simulator

@@ -1,6 +1,7 @@
 """Read-only audit of an already closed archive, not a monitor or planner."""
 from collections import Counter
 try:
+    from .completed_action_windows import ActionWindows
     from .completed_opponent_moves import CompletedOpponentMoves
     from .completed_commander import CommanderReview, PARTNERS
     from .completed_species_hud import SpeciesHUD
@@ -8,6 +9,7 @@ try:
     from .completed_strategy_evidence import ArchivedStrategy
     from .completed_state_contracts import ClosedStateContracts
 except ImportError:
+    from completed_action_windows import ActionWindows
     from completed_opponent_moves import CompletedOpponentMoves
     from completed_commander import CommanderReview, PARTNERS
     from completed_species_hud import SpeciesHUD
@@ -31,9 +33,12 @@ class SessionReview:
         self.current = {}
         self.strategy = ArchivedStrategy()
         self.opponent_moves = CompletedOpponentMoves(data) if species_names else None
+        self.action_windows = ActionWindows(data) if species_names else None
         self.contracts = ClosedStateContracts(data)
 
     def feed(self,row):
+        if self.action_windows:
+            self.action_windows.feed(row)
         self.commander.feed(row)
         if self.opponent_moves:
             self.opponent_moves.feed(row)
@@ -141,6 +146,8 @@ class SessionReview:
                    decisions=windows,
                    strategy_evidence=self.strategy.report(),
                    state_contract_warnings=self.contracts.report())
+        if self.action_windows:
+            out['action_window_evidence'] = self.action_windows.report()
         if self.opponent_moves:
             out['opponent_move_reconciliation'] = self.opponent_moves.report()
         if self.species:

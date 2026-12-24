@@ -70,3 +70,6 @@ tests/fixtures/engine/recovery-*.cjs text eol=lf
 tests/js/recovery-*.test.cjs text eol=lf
 tests/python/test_recovery_*.py text eol=lf
 tools/offline_arena.cjs text eol=lf
+
+# Native offline support experiments: gzip is opaque binary on every platform.
+docs/evidence/md-offline-support*.gz -text

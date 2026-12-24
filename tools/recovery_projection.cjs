@@ -40,7 +40,7 @@ function reduce(dex,lines,seat,ownTeam){
  let turn=0,last=null,foeMega=false;
  const native=sp=>new Set(Object.values(dex.species.get(sp).abilities||{}).map(id));
  const get=x=>slots[slot(x)],gas=()=>Object.values(slots).some(r=>r?.gas);
- const fresh=(r,entry)=>Object.assign(r,{entry,used:false,active:true,boosts:{},volatiles:{},lost:null,suppressed:false,replaced:false,gas:false,embargo:false,guardTurn:null,guardChain:0,last_move:null,actionTurn:null});
+ const fresh=(r,entry)=>Object.assign(r,{entry,entryActions:0,slotMutation:false,active:true,boosts:{},volatiles:{},lost:null,suppressed:false,replaced:false,gas:false,embargo:false,guardTurn:null,guardChain:0,last_move:null,actionTurn:null});
  const setAbility=(r,a,proof,replaced=false)=>{
   if(!r||!a||!dex.abilities.get(a).exists)return;
   a=id(a);if(r.ability&&r.ability!==a)r.lost=null;
@@ -48,7 +48,7 @@ function reduce(dex,lines,seat,ownTeam){
   if(r.replaced)r.lost=null;else if(native(r.species).has(a))r.registeredAbility=a;
  };
  const clearLink=(key,r)=>{const p=pairs[key];if(p&&(p.host===r||p.partner===r))delete pairs[key];};
- const depart=(r,side)=>{if(!r)return;guardHistory.clear(r);r.active=false;r.boosts={};r.volatiles={};r.lost=null;r.gas=false;r.suppressed=false;r.replaced=false;r.ability=r.registeredAbility||null;r.ability_evidence=r.ability?'known registration or prior reveal':null;clearLink(side,r);};
+ const depart=(r,side)=>{if(!r)return;guardHistory.clear(r);r.active=false;r.entry=null;r.entryActions=null;r.last_move=null;r.boosts={};r.volatiles={};r.lost=null;r.gas=false;r.suppressed=false;r.replaced=false;r.ability=r.registeredAbility||null;r.ability_evidence=r.ability?'known registration or prior reveal':null;clearLink(side,r);};
  const health=(r,v)=>{
   if(!r||!v)return;const [h,status]=v.split(' '),[a,b]=h.split('/').map(Number);
   if(b>0)r.hp=a/b;else if(a===0)r.hp=0;
@@ -79,7 +79,7 @@ function reduce(dex,lines,seat,ownTeam){
      // Remove this appearance from the seen-four count when it only represented the disguise.
      if(r)delete records[side][r.species];depart(r,side);
      r={species,hp:1,moves:[],item:known?id(known.item):null,registeredAbility:known?id(known.ability):null};
-     records[side][species]=r;fresh(r,turn);r.replaced=true;r.used=true;issues.push('Illusion identity was revealed; prior occupancy is not verified');
+     records[side][species]=r;fresh(r,null);r.replaced=true;r.entryActions=null;issues.push('Illusion identity was revealed; prior occupancy is not verified');
     }else{
      depart(r,side);r=records[side][species]??={species,hp:1,moves:[],item:known?id(known.item):null,registeredAbility:known?id(known.ability):null};
      fresh(r,turn);r.ability=r.registeredAbility??null;r.ability_evidence=r.ability?'known registration or prior reveal':null;
@@ -92,14 +92,32 @@ function reduce(dex,lines,seat,ownTeam){
     if(!ours&&dex.species.get(species).isMega)foeMega=true;
    }
   }
-  if(r&&k==='move'&&!line.includes('|[from]')){r.used=true;r.last_move=id(what);r.moveTurn=turn;if(!r.moves.includes(r.last_move))r.moves.push(r.last_move);last={r,move:r.last_move};}
-  if(r&&(k==='cant'||k==='move'&&!line.includes('|[from]'))){
+  const origin=k==='move'?f.slice(5).find(v=>v.startsWith('[from] ')):null;
+  // A locked repeat or intercepted Pursuit is a native move action, not a
+  // called moveslot. Sleep Talk's nested move, for example, uses no extra
+  // action. Dancer DOES spend a native move action but not PP or lastMove.
+  if(r&&(k==='-transform'||k==='-start'&&what==='Mimic'||k==='-activate'&&what==='move: Sketch'))r.slotMutation=true;
+  const ordinary=k==='move'&&(!origin||['[from] lockedmove','[from] Pursuit'].includes(origin));
+  if(r&&ordinary){
+   r.last_move=id(what);r.moveTurn=turn;
+   if(!r.moves.includes(r.last_move))r.moves.push(r.last_move);
+   if(!r.slotMutation&&r.last_move!=='struggle'){
+    r.witnessedSlots??=[];if(!r.witnessedSlots.includes(r.last_move))r.witnessedSlots.push(r.last_move);
+   }
+   last={r,move:r.last_move};
+  }
+  if(r&&(ordinary||k==='cant'||origin==='[from] ability: Dancer')){
+   // Exact count from a known switch/drag; after an ambiguous identity
+   // reveal, a later observed attempt proves at least one, never zero.
+   r.entryActions=(r.entryActions??0)+1;
+  }
+  if(r&&(k==='cant'||ordinary)){
    const lock=r.volatiles.encore;
    // A natural action or denial after the activation corroborates that a
    // move was queued; a zero lower bound later remains conditional on the
    // absence of a public end. Don't infer this from called moves.
    if(lock?.turn===turn&&r.actionTurn!==turn)lock.remaining=[3,3];
-   r.actionTurn=turn;r.used=true;
+   r.actionTurn=turn;
   }
   if(r&&['-damage','-heal','-sethp'].includes(k))health(r,what);
   if(r&&k==='faint'){r.hp=0;r.fainted=true;depart(r,side);}
@@ -248,7 +266,11 @@ function buildSample({b,i,ownTeam,revision,lines=publicLines(b)}){
  }));
  const oppRec=Object.fromEntries(foeSeen.map(r=>{
   const x={moves:[...r.moves],hp:r.hp,status:r.status,boosts:{...r.boosts},fainted:!!r.fainted,confirmed_faint:!!r.fainted,was_active:true,
-   volatiles:{...r.volatiles},last_move:r.last_move,active_turns:r.active&&!r.used&&r.entry>=view.turn-1?0:Math.max(1,view.turn-Math.max(1,r.entry||view.turn)),
+   // A Commander pass is not an attempted move. A fresh switch may sit
+   // for several turns before taking its first action; wall time is not proof.
+   volatiles:{...r.volatiles},last_move:r.last_move,active_turns:r.entryActions,
+   witnessed_slots:r.witnessedSlots??[],copied_slots:!!r.slotMutation&&r.active,
+   entry_action_state:!r.active?'inactive':r.entryActions===null?'unknown':r.entryActions===0?'fresh':'spent',
    item_active:r.item===null?null:r.item!==''};
   if(r.item!==null)x.item=r.item;if(r.ability&&r.ability_evidence){x.ability=r.ability;x.ability_evidence=r.ability_evidence;}
   if(r.suppressed)x.ability_suppressed=true;if(r.replaced)x.ability_replaced=true;
@@ -288,7 +310,10 @@ function correctForecast(request,sample){
    const row=ledger.pokemon[side][sp];if(!row)continue;
    if(side==='own')Object.assign(row,structuredClone(known));
    else{
-    for(const k of ['hp','status','boosts','fainted','confirmed_faint','was_active','last_move','active_turns','protected_turn','protect_chain','item_active','ability','ability_evidence','ability_suppressed','ability_replaced'])if(known[k]!==undefined&&known[k]!==null)row[k]=structuredClone(known[k]);
+    for(const k of ['hp','status','boosts','fainted','confirmed_faint','was_active','last_move','protected_turn','protect_chain','item_active','ability','ability_evidence','ability_suppressed','ability_replaced'])if(known[k]!==undefined&&known[k]!==null)row[k]=structuredClone(known[k]);
+    // Unknown occupancy must not inherit the forecaster's optimistic zero.
+    row.active_turns=known.active_turns;
+    if(known.entry_action_state)row.entry_action_state=known.entry_action_state;
     row.status=known.status??null;
     if(known.volatiles)row.volatiles=structuredClone(known.volatiles);
     if(known.item!==undefined)row.item=known.item;
@@ -312,10 +337,31 @@ function correctForecast(request,sample){
     fixed.bench.own=want.map(r=>({...bench.find(x=>id(x.species)===r.species),...structuredClone(r)}));
    }else{
     const fix=r=>{const sp=id(r.species),known=sample.ledger.pokemon.opponent[sp],out={...r};
+      if(known){
+       // Forecasts may rank a registered set with four plausible moves but
+       // discard a move already publicly demonstrated by this same identity.
+       // The independently constructed public set filters called moves,
+       // Struggle and moves outside the species's native learnset.
+       const seed=[...sample.scenario.opponent,...sample.scenario.bench.opponent].find(m=>m.species===sp);
+       if(known.copied_slots)return null;
+       const witnessed=(known.witnessed_slots||[]).filter(m=>seed?.moves.includes(m));
+       const lock=known.volatiles?.encore?.move;
+       if(!Array.isArray(r.moves)||r.moves.length>4||new Set(r.moves).size!==r.moves.length)return null;
+       if(lock&&(!witnessed.includes(lock)||r.move_pp?.[lock]===0))return null;
+       const missing=witnessed.filter(m=>!r.moves.includes(m));
+       if(missing.length){
+        const retained=[...r.moves];while(retained.length+missing.length>4){
+         const j=retained.findLastIndex(m=>!witnessed.includes(m));if(j<0)return null;retained.splice(j,1);
+        }
+        out.moves=retained.concat(missing);
+        if(r.move_pp)out.move_pp=Object.fromEntries(Object.entries(r.move_pp).filter(([m])=>retained.includes(m)));
+       }
+      }
       if(known?.ability_evidence&&known.ability)out.ability=known.ability;if(known?.item_active===false)out.item='';
       else if(known?.item_active===true&&known.item)out.item=known.item;return out;};
     fixed.opponent=expected.opponent.map(sp=>fix(rows.find(x=>id(x.species)===sp)));fixed.bench.opponent=(world.bench?.opponent||[]).map(fix);
-    const modeled=[...fixed.opponent,...fixed.bench.opponent],ids=new Set(modeled.map(row=>id(row.species)));
+    const modeled=[...fixed.opponent,...fixed.bench.opponent];if(modeled.some(row=>!row))return null;
+    const ids=new Set(modeled.map(row=>id(row.species)));
     const seen=Object.keys(sample.ledger.pokemon.opponent);
     if(new Set([...seen,...ids]).size>4||sample.scenario.bench.opponent.some(row=>!ids.has(id(row.species))))return null;
     const used=new Set(Object.entries(sample.ledger.pokemon.opponent).filter(([,v])=>v.fainted).map(([sp])=>sample.public_species_families?.[sp]));

@@ -129,6 +129,7 @@ test('duplicate public identity rejects the sample; revealed old identity and su
   const reveal=project(b,0,A,[...lines,'|replace|p2a: Reveal|Zoroark, L50|100/100']);
   assert.match(reveal.unsupported,/Illusion/);
   assert.ok(!reveal.sample.ledger.pokemon.opponent.incineroar);
-  assert.equal(reveal.sample.ledger.pokemon.opponent.zoroark.active_turns,1);
+  assert.equal(reveal.sample.ledger.pokemon.opponent.zoroark.active_turns,null);
+  assert.equal(reveal.sample.ledger.pokemon.opponent.zoroark.entry_action_state,'unknown');
  }finally{b.destroy();}
 });

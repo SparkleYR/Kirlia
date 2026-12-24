@@ -173,3 +173,109 @@ test('native White Herb after Close Combat: consumed, both negative stages clear
   });
  });
 });
+test('fresh/spent is entry action evidence: Fake Out denied after flinch, regained on re-entry in either view',()=>{
+ // Show both first-entry denial by faster Fake Out and a later successful
+ // Fake Out after the *same* attacker switched out and returned.
+ const slow=mon('Incineroar','Intimidate',['fakeout','snarl','protect']);
+ game(team(slow,mil),team(sze,vap),(b,teams)=>{
+  function verify(count){
+   assert.equal(b.p1.active[0].activeMoveActions,count);
+   views(b,teams,(s,i)=>{const k=i?'opponent':'own',rec=s.ledger.pokemon[k].incineroar;
+    assert.equal(rec.active_turns,count);
+    if(i)assert.equal(rec.entry_action_state,count===0?'fresh':'spent');
+    // Before the first reveal a hypothetical set need not include Fake Out;
+    // condition on a compatible build without consulting the opposing Side.
+    const sc=structuredClone(s);if(!sc.scenario[k][0].moves.includes('fakeout'))sc.scenario[k][0].moves=[...sc.scenario[k][0].moves.slice(0,3),'fakeout'];
+    rebuilt(sc,w=>{assert.equal(w.sides[i].active[0].activeMoveActions,count);assert.equal(ids(w,i).includes('fakeout'),count===0);});
+   });
+  }
+  verify(0);step(b,['move 1 1, move 1','move 1 1, move 1']);verify(1);
+  assert.ok(publicLines(b).includes('|cant|p1a: Incineroar|flinch'));
+  step(b,['switch 3, move 1','move 3, move 1']);
+  const back=b.p1.pokemon.findIndex(m=>m.species.id==='incineroar')+1;
+  step(b,['switch '+back+', move 1','move 3, move 1']);verify(0);
+  step(b,['move 1 2, move 1','move 3, move 1']);verify(1);
+  assert.ok(publicLines(b).includes('|cant|p2b: Vaporeon|flinch'));
+  // A stale auxiliary forecast omits our witness and claims the wrong age.
+  views(b,teams,(s,i)=>{if(!i)return;const req={joint:true,ledger:structuredClone(s.ledger),scenarios:[structuredClone(s.scenario)]};
+   const row=req.scenarios[0].opponent[0];row.moves=['protect','snarl','knockoff','flareblitz'];row.move_pp={flareblitz:0};
+   req.ledger.pokemon.opponent.incineroar.active_turns=0;
+   const corrected=correctForecast(req,s);assert.ok(corrected);
+   assert.deepEqual(corrected.scenarios[0].opponent[0].moves,['protect','snarl','knockoff','fakeout']);
+   assert.deepEqual(corrected.scenarios[0].opponent[0].move_pp,{});
+   assert.equal(corrected.ledger.pokemon.opponent.incineroar.active_turns,1);
+   assert.equal(req.scenarios[0].opponent[0].moves.at(-1),'flareblitz');
+   const ambiguous=structuredClone(s);Object.assign(ambiguous.ledger.pokemon.opponent.incineroar,{entry_action_state:'unknown',active_turns:null});
+   assert.throws(()=>createPosition(owner,corrected.scenarios[0],ambiguous.ledger),/Unverifiable offline first-action eligibility/);
+  });
+ });
+});
+test('a witnessed Commander pass is not an action even after several active turns',()=>{
+ const host=mon('Dondozo','Unaware',['curse','protect']),fish=mon('Tatsugiri-Droopy','Commander',['dracometeor','protect']);
+ game(team(host,fish),team(mil,vap),(b,teams)=>{
+  for(let n=0;n<3;n++)step(b,['move 1, pass','move 1, move 1']);
+  views(b,teams,(s,i)=>{const k=i?'opponent':'own',p=s.ledger.pokemon[k];
+   assert.equal(p.tatsugiridroopy.active_turns,b.p1.active[1].activeMoveActions);
+   assert.equal(p.dondozo.active_turns,b.p1.active[0].activeMoveActions);
+   assert.equal(p.tatsugiridroopy.active_turns,0);assert.equal(p.dondozo.active_turns,3);
+  });
+ });
+});
+test('Encore locks the move, never its previous target; complete witnessed move survives a conflicting forecast',()=>{
+ game(team(heat,mil),team(whim,vap),(b,teams)=>{
+  step(b,['move 2 2, move 1','move 1, move 1']); // Flash Cannon -> Vaporeon
+  step(b,['move 2 2, move 1','move 2 1, move 1']);
+  const actual=b.p1.active[0].volatiles.encore;assert.equal(actual.move,'flashcannon');
+  assert.equal(actual.duration,2);
+  views(b,teams,(s,i)=>{
+   const rebuiltMenu=w=>{const menu=owner.legal(w,i),attacker=w.sides[i].active[0],n=attacker.moves.indexOf('flashcannon')+1;
+    assert.deepEqual(ids(w,i),['flashcannon']);assert.equal(attacker.volatiles.encore.duration,actual.duration);
+    for(const target of [1,2])assert.ok(menu.some(c=>c.startsWith('move '+n+' '+target+',')));
+   };
+   rebuilt(s,rebuiltMenu);
+   if(!i)return;
+   const req={joint:true,ledger:structuredClone(s.ledger),scenarios:[structuredClone(s.scenario)]};
+   req.scenarios[0].opponent[0].moves=['earthpower','protect','heatwave','lavaplume'];
+   const fixed=correctForecast(req,s);assert.ok(fixed);rebuilt({scenario:fixed.scenarios[0],ledger:fixed.ledger},rebuiltMenu);
+   assert.equal(req.scenarios[0].opponent[0].moves.includes('flashcannon'),false);
+   // Impossible at a move request: Encore ends during residual on zero PP.
+   req.scenarios[0].opponent[0].move_pp={flashcannon:0};assert.equal(correctForecast(req,s),null);
+   req.scenarios[0].opponent[0].move_pp={};const copied=structuredClone(s);copied.ledger.pokemon.opponent.heatran.copied_slots=true;
+   assert.equal(correctForecast(req,copied),null); // do not invent a registered set from copied moves
+   assert.equal(s.ledger.pokemon.opponent.heatran.volatiles.encore.move,'flashcannon');
+  });
+ });
+});
+test('Protect outruns Prankster Encore; the next successful lock preserves both timer and native stall odds',()=>{
+ game(team(heat,mil),team(whim,vap),(b,teams)=>{
+  step(b,['move 1, move 1','move 2 1, move 1']);
+  assert.equal(b.p1.active[0].volatiles.encore,undefined);
+  const first=publicLines(b);assert.ok(first.indexOf('|-singleturn|p1a: Heatran|Protect')<first.findIndex(l=>l.startsWith('|move|p2a: Whimsicott|Encore|')));
+  step(b,['move 2 2, move 1','move 2 1, move 1']); // switch in queued move type from Flash Cannon to Protect
+  const lock=b.p1.active[0].volatiles.encore;assert.equal(lock.move,'protect');assert.equal(lock.duration,2);
+  const tail=publicLines(b).slice(publicLines(b).indexOf('|turn|2'));assert.ok(tail.some(l=>l.startsWith('|move|p1a: Heatran|Protect|')));
+  const truth=b.p1.active[0].volatiles.stall;
+  views(b,teams,(s,i)=>rebuilt(s,w=>{const p=w.sides[i].active[0];
+   assert.deepEqual(ids(w,i),['protect']);assert.equal(p.volatiles.encore.duration,2);
+   assert.equal(p.volatiles.stall?.counter,truth?.counter);assert.equal(p.volatiles.stall?.duration,truth?.duration);
+  }));
+ });
+});
+test('an unrelated forced replacement does not spend the voluntary re-entrant’s Fake Out',()=>{
+ const grass={...mon('Rillaboom','Grassy Surge',['woodhammer','protect'],'Miracle Seed'),evs:{atk:32,hp:32,spd:2},nature:'Adamant'};
+ game(team(sze,mil),team(grass,vap),(b,teams)=>{
+  step(b,['move 1 1, move 1','move 1 2, move 1']); // Fake Out flinches Rillaboom.
+  step(b,['switch 3, move 1','move 2, move 1']);
+  const back=b.p1.pokemon.findIndex(m=>m.species.id==='sneasler')+1;
+  step(b,['switch '+back+', move 1','move 1 2, move 1']);
+  assert.equal(b.p1.requestState,'switch');assert.equal(b.p1.active[1].fainted,true);
+  assert.equal(b.p1.active[0].species.id,'sneasler');assert.equal(b.p1.active[0].activeMoveActions,0);
+  step(b,[owner.legal(b,0)[0],null]);assert.equal(b.turn,4);
+  views(b,teams,(s,i)=>{const k=i?'opponent':'own',r=s.ledger.pokemon[k].sneasler;
+   assert.equal(r.active_turns,0);
+   rebuilt(s,w=>assert.ok(ids(w,i).includes('fakeout')));
+  });
+  step(b,['move 1 2, move 1','move 1 1, move 1']);
+  assert.ok(publicLines(b).includes('|cant|p2b: Vaporeon|flinch'));
+ });
+});

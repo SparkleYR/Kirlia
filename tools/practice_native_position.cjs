@@ -16,6 +16,16 @@ function createPosition(owner,scenario,ledger,index=0){
   if(input.pokemon[k]===ledger.pokemon[k])input.pokemon[k]={...input.pokemon[k]};
   const {encore,...rest}=row.volatiles;input.pokemon[k][sp]={...row,volatiles:rest};
  }
+ // A witnessed switch or denial proves first-action eligibility. An
+ // Illusion identity reveal is not a new entry; the old default of 1 is
+ // just as unsupported as assuming zero. Don't make that semantic choice
+ // in a root whose available actions would actually depend on it.
+ for(const side of ['own','opponent'])for(const m of scenario[side]){
+  const rec=ledger.pokemon?.[side]?.[m.species];
+  if(rec?.entry_action_state==='unknown'&&m.moves.some(x=>x==='fakeout'||x==='firstimpression')){
+   throw Error('Unverifiable offline first-action eligibility');
+  }
+ }
  const b=base(owner,scenario,input,index);
  try{
   let refresh=false;

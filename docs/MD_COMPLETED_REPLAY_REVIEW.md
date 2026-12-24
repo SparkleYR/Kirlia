@@ -58,3 +58,27 @@ python tools/report_postgame_entry.py out/new-postgame-entry-trial
 The sealed [contract](../tests/fixtures/competitive/md-postgame-entry-clock-v1.json) pins the panel, simulator, frozen manifest, seed, schedule and budgets. The [public rows](evidence/postgame-entry-v1.jsonl.gz) contain allowlisted synthetic game/decision metrics, not private traces, raw errors, player names or model weights; SHA-256 `8d4867bcd32cfafa3117ede96caf565cd1c776998042f21c0fe543c3b6a9b779`. Use separate clean output directories for replications; real wall-clock decisions are not bitwise reproducible. The reporter rejects missing, censored, duplicated or differently configured cells.
 
 Next validation: matched repeated seeds and more independently held rosters; conditional coverage of Fake Out + guard/switch pairs; order evidence that distinguishes priority, status, action denial and actual speed changes before testing fast-set diversity; test preservation and lead changes using complete wins under the same wall clock. Keep all challenger policies experimental unless those outcomes support them. A time-synchronized independently labelled device recording is still needed for physical display/recognition latency and definitive on-screen inputs.
+
+### Reading Encore and Fake Out action windows
+
+Drag a finished English-language M-D journal onto **Review completed battles.cmd**
+with species names enabled. The JSON field
+`completed_battle_review.action_window_evidence.findings` separates:
+
+* **Evidence available at the first Fight board:** a named opponent used Encore,
+  the named recipient was told it must encore, and repeated its prior archived
+  move. This corroborates the previous turn's application; it is not an exact
+  expiry counter. No earlier recommendation is treated as illegal merely
+  because the opponent applied Encore later that turn.
+* **A menu restriction:** independent frames saying the named actor can only
+  use one move. The report distinguishes corroboration before vs. after the
+  first displayed action. This message alone does not establish the cause.
+* **An unrecorded first action opportunity:** a named recall and sendout in
+  sequence, the entrant in the vacated slot at the next Fight board, a team
+  sheet with Fake Out, no intervening observed use, and unknown archived age.
+  A later partner faint or replacement need not invalidate a proven switch.
+  This is evidence of entry timing, not that Fake Out would flinch or win.
+
+These checks abstain on missing corroboration, mirrored species, incomplete
+opposing rosters or interrupted capture. They do not change the archive, rank
+actions, modify the simulator, or learn between games.
