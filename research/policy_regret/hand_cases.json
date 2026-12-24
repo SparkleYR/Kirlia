@@ -1,0 +1,41 @@
+{
+  "status": "prospective mechanics controls; run only with corrected reference and policy qualification",
+  "cases": [
+    {
+      "id": "mega-z-versus-scarf",
+      "own": ["Salamence", "Whimsicott"],
+      "opponent": ["Garchomp", "Rillaboom"],
+      "alternatives": ["Mega Salamence direct Dragon attack + Tailwind", "Mega Salamence Protect + Tailwind", "direct pressure without speed support"],
+      "conditionalWorlds": ["Garchompite Z evolves now", "same stone defers Mega", "Choice Scarf persistent base form"],
+      "check": ["Champions stat points/nature and Mega-before-attack", "No Scarf plus Mega stone", "Same-turn Tailwind only after resolves", "Grassy priority can precede normal moves"],
+      "nonClaim": "No universally winning command or asserted hidden held item."
+    },
+    {
+      "id": "helping-hand-preservation",
+      "own": ["Salamence", "Primarina"],
+      "opponent": ["Regidrago", "Farigiraf"],
+      "alternatives": ["Immediate Draco Meteor + partner attack", "Protect Salamence + partner damage", "Preserve threatened Salamence via legal switch"],
+      "conditionalWorlds": ["Choice Scarf Regidrago", "damage item with unknown Speed points", "Farigiraf Helping Hand or Trick Room"],
+      "check": ["Helping Hand priority and conditional Dragon Energy HP-dependent damage", "Primarina Dragon immunity", "Ability/priority order and legal targeting", "Protection/switch and alternate response affect survival"],
+      "nonClaim": "Conditional survival not proof of full-game winning line."
+    },
+    {
+      "id": "room-expiry-preserve",
+      "own": ["Heatran", "Primarina"],
+      "opponent": ["Tyranitar-Mega", "Excadrill"],
+      "alternatives": ["Protect Heatran + Hyper Voice", "attack both", "switch Heatran into legal resistant reserve"],
+      "conditionalWorlds": ["Trick Room active one turn remaining", "Room expired in distinct public fixture"],
+      "check": ["Trick Room reverses equal priority only", "Ground threat and Shuca Berry conditional survival", "Hyper Voice spread recipients and timing", "No retroactive expiry before actions"],
+      "nonClaim": "No guaranteed optimal damage allocation."
+    },
+    {
+      "id": "snow-priority-and-entry",
+      "own": ["Rillaboom", "Sneasler"],
+      "opponent": ["Froslass", "Sneasler"],
+      "alternatives": ["Grassy Glide low-HP Froslass", "ordinary coverage into partner + partner attack", "guard or switch threatened attacker"],
+      "conditionalWorlds": ["Mega Froslass now and Snow Warning", "deferred Mega", "fresh opposing Sneasler Fake Out or not fresh"],
+      "check": ["Mega defense and snow multiplier", "Grassy Glide +1 vs Fake Out +3", "Ghost/ability/terrain immunity and exact entry", "Ordinary move can fail to execute before faint"],
+      "nonClaim": "Priority KO not guaranteed through protection, immunity or earlier flinch."
+    }
+  ]
+}

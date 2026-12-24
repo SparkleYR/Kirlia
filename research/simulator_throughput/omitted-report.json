@@ -1,0 +1,134 @@
+{
+  "counts": {
+    "attempted": 6412,
+    "native_rust_branch_equal": 6412,
+    "ambiguous_mask_alias_candidates": 6082,
+    "actually_selected_raw": 150,
+    "unique_mask_alias_candidate": 330,
+    "alias_different_observed_transition": 289,
+    "alias_same_observed_state_and_events": 41
+  },
+  "examples": [
+    {
+      "kind": "alias-different",
+      "group": 0,
+      "num": 49019,
+      "seat": 0,
+      "step": 11,
+      "side": 0,
+      "raw": "pass, move 1 -1",
+      "canonical_candidate": "pass, move 1 2"
+    },
+    {
+      "kind": "alias-different",
+      "group": 0,
+      "num": 49019,
+      "seat": 0,
+      "step": 11,
+      "side": 0,
+      "raw": "pass, move 1 1",
+      "canonical_candidate": "pass, move 1 2"
+    },
+    {
+      "kind": "alias-different",
+      "group": 0,
+      "num": 49019,
+      "seat": 0,
+      "step": 11,
+      "side": 0,
+      "raw": "pass, move 2 -1",
+      "canonical_candidate": "pass, move 2 2"
+    },
+    {
+      "kind": "alias-different",
+      "group": 0,
+      "num": 49019,
+      "seat": 0,
+      "step": 11,
+      "side": 0,
+      "raw": "pass, move 2 1",
+      "canonical_candidate": "pass, move 2 2"
+    },
+    {
+      "kind": "alias-different",
+      "group": 0,
+      "num": 49019,
+      "seat": 0,
+      "step": 11,
+      "side": 1,
+      "raw": "pass, move 1 -1",
+      "canonical_candidate": "pass, move 1 2"
+    },
+    {
+      "kind": "alias-different",
+      "group": 0,
+      "num": 49019,
+      "seat": 0,
+      "step": 11,
+      "side": 1,
+      "raw": "pass, move 1 1",
+      "canonical_candidate": "pass, move 1 2"
+    },
+    {
+      "kind": "alias-different",
+      "group": 0,
+      "num": 49019,
+      "seat": 0,
+      "step": 12,
+      "side": 0,
+      "raw": "pass, move 1 -1",
+      "canonical_candidate": "pass, move 1 2"
+    },
+    {
+      "kind": "alias-different",
+      "group": 0,
+      "num": 49019,
+      "seat": 0,
+      "step": 12,
+      "side": 0,
+      "raw": "pass, move 1 1",
+      "canonical_candidate": "pass, move 1 2"
+    },
+    {
+      "kind": "alias-different",
+      "group": 0,
+      "num": 49019,
+      "seat": 0,
+      "step": 12,
+      "side": 0,
+      "raw": "pass, move 2 -1",
+      "canonical_candidate": "pass, move 2 2"
+    },
+    {
+      "kind": "alias-different",
+      "group": 0,
+      "num": 49019,
+      "seat": 0,
+      "step": 12,
+      "side": 0,
+      "raw": "pass, move 2 1",
+      "canonical_candidate": "pass, move 2 2"
+    },
+    {
+      "kind": "alias-different",
+      "group": 0,
+      "num": 49019,
+      "seat": 0,
+      "step": 12,
+      "side": 1,
+      "raw": "pass, move 1 -1",
+      "canonical_candidate": "pass, move 1 2"
+    },
+    {
+      "kind": "alias-different",
+      "group": 0,
+      "num": 49019,
+      "seat": 0,
+      "step": 12,
+      "side": 1,
+      "raw": "pass, move 1 1",
+      "canonical_candidate": "pass, move 1 2"
+    }
+  ],
+  "elapsed_s": 4.546726950007724
+}

@@ -1,0 +1,90 @@
+{
+  "same_post_start": true,
+  "actual": {
+    "species": "Heatran",
+    "hp": 84,
+    "maxhp": 168
+  },
+  "menus": [
+    {
+      "turn": 0,
+      "side": 0,
+      "cmd": "team 1234",
+      "equal": true,
+      "native_count": 360,
+      "rust_count": 360,
+      "native_only": [],
+      "rust_only": []
+    },
+    {
+      "turn": 0,
+      "side": 1,
+      "cmd": "team 1234",
+      "equal": true,
+      "native_count": 360,
+      "rust_count": 360,
+      "native_only": [],
+      "rust_only": []
+    },
+    {
+      "turn": 1,
+      "side": 0,
+      "cmd": "move 3 2, move 3",
+      "equal": true,
+      "native_count": 214,
+      "rust_count": 214,
+      "native_only": [],
+      "rust_only": []
+    },
+    {
+      "turn": 1,
+      "side": 1,
+      "cmd": "move 2 2 mega, move 3",
+      "equal": true,
+      "native_count": 246,
+      "rust_count": 246,
+      "native_only": [],
+      "rust_only": []
+    },
+    {
+      "turn": 1,
+      "side": 0,
+      "cmd": "pass, switch 3",
+      "equal": true,
+      "native_count": 2,
+      "rust_count": 2,
+      "native_only": [],
+      "rust_only": []
+    },
+    {
+      "turn": 2,
+      "side": 0,
+      "cmd": "move 4, move 4",
+      "equal": true,
+      "native_count": 55,
+      "rust_count": 55,
+      "native_only": [],
+      "rust_only": []
+    },
+    {
+      "turn": 2,
+      "side": 1,
+      "cmd": "move 4, move 3",
+      "equal": true,
+      "native_count": 94,
+      "rust_count": 94,
+      "native_only": [],
+      "rust_only": []
+    },
+    {
+      "turn": 2,
+      "side": 0,
+      "cmd": "switch 3, pass",
+      "equal": true,
+      "native_count": 1,
+      "rust_count": 1,
+      "native_only": [],
+      "rust_only": []
+    }
+  ]
+}

@@ -1,0 +1,1483 @@
+{
+  "schema": "synthetic-m-d-parity-panel-v1",
+  "source_sha256": "e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55",
+  "stat_points": "synthetic 66-SP legal assignments; no actual stat spreads inferred",
+  "groups": [
+    {
+      "archetype": "tailwind",
+      "team": [
+        {
+          "species": "Whimsicott",
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "moves": [
+            "Encore",
+            "Moonblast",
+            "Protect",
+            "Tailwind"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Regidrago",
+          "item": "Life Orb",
+          "ability": "Dragon's Maw",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Dragon Energy",
+            "Earth Power",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Heatran",
+          "item": "Shuca Berry",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "moves": [
+            "Earth Power",
+            "Flash Cannon",
+            "Heat Wave",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Primarina",
+          "item": "Leftovers",
+          "ability": "Liquid Voice",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "moves": [
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot",
+            "Throat Chop"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "High Horsepower",
+            "Wood Hammer"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        }
+      ],
+      "hints": {
+        "whimsicott": "tailwind",
+        "regidrago": "dragonenergy"
+      }
+    },
+    {
+      "archetype": "trick-room",
+      "team": [
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Calm",
+          "moves": [
+            "Helping Hand",
+            "Protect",
+            "Psychic",
+            "Trick Room"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Primarina",
+          "item": "Leftovers",
+          "ability": "Liquid Voice",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spd": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Incineroar",
+          "item": "Chople Berry",
+          "ability": "Intimidate",
+          "nature": "Sassy",
+          "moves": [
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "spd": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "High Horsepower",
+            "Wood Hammer"
+          ],
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "spd": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "moves": [
+            "Make It Rain",
+            "Nasty Plot",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spd": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Fake Out",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "spd": 2
+          },
+          "level": 50,
+          "gender": "M"
+        }
+      ],
+      "hints": {
+        "farigiraf": "trickroom",
+        "primarina": "protect"
+      }
+    },
+    {
+      "archetype": "rain",
+      "team": [
+        {
+          "species": "Pelipper",
+          "item": "Sitrus Berry",
+          "ability": "Drizzle",
+          "nature": "Bold",
+          "moves": [
+            "Hurricane",
+            "Tailwind",
+            "Weather Ball",
+            "Wide Guard"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Archaludon",
+          "item": "Assault Vest",
+          "ability": "Stamina",
+          "nature": "Modest",
+          "moves": [
+            "Dragon Pulse",
+            "Electro Shot",
+            "Flash Cannon",
+            "Snarl"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Incineroar",
+          "item": "Chople Berry",
+          "ability": "Intimidate",
+          "nature": "Sassy",
+          "moves": [
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "High Horsepower",
+            "Wood Hammer"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "moves": [
+            "Make It Rain",
+            "Nasty Plot",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Fake Out",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        }
+      ],
+      "hints": {
+        "pelipper": "tailwind",
+        "archaludon": "electroshot"
+      }
+    },
+    {
+      "archetype": "sun",
+      "team": [
+        {
+          "species": "Charizard",
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Scorching Sands",
+            "Weather Ball"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Venusaur",
+          "item": "Focus Sash",
+          "ability": "Chlorophyll",
+          "nature": "Modest",
+          "moves": [
+            "Leaf Storm",
+            "Protect",
+            "Sleep Powder",
+            "Sludge Bomb"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "High Horsepower",
+            "Wood Hammer"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "moves": [
+            "Make It Rain",
+            "Nasty Plot",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Fake Out",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Milotic",
+          "item": "Sitrus Berry",
+          "ability": "Competitive",
+          "nature": "Calm",
+          "moves": [
+            "Ice Beam",
+            "Icy Wind",
+            "Protect",
+            "Scald"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        }
+      ],
+      "hints": {
+        "charizard": "heatwave",
+        "venusaur": "sleeppowder"
+      }
+    },
+    {
+      "archetype": "snow",
+      "team": [
+        {
+          "species": "Froslass",
+          "item": "Froslassite",
+          "ability": "Cursed Body",
+          "nature": "Timid",
+          "moves": [
+            "Aurora Veil",
+            "Blizzard",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Regice",
+          "item": "Assault Vest",
+          "ability": "Ice Body",
+          "nature": "Bold",
+          "moves": [
+            "Blizzard",
+            "Focus Blast",
+            "Ice Beam",
+            "Icy Wind"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "moves": [
+            "Make It Rain",
+            "Nasty Plot",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Fake Out",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Milotic",
+          "item": "Sitrus Berry",
+          "ability": "Competitive",
+          "nature": "Calm",
+          "moves": [
+            "Ice Beam",
+            "Icy Wind",
+            "Protect",
+            "Scald"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Colbur Berry",
+          "ability": "Armor Tail",
+          "nature": "Bold",
+          "moves": [
+            "Expanding Force",
+            "Imprison",
+            "Protect",
+            "Trick Room"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        }
+      ],
+      "hints": {
+        "froslass": "auroraveil",
+        "regice": "blizzard"
+      }
+    },
+    {
+      "archetype": "sand",
+      "team": [
+        {
+          "species": "Tyranitar",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "nature": "Jolly",
+          "moves": [
+            "Dragon Dance",
+            "Knock Off",
+            "Protect",
+            "Rock Slide"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Excadrill",
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "nature": "Adamant",
+          "moves": [
+            "High Horsepower",
+            "Iron Head",
+            "Protect",
+            "Rock Slide"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Fake Out",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Milotic",
+          "item": "Sitrus Berry",
+          "ability": "Competitive",
+          "nature": "Calm",
+          "moves": [
+            "Ice Beam",
+            "Icy Wind",
+            "Protect",
+            "Scald"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Colbur Berry",
+          "ability": "Armor Tail",
+          "nature": "Bold",
+          "moves": [
+            "Expanding Force",
+            "Imprison",
+            "Protect",
+            "Trick Room"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Salamence",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Hyper Voice",
+            "Protect",
+            "Tailwind"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        }
+      ],
+      "hints": {
+        "tyranitar": "rockslide",
+        "excadrill": "rockslide"
+      }
+    },
+    {
+      "archetype": "commander",
+      "team": [
+        {
+          "species": "Dondozo",
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "nature": "Adamant",
+          "moves": [
+            "Earthquake",
+            "Order Up",
+            "Protect",
+            "Wave Crash"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Tatsugiri",
+          "item": "Tatsugirinite",
+          "ability": "Commander",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Icy Wind",
+            "Muddy Water",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Milotic",
+          "item": "Sitrus Berry",
+          "ability": "Competitive",
+          "nature": "Calm",
+          "moves": [
+            "Ice Beam",
+            "Icy Wind",
+            "Protect",
+            "Scald"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Colbur Berry",
+          "ability": "Armor Tail",
+          "nature": "Bold",
+          "moves": [
+            "Expanding Force",
+            "Imprison",
+            "Protect",
+            "Trick Room"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Salamence",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Hyper Voice",
+            "Protect",
+            "Tailwind"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Sinistcha",
+          "item": "Rocky Helmet",
+          "ability": "Hospitality",
+          "nature": "Bold",
+          "moves": [
+            "Matcha Gotcha",
+            "Protect",
+            "Rage Powder",
+            "Strength Sap"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        }
+      ],
+      "hints": {
+        "dondozo": "orderup",
+        "tatsugiri": "protect"
+      }
+    },
+    {
+      "archetype": "screens",
+      "team": [
+        {
+          "species": "Grimmsnarl",
+          "item": "Light Clay",
+          "ability": "Prankster",
+          "nature": "Careful",
+          "moves": [
+            "Light Screen",
+            "Parting Shot",
+            "Reflect",
+            "Spirit Break"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Kingambit",
+          "item": "Life Orb",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Protect",
+            "Sucker Punch",
+            "Swords Dance"
+          ],
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "spd": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Calm",
+          "moves": [
+            "Helping Hand",
+            "Protect",
+            "Psychic",
+            "Trick Room"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Salamence",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Hyper Voice",
+            "Protect",
+            "Tailwind"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spd": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Sinistcha",
+          "item": "Rocky Helmet",
+          "ability": "Hospitality",
+          "nature": "Bold",
+          "moves": [
+            "Matcha Gotcha",
+            "Protect",
+            "Rage Powder",
+            "Strength Sap"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Heatran",
+          "item": "Shuca Berry",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "moves": [
+            "Earth Power",
+            "Flash Cannon",
+            "Heat Wave",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spd": 2
+          },
+          "level": 50,
+          "gender": "M"
+        }
+      ],
+      "hints": {
+        "grimmsnarl": "reflect",
+        "kingambit": "swordsdance"
+      }
+    },
+    {
+      "archetype": "priority",
+      "team": [
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "High Horsepower",
+            "Wood Hammer"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Fake Out",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Salamence",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Hyper Voice",
+            "Protect",
+            "Tailwind"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Sinistcha",
+          "item": "Rocky Helmet",
+          "ability": "Hospitality",
+          "nature": "Bold",
+          "moves": [
+            "Matcha Gotcha",
+            "Protect",
+            "Rage Powder",
+            "Strength Sap"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Heatran",
+          "item": "Shuca Berry",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "moves": [
+            "Earth Power",
+            "Flash Cannon",
+            "Heat Wave",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Primarina",
+          "item": "Leftovers",
+          "ability": "Liquid Voice",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        }
+      ],
+      "hints": {
+        "rillaboom": "fakeout",
+        "sneasler": "closecombat"
+      }
+    },
+    {
+      "archetype": "redirection",
+      "team": [
+        {
+          "species": "Indeedee-F",
+          "item": "Rocky Helmet",
+          "ability": "Psychic Surge",
+          "nature": "Bold",
+          "moves": [
+            "Follow Me",
+            "Helping Hand",
+            "Psychic",
+            "Trick Room"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "F"
+        },
+        {
+          "species": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "moves": [
+            "Make It Rain",
+            "Nasty Plot",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Sinistcha",
+          "item": "Occa Berry",
+          "ability": "Hospitality",
+          "nature": "Calm",
+          "moves": [
+            "Life Dew",
+            "Matcha Gotcha",
+            "Rage Powder",
+            "Trick Room"
+          ],
+          "evs": {
+            "hp": 32,
+            "spd": 32,
+            "def": 2
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Heatran",
+          "item": "Shuca Berry",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "moves": [
+            "Earth Power",
+            "Flash Cannon",
+            "Heat Wave",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Primarina",
+          "item": "Leftovers",
+          "ability": "Liquid Voice",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "moves": [
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot",
+            "Throat Chop"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        }
+      ],
+      "hints": {
+        "indeedeef": "followme",
+        "gholdengo": "nastyplot"
+      }
+    },
+    {
+      "archetype": "mega-z",
+      "team": [
+        {
+          "species": "Garchomp",
+          "item": "Garchompite Z",
+          "ability": "Rough Skin",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Earth Power",
+            "Power Gem",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Salamence",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Hyper Voice",
+            "Protect",
+            "Tailwind"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Heatran",
+          "item": "Shuca Berry",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "moves": [
+            "Earth Power",
+            "Flash Cannon",
+            "Heat Wave",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Primarina",
+          "item": "Leftovers",
+          "ability": "Liquid Voice",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "moves": [
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot",
+            "Throat Chop"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "High Horsepower",
+            "Wood Hammer"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        }
+      ],
+      "hints": {
+        "garchomp": "dracometeor",
+        "salamence": "hypervoice"
+      }
+    },
+    {
+      "archetype": "revival-pivot",
+      "team": [
+        {
+          "species": "Pawmot",
+          "item": "Focus Sash",
+          "ability": "Iron Fist",
+          "nature": "Jolly",
+          "moves": [
+            "Close Combat",
+            "Double Shock",
+            "Fake Out",
+            "Revival Blessing"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "moves": [
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot",
+            "Throat Chop"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Primarina",
+          "item": "Leftovers",
+          "ability": "Liquid Voice",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "High Horsepower",
+            "Wood Hammer"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "moves": [
+            "Make It Rain",
+            "Nasty Plot",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "evs": {
+            "hp": 2,
+            "spa": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        },
+        {
+          "species": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Fake Out",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 2,
+            "atk": 32,
+            "spe": 32
+          },
+          "level": 50,
+          "gender": "M"
+        }
+      ],
+      "hints": {
+        "pawmot": "fakeout",
+        "incineroar": "partingshot"
+      }
+    }
+  ]
+}

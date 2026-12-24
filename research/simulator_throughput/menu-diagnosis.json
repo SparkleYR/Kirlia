@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "omitted": 6412,
+    "empty_target": 6412,
+    "raw_string_accepted": 6412,
+    "rust_only": 0
+  },
+  "examples": []
+}

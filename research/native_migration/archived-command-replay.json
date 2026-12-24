@@ -1,0 +1,874 @@
+{
+  "total": 64,
+  "capableRows": 16,
+  "rows": [
+    {
+      "difference": null,
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 0,
+        "ref": "actor",
+        "seed": 29047,
+        "own": "3154",
+        "lead": "3456",
+        "arm": "racer"
+      },
+      "oldWinner": "Reference",
+      "oldTurns": 6,
+      "firstPublicDivergence": -1,
+      "oldCommittedHostHits": [],
+      "newCommittedHostHits": [],
+      "newStatus": "complete",
+      "newWinner": "Reference",
+      "newTurns": 6,
+      "newStep": 10
+    },
+    {
+      "difference": null,
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 0,
+        "ref": "actor",
+        "seed": 29047,
+        "own": "3154",
+        "lead": "3456",
+        "arm": "actor"
+      },
+      "oldWinner": "Reference",
+      "oldTurns": 6,
+      "firstPublicDivergence": -1,
+      "oldCommittedHostHits": [],
+      "newCommittedHostHits": [],
+      "newStatus": "complete",
+      "newWinner": "Reference",
+      "newTurns": 6,
+      "newStep": 10
+    },
+    {
+      "difference": null,
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 1,
+        "ref": "actor",
+        "seed": 29047,
+        "own": "3154",
+        "lead": "3456",
+        "arm": "actor"
+      },
+      "oldWinner": "Reference",
+      "oldTurns": 6,
+      "firstPublicDivergence": -1,
+      "oldCommittedHostHits": [],
+      "newCommittedHostHits": [],
+      "newStatus": "complete",
+      "newWinner": "Reference",
+      "newTurns": 6,
+      "newStep": 10
+    },
+    {
+      "difference": null,
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 1,
+        "ref": "actor",
+        "seed": 29047,
+        "own": "3154",
+        "lead": "3456",
+        "arm": "racer"
+      },
+      "oldWinner": "Reference",
+      "oldTurns": 6,
+      "firstPublicDivergence": -1,
+      "oldCommittedHostHits": [],
+      "newCommittedHostHits": [],
+      "newStatus": "complete",
+      "newWinner": "Reference",
+      "newTurns": 6,
+      "newStep": 10
+    },
+    {
+      "difference": null,
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 0,
+        "ref": "independent",
+        "seed": 29047,
+        "own": "3154",
+        "lead": "3456",
+        "arm": "racer"
+      },
+      "oldWinner": "Reference",
+      "oldTurns": 5,
+      "firstPublicDivergence": -1,
+      "oldCommittedHostHits": [],
+      "newCommittedHostHits": [],
+      "newStatus": "complete",
+      "newWinner": "Reference",
+      "newTurns": 5,
+      "newStep": 8
+    },
+    {
+      "difference": null,
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 0,
+        "ref": "independent",
+        "seed": 29047,
+        "own": "3154",
+        "lead": "3456",
+        "arm": "actor"
+      },
+      "oldWinner": "Reference",
+      "oldTurns": 5,
+      "firstPublicDivergence": -1,
+      "oldCommittedHostHits": [],
+      "newCommittedHostHits": [],
+      "newStatus": "complete",
+      "newWinner": "Reference",
+      "newTurns": 5,
+      "newStep": 8
+    },
+    {
+      "difference": null,
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 1,
+        "ref": "independent",
+        "seed": 29047,
+        "own": "3154",
+        "lead": "3456",
+        "arm": "actor"
+      },
+      "oldWinner": "Reference",
+      "oldTurns": 5,
+      "firstPublicDivergence": -1,
+      "oldCommittedHostHits": [],
+      "newCommittedHostHits": [],
+      "newStatus": "complete",
+      "newWinner": "Reference",
+      "newTurns": 5,
+      "newStep": 8
+    },
+    {
+      "difference": null,
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 1,
+        "ref": "independent",
+        "seed": 29047,
+        "own": "3154",
+        "lead": "3456",
+        "arm": "racer"
+      },
+      "oldWinner": "Reference",
+      "oldTurns": 5,
+      "firstPublicDivergence": -1,
+      "oldCommittedHostHits": [],
+      "newCommittedHostHits": [],
+      "newStatus": "complete",
+      "newWinner": "Reference",
+      "newTurns": 5,
+      "newStep": 8
+    },
+    {
+      "difference": null,
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 0,
+        "ref": "actor",
+        "seed": 34171,
+        "own": "1645",
+        "lead": "1234",
+        "arm": "actor"
+      },
+      "oldWinner": "Practice",
+      "oldTurns": 6,
+      "firstPublicDivergence": -1,
+      "oldCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 46,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 73,
+          "spread": false
+        },
+        {
+          "step": 3,
+          "turn": 2,
+          "move": "moonblast",
+          "amount": 52,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 79,
+          "spread": false
+        }
+      ],
+      "newCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 46,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 73,
+          "spread": false
+        },
+        {
+          "step": 3,
+          "turn": 2,
+          "move": "moonblast",
+          "amount": 52,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 79,
+          "spread": false
+        }
+      ],
+      "newStatus": "complete",
+      "newWinner": "Practice",
+      "newTurns": 6,
+      "newStep": 10
+    },
+    {
+      "difference": null,
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 0,
+        "ref": "actor",
+        "seed": 34171,
+        "own": "1645",
+        "lead": "1234",
+        "arm": "racer"
+      },
+      "oldWinner": "Practice",
+      "oldTurns": 6,
+      "firstPublicDivergence": -1,
+      "oldCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 46,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 73,
+          "spread": false
+        },
+        {
+          "step": 3,
+          "turn": 2,
+          "move": "moonblast",
+          "amount": 52,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 79,
+          "spread": false
+        }
+      ],
+      "newCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 46,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 73,
+          "spread": false
+        },
+        {
+          "step": 3,
+          "turn": 2,
+          "move": "moonblast",
+          "amount": 52,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 79,
+          "spread": false
+        }
+      ],
+      "newStatus": "complete",
+      "newWinner": "Practice",
+      "newTurns": 6,
+      "newStep": 10
+    },
+    {
+      "difference": null,
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 1,
+        "ref": "actor",
+        "seed": 34171,
+        "own": "1645",
+        "lead": "1234",
+        "arm": "racer"
+      },
+      "oldWinner": "Practice",
+      "oldTurns": 6,
+      "firstPublicDivergence": -1,
+      "oldCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 46,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 73,
+          "spread": false
+        },
+        {
+          "step": 3,
+          "turn": 2,
+          "move": "moonblast",
+          "amount": 52,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 79,
+          "spread": false
+        }
+      ],
+      "newCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 46,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 73,
+          "spread": false
+        },
+        {
+          "step": 3,
+          "turn": 2,
+          "move": "moonblast",
+          "amount": 52,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 79,
+          "spread": false
+        }
+      ],
+      "newStatus": "complete",
+      "newWinner": "Practice",
+      "newTurns": 6,
+      "newStep": 10
+    },
+    {
+      "difference": null,
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 1,
+        "ref": "actor",
+        "seed": 34171,
+        "own": "1645",
+        "lead": "1234",
+        "arm": "actor"
+      },
+      "oldWinner": "Practice",
+      "oldTurns": 6,
+      "firstPublicDivergence": -1,
+      "oldCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 46,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 73,
+          "spread": false
+        },
+        {
+          "step": 3,
+          "turn": 2,
+          "move": "moonblast",
+          "amount": 52,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 79,
+          "spread": false
+        }
+      ],
+      "newCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 46,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 73,
+          "spread": false
+        },
+        {
+          "step": 3,
+          "turn": 2,
+          "move": "moonblast",
+          "amount": 52,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 79,
+          "spread": false
+        }
+      ],
+      "newStatus": "complete",
+      "newWinner": "Practice",
+      "newTurns": 6,
+      "newStep": 10
+    },
+    {
+      "difference": {
+        "old": [
+          "|-miss|p2a: Dondozo|p2b: Tatsugiri",
+          "|-immune|p1a: Salamence",
+          "|-supereffective|p1b: Sneasler|1",
+          "|-damage|p1b: Sneasler|0 fnt"
+        ],
+        "new": [
+          "|-immune|p1a: Salamence",
+          "|-supereffective|p1b: Sneasler|1",
+          "|-damage|p1b: Sneasler|0 fnt",
+          "|faint|p1b: Sneasler"
+        ]
+      },
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 0,
+        "ref": "independent",
+        "seed": 34171,
+        "own": "1645",
+        "lead": "1234",
+        "arm": "actor"
+      },
+      "oldWinner": "Reference",
+      "oldTurns": 10,
+      "firstPublicDivergence": 1,
+      "oldCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 54,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 81,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 75,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "moonblast",
+          "amount": 54,
+          "spread": false
+        }
+      ],
+      "newCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 54,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 81,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 75,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "moonblast",
+          "amount": 54,
+          "spread": false
+        }
+      ],
+      "newStatus": "complete",
+      "newWinner": "Reference",
+      "newTurns": 10,
+      "newStep": 16
+    },
+    {
+      "difference": {
+        "old": [
+          "|-miss|p2a: Dondozo|p2b: Tatsugiri",
+          "|-immune|p1a: Salamence",
+          "|-supereffective|p1b: Sneasler|1",
+          "|-damage|p1b: Sneasler|0 fnt"
+        ],
+        "new": [
+          "|-immune|p1a: Salamence",
+          "|-supereffective|p1b: Sneasler|1",
+          "|-damage|p1b: Sneasler|0 fnt",
+          "|faint|p1b: Sneasler"
+        ]
+      },
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 0,
+        "ref": "independent",
+        "seed": 34171,
+        "own": "1645",
+        "lead": "1234",
+        "arm": "racer"
+      },
+      "oldWinner": "Reference",
+      "oldTurns": 10,
+      "firstPublicDivergence": 1,
+      "oldCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 54,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 81,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 75,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "moonblast",
+          "amount": 54,
+          "spread": false
+        }
+      ],
+      "newCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 54,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 81,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 75,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "moonblast",
+          "amount": 54,
+          "spread": false
+        }
+      ],
+      "newStatus": "complete",
+      "newWinner": "Reference",
+      "newTurns": 10,
+      "newStep": 16
+    },
+    {
+      "difference": {
+        "old": [
+          "|-miss|p1a: Dondozo|p1b: Tatsugiri",
+          "|-immune|p2a: Salamence",
+          "|-supereffective|p2b: Sneasler|1",
+          "|-damage|p2b: Sneasler|0 fnt"
+        ],
+        "new": [
+          "|-immune|p2a: Salamence",
+          "|-supereffective|p2b: Sneasler|1",
+          "|-damage|p2b: Sneasler|0 fnt",
+          "|faint|p2b: Sneasler"
+        ]
+      },
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 1,
+        "ref": "independent",
+        "seed": 34171,
+        "own": "1645",
+        "lead": "1234",
+        "arm": "racer"
+      },
+      "oldWinner": "Reference",
+      "oldTurns": 10,
+      "firstPublicDivergence": 1,
+      "oldCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 54,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 81,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 75,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "moonblast",
+          "amount": 54,
+          "spread": false
+        }
+      ],
+      "newCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 54,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 81,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 75,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "moonblast",
+          "amount": 54,
+          "spread": false
+        }
+      ],
+      "newStatus": "complete",
+      "newWinner": "Reference",
+      "newTurns": 10,
+      "newStep": 16
+    },
+    {
+      "difference": {
+        "old": [
+          "|-miss|p1a: Dondozo|p1b: Tatsugiri",
+          "|-immune|p2a: Salamence",
+          "|-supereffective|p2b: Sneasler|1",
+          "|-damage|p2b: Sneasler|0 fnt"
+        ],
+        "new": [
+          "|-immune|p2a: Salamence",
+          "|-supereffective|p2b: Sneasler|1",
+          "|-damage|p2b: Sneasler|0 fnt",
+          "|faint|p2b: Sneasler"
+        ]
+      },
+      "c": {
+        "r": 3,
+        "id": "terminal-dev-4",
+        "seat": 1,
+        "ref": "independent",
+        "seed": 34171,
+        "own": "1645",
+        "lead": "1234",
+        "arm": "actor"
+      },
+      "oldWinner": "Reference",
+      "oldTurns": 10,
+      "firstPublicDivergence": 1,
+      "oldCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 54,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 81,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 75,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "moonblast",
+          "amount": 54,
+          "spread": false
+        }
+      ],
+      "newCommittedHostHits": [
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "closecombat",
+          "amount": 54,
+          "spread": false
+        },
+        {
+          "step": 1,
+          "turn": 1,
+          "move": "dracometeor",
+          "amount": 81,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "dracometeor",
+          "amount": 75,
+          "spread": false
+        },
+        {
+          "step": 4,
+          "turn": 3,
+          "move": "moonblast",
+          "amount": 54,
+          "spread": false
+        }
+      ],
+      "newStatus": "complete",
+      "newWinner": "Reference",
+      "newTurns": 10,
+      "newStep": 16
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "old": {
+    "revision": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+    "range": {
+      "min": 7,
+      "max": 8.2,
+      "label": "Primarina Hyper Voice → Dondozo",
+      "note": "Dondozo / no item + Tatsugiri / no item. On-hit, ordinary noncritical damage as % of max HP; before survival items, targeting changes and intervening actions."
+    },
+    "confirmed": [],
+    "ruledOut": [
+      "Tatsugiri cannot act or be hit separately while inside Dondozo."
+    ],
+    "coverage": {
+      "registrations": {
+        "p2a": {
+          "compatible": 1,
+          "all": 1
+        },
+        "p2b": {
+          "compatible": 1,
+          "all": 1
+        }
+      },
+      "speedProjected": 1,
+      "damageWorlds": 1,
+      "damageCandidates": 1
+    },
+    "hostMaxHP": 257
+  },
+  "new": {
+    "revision": "7aa073fb2e466ad984fa24619312f87e42543a46",
+    "range": {
+      "min": 9.3,
+      "max": 11.3,
+      "label": "Primarina Hyper Voice → Dondozo",
+      "note": "Dondozo / no item + Tatsugiri / no item. On-hit, ordinary noncritical damage as % of max HP; before survival items, targeting changes and intervening actions."
+    },
+    "confirmed": [],
+    "ruledOut": [
+      "Tatsugiri cannot act or be hit separately while inside Dondozo."
+    ],
+    "coverage": {
+      "registrations": {
+        "p2a": {
+          "compatible": 1,
+          "all": 1
+        },
+        "p2b": {
+          "compatible": 1,
+          "all": 1
+        }
+      },
+      "speedProjected": 1,
+      "damageWorlds": 1,
+      "damageCandidates": 1
+    },
+    "hostMaxHP": 257
+  }
+}

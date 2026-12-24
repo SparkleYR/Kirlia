@@ -59,6 +59,8 @@ jobs:
       - name: Verify offline marginal and preview refinement research controls
         timeout-minutes: 5
         run: node --test --test-concurrency=1 research/meta_marginal/extension.test.cjs research/preview_plan_race/controls.test.cjs research/preview_plan_race/progressive.test.cjs
+      - name: Verify public regret and frozen official-rule evidence
+        run: node --test --test-concurrency=1 research/policy_regret/controls.test.cjs research/md_rule_audit/audit-results.test.cjs
       - name: Verify ranked audit transformations
         run: python -m unittest discover -s research/meta_ranked -p test_study.py
       - name: Verify public trajectory parser and pinned prior audit

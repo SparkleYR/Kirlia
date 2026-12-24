@@ -1,0 +1,186 @@
+{
+  "host": "AMD EPYC 7763 64-Core Processor",
+  "node": "v24.24.0",
+  "gc": true,
+  "controls": [
+    {
+      "label": "priority, Fake Out, guards, Encore, Mega, Trick Room",
+      "error": null,
+      "commands": [
+        "move 3 2, move 2 1 mega",
+        "move 3 2 mega, move 1"
+      ],
+      "transaction": true,
+      "tele": {
+        "committed": 1
+      }
+    },
+    {
+      "label": "pre-submitted opposing command refused",
+      "same": [
+        "opaque"
+      ]
+    },
+    {
+      "label": "pre-submitted opposing command refused",
+      "same": [
+        "opaque"
+      ]
+    },
+    {
+      "label": "Commander passenger",
+      "error": null,
+      "commands": [
+        "move 3 1, move 2 1 mega",
+        "move 3 2, pass"
+      ],
+      "transaction": true,
+      "tele": {
+        "committed": 1
+      }
+    },
+    {
+      "label": "Revival Blessing baseline exception",
+      "error": "No legal joint choices generated for p1 (switch)",
+      "transaction": false,
+      "tele": {
+        "jointFallback": 1,
+        "fallback": 1
+      }
+    },
+    {
+      "label": "forced double replacement",
+      "error": null,
+      "commands": [
+        "switch 3, switch 4",
+        null
+      ],
+      "transaction": false,
+      "tele": {
+        "jointFallback": 1,
+        "fallback": 1
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "rain-pivot",
+      "turns": 4,
+      "late": true
+    },
+    {
+      "id": "sun-control",
+      "turns": 6,
+      "late": true
+    },
+    {
+      "id": "sand-pressure",
+      "turns": 4,
+      "late": true
+    },
+    {
+      "id": "screen-setup",
+      "turns": 7,
+      "late": true
+    },
+    {
+      "id": "speed-tailwind",
+      "turns": 7,
+      "late": true
+    },
+    {
+      "id": "snow-pressure",
+      "turns": 4,
+      "late": true
+    },
+    {
+      "id": "hard-room",
+      "turns": 7,
+      "late": true
+    },
+    {
+      "id": "commander-rain",
+      "turns": 8,
+      "late": true
+    }
+  ],
+  "summary": {
+    "reference": {
+      "wallMs": {
+        "median": 153.64725499999986,
+        "p95": 300.1046000000001,
+        "total": 2445.400578000002
+      },
+      "stepMs": {
+        "median": 133.6117830000003,
+        "p95": 266.80385599999954,
+        "total": 2143.941961000001
+      },
+      "clones": {
+        "median": 11,
+        "p95": 25,
+        "total": 185
+      },
+      "cloneMs": {
+        "median": 32.206707000004826,
+        "p95": 73.8520629999989,
+        "total": 574.440424999997
+      },
+      "peakHeapDeltaBytes": {
+        "median": 27555632,
+        "p95": 33085488,
+        "total": 414529488
+      },
+      "peakRssDeltaBytes": {
+        "median": 0,
+        "p95": 3014656,
+        "total": 5242880
+      },
+      "native": {
+        "median": 11,
+        "p95": 25,
+        "total": 185
+      }
+    },
+    "transaction": {
+      "wallMs": {
+        "median": 137.1751549999999,
+        "p95": 296.0730659999999,
+        "total": 2358.2140959999974
+      },
+      "stepMs": {
+        "median": 114.88136799999938,
+        "p95": 254.00164100000075,
+        "total": 1990.555336999997
+      },
+      "clones": {
+        "median": 7,
+        "p95": 15,
+        "total": 112
+      },
+      "cloneMs": {
+        "median": 22.191785000006348,
+        "p95": 47.034415999999965,
+        "total": 364.991050000011
+      },
+      "peakHeapDeltaBytes": {
+        "median": 28671512,
+        "p95": 33282392,
+        "total": 414645440
+      },
+      "peakRssDeltaBytes": {
+        "median": 0,
+        "p95": 2621440,
+        "total": 6684672
+      },
+      "native": {
+        "median": 11,
+        "p95": 25,
+        "total": 185
+      }
+    }
+  },
+  "committed": 73,
+  "rejected": 0,
+  "jointFallback": 31
+}

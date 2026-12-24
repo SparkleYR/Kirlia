@@ -1,0 +1,46 @@
+{
+  "campaign-native.jsonl.gz": {
+    "bytes": 423685,
+    "sha256": "c975a6cf65f38ec7835334e464bbf6a24ae43c175184863c07be7928a8c808d5",
+    "uncompressed_sha256": "e7600a50b93937eb0ad0e844f63fffd12ed1da2a0d0dc9d75fa5c463310d164c"
+  },
+  "omitted-index.jsonl.gz": {
+    "bytes": 7929,
+    "sha256": "3b0d314cacec7e7c8a49faf451315c27f7c72b261b53d9c09e983373fbfe7ccd",
+    "uncompressed_sha256": "48b03da83d9ad812d5b426ad5e2af7c71bef038278cbd1b72eb1c021700b40be"
+  },
+  "omitted-native.jsonl.gz": {
+    "bytes": 230706,
+    "sha256": "69ca854a795ae643f3ff12e71354469b3ebb116467c4f283e1059ac485966d9e",
+    "uncompressed_sha256": "a7d99d9a3cc86a32e5939a78640462a1dd972ed6d057b9b0b607931d7501d47b"
+  },
+  "menu-diagnosis.json": {
+    "bytes": 139,
+    "sha256": "21eca7338dfc4ece985932d325ed657816c36bffa423984085713083244e78de"
+  },
+  "fork-native.json": {
+    "bytes": 588,
+    "sha256": "1515fbd1f2428198dfaba92d451afbc0e6be544a423fe26d3da9743a1089cc29"
+  },
+  "fork-rust.json": {
+    "bytes": 604,
+    "sha256": "ea38ccdc26276f93c76dfeca8568a837131a7321dab75d3ec8ef60f0f6c77f31"
+  },
+  "omitted-report.json": {
+    "bytes": 2913,
+    "sha256": "9bf23d1281b6bd7e219a996a0c7c47bb7191574d7bfefaed719d9a96ec51a69d"
+  },
+  "revival-native.json": {
+    "bytes": 42655,
+    "sha256": "92f8e10c9e8b6767ad78285266628ba068b3ed938264a9c47f4bd8d9713e34a3"
+  },
+  "revival-report.json": {
+    "bytes": 1694,
+    "sha256": "264dcc1d883b2ce6db6599029caee922d296db5318cbe5d5ac4014a931ce871e"
+  },
+  "campaign-report.json.gz": {
+    "bytes": 6753,
+    "sha256": "8c93c65099b31ffd2afe795c6b0b879f10afe658834b6f64b2a511009300590f",
+    "uncompressed_sha256": "a86017a1cd2b23e902e210cbd85223f32400dee20d33afaa098a58298a81203c"
+  }
+}

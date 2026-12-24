@@ -1,0 +1,2961 @@
+{
+  "schema": "kirlia.md.official-rule-audit.v1",
+  "sources": {
+    "regulation": "https://champions-news.pokemon-home.com/en/page/878.html",
+    "dec2": "https://champions-news.pokemon-home.com/en/page/882.html",
+    "dec10": "https://champions-news.pokemon-home.com/en/page/905.html",
+    "sep9": "https://champions-news.pokemon-home.com/en/page/817.html",
+    "interview": "https://www.4gamer.net/games/886/G088682/20261216055/",
+    "officialRoster": {
+      "url": "https://web-view.app.pokemonchampions.jp/battle/pages/events/rs179440087330payxlf/en/pokemon.html",
+      "sha256": "2f6d63e79da681a5cc9ad1f62622991a5bbb9b90a8cce2f2b3039970efb04787"
+    },
+    "officialItems": {
+      "url": "https://web-view.app.pokemonchampions.jp/battle/pages/events/rs179440087330payxlf/en/item.html",
+      "sha256": "a25f4eab105d33e0405794b387a21b0abde182ca438671d0f9c3123c1ae8da48"
+    }
+  },
+  "rows": [
+    {
+      "commit": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+      "legality": {
+        "officialHeldItems": 178,
+        "nativeAllowedHeldItems": 178,
+        "itemsMissing": [],
+        "itemsExtra": [],
+        "officialRosterRows": 288,
+        "mappedLegalRows": 288,
+        "uniqueNativeMappedIds": 288,
+        "rosterMismatches": [],
+        "officialDexNumbers": 254,
+        "nativeAdditionalDexNumbers": [
+          774,
+          845,
+          875,
+          1017
+        ],
+        "nativeAllowedFormCount": 422,
+        "unmatchedLegalFormGroups": {
+          "megaOrBattleOnly": 103,
+          "cosmeticOrOtherVariant": 31
+        },
+        "extraBattleOnlyRegistrationAttempts": [
+          {
+            "form": "Minior-Meteor",
+            "battleOnly": "Minior",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Minior does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Cramorant-Gulping",
+            "battleOnly": "Cramorant",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Cramorant does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Cramorant-Gorging",
+            "battleOnly": "Cramorant",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Cramorant does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Eiscue-Noice",
+            "battleOnly": "Eiscue",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Eiscue does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Ogerpon-Teal-Tera",
+            "battleOnly": "Ogerpon",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Ogerpon does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Ogerpon-Wellspring-Tera",
+            "battleOnly": "Ogerpon-Wellspring",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Ogerpon-Wellspring-Tera transforms in-battle with Wellspring Mask, please fix its item."
+              },
+              {
+                "item": "Wellspring Mask",
+                "legal": false,
+                "reason": "Ogerpon (Ogerpon-Wellspring) does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Ogerpon-Hearthflame-Tera",
+            "battleOnly": "Ogerpon-Hearthflame",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Ogerpon-Hearthflame-Tera transforms in-battle with Hearthflame Mask, please fix its item."
+              },
+              {
+                "item": "Hearthflame Mask",
+                "legal": false,
+                "reason": "Ogerpon (Ogerpon-Hearthflame) does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Ogerpon-Cornerstone-Tera",
+            "battleOnly": "Ogerpon-Cornerstone",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Ogerpon-Cornerstone-Tera transforms in-battle with Cornerstone Mask, please fix its item."
+              },
+              {
+                "item": "Cornerstone Mask",
+                "legal": false,
+                "reason": "Ogerpon (Ogerpon-Cornerstone) does not exist in Gen 9."
+              }
+            ]
+          }
+        ],
+        "extraVariantEquivalence": [
+          {
+            "form": "Vivillon",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Icy Snow",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Polar",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Tundra",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Continental",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Garden",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Elegant",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Modern",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Marine",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Archipelago",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-High Plains",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Sandstorm",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-River",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Monsoon",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Savanna",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Sun",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Ocean",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Jungle",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Pokeball",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Polteageist-Antique",
+            "equivalentMapped": [
+              "Polteageist"
+            ]
+          },
+          {
+            "form": "Alcremie-Ruby-Cream",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Alcremie-Matcha-Cream",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Alcremie-Mint-Cream",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Alcremie-Lemon-Cream",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Alcremie-Ruby-Swirl",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Alcremie-Caramel-Swirl",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Alcremie-Rainbow-Swirl",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Maushold",
+            "equivalentMapped": [
+              "Maushold-Four"
+            ]
+          },
+          {
+            "form": "Squawkabilly-Blue",
+            "equivalentMapped": [
+              "Squawkabilly"
+            ]
+          },
+          {
+            "form": "Squawkabilly-White",
+            "equivalentMapped": [
+              "Squawkabilly-Yellow"
+            ]
+          },
+          {
+            "form": "Sinistcha-Masterpiece",
+            "equivalentMapped": [
+              "Sinistcha"
+            ]
+          }
+        ],
+        "unmatchedNativeNonBattleForms": [
+          "Alcremie-Caramel-Swirl",
+          "Alcremie-Lemon-Cream",
+          "Alcremie-Matcha-Cream",
+          "Alcremie-Mint-Cream",
+          "Alcremie-Rainbow-Swirl",
+          "Alcremie-Ruby-Cream",
+          "Alcremie-Ruby-Swirl",
+          "Maushold",
+          "Polteageist-Antique",
+          "Sinistcha-Masterpiece",
+          "Squawkabilly-Blue",
+          "Squawkabilly-White",
+          "Vivillon",
+          "Vivillon-Archipelago",
+          "Vivillon-Continental",
+          "Vivillon-Elegant",
+          "Vivillon-Garden",
+          "Vivillon-High Plains",
+          "Vivillon-Icy Snow",
+          "Vivillon-Jungle",
+          "Vivillon-Marine",
+          "Vivillon-Modern",
+          "Vivillon-Monsoon",
+          "Vivillon-Ocean",
+          "Vivillon-Pokeball",
+          "Vivillon-Polar",
+          "Vivillon-River",
+          "Vivillon-Sandstorm",
+          "Vivillon-Savanna",
+          "Vivillon-Sun",
+          "Vivillon-Tundra"
+        ],
+        "learnedMoves": [
+          {
+            "species": "Alakazam",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Starmie",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Mr. Mime",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Mawile",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Altaria",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Castform",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Absol",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Roserade",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Weavile",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Rotom",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Rotom-Heat",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Rotom-Wash",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Rotom-Frost",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Rotom-Fan",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Rotom-Mow",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Liepard",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Musharna",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Audino",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Cofagrigus",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Slurpuff",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Drampa",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Annihilape",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Emboar",
+            "move": "Slack Off",
+            "legal": true
+          },
+          {
+            "species": "Beedrill",
+            "move": "Roost",
+            "legal": true
+          },
+          {
+            "species": "Hydreigon",
+            "move": "Roost",
+            "legal": true
+          },
+          {
+            "species": "Emolga",
+            "move": "Tailwind",
+            "legal": true
+          },
+          {
+            "species": "Umbreon",
+            "move": "Wonder Room",
+            "legal": true
+          },
+          {
+            "species": "Vaporeon",
+            "move": "Play Rough",
+            "legal": true
+          },
+          {
+            "species": "Jolteon",
+            "move": "Play Rough",
+            "legal": true
+          },
+          {
+            "species": "Flareon",
+            "move": "Play Rough",
+            "legal": true
+          },
+          {
+            "species": "Espeon",
+            "move": "Play Rough",
+            "legal": true
+          },
+          {
+            "species": "Umbreon",
+            "move": "Play Rough",
+            "legal": true
+          },
+          {
+            "species": "Leafeon",
+            "move": "Play Rough",
+            "legal": true
+          },
+          {
+            "species": "Glaceon",
+            "move": "Play Rough",
+            "legal": true
+          }
+        ],
+        "forbiddenMoves": [
+          {
+            "species": "Politoed",
+            "move": "Pound",
+            "illegal": true
+          },
+          {
+            "species": "Archaludon",
+            "move": "Mirror Coat",
+            "illegal": true
+          },
+          {
+            "species": "Archaludon",
+            "move": "Metal Burst",
+            "illegal": true
+          },
+          {
+            "species": "Dondozo",
+            "move": "Fissure",
+            "illegal": true
+          },
+          {
+            "species": "Dondozo",
+            "move": "Yawn",
+            "illegal": true
+          }
+        ],
+        "slashPresent": true,
+        "acceptedPriorRegistrations": 1824,
+        "totalPriorRegistrations": 1824,
+        "failedPriorRegistrations": []
+      },
+      "mechanics": {
+        "moveData": {
+          "rockslide": {
+            "accuracy": 95,
+            "flinch": 20,
+            "expected": {
+              "accuracy": 95,
+              "flinch": 20
+            }
+          },
+          "screech": {
+            "accuracy": 100,
+            "expected": {
+              "accuracy": 100
+            }
+          },
+          "steelwing": {
+            "accuracy": 100,
+            "expected": {
+              "accuracy": 100
+            }
+          },
+          "metalsound": {
+            "accuracy": 100,
+            "expected": {
+              "accuracy": 100
+            }
+          },
+          "frostbreath": {
+            "accuracy": 100,
+            "expected": {
+              "accuracy": 100
+            }
+          }
+        },
+        "pp": {
+          "wish": {
+            "dexBase": 5,
+            "actual": 8,
+            "max": 8,
+            "official": 8
+          },
+          "strengthsap": {
+            "dexBase": 5,
+            "actual": 8,
+            "max": 8,
+            "official": 8
+          }
+        },
+        "timer": {
+          "native": {
+            "starting": 420,
+            "dcTimer": true,
+            "grace": 90,
+            "addPerTurn": 0,
+            "maxPerTurn": 55,
+            "maxFirstTurn": 90,
+            "timeoutAutoChoose": true
+          },
+          "pickedTeamSize": 4,
+          "maxTeamSize": 6
+        },
+        "mechanics": {
+          "toxicBoost": {
+            "poisonedPhysical": 2,
+            "badlyPoisonedPhysical": 2,
+            "healthyPhysical": null,
+            "poisonedSpecial": null
+          },
+          "stalwartHook": {
+            "tracksTarget": true,
+            "bypassSubstitute": true
+          },
+          "stalwartNative": {
+            "before": 202,
+            "after": 62,
+            "subBefore": 50,
+            "subAfter": 50
+          },
+          "flashFireMega": {
+            "activeBefore": true,
+            "megaEvolved": true,
+            "form": "Heatran-Mega",
+            "ability": "watercompaction",
+            "activeAfter": true,
+            "fireBoostHook": 1.5,
+            "waterHitDefenseStage": 2
+          },
+          "specialOrder": {
+            "before": 0,
+            "megaEvolved": true,
+            "form": "Tatsugiri-Curly-Mega",
+            "ability": "specialorder",
+            "spaAfter": 1
+          },
+          "itemHooks": [
+            {
+              "item": "Choice Band",
+              "modifier": 1.5,
+              "choice": true,
+              "hasDisableMove": false
+            },
+            {
+              "item": "Choice Specs",
+              "modifier": 1.5,
+              "choice": true,
+              "hasDisableMove": false
+            },
+            {
+              "item": "Choice Scarf",
+              "modifier": 1.5,
+              "choice": true,
+              "hasDisableMove": false
+            },
+            {
+              "item": "Assault Vest",
+              "modifier": 1.5,
+              "choice": false,
+              "hasDisableMove": true
+            }
+          ],
+          "itemRequests": {
+            "vestProtectDisabled": true,
+            "choiceLock": "shadowball",
+            "choiceOtherMoveDisabled": true
+          },
+          "adrenalineOrbUnburden": {
+            "item": "",
+            "boost": 1,
+            "unburdenVolatile": true,
+            "speed": 566,
+            "declaredBaseSpeed": 189
+          }
+        },
+        "megaForms": [
+          {
+            "name": "Latias-Mega",
+            "stone": "Latiasite",
+            "ability": "Levitate",
+            "baseSpeed": 110,
+            "stoneMapping": {
+              "Latias": "Latias-Mega"
+            }
+          },
+          {
+            "name": "Latios-Mega",
+            "stone": "Latiosite",
+            "ability": "Levitate",
+            "baseSpeed": 110,
+            "stoneMapping": {
+              "Latios": "Latios-Mega"
+            }
+          },
+          {
+            "name": "Heatran-Mega",
+            "stone": "Heatranite",
+            "ability": "Water Compaction",
+            "baseSpeed": 67,
+            "stoneMapping": {
+              "Heatran": "Heatran-Mega"
+            }
+          },
+          {
+            "name": "Tatsugiri-Curly-Mega",
+            "stone": "Tatsugirinite",
+            "ability": "Special Order",
+            "baseSpeed": 92,
+            "stoneMapping": {
+              "Tatsugiri": "Tatsugiri-Curly-Mega",
+              "Tatsugiri-Droopy": "Tatsugiri-Droopy-Mega",
+              "Tatsugiri-Stretchy": "Tatsugiri-Stretchy-Mega"
+            }
+          },
+          {
+            "name": "Tatsugiri-Droopy-Mega",
+            "stone": "Tatsugirinite",
+            "ability": "Special Order",
+            "baseSpeed": 92,
+            "stoneMapping": {
+              "Tatsugiri": "Tatsugiri-Curly-Mega",
+              "Tatsugiri-Droopy": "Tatsugiri-Droopy-Mega",
+              "Tatsugiri-Stretchy": "Tatsugiri-Stretchy-Mega"
+            }
+          },
+          {
+            "name": "Tatsugiri-Stretchy-Mega",
+            "stone": "Tatsugirinite",
+            "ability": "Special Order",
+            "baseSpeed": 92,
+            "stoneMapping": {
+              "Tatsugiri": "Tatsugiri-Curly-Mega",
+              "Tatsugiri-Droopy": "Tatsugiri-Droopy-Mega",
+              "Tatsugiri-Stretchy": "Tatsugiri-Stretchy-Mega"
+            }
+          },
+          {
+            "name": "Garchomp-Mega",
+            "stone": "Garchompite",
+            "ability": "Sand Force",
+            "baseSpeed": 92,
+            "stoneMapping": {
+              "Garchomp": "Garchomp-Mega"
+            }
+          },
+          {
+            "name": "Garchomp-Mega-Z",
+            "stone": "Garchompite Z",
+            "ability": "Levitate",
+            "baseSpeed": 151,
+            "stoneMapping": {
+              "Garchomp": "Garchomp-Mega-Z"
+            }
+          }
+        ]
+      },
+      "witness": {
+        "total": 491,
+        "valid": 491,
+        "bad": []
+      },
+      "facts": [
+        {
+          "species": "Rillaboom",
+          "label": "Terrain Extender",
+          "kind": "duration",
+          "digest": "5789f86fc166ffdc6cc05d909bf547abeac41021680fc9ec9d0188b57208ded2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Sneasler",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "520c99cd373f28e196f225ae01be805d0134f301fe12356f13a64b710a471390",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Whimsicott",
+          "label": "Chlorophyll",
+          "kind": "ability-condition",
+          "digest": "747b9c475c4f2b8af42b39b9f25d1bc8f9b30b8f89b018848aa4b8929eebe988",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Whimsicott",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "61be8bfd467656845dce51cdec771ab141dbbc9186c465e3f319e3cea5fa9b82",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Primarina",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Regidrago",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Regieleki",
+          "label": "Shuca Berry",
+          "kind": "item-interaction",
+          "digest": "13eb0c7c0a2f3de69418f16ee79616ca4d13af5844efaeee9a1c327b7d64bc5c",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Regieleki",
+          "label": "Hasty",
+          "kind": "intrinsic-speed-nature",
+          "digest": "2c09d9f6246ddb6ee88858bdfb5c07296e92085eaac478824cd9d9409e933c20",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Basculegion",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Basculegion",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "4f2a20860e912d17c1c91b94dc8285a3e571475d5a76c4f3473e72909616a088",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Raichu",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Raichu",
+          "label": "Air Balloon",
+          "kind": "item-interaction",
+          "digest": "f71253c8a28364756f39f5fbbe1b6f7e342221563127f1e4e382f47ce7e74f8e",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Garchomp",
+          "label": "Rocky Helmet",
+          "kind": "item-interaction",
+          "digest": "a920666eced7cfd8f659f9c7a35c2310e2d4677c404fd672e5c32bcac6c122e7",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Garchomp",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Garchomp",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "39263431b093419b0ad50589b646b4563249e0881b6cbb3a63c31d4613567080",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Froslass",
+          "label": "Rain Dance",
+          "kind": "move-property",
+          "digest": "8f80e04f50aec3348c92a9c9ac4132e7bf09208e49686161afbfa4367f6f5ef2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Froslass",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Charizard",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "0aa203b7128e8902ecdbb134ae7a16c8961edf0954698be74e1ae31b18fd99c7",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Farigiraf",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "68c109dc2cee5e702d009f789baa25aad82e75ec6cf84e7350d21512cb106592",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Farigiraf",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Farigiraf",
+          "label": "Rocky Helmet",
+          "kind": "item-interaction",
+          "digest": "a920666eced7cfd8f659f9c7a35c2310e2d4677c404fd672e5c32bcac6c122e7",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Farigiraf",
+          "label": "Timid",
+          "kind": "intrinsic-speed-nature",
+          "digest": "bd7c8b60f3e147cb369a1fd9a7cde0e5fc8949b01601b070f15c90b02df4fa35",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Indeedee-F",
+          "label": "Terrain Extender",
+          "kind": "duration",
+          "digest": "5789f86fc166ffdc6cc05d909bf547abeac41021680fc9ec9d0188b57208ded2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Indeedee-F",
+          "label": "Eject Button",
+          "kind": "item-interaction",
+          "digest": "f82bd67b0df5d45321c598deb98093e4a688bcbba8442863ab616a37c6b6093a",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Indeedee-F",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Indeedee-F",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "a1d8ede76214af3b25fa855676d9cb075753694051e435fb23377d1efb4d80bd",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Kingambit",
+          "label": "Jolly",
+          "kind": "intrinsic-speed-nature",
+          "digest": "91f99f1f740c2df87124e4f4c2312031b9c30fb01e8fbc3f33ea6120cccfe92f",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Staraptor",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "0aa203b7128e8902ecdbb134ae7a16c8961edf0954698be74e1ae31b18fd99c7",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Staraptor",
+          "label": "Iron Ball",
+          "kind": "intrinsic-speed-item",
+          "digest": "b06d9f1a62a2ba8c54025c7d63c05c92f68f6f49d8cd59a26245f5d171c1a309",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Staraptor",
+          "label": "Reckless",
+          "kind": "ability-condition",
+          "digest": "21f03accf77416fab5b9a0d4c2c45c4d518c4d433fde0690ce9719fbe91f1995",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Staraptor",
+          "label": "U-turn",
+          "kind": "move-property",
+          "digest": "d2007ebd89b3fc81b68e7cb8f6ef890e72f41bc94eb934776baf895fd9cde21b",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Staraptor",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "66764c2ec568c2f9e9e63376c6e33136ad9c7a481e55028a963d2eac25020eed",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Salamence",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "0aa203b7128e8902ecdbb134ae7a16c8961edf0954698be74e1ae31b18fd99c7",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Salamence",
+          "label": "Moxie",
+          "kind": "ability-condition",
+          "digest": "c4a1704a80c5d7dee3414406eb683253390480678f7ca8374ae4cc80a2f88ccb",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Salamence",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Salamence",
+          "label": "Heat Wave",
+          "kind": "move-property",
+          "digest": "3933346237cd123d0a8fab8419b2ef73864701327bdd13cd56a97b13612da1c6",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Gholdengo",
+          "label": "Air Balloon",
+          "kind": "item-interaction",
+          "digest": "f71253c8a28364756f39f5fbbe1b6f7e342221563127f1e4e382f47ce7e74f8e",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Pelipper",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Pelipper",
+          "label": "Rain Dance",
+          "kind": "move-property",
+          "digest": "8f80e04f50aec3348c92a9c9ac4132e7bf09208e49686161afbfa4367f6f5ef2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Pelipper",
+          "label": "Sassy",
+          "kind": "intrinsic-speed-nature",
+          "digest": "2bef0c6e99352be88e2f78b92958cd059a79efb5138c0c40890831576ef85944",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Archaludon",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "4bd1d3404ff9ffaaa427db35e250e1725d4eb4a630cdb47d42efd1bc9df0b9e3",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Archaludon",
+          "label": "Sassy",
+          "kind": "intrinsic-speed-nature",
+          "digest": "33104708287ebd4639ead93d0273a60af8db8c4f5211aac9e233f01e491a8769",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Ninetales-Alola",
+          "label": "Icy Rock",
+          "kind": "duration",
+          "digest": "e8bacc21fe4303232a0b0843ca7c78a9c93a50b3505b95c68fba6a183ad5a043",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Golisopod",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Golisopod",
+          "label": "Sassy",
+          "kind": "intrinsic-speed-nature",
+          "digest": "5ad823fe90c4eaa6f8d91a398dfb8e7fe9cc80655b8c1f09b8939111804ada1a",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Tyranitar",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "79a585d57079199ad5263cc2225813905b5d4e8145419206523d9de52685daf0",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Tyranitar",
+          "label": "Unnerve",
+          "kind": "ability-condition",
+          "digest": "4facb16b9e550e938794886dbcf5477d1c6486c68907b6867781dcab101816c9",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Tyranitar",
+          "label": "Relaxed",
+          "kind": "intrinsic-speed-nature",
+          "digest": "de8a2abd1e8d9b4544a3b9411cdb7f46690027541b8d170c2d3dd94718b30131",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Tyranitar",
+          "label": "Earthquake",
+          "kind": "move-property",
+          "digest": "2e7ab57e2d80727164f0524bbef8a6089ad1a8a34347d217aed0d6b71cc90fe2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Tyranitar",
+          "label": "Fire Punch",
+          "kind": "move-property",
+          "digest": "5c8c8a9399ed6d065f368802941cf36ae2ea9dbe42a32173e1a69895909e610d",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Metagross",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "82afd12e102ebfc9b0a84c774c691726df2ff2a9e9615878aa5279a5f4a9bdcd",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Metagross",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "e7507bc5cdde7d06c5814643808be6f776f3094da8c8bce8484f340609dc6d40",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Sinistcha",
+          "label": "Heatproof",
+          "kind": "ability-condition",
+          "digest": "1b658691f0e064186f4157f09bc1f5b1a6716e854d5d11f6624e090c84887fa0",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Sinistcha",
+          "label": "Psych Up",
+          "kind": "move-property",
+          "digest": "621fae79d53f46a0d6db5e2bc5d4a55b8234cd6382ba0840dfd3208a6eec224a",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Sinistcha",
+          "label": "Calm Mind",
+          "kind": "move-property",
+          "digest": "b5d04bab2313ae67102f92627264eb63b9ab8d16def86ac735164ca975da26b5",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Sinistcha",
+          "label": "Eject Button",
+          "kind": "item-interaction",
+          "digest": "f82bd67b0df5d45321c598deb98093e4a688bcbba8442863ab616a37c6b6093a",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Dondozo",
+          "label": "Rocky Helmet",
+          "kind": "item-interaction",
+          "digest": "a920666eced7cfd8f659f9c7a35c2310e2d4677c404fd672e5c32bcac6c122e7",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Sylveon",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "68c109dc2cee5e702d009f789baa25aad82e75ec6cf84e7350d21512cb106592",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Sylveon",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Sylveon",
+          "label": "Relaxed",
+          "kind": "intrinsic-speed-nature",
+          "digest": "38f293c09fe4fdb7dbc1e2500496029d90d1fb5a3efcc91b793dbc33844cef9c",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Floette-Eternal",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "0dbe98f5fd1c9ba5a1070add4bab2f0b95eba830f019c078a5cfa8a1780ab455",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Armarouge",
+          "label": "Sassy",
+          "kind": "intrinsic-speed-nature",
+          "digest": "0cfa8f92486d8b2cf4dcbfff2fe553caf5f279424c9cad799d24cdf83636eb7b",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Armarouge",
+          "label": "Scorching Sands",
+          "kind": "move-property",
+          "digest": "13cb30e5c3fa960b70d7c1e57c77e0b69a4415bf94f1b0be4920a49319c0c4a2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Tatsugiri",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Tatsugiri",
+          "label": "Hasty",
+          "kind": "intrinsic-speed-nature",
+          "digest": "0ad99fd1c335a5ed3ac9801cd1ed28b7390daaab2be9e2addd66f12fb8fd8efb",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Milotic",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "b20c84d9d30ba1f49ed5b1f09c0796026208f8f7fe4f720661bb7f4a96fcebe6",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Milotic",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "5aa6b38e928263f4bb15b5db151da3305b6939cbd8129dd410e8aae6edd0ac34",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Milotic",
+          "label": "Relaxed",
+          "kind": "intrinsic-speed-nature",
+          "digest": "5aa6b38e928263f4bb15b5db151da3305b6939cbd8129dd410e8aae6edd0ac34",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Milotic",
+          "label": "Sassy",
+          "kind": "intrinsic-speed-nature",
+          "digest": "5aa6b38e928263f4bb15b5db151da3305b6939cbd8129dd410e8aae6edd0ac34",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Latias",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Latias",
+          "label": "Stored Power",
+          "kind": "move-property",
+          "digest": "7083876fc12f0a1b376b368ada26a37ebb518a50b051695d5bc2cfb25bd5e130",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Excadrill",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "1de188dfc57b853f9fb55cc50b6d3142e0511339775f2da373e4f6dfd177c78c",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Excadrill",
+          "label": "Iron Ball",
+          "kind": "intrinsic-speed-item",
+          "digest": "16540aed0a15d269048be41060738dd1a07045d000b69853d6c652b544ba3729",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Excadrill",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "0e21598b22efe3299069f66b218cafceb438c948d3010a62a650c35a4230f51a",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Excadrill",
+          "label": "Megahorn",
+          "kind": "move-property",
+          "digest": "ef4eb8d3ed0abbfecfae68765d44d9c35c89f9487e5dc0e66496079a4802b28d",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Grimmsnarl",
+          "label": "Iron Ball",
+          "kind": "intrinsic-speed-item",
+          "digest": "ae8ff276ae0f2c25ab792efa1ae7337c12d42ec90e440816954547a251f8a8ca",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Grimmsnarl",
+          "label": "Scary Face",
+          "kind": "move-property",
+          "digest": "0042e8ba9fef8b5f05944a9293e791a0b641001edc9b30af598aa3d2022c458d",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Grimmsnarl",
+          "label": "Pickpocket",
+          "kind": "ability-condition",
+          "digest": "6fb1c138370ad7d6925abd517feeae90a6f0503dbf7236291b1fbed3db1e84a8",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Grimmsnarl",
+          "label": "Taunt",
+          "kind": "move-property",
+          "digest": "ac00d12ac793a6e1f10656997c53dbebc648d194e95262d74bce65d0fb6bac75",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Grimmsnarl",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "9179537adf4aefe1a2fddb169f5ccb428a5f8ef9e6e457edb8edf89985002656",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Gardevoir",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "8371e0e61879e2ff9bf8d6412162b40329235035c38bee5e78415e81a2f92012",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Gengar",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "c43db809a2d1ef9a4542a6be05a21ff1322c2a35e7d360865b41f840b2325a02",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Gengar",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Gengar",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Gengar",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "874dc91b0891c4cc99d7e9c7ea87faa0c8a091e5b4b04ce9cc2ff13266bcfdb2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Gengar",
+          "label": "Sludge Wave",
+          "kind": "move-property",
+          "digest": "3553049982fe838802642a847ad87ce956e25662c0ef1f4569337aa5873ae919",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Glimmora",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "4e3c36102d2e277e8504a70612f24185c2df3d0119c16f8cfbf59fd48645ed79",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Glimmora",
+          "label": "Toxic Spikes",
+          "kind": "move-property",
+          "digest": "16b8e107aacbf2f9caa91278e17675c3d289eb4acc490a14f07c78aa7444b874",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Glimmora",
+          "label": "Shuca Berry",
+          "kind": "item-interaction",
+          "digest": "13eb0c7c0a2f3de69418f16ee79616ca4d13af5844efaeee9a1c327b7d64bc5c",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Glimmora",
+          "label": "Air Balloon",
+          "kind": "item-interaction",
+          "digest": "f71253c8a28364756f39f5fbbe1b6f7e342221563127f1e4e382f47ce7e74f8e",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Glimmora",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "4e4d19ad323d081d2c06dd3199cccc0e935e2202fdab10391d828bea4590e8c2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Regice",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "12d7f88cd995b42d7b9ba7459ebbcd575824dbc45e5afa501a3337a6cf883ae9",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Regice",
+          "label": "Relaxed",
+          "kind": "intrinsic-speed-nature",
+          "digest": "12d7f88cd995b42d7b9ba7459ebbcd575824dbc45e5afa501a3337a6cf883ae9",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Talonflame",
+          "label": "Hasty",
+          "kind": "intrinsic-speed-nature",
+          "digest": "edeeea432b6d0ee31ecd7b202e4e8d931596c46b13fa71511f4440cad584d6d0",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Camerupt",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Camerupt",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Camerupt",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "c6d15e8e668842fceb363901c74554e73d2ccf3229c976a9f3f618c4c6c002c1",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Camerupt",
+          "label": "Flamethrower",
+          "kind": "move-property",
+          "digest": "7c281c0600aeecc0a814f11341338dd66c6f7564aff3355d7586d8f2d73a1f5a",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Venusaur",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "30b0d622784c61d4ba6f9c117bbd5a8715d27a0044b6f1e9780d81ac318457c8",
+          "matchesFrozenProperties": true
+        }
+      ]
+    },
+    {
+      "commit": "7aa073fb2e466ad984fa24619312f87e42543a46",
+      "legality": {
+        "officialHeldItems": 178,
+        "nativeAllowedHeldItems": 178,
+        "itemsMissing": [],
+        "itemsExtra": [],
+        "officialRosterRows": 288,
+        "mappedLegalRows": 288,
+        "uniqueNativeMappedIds": 288,
+        "rosterMismatches": [],
+        "officialDexNumbers": 254,
+        "nativeAdditionalDexNumbers": [
+          774,
+          845,
+          875,
+          1017
+        ],
+        "nativeAllowedFormCount": 422,
+        "unmatchedLegalFormGroups": {
+          "megaOrBattleOnly": 103,
+          "cosmeticOrOtherVariant": 31
+        },
+        "extraBattleOnlyRegistrationAttempts": [
+          {
+            "form": "Minior-Meteor",
+            "battleOnly": "Minior",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Minior does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Cramorant-Gulping",
+            "battleOnly": "Cramorant",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Cramorant does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Cramorant-Gorging",
+            "battleOnly": "Cramorant",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Cramorant does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Eiscue-Noice",
+            "battleOnly": "Eiscue",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Eiscue does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Ogerpon-Teal-Tera",
+            "battleOnly": "Ogerpon",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Ogerpon does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Ogerpon-Wellspring-Tera",
+            "battleOnly": "Ogerpon-Wellspring",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Ogerpon-Wellspring-Tera transforms in-battle with Wellspring Mask, please fix its item."
+              },
+              {
+                "item": "Wellspring Mask",
+                "legal": false,
+                "reason": "Ogerpon (Ogerpon-Wellspring) does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Ogerpon-Hearthflame-Tera",
+            "battleOnly": "Ogerpon-Hearthflame",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Ogerpon-Hearthflame-Tera transforms in-battle with Hearthflame Mask, please fix its item."
+              },
+              {
+                "item": "Hearthflame Mask",
+                "legal": false,
+                "reason": "Ogerpon (Ogerpon-Hearthflame) does not exist in Gen 9."
+              }
+            ]
+          },
+          {
+            "form": "Ogerpon-Cornerstone-Tera",
+            "battleOnly": "Ogerpon-Cornerstone",
+            "attempts": [
+              {
+                "item": "Sitrus Berry",
+                "legal": false,
+                "reason": "Ogerpon-Cornerstone-Tera transforms in-battle with Cornerstone Mask, please fix its item."
+              },
+              {
+                "item": "Cornerstone Mask",
+                "legal": false,
+                "reason": "Ogerpon (Ogerpon-Cornerstone) does not exist in Gen 9."
+              }
+            ]
+          }
+        ],
+        "extraVariantEquivalence": [
+          {
+            "form": "Vivillon",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Icy Snow",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Polar",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Tundra",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Continental",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Garden",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Elegant",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Modern",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Marine",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Archipelago",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-High Plains",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Sandstorm",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-River",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Monsoon",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Savanna",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Sun",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Ocean",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Jungle",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Vivillon-Pokeball",
+            "equivalentMapped": [
+              "Vivillon-Fancy"
+            ]
+          },
+          {
+            "form": "Polteageist-Antique",
+            "equivalentMapped": [
+              "Polteageist"
+            ]
+          },
+          {
+            "form": "Alcremie-Ruby-Cream",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Alcremie-Matcha-Cream",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Alcremie-Mint-Cream",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Alcremie-Lemon-Cream",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Alcremie-Ruby-Swirl",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Alcremie-Caramel-Swirl",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Alcremie-Rainbow-Swirl",
+            "equivalentMapped": [
+              "Alcremie"
+            ]
+          },
+          {
+            "form": "Maushold",
+            "equivalentMapped": [
+              "Maushold-Four"
+            ]
+          },
+          {
+            "form": "Squawkabilly-Blue",
+            "equivalentMapped": [
+              "Squawkabilly"
+            ]
+          },
+          {
+            "form": "Squawkabilly-White",
+            "equivalentMapped": [
+              "Squawkabilly-Yellow"
+            ]
+          },
+          {
+            "form": "Sinistcha-Masterpiece",
+            "equivalentMapped": [
+              "Sinistcha"
+            ]
+          }
+        ],
+        "unmatchedNativeNonBattleForms": [
+          "Alcremie-Caramel-Swirl",
+          "Alcremie-Lemon-Cream",
+          "Alcremie-Matcha-Cream",
+          "Alcremie-Mint-Cream",
+          "Alcremie-Rainbow-Swirl",
+          "Alcremie-Ruby-Cream",
+          "Alcremie-Ruby-Swirl",
+          "Maushold",
+          "Polteageist-Antique",
+          "Sinistcha-Masterpiece",
+          "Squawkabilly-Blue",
+          "Squawkabilly-White",
+          "Vivillon",
+          "Vivillon-Archipelago",
+          "Vivillon-Continental",
+          "Vivillon-Elegant",
+          "Vivillon-Garden",
+          "Vivillon-High Plains",
+          "Vivillon-Icy Snow",
+          "Vivillon-Jungle",
+          "Vivillon-Marine",
+          "Vivillon-Modern",
+          "Vivillon-Monsoon",
+          "Vivillon-Ocean",
+          "Vivillon-Pokeball",
+          "Vivillon-Polar",
+          "Vivillon-River",
+          "Vivillon-Sandstorm",
+          "Vivillon-Savanna",
+          "Vivillon-Sun",
+          "Vivillon-Tundra"
+        ],
+        "learnedMoves": [
+          {
+            "species": "Alakazam",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Starmie",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Mr. Mime",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Mawile",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Altaria",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Castform",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Absol",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Roserade",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Weavile",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Rotom",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Rotom-Heat",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Rotom-Wash",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Rotom-Frost",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Rotom-Fan",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Rotom-Mow",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Liepard",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Musharna",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Audino",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Cofagrigus",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Slurpuff",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Drampa",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Annihilape",
+            "move": "Psych Up",
+            "legal": true
+          },
+          {
+            "species": "Emboar",
+            "move": "Slack Off",
+            "legal": true
+          },
+          {
+            "species": "Beedrill",
+            "move": "Roost",
+            "legal": true
+          },
+          {
+            "species": "Hydreigon",
+            "move": "Roost",
+            "legal": true
+          },
+          {
+            "species": "Emolga",
+            "move": "Tailwind",
+            "legal": true
+          },
+          {
+            "species": "Umbreon",
+            "move": "Wonder Room",
+            "legal": true
+          },
+          {
+            "species": "Vaporeon",
+            "move": "Play Rough",
+            "legal": true
+          },
+          {
+            "species": "Jolteon",
+            "move": "Play Rough",
+            "legal": true
+          },
+          {
+            "species": "Flareon",
+            "move": "Play Rough",
+            "legal": true
+          },
+          {
+            "species": "Espeon",
+            "move": "Play Rough",
+            "legal": true
+          },
+          {
+            "species": "Umbreon",
+            "move": "Play Rough",
+            "legal": true
+          },
+          {
+            "species": "Leafeon",
+            "move": "Play Rough",
+            "legal": true
+          },
+          {
+            "species": "Glaceon",
+            "move": "Play Rough",
+            "legal": true
+          }
+        ],
+        "forbiddenMoves": [
+          {
+            "species": "Politoed",
+            "move": "Pound",
+            "illegal": true
+          },
+          {
+            "species": "Archaludon",
+            "move": "Mirror Coat",
+            "illegal": true
+          },
+          {
+            "species": "Archaludon",
+            "move": "Metal Burst",
+            "illegal": true
+          },
+          {
+            "species": "Dondozo",
+            "move": "Fissure",
+            "illegal": true
+          },
+          {
+            "species": "Dondozo",
+            "move": "Yawn",
+            "illegal": true
+          }
+        ],
+        "slashPresent": true,
+        "acceptedPriorRegistrations": 1824,
+        "totalPriorRegistrations": 1824,
+        "failedPriorRegistrations": []
+      },
+      "mechanics": {
+        "moveData": {
+          "rockslide": {
+            "accuracy": 95,
+            "flinch": 20,
+            "expected": {
+              "accuracy": 95,
+              "flinch": 20
+            }
+          },
+          "screech": {
+            "accuracy": 100,
+            "expected": {
+              "accuracy": 100
+            }
+          },
+          "steelwing": {
+            "accuracy": 100,
+            "expected": {
+              "accuracy": 100
+            }
+          },
+          "metalsound": {
+            "accuracy": 100,
+            "expected": {
+              "accuracy": 100
+            }
+          },
+          "frostbreath": {
+            "accuracy": 100,
+            "expected": {
+              "accuracy": 100
+            }
+          }
+        },
+        "pp": {
+          "wish": {
+            "dexBase": 5,
+            "actual": 8,
+            "max": 8,
+            "official": 8
+          },
+          "strengthsap": {
+            "dexBase": 5,
+            "actual": 8,
+            "max": 8,
+            "official": 8
+          }
+        },
+        "timer": {
+          "native": {
+            "starting": 420,
+            "dcTimer": true,
+            "grace": 90,
+            "addPerTurn": 0,
+            "maxPerTurn": 55,
+            "maxFirstTurn": 90,
+            "timeoutAutoChoose": true
+          },
+          "pickedTeamSize": 4,
+          "maxTeamSize": 6
+        },
+        "mechanics": {
+          "toxicBoost": {
+            "poisonedPhysical": 2,
+            "badlyPoisonedPhysical": 2,
+            "healthyPhysical": null,
+            "poisonedSpecial": null
+          },
+          "stalwartHook": {
+            "tracksTarget": true,
+            "bypassSubstitute": true
+          },
+          "stalwartNative": {
+            "before": 202,
+            "after": 62,
+            "subBefore": 50,
+            "subAfter": 50
+          },
+          "flashFireMega": {
+            "activeBefore": true,
+            "megaEvolved": true,
+            "form": "Heatran-Mega",
+            "ability": "watercompaction",
+            "activeAfter": true,
+            "fireBoostHook": 1.5,
+            "waterHitDefenseStage": 2
+          },
+          "specialOrder": {
+            "before": 0,
+            "megaEvolved": true,
+            "form": "Tatsugiri-Curly-Mega",
+            "ability": "specialorder",
+            "spaAfter": 1
+          },
+          "itemHooks": [
+            {
+              "item": "Choice Band",
+              "modifier": 1.5,
+              "choice": true,
+              "hasDisableMove": false
+            },
+            {
+              "item": "Choice Specs",
+              "modifier": 1.5,
+              "choice": true,
+              "hasDisableMove": false
+            },
+            {
+              "item": "Choice Scarf",
+              "modifier": 1.5,
+              "choice": true,
+              "hasDisableMove": false
+            },
+            {
+              "item": "Assault Vest",
+              "modifier": 1.5,
+              "choice": false,
+              "hasDisableMove": true
+            }
+          ],
+          "itemRequests": {
+            "vestProtectDisabled": true,
+            "choiceLock": "shadowball",
+            "choiceOtherMoveDisabled": true
+          },
+          "adrenalineOrbUnburden": {
+            "item": "",
+            "boost": 1,
+            "unburdenVolatile": true,
+            "speed": 566,
+            "declaredBaseSpeed": 189
+          }
+        },
+        "megaForms": [
+          {
+            "name": "Latias-Mega",
+            "stone": "Latiasite",
+            "ability": "Levitate",
+            "baseSpeed": 110,
+            "stoneMapping": {
+              "Latias": "Latias-Mega"
+            }
+          },
+          {
+            "name": "Latios-Mega",
+            "stone": "Latiosite",
+            "ability": "Levitate",
+            "baseSpeed": 110,
+            "stoneMapping": {
+              "Latios": "Latios-Mega"
+            }
+          },
+          {
+            "name": "Heatran-Mega",
+            "stone": "Heatranite",
+            "ability": "Water Compaction",
+            "baseSpeed": 67,
+            "stoneMapping": {
+              "Heatran": "Heatran-Mega"
+            }
+          },
+          {
+            "name": "Tatsugiri-Curly-Mega",
+            "stone": "Tatsugirinite",
+            "ability": "Special Order",
+            "baseSpeed": 92,
+            "stoneMapping": {
+              "Tatsugiri": "Tatsugiri-Curly-Mega",
+              "Tatsugiri-Droopy": "Tatsugiri-Droopy-Mega",
+              "Tatsugiri-Stretchy": "Tatsugiri-Stretchy-Mega"
+            }
+          },
+          {
+            "name": "Tatsugiri-Droopy-Mega",
+            "stone": "Tatsugirinite",
+            "ability": "Special Order",
+            "baseSpeed": 92,
+            "stoneMapping": {
+              "Tatsugiri": "Tatsugiri-Curly-Mega",
+              "Tatsugiri-Droopy": "Tatsugiri-Droopy-Mega",
+              "Tatsugiri-Stretchy": "Tatsugiri-Stretchy-Mega"
+            }
+          },
+          {
+            "name": "Tatsugiri-Stretchy-Mega",
+            "stone": "Tatsugirinite",
+            "ability": "Special Order",
+            "baseSpeed": 92,
+            "stoneMapping": {
+              "Tatsugiri": "Tatsugiri-Curly-Mega",
+              "Tatsugiri-Droopy": "Tatsugiri-Droopy-Mega",
+              "Tatsugiri-Stretchy": "Tatsugiri-Stretchy-Mega"
+            }
+          },
+          {
+            "name": "Garchomp-Mega",
+            "stone": "Garchompite",
+            "ability": "Sand Force",
+            "baseSpeed": 92,
+            "stoneMapping": {
+              "Garchomp": "Garchomp-Mega"
+            }
+          },
+          {
+            "name": "Garchomp-Mega-Z",
+            "stone": "Garchompite Z",
+            "ability": "Levitate",
+            "baseSpeed": 151,
+            "stoneMapping": {
+              "Garchomp": "Garchomp-Mega-Z"
+            }
+          }
+        ]
+      },
+      "witness": {
+        "total": 491,
+        "valid": 491,
+        "bad": []
+      },
+      "facts": [
+        {
+          "species": "Rillaboom",
+          "label": "Terrain Extender",
+          "kind": "duration",
+          "digest": "5789f86fc166ffdc6cc05d909bf547abeac41021680fc9ec9d0188b57208ded2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Sneasler",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "520c99cd373f28e196f225ae01be805d0134f301fe12356f13a64b710a471390",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Whimsicott",
+          "label": "Chlorophyll",
+          "kind": "ability-condition",
+          "digest": "747b9c475c4f2b8af42b39b9f25d1bc8f9b30b8f89b018848aa4b8929eebe988",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Whimsicott",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "61be8bfd467656845dce51cdec771ab141dbbc9186c465e3f319e3cea5fa9b82",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Primarina",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Regidrago",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Regieleki",
+          "label": "Shuca Berry",
+          "kind": "item-interaction",
+          "digest": "13eb0c7c0a2f3de69418f16ee79616ca4d13af5844efaeee9a1c327b7d64bc5c",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Regieleki",
+          "label": "Hasty",
+          "kind": "intrinsic-speed-nature",
+          "digest": "2c09d9f6246ddb6ee88858bdfb5c07296e92085eaac478824cd9d9409e933c20",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Basculegion",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Basculegion",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "4f2a20860e912d17c1c91b94dc8285a3e571475d5a76c4f3473e72909616a088",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Raichu",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Raichu",
+          "label": "Air Balloon",
+          "kind": "item-interaction",
+          "digest": "f71253c8a28364756f39f5fbbe1b6f7e342221563127f1e4e382f47ce7e74f8e",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Garchomp",
+          "label": "Rocky Helmet",
+          "kind": "item-interaction",
+          "digest": "a920666eced7cfd8f659f9c7a35c2310e2d4677c404fd672e5c32bcac6c122e7",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Garchomp",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Garchomp",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "39263431b093419b0ad50589b646b4563249e0881b6cbb3a63c31d4613567080",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Froslass",
+          "label": "Rain Dance",
+          "kind": "move-property",
+          "digest": "8f80e04f50aec3348c92a9c9ac4132e7bf09208e49686161afbfa4367f6f5ef2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Froslass",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Charizard",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "0aa203b7128e8902ecdbb134ae7a16c8961edf0954698be74e1ae31b18fd99c7",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Farigiraf",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "68c109dc2cee5e702d009f789baa25aad82e75ec6cf84e7350d21512cb106592",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Farigiraf",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Farigiraf",
+          "label": "Rocky Helmet",
+          "kind": "item-interaction",
+          "digest": "a920666eced7cfd8f659f9c7a35c2310e2d4677c404fd672e5c32bcac6c122e7",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Farigiraf",
+          "label": "Timid",
+          "kind": "intrinsic-speed-nature",
+          "digest": "bd7c8b60f3e147cb369a1fd9a7cde0e5fc8949b01601b070f15c90b02df4fa35",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Indeedee-F",
+          "label": "Terrain Extender",
+          "kind": "duration",
+          "digest": "5789f86fc166ffdc6cc05d909bf547abeac41021680fc9ec9d0188b57208ded2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Indeedee-F",
+          "label": "Eject Button",
+          "kind": "item-interaction",
+          "digest": "f82bd67b0df5d45321c598deb98093e4a688bcbba8442863ab616a37c6b6093a",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Indeedee-F",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Indeedee-F",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "a1d8ede76214af3b25fa855676d9cb075753694051e435fb23377d1efb4d80bd",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Kingambit",
+          "label": "Jolly",
+          "kind": "intrinsic-speed-nature",
+          "digest": "91f99f1f740c2df87124e4f4c2312031b9c30fb01e8fbc3f33ea6120cccfe92f",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Staraptor",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "0aa203b7128e8902ecdbb134ae7a16c8961edf0954698be74e1ae31b18fd99c7",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Staraptor",
+          "label": "Iron Ball",
+          "kind": "intrinsic-speed-item",
+          "digest": "b06d9f1a62a2ba8c54025c7d63c05c92f68f6f49d8cd59a26245f5d171c1a309",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Staraptor",
+          "label": "Reckless",
+          "kind": "ability-condition",
+          "digest": "21f03accf77416fab5b9a0d4c2c45c4d518c4d433fde0690ce9719fbe91f1995",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Staraptor",
+          "label": "U-turn",
+          "kind": "move-property",
+          "digest": "d2007ebd89b3fc81b68e7cb8f6ef890e72f41bc94eb934776baf895fd9cde21b",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Staraptor",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "66764c2ec568c2f9e9e63376c6e33136ad9c7a481e55028a963d2eac25020eed",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Salamence",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "0aa203b7128e8902ecdbb134ae7a16c8961edf0954698be74e1ae31b18fd99c7",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Salamence",
+          "label": "Moxie",
+          "kind": "ability-condition",
+          "digest": "c4a1704a80c5d7dee3414406eb683253390480678f7ca8374ae4cc80a2f88ccb",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Salamence",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Salamence",
+          "label": "Heat Wave",
+          "kind": "move-property",
+          "digest": "3933346237cd123d0a8fab8419b2ef73864701327bdd13cd56a97b13612da1c6",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Gholdengo",
+          "label": "Air Balloon",
+          "kind": "item-interaction",
+          "digest": "f71253c8a28364756f39f5fbbe1b6f7e342221563127f1e4e382f47ce7e74f8e",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Pelipper",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Pelipper",
+          "label": "Rain Dance",
+          "kind": "move-property",
+          "digest": "8f80e04f50aec3348c92a9c9ac4132e7bf09208e49686161afbfa4367f6f5ef2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Pelipper",
+          "label": "Sassy",
+          "kind": "intrinsic-speed-nature",
+          "digest": "2bef0c6e99352be88e2f78b92958cd059a79efb5138c0c40890831576ef85944",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Archaludon",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "4bd1d3404ff9ffaaa427db35e250e1725d4eb4a630cdb47d42efd1bc9df0b9e3",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Archaludon",
+          "label": "Sassy",
+          "kind": "intrinsic-speed-nature",
+          "digest": "33104708287ebd4639ead93d0273a60af8db8c4f5211aac9e233f01e491a8769",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Ninetales-Alola",
+          "label": "Icy Rock",
+          "kind": "duration",
+          "digest": "e8bacc21fe4303232a0b0843ca7c78a9c93a50b3505b95c68fba6a183ad5a043",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Golisopod",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Golisopod",
+          "label": "Sassy",
+          "kind": "intrinsic-speed-nature",
+          "digest": "5ad823fe90c4eaa6f8d91a398dfb8e7fe9cc80655b8c1f09b8939111804ada1a",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Tyranitar",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "79a585d57079199ad5263cc2225813905b5d4e8145419206523d9de52685daf0",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Tyranitar",
+          "label": "Unnerve",
+          "kind": "ability-condition",
+          "digest": "4facb16b9e550e938794886dbcf5477d1c6486c68907b6867781dcab101816c9",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Tyranitar",
+          "label": "Relaxed",
+          "kind": "intrinsic-speed-nature",
+          "digest": "de8a2abd1e8d9b4544a3b9411cdb7f46690027541b8d170c2d3dd94718b30131",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Tyranitar",
+          "label": "Earthquake",
+          "kind": "move-property",
+          "digest": "2e7ab57e2d80727164f0524bbef8a6089ad1a8a34347d217aed0d6b71cc90fe2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Tyranitar",
+          "label": "Fire Punch",
+          "kind": "move-property",
+          "digest": "5c8c8a9399ed6d065f368802941cf36ae2ea9dbe42a32173e1a69895909e610d",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Metagross",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "82afd12e102ebfc9b0a84c774c691726df2ff2a9e9615878aa5279a5f4a9bdcd",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Metagross",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "e7507bc5cdde7d06c5814643808be6f776f3094da8c8bce8484f340609dc6d40",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Sinistcha",
+          "label": "Heatproof",
+          "kind": "ability-condition",
+          "digest": "1b658691f0e064186f4157f09bc1f5b1a6716e854d5d11f6624e090c84887fa0",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Sinistcha",
+          "label": "Psych Up",
+          "kind": "move-property",
+          "digest": "621fae79d53f46a0d6db5e2bc5d4a55b8234cd6382ba0840dfd3208a6eec224a",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Sinistcha",
+          "label": "Calm Mind",
+          "kind": "move-property",
+          "digest": "b5d04bab2313ae67102f92627264eb63b9ab8d16def86ac735164ca975da26b5",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Sinistcha",
+          "label": "Eject Button",
+          "kind": "item-interaction",
+          "digest": "f82bd67b0df5d45321c598deb98093e4a688bcbba8442863ab616a37c6b6093a",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Dondozo",
+          "label": "Rocky Helmet",
+          "kind": "item-interaction",
+          "digest": "a920666eced7cfd8f659f9c7a35c2310e2d4677c404fd672e5c32bcac6c122e7",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Sylveon",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "68c109dc2cee5e702d009f789baa25aad82e75ec6cf84e7350d21512cb106592",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Sylveon",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Sylveon",
+          "label": "Relaxed",
+          "kind": "intrinsic-speed-nature",
+          "digest": "38f293c09fe4fdb7dbc1e2500496029d90d1fb5a3efcc91b793dbc33844cef9c",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Floette-Eternal",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "0dbe98f5fd1c9ba5a1070add4bab2f0b95eba830f019c078a5cfa8a1780ab455",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Armarouge",
+          "label": "Sassy",
+          "kind": "intrinsic-speed-nature",
+          "digest": "0cfa8f92486d8b2cf4dcbfff2fe553caf5f279424c9cad799d24cdf83636eb7b",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Armarouge",
+          "label": "Scorching Sands",
+          "kind": "move-property",
+          "digest": "13cb30e5c3fa960b70d7c1e57c77e0b69a4415bf94f1b0be4920a49319c0c4a2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Tatsugiri",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Tatsugiri",
+          "label": "Hasty",
+          "kind": "intrinsic-speed-nature",
+          "digest": "0ad99fd1c335a5ed3ac9801cd1ed28b7390daaab2be9e2addd66f12fb8fd8efb",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Milotic",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "b20c84d9d30ba1f49ed5b1f09c0796026208f8f7fe4f720661bb7f4a96fcebe6",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Milotic",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "5aa6b38e928263f4bb15b5db151da3305b6939cbd8129dd410e8aae6edd0ac34",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Milotic",
+          "label": "Relaxed",
+          "kind": "intrinsic-speed-nature",
+          "digest": "5aa6b38e928263f4bb15b5db151da3305b6939cbd8129dd410e8aae6edd0ac34",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Milotic",
+          "label": "Sassy",
+          "kind": "intrinsic-speed-nature",
+          "digest": "5aa6b38e928263f4bb15b5db151da3305b6939cbd8129dd410e8aae6edd0ac34",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Latias",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Latias",
+          "label": "Stored Power",
+          "kind": "move-property",
+          "digest": "7083876fc12f0a1b376b368ada26a37ebb518a50b051695d5bc2cfb25bd5e130",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Excadrill",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "1de188dfc57b853f9fb55cc50b6d3142e0511339775f2da373e4f6dfd177c78c",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Excadrill",
+          "label": "Iron Ball",
+          "kind": "intrinsic-speed-item",
+          "digest": "16540aed0a15d269048be41060738dd1a07045d000b69853d6c652b544ba3729",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Excadrill",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "0e21598b22efe3299069f66b218cafceb438c948d3010a62a650c35a4230f51a",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Excadrill",
+          "label": "Megahorn",
+          "kind": "move-property",
+          "digest": "ef4eb8d3ed0abbfecfae68765d44d9c35c89f9487e5dc0e66496079a4802b28d",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Grimmsnarl",
+          "label": "Iron Ball",
+          "kind": "intrinsic-speed-item",
+          "digest": "ae8ff276ae0f2c25ab792efa1ae7337c12d42ec90e440816954547a251f8a8ca",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Grimmsnarl",
+          "label": "Scary Face",
+          "kind": "move-property",
+          "digest": "0042e8ba9fef8b5f05944a9293e791a0b641001edc9b30af598aa3d2022c458d",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Grimmsnarl",
+          "label": "Pickpocket",
+          "kind": "ability-condition",
+          "digest": "6fb1c138370ad7d6925abd517feeae90a6f0503dbf7236291b1fbed3db1e84a8",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Grimmsnarl",
+          "label": "Taunt",
+          "kind": "move-property",
+          "digest": "ac00d12ac793a6e1f10656997c53dbebc648d194e95262d74bce65d0fb6bac75",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Grimmsnarl",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "9179537adf4aefe1a2fddb169f5ccb428a5f8ef9e6e457edb8edf89985002656",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Gardevoir",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "8371e0e61879e2ff9bf8d6412162b40329235035c38bee5e78415e81a2f92012",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Gengar",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "c43db809a2d1ef9a4542a6be05a21ff1322c2a35e7d360865b41f840b2325a02",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Gengar",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Gengar",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Gengar",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "874dc91b0891c4cc99d7e9c7ea87faa0c8a091e5b4b04ce9cc2ff13266bcfdb2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Gengar",
+          "label": "Sludge Wave",
+          "kind": "move-property",
+          "digest": "3553049982fe838802642a847ad87ce956e25662c0ef1f4569337aa5873ae919",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Glimmora",
+          "label": "Choice Scarf",
+          "kind": "intrinsic-speed-item",
+          "digest": "4e3c36102d2e277e8504a70612f24185c2df3d0119c16f8cfbf59fd48645ed79",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Glimmora",
+          "label": "Toxic Spikes",
+          "kind": "move-property",
+          "digest": "16b8e107aacbf2f9caa91278e17675c3d289eb4acc490a14f07c78aa7444b874",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Glimmora",
+          "label": "Shuca Berry",
+          "kind": "item-interaction",
+          "digest": "13eb0c7c0a2f3de69418f16ee79616ca4d13af5844efaeee9a1c327b7d64bc5c",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Glimmora",
+          "label": "Air Balloon",
+          "kind": "item-interaction",
+          "digest": "f71253c8a28364756f39f5fbbe1b6f7e342221563127f1e4e382f47ce7e74f8e",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Glimmora",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "4e4d19ad323d081d2c06dd3199cccc0e935e2202fdab10391d828bea4590e8c2",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Regice",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "12d7f88cd995b42d7b9ba7459ebbcd575824dbc45e5afa501a3337a6cf883ae9",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Regice",
+          "label": "Relaxed",
+          "kind": "intrinsic-speed-nature",
+          "digest": "12d7f88cd995b42d7b9ba7459ebbcd575824dbc45e5afa501a3337a6cf883ae9",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Talonflame",
+          "label": "Hasty",
+          "kind": "intrinsic-speed-nature",
+          "digest": "edeeea432b6d0ee31ecd7b202e4e8d931596c46b13fa71511f4440cad584d6d0",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Camerupt",
+          "label": "Quick Claw",
+          "kind": "fractional-order",
+          "digest": "ec19c3d60863a65bad87667ea1e6958801a7fa5a586048b6aca269e53d98fd3f",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Camerupt",
+          "label": "Focus Sash",
+          "kind": "item-interaction",
+          "digest": "e1ee154e839addea415ecc033ef65accd7ebfb2d4c16ff12b748644f05d91f85",
+          "matchesFrozenProperties": null
+        },
+        {
+          "species": "Camerupt",
+          "label": "Brave",
+          "kind": "intrinsic-speed-nature",
+          "digest": "c6d15e8e668842fceb363901c74554e73d2ccf3229c976a9f3f618c4c6c002c1",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Camerupt",
+          "label": "Flamethrower",
+          "kind": "move-property",
+          "digest": "7c281c0600aeecc0a814f11341338dd66c6f7564aff3355d7586d8f2d73a1f5a",
+          "matchesFrozenProperties": true
+        },
+        {
+          "species": "Venusaur",
+          "label": "Quiet",
+          "kind": "intrinsic-speed-nature",
+          "digest": "30b0d622784c61d4ba6f9c117bbd5a8715d27a0044b6f1e9780d81ac318457c8",
+          "matchesFrozenProperties": true
+        }
+      ]
+    }
+  ],
+  "catalogFactsCompared": 99,
+  "changedFacts": [],
+  "propertyMismatches": []
+}

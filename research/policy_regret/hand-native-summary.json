@@ -1,0 +1,4532 @@
+{
+  "runtime": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "meaning": "explicit local native conditional mechanics, no strategic policy claims",
+  "n": 31,
+  "summary": [
+    {
+      "label": "megaZ no-tailwind",
+      "seed": 53,
+      "chosen": [
+        "move 1 1 mega, move 2 2",
+        "move 1 1 mega, move 4"
+      ],
+      "legalCounts": [
+        138,
+        262
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 185,
+              "max": 185,
+              "speed": 154,
+              "ability": "roughskin",
+              "item": "garchompitez",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "switch",
+          ""
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 0,
+              "max": 172,
+              "speed": 189,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp-Mega-Z",
+              "hp": 185,
+              "max": 185,
+              "speed": 203,
+              "ability": "levitate",
+              "item": "garchompitez",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Rillaboom",
+          "move": "Protect",
+          "target": "p2b: Rillaboom"
+        },
+        {
+          "who": "p2a: Garchomp",
+          "move": "Draco Meteor",
+          "target": "p1a: Salamence"
+        },
+        {
+          "who": "p1b: Whimsicott",
+          "move": "Moonblast",
+          "target": "p2b: Rillaboom"
+        }
+      ]
+    },
+    {
+      "label": "megaZ tailwind",
+      "seed": 53,
+      "chosen": [
+        "move 1 1 mega, move 1",
+        "move 1 1 mega, move 4"
+      ],
+      "legalCounts": [
+        138,
+        262
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 185,
+              "max": 185,
+              "speed": 154,
+              "ability": "roughskin",
+              "item": "garchompitez",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 172,
+              "max": 172,
+              "speed": 378,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 368,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp-Mega-Z",
+              "hp": 0,
+              "max": 185,
+              "speed": 203,
+              "ability": "levitate",
+              "item": "garchompitez",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Rillaboom",
+          "move": "Protect",
+          "target": "p2b: Rillaboom"
+        },
+        {
+          "who": "p1b: Whimsicott",
+          "move": "Tailwind",
+          "target": "p1b: Whimsicott"
+        },
+        {
+          "who": "p1a: Salamence",
+          "move": "Draco Meteor",
+          "target": "p2a: Garchomp"
+        }
+      ]
+    },
+    {
+      "label": "megaZ tailwind-denied",
+      "seed": 53,
+      "chosen": [
+        "move 3 mega, move 1",
+        "move 1 1 mega, move 3 2"
+      ],
+      "legalCounts": [
+        138,
+        262
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 185,
+              "max": 185,
+              "speed": 154,
+              "ability": "roughskin",
+              "item": "garchompitez",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 2,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 172,
+              "max": 172,
+              "speed": 189,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 157,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp-Mega-Z",
+              "hp": 185,
+              "max": 185,
+              "speed": 203,
+              "ability": "levitate",
+              "item": "garchompitez",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p1a: Salamence",
+          "move": "Protect",
+          "target": "p1a: Salamence"
+        },
+        {
+          "who": "p2b: Rillaboom",
+          "move": "Fake Out",
+          "target": "p1b: Whimsicott"
+        },
+        {
+          "who": "p2a: Garchomp",
+          "move": "Draco Meteor",
+          "target": "p1a: Salamence"
+        }
+      ]
+    },
+    {
+      "label": "deferZ no-tailwind",
+      "seed": 53,
+      "chosen": [
+        "move 1 1 mega, move 2 2",
+        "move 1 1, move 4"
+      ],
+      "legalCounts": [
+        138,
+        262
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 185,
+              "max": 185,
+              "speed": 154,
+              "ability": "roughskin",
+              "item": "garchompitez",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 172,
+              "max": 172,
+              "speed": 189,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 0,
+              "max": 185,
+              "speed": 154,
+              "ability": "roughskin",
+              "item": "garchompitez",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Rillaboom",
+          "move": "Protect",
+          "target": "p2b: Rillaboom"
+        },
+        {
+          "who": "p1a: Salamence",
+          "move": "Draco Meteor",
+          "target": "p2a: Garchomp"
+        },
+        {
+          "who": "p1b: Whimsicott",
+          "move": "Moonblast",
+          "target": "p2b: Rillaboom"
+        }
+      ]
+    },
+    {
+      "label": "deferZ tailwind",
+      "seed": 53,
+      "chosen": [
+        "move 1 1 mega, move 1",
+        "move 1 1, move 4"
+      ],
+      "legalCounts": [
+        138,
+        262
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 185,
+              "max": 185,
+              "speed": 154,
+              "ability": "roughskin",
+              "item": "garchompitez",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 172,
+              "max": 172,
+              "speed": 378,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 368,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 0,
+              "max": 185,
+              "speed": 154,
+              "ability": "roughskin",
+              "item": "garchompitez",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Rillaboom",
+          "move": "Protect",
+          "target": "p2b: Rillaboom"
+        },
+        {
+          "who": "p1b: Whimsicott",
+          "move": "Tailwind",
+          "target": "p1b: Whimsicott"
+        },
+        {
+          "who": "p1a: Salamence",
+          "move": "Draco Meteor",
+          "target": "p2a: Garchomp"
+        }
+      ]
+    },
+    {
+      "label": "deferZ tailwind-denied",
+      "seed": 53,
+      "chosen": [
+        "move 3 mega, move 1",
+        "move 1 1, move 3 2"
+      ],
+      "legalCounts": [
+        138,
+        262
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 185,
+              "max": 185,
+              "speed": 154,
+              "ability": "roughskin",
+              "item": "garchompitez",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 2,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 172,
+              "max": 172,
+              "speed": 189,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 157,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 185,
+              "max": 185,
+              "speed": 154,
+              "ability": "roughskin",
+              "item": "garchompitez",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p1a: Salamence",
+          "move": "Protect",
+          "target": "p1a: Salamence"
+        },
+        {
+          "who": "p2b: Rillaboom",
+          "move": "Fake Out",
+          "target": "p1b: Whimsicott"
+        },
+        {
+          "who": "p2a: Garchomp",
+          "move": "Draco Meteor",
+          "target": "p1a: Salamence"
+        }
+      ]
+    },
+    {
+      "label": "scarf no-tailwind",
+      "seed": 53,
+      "chosen": [
+        "move 1 1 mega, move 2 2",
+        "move 1 1, move 4"
+      ],
+      "legalCounts": [
+        138,
+        118
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 185,
+              "max": 185,
+              "speed": 253,
+              "ability": "roughskin",
+              "item": "choicescarf",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 94,
+              "max": 172,
+              "speed": 189,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 0,
+              "max": 185,
+              "speed": 169,
+              "ability": "roughskin",
+              "item": "choicescarf",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Rillaboom",
+          "move": "Protect",
+          "target": "p2b: Rillaboom"
+        },
+        {
+          "who": "p2a: Garchomp",
+          "move": "Dragon Claw",
+          "target": "p1a: Salamence"
+        },
+        {
+          "who": "p1a: Salamence",
+          "move": "Draco Meteor",
+          "target": "p2a: Garchomp"
+        },
+        {
+          "who": "p1b: Whimsicott",
+          "move": "Moonblast",
+          "target": "p2b: Rillaboom"
+        }
+      ]
+    },
+    {
+      "label": "scarf tailwind",
+      "seed": 53,
+      "chosen": [
+        "move 1 1 mega, move 1",
+        "move 1 1, move 4"
+      ],
+      "legalCounts": [
+        138,
+        118
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 185,
+              "max": 185,
+              "speed": 253,
+              "ability": "roughskin",
+              "item": "choicescarf",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 172,
+              "max": 172,
+              "speed": 378,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 368,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 0,
+              "max": 185,
+              "speed": 169,
+              "ability": "roughskin",
+              "item": "choicescarf",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Rillaboom",
+          "move": "Protect",
+          "target": "p2b: Rillaboom"
+        },
+        {
+          "who": "p1b: Whimsicott",
+          "move": "Tailwind",
+          "target": "p1b: Whimsicott"
+        },
+        {
+          "who": "p1a: Salamence",
+          "move": "Draco Meteor",
+          "target": "p2a: Garchomp"
+        }
+      ]
+    },
+    {
+      "label": "scarf tailwind-denied",
+      "seed": 53,
+      "chosen": [
+        "move 3 mega, move 1",
+        "move 1 1, move 3 2"
+      ],
+      "legalCounts": [
+        138,
+        118
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 167,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 185,
+              "max": 185,
+              "speed": 253,
+              "ability": "roughskin",
+              "item": "choicescarf",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 2,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 172,
+              "max": 172,
+              "speed": 189,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Whimsicott",
+              "hp": 157,
+              "max": 167,
+              "speed": 184,
+              "ability": "prankster",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Garchomp",
+              "hp": 185,
+              "max": 185,
+              "speed": 253,
+              "ability": "roughskin",
+              "item": "choicescarf",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "miracleseed",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p1a: Salamence",
+          "move": "Protect",
+          "target": "p1a: Salamence"
+        },
+        {
+          "who": "p2b: Rillaboom",
+          "move": "Fake Out",
+          "target": "p1b: Whimsicott"
+        },
+        {
+          "who": "p2a: Garchomp",
+          "move": "Dragon Claw",
+          "target": "p1a: Salamence"
+        }
+      ]
+    },
+    {
+      "label": "scarf dragon-energy immediate attack",
+      "seed": 53,
+      "chosen": [
+        "move 1 1 mega, move 2 2",
+        "move 1, move 1 -1"
+      ],
+      "legalCounts": [
+        110,
+        94
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Regidrago",
+              "hp": 277,
+              "max": 277,
+              "speed": 198,
+              "ability": "dragonsmaw",
+              "item": "choicescarf",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Farigiraf",
+              "hp": 227,
+              "max": 227,
+              "speed": 72,
+              "ability": "armortail",
+              "item": "sitrusberry",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "switch",
+          ""
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 0,
+              "max": 172,
+              "speed": 189,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Regidrago",
+              "hp": 277,
+              "max": 277,
+              "speed": 198,
+              "ability": "dragonsmaw",
+              "item": "choicescarf",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Farigiraf",
+              "hp": 142,
+              "max": 227,
+              "speed": 72,
+              "ability": "armortail",
+              "item": "sitrusberry",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Farigiraf",
+          "move": "Helping Hand",
+          "target": "p2a: Regidrago"
+        },
+        {
+          "who": "p2a: Regidrago",
+          "move": "Dragon Energy",
+          "target": "p1b: Primarina"
+        },
+        {
+          "who": "p1b: Primarina",
+          "move": "Moonblast",
+          "target": "p2b: Farigiraf"
+        }
+      ]
+    },
+    {
+      "label": "scarf dragon-energy protect",
+      "seed": 53,
+      "chosen": [
+        "move 3 mega, move 2 1",
+        "move 1, move 1 -1"
+      ],
+      "legalCounts": [
+        110,
+        94
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Regidrago",
+              "hp": 277,
+              "max": 277,
+              "speed": 198,
+              "ability": "dragonsmaw",
+              "item": "choicescarf",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Farigiraf",
+              "hp": 227,
+              "max": 227,
+              "speed": 72,
+              "ability": "armortail",
+              "item": "sitrusberry",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 172,
+              "max": 172,
+              "speed": 189,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Regidrago",
+              "hp": 0,
+              "max": 277,
+              "speed": 132,
+              "ability": "dragonsmaw",
+              "item": "choicescarf",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Farigiraf",
+              "hp": 227,
+              "max": 227,
+              "speed": 72,
+              "ability": "armortail",
+              "item": "sitrusberry",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Farigiraf",
+          "move": "Helping Hand",
+          "target": "p2a: Regidrago"
+        },
+        {
+          "who": "p1a: Salamence",
+          "move": "Protect",
+          "target": "p1a: Salamence"
+        },
+        {
+          "who": "p2a: Regidrago",
+          "move": "Dragon Energy",
+          "target": "p1a: Salamence"
+        },
+        {
+          "who": "p1b: Primarina",
+          "move": "Moonblast",
+          "target": "p2a: Regidrago"
+        }
+      ]
+    },
+    {
+      "label": "scarf dragon-energy switch",
+      "seed": 53,
+      "chosen": [
+        "switch 3, move 2 1",
+        "move 1, move 1 -1"
+      ],
+      "legalCounts": [
+        110,
+        94
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Regidrago",
+              "hp": 277,
+              "max": 277,
+              "speed": 198,
+              "ability": "dragonsmaw",
+              "item": "choicescarf",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Farigiraf",
+              "hp": 227,
+              "max": 227,
+              "speed": 72,
+              "ability": "armortail",
+              "item": "sitrusberry",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "switch",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Incineroar",
+              "hp": 0,
+              "max": 202,
+              "speed": 80,
+              "ability": "intimidate",
+              "item": "sitrusberry",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Regidrago",
+              "hp": 0,
+              "max": 277,
+              "speed": 132,
+              "ability": "dragonsmaw",
+              "item": "choicescarf",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Farigiraf",
+              "hp": 227,
+              "max": 227,
+              "speed": 72,
+              "ability": "armortail",
+              "item": "sitrusberry",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Farigiraf",
+          "move": "Helping Hand",
+          "target": "p2a: Regidrago"
+        },
+        {
+          "who": "p2a: Regidrago",
+          "move": "Dragon Energy",
+          "target": "p1b: Primarina"
+        },
+        {
+          "who": "p1b: Primarina",
+          "move": "Moonblast",
+          "target": "p2a: Regidrago"
+        }
+      ]
+    },
+    {
+      "label": "orb dragon-energy immediate attack",
+      "seed": 53,
+      "chosen": [
+        "move 1 1 mega, move 2 2",
+        "move 1, move 1 -1"
+      ],
+      "legalCounts": [
+        110,
+        78
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Regidrago",
+              "hp": 277,
+              "max": 277,
+              "speed": 132,
+              "ability": "dragonsmaw",
+              "item": "lifeorb",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Farigiraf",
+              "hp": 227,
+              "max": 227,
+              "speed": 72,
+              "ability": "armortail",
+              "item": "sitrusberry",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 172,
+              "max": 172,
+              "speed": 189,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Regidrago",
+              "hp": 0,
+              "max": 277,
+              "speed": 132,
+              "ability": "dragonsmaw",
+              "item": "lifeorb",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Farigiraf",
+              "hp": 137,
+              "max": 227,
+              "speed": 72,
+              "ability": "armortail",
+              "item": "sitrusberry",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Farigiraf",
+          "move": "Helping Hand",
+          "target": "p2a: Regidrago"
+        },
+        {
+          "who": "p1a: Salamence",
+          "move": "Draco Meteor",
+          "target": "p2a: Regidrago"
+        },
+        {
+          "who": "p1b: Primarina",
+          "move": "Moonblast",
+          "target": "p2b: Farigiraf"
+        }
+      ]
+    },
+    {
+      "label": "orb dragon-energy protect",
+      "seed": 53,
+      "chosen": [
+        "move 3 mega, move 2 1",
+        "move 1, move 1 -1"
+      ],
+      "legalCounts": [
+        110,
+        78
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Regidrago",
+              "hp": 277,
+              "max": 277,
+              "speed": 132,
+              "ability": "dragonsmaw",
+              "item": "lifeorb",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Farigiraf",
+              "hp": 227,
+              "max": 227,
+              "speed": 72,
+              "ability": "armortail",
+              "item": "sitrusberry",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence-Mega",
+              "hp": 172,
+              "max": 172,
+              "speed": 189,
+              "ability": "aerilate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Regidrago",
+              "hp": 0,
+              "max": 277,
+              "speed": 132,
+              "ability": "dragonsmaw",
+              "item": "lifeorb",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Farigiraf",
+              "hp": 227,
+              "max": 227,
+              "speed": 72,
+              "ability": "armortail",
+              "item": "sitrusberry",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Farigiraf",
+          "move": "Helping Hand",
+          "target": "p2a: Regidrago"
+        },
+        {
+          "who": "p1a: Salamence",
+          "move": "Protect",
+          "target": "p1a: Salamence"
+        },
+        {
+          "who": "p2a: Regidrago",
+          "move": "Dragon Energy",
+          "target": "p1a: Salamence"
+        },
+        {
+          "who": "p1b: Primarina",
+          "move": "Moonblast",
+          "target": "p2a: Regidrago"
+        }
+      ]
+    },
+    {
+      "label": "orb dragon-energy switch",
+      "seed": 53,
+      "chosen": [
+        "switch 3, move 2 1",
+        "move 1, move 1 -1"
+      ],
+      "legalCounts": [
+        110,
+        78
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 172,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Regidrago",
+              "hp": 277,
+              "max": 277,
+              "speed": 132,
+              "ability": "dragonsmaw",
+              "item": "lifeorb",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Farigiraf",
+              "hp": 227,
+              "max": 227,
+              "speed": 72,
+              "ability": "armortail",
+              "item": "sitrusberry",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "switch",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Incineroar",
+              "hp": 0,
+              "max": 202,
+              "speed": 80,
+              "ability": "intimidate",
+              "item": "sitrusberry",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Regidrago",
+              "hp": 0,
+              "max": 277,
+              "speed": 132,
+              "ability": "dragonsmaw",
+              "item": "lifeorb",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Farigiraf",
+              "hp": 227,
+              "max": 227,
+              "speed": 72,
+              "ability": "armortail",
+              "item": "sitrusberry",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Farigiraf",
+          "move": "Helping Hand",
+          "target": "p2a: Regidrago"
+        },
+        {
+          "who": "p2a: Regidrago",
+          "move": "Dragon Energy",
+          "target": "p1b: Primarina"
+        },
+        {
+          "who": "p1b: Primarina",
+          "move": "Moonblast",
+          "target": "p2a: Regidrago"
+        }
+      ]
+    },
+    {
+      "label": "room-true heatran attack",
+      "seed": 53,
+      "chosen": [
+        "move 1 1, move 1",
+        "move 1 1, move 4"
+      ],
+      "legalCounts": [
+        78,
+        98
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "sandstorm",
+          "terrain": "",
+          "room": 1
+        },
+        "p": [
+          [
+            {
+              "name": "Heatran",
+              "hp": 50,
+              "max": 168,
+              "speed": 141,
+              "ability": "flashfire",
+              "item": "shucaberry",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Tyranitar-Mega",
+              "hp": 207,
+              "max": 207,
+              "speed": 81,
+              "ability": "sandstream",
+              "item": "tyranitarite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Excadrill",
+              "hp": 217,
+              "max": 217,
+              "speed": 194,
+              "ability": "sandrush",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "switch",
+          ""
+        ],
+        "field": {
+          "weather": "sandstorm",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Heatran",
+              "hp": 0,
+              "max": 168,
+              "speed": 141,
+              "ability": "flashfire",
+              "item": "",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Primarina",
+              "hp": 176,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Tyranitar-Mega",
+              "hp": 109,
+              "max": 207,
+              "speed": 81,
+              "ability": "sandstream",
+              "item": "tyranitarite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Excadrill",
+              "hp": 217,
+              "max": 217,
+              "speed": 194,
+              "ability": "sandrush",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Excadrill",
+          "move": "Protect",
+          "target": "p2b: Excadrill"
+        },
+        {
+          "who": "p1b: Primarina",
+          "move": "Hyper Voice",
+          "target": "p2b: Excadrill"
+        },
+        {
+          "who": "p2a: Tyranitar",
+          "move": "High Horsepower",
+          "target": "p1a: Heatran"
+        }
+      ]
+    },
+    {
+      "label": "room-true heatran protect",
+      "seed": 53,
+      "chosen": [
+        "move 4, move 1",
+        "move 1 1, move 4"
+      ],
+      "legalCounts": [
+        78,
+        98
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "sandstorm",
+          "terrain": "",
+          "room": 1
+        },
+        "p": [
+          [
+            {
+              "name": "Heatran",
+              "hp": 50,
+              "max": 168,
+              "speed": 141,
+              "ability": "flashfire",
+              "item": "shucaberry",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Tyranitar-Mega",
+              "hp": 207,
+              "max": 207,
+              "speed": 81,
+              "ability": "sandstream",
+              "item": "tyranitarite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Excadrill",
+              "hp": 217,
+              "max": 217,
+              "speed": 194,
+              "ability": "sandrush",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 2,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "sandstorm",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Heatran",
+              "hp": 50,
+              "max": 168,
+              "speed": 141,
+              "ability": "flashfire",
+              "item": "shucaberry",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 176,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Tyranitar-Mega",
+              "hp": 121,
+              "max": 207,
+              "speed": 81,
+              "ability": "sandstream",
+              "item": "tyranitarite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Excadrill",
+              "hp": 217,
+              "max": 217,
+              "speed": 194,
+              "ability": "sandrush",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p1a: Heatran",
+          "move": "Protect",
+          "target": "p1a: Heatran"
+        },
+        {
+          "who": "p2b: Excadrill",
+          "move": "Protect",
+          "target": "p2b: Excadrill"
+        },
+        {
+          "who": "p1b: Primarina",
+          "move": "Hyper Voice",
+          "target": "p2a: Tyranitar"
+        },
+        {
+          "who": "p2a: Tyranitar",
+          "move": "High Horsepower",
+          "target": "p1a: Heatran"
+        }
+      ]
+    },
+    {
+      "label": "room-true heatran switch",
+      "seed": 53,
+      "chosen": [
+        "switch 3, move 1",
+        "move 1 1, move 4"
+      ],
+      "legalCounts": [
+        78,
+        98
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "sandstorm",
+          "terrain": "",
+          "room": 1
+        },
+        "p": [
+          [
+            {
+              "name": "Heatran",
+              "hp": 50,
+              "max": 168,
+              "speed": 141,
+              "ability": "flashfire",
+              "item": "shucaberry",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Tyranitar-Mega",
+              "hp": 207,
+              "max": 207,
+              "speed": 81,
+              "ability": "sandstream",
+              "item": "tyranitarite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Excadrill",
+              "hp": 217,
+              "max": 217,
+              "speed": 194,
+              "ability": "sandrush",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 2,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "sandstorm",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 162,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 176,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Tyranitar-Mega",
+              "hp": 109,
+              "max": 207,
+              "speed": 81,
+              "ability": "sandstream",
+              "item": "tyranitarite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Excadrill",
+              "hp": 217,
+              "max": 217,
+              "speed": 194,
+              "ability": "sandrush",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Excadrill",
+          "move": "Protect",
+          "target": "p2b: Excadrill"
+        },
+        {
+          "who": "p1b: Primarina",
+          "move": "Hyper Voice",
+          "target": "p2b: Excadrill"
+        },
+        {
+          "who": "p2a: Tyranitar",
+          "move": "High Horsepower",
+          "target": "p1a: Salamence"
+        }
+      ]
+    },
+    {
+      "label": "room-false heatran attack",
+      "seed": 53,
+      "chosen": [
+        "move 1 1, move 1",
+        "move 1 1, move 4"
+      ],
+      "legalCounts": [
+        78,
+        98
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "sandstorm",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Heatran",
+              "hp": 50,
+              "max": 168,
+              "speed": 141,
+              "ability": "flashfire",
+              "item": "shucaberry",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Tyranitar-Mega",
+              "hp": 207,
+              "max": 207,
+              "speed": 81,
+              "ability": "sandstream",
+              "item": "tyranitarite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Excadrill",
+              "hp": 217,
+              "max": 217,
+              "speed": 194,
+              "ability": "sandrush",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "switch",
+          ""
+        ],
+        "field": {
+          "weather": "sandstorm",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Heatran",
+              "hp": 0,
+              "max": 168,
+              "speed": 141,
+              "ability": "flashfire",
+              "item": "",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Primarina",
+              "hp": 176,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Tyranitar-Mega",
+              "hp": 41,
+              "max": 207,
+              "speed": 81,
+              "ability": "sandstream",
+              "item": "tyranitarite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Excadrill",
+              "hp": 217,
+              "max": 217,
+              "speed": 194,
+              "ability": "sandrush",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Excadrill",
+          "move": "Protect",
+          "target": "p2b: Excadrill"
+        },
+        {
+          "who": "p1a: Heatran",
+          "move": "Flash Cannon",
+          "target": "p2a: Tyranitar"
+        },
+        {
+          "who": "p2a: Tyranitar",
+          "move": "High Horsepower",
+          "target": "p1a: Heatran"
+        },
+        {
+          "who": "p1b: Primarina",
+          "move": "Hyper Voice",
+          "target": "p2b: Excadrill"
+        }
+      ]
+    },
+    {
+      "label": "room-false heatran protect",
+      "seed": 53,
+      "chosen": [
+        "move 4, move 1",
+        "move 1 1, move 4"
+      ],
+      "legalCounts": [
+        78,
+        98
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "sandstorm",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Heatran",
+              "hp": 50,
+              "max": 168,
+              "speed": 141,
+              "ability": "flashfire",
+              "item": "shucaberry",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Tyranitar-Mega",
+              "hp": 207,
+              "max": 207,
+              "speed": 81,
+              "ability": "sandstream",
+              "item": "tyranitarite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Excadrill",
+              "hp": 217,
+              "max": 217,
+              "speed": 194,
+              "ability": "sandrush",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 2,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "sandstorm",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Heatran",
+              "hp": 50,
+              "max": 168,
+              "speed": 141,
+              "ability": "flashfire",
+              "item": "shucaberry",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 176,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Tyranitar-Mega",
+              "hp": 111,
+              "max": 207,
+              "speed": 81,
+              "ability": "sandstream",
+              "item": "tyranitarite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Excadrill",
+              "hp": 217,
+              "max": 217,
+              "speed": 194,
+              "ability": "sandrush",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Excadrill",
+          "move": "Protect",
+          "target": "p2b: Excadrill"
+        },
+        {
+          "who": "p1a: Heatran",
+          "move": "Protect",
+          "target": "p1a: Heatran"
+        },
+        {
+          "who": "p2a: Tyranitar",
+          "move": "High Horsepower",
+          "target": "p1a: Heatran"
+        },
+        {
+          "who": "p1b: Primarina",
+          "move": "Hyper Voice",
+          "target": "p2b: Excadrill"
+        }
+      ]
+    },
+    {
+      "label": "room-false heatran switch",
+      "seed": 53,
+      "chosen": [
+        "switch 3, move 1",
+        "move 1 1, move 4"
+      ],
+      "legalCounts": [
+        78,
+        98
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "sandstorm",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Heatran",
+              "hp": 50,
+              "max": 168,
+              "speed": 141,
+              "ability": "flashfire",
+              "item": "shucaberry",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 187,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Tyranitar-Mega",
+              "hp": 207,
+              "max": 207,
+              "speed": 81,
+              "ability": "sandstream",
+              "item": "tyranitarite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Excadrill",
+              "hp": 217,
+              "max": 217,
+              "speed": 194,
+              "ability": "sandrush",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 2,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "sandstorm",
+          "terrain": "",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Salamence",
+              "hp": 162,
+              "max": 172,
+              "speed": 167,
+              "ability": "intimidate",
+              "item": "salamencite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Primarina",
+              "hp": 176,
+              "max": 187,
+              "speed": 80,
+              "ability": "liquidvoice",
+              "item": "mysticwater",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Tyranitar-Mega",
+              "hp": 121,
+              "max": 207,
+              "speed": 81,
+              "ability": "sandstream",
+              "item": "tyranitarite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Excadrill",
+              "hp": 217,
+              "max": 217,
+              "speed": 194,
+              "ability": "sandrush",
+              "item": "focussash",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Excadrill",
+          "move": "Protect",
+          "target": "p2b: Excadrill"
+        },
+        {
+          "who": "p2a: Tyranitar",
+          "move": "High Horsepower",
+          "target": "p1a: Salamence"
+        },
+        {
+          "who": "p1b: Primarina",
+          "move": "Hyper Voice",
+          "target": "p2a: Tyranitar"
+        }
+      ]
+    },
+    {
+      "label": "snow mega=false fresh=true priority",
+      "seed": 53,
+      "chosen": [
+        "move 1 1, move 2 2",
+        "move 1, move 1 1"
+      ],
+      "legalCounts": [
+        166,
+        166
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 24,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 11,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "switch",
+          ""
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 0,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 20,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 114,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Sneasler",
+          "move": "Fake Out",
+          "target": "p1a: Rillaboom"
+        },
+        {
+          "who": "p1b: Sneasler",
+          "move": "Dire Claw",
+          "target": "p2b: Sneasler"
+        },
+        {
+          "who": "p2a: Froslass",
+          "move": "Blizzard",
+          "target": "p1b: Sneasler"
+        }
+      ]
+    },
+    {
+      "label": "snow mega=false fresh=true ordinary",
+      "seed": 53,
+      "chosen": [
+        "move 4 2, move 2 1",
+        "move 1, move 1 1"
+      ],
+      "legalCounts": [
+        166,
+        166
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 24,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 11,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "switch",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 0,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 0,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Sneasler",
+          "move": "Fake Out",
+          "target": "p1a: Rillaboom"
+        },
+        {
+          "who": "p1b: Sneasler",
+          "move": "Dire Claw",
+          "target": "p2a: Froslass"
+        }
+      ]
+    },
+    {
+      "label": "snow mega=false fresh=false priority",
+      "seed": 53,
+      "chosen": [
+        "move 1 1, move 2 2",
+        "move 1, move 1 1"
+      ],
+      "legalCounts": [
+        166,
+        166
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 24,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 11,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 36,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 0,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Sneasler",
+              "hp": 107,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Sneasler",
+          "move": "Fake Out",
+          "target": ""
+        },
+        {
+          "who": "p1a: Rillaboom",
+          "move": "Grassy Glide",
+          "target": "p2a: Froslass"
+        },
+        {
+          "who": "p1b: Sneasler",
+          "move": "Dire Claw",
+          "target": "p2b: Sneasler"
+        }
+      ]
+    },
+    {
+      "label": "snow mega=false fresh=false ordinary",
+      "seed": 53,
+      "chosen": [
+        "move 4 2, move 2 1",
+        "move 1, move 1 1"
+      ],
+      "legalCounts": [
+        166,
+        166
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 24,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 11,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 36,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 0,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Sneasler",
+              "hp": 0,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "fnt",
+              "fainted": true
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Sneasler",
+          "move": "Fake Out",
+          "target": ""
+        },
+        {
+          "who": "p1b: Sneasler",
+          "move": "Dire Claw",
+          "target": "p2a: Froslass"
+        },
+        {
+          "who": "p1a: Rillaboom",
+          "move": "High Horsepower",
+          "target": "p2b: Sneasler"
+        }
+      ]
+    },
+    {
+      "label": "snow mega=true fresh=true priority",
+      "seed": 53,
+      "chosen": [
+        "move 1 1, move 2 2",
+        "move 1 mega, move 1 1"
+      ],
+      "legalCounts": [
+        166,
+        166
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 24,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 11,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "switch",
+          ""
+        ],
+        "field": {
+          "weather": "snowscape",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 0,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Sneasler",
+              "hp": 36,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass-Mega",
+              "hp": 20,
+              "max": 147,
+              "speed": 189,
+              "ability": "snowwarning",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 111,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Sneasler",
+          "move": "Fake Out",
+          "target": "p1a: Rillaboom"
+        },
+        {
+          "who": "p2a: Froslass",
+          "move": "Blizzard",
+          "target": "p1b: Sneasler"
+        },
+        {
+          "who": "p1b: Sneasler",
+          "move": "Dire Claw",
+          "target": "p2b: Sneasler"
+        }
+      ]
+    },
+    {
+      "label": "snow mega=true fresh=true ordinary",
+      "seed": 53,
+      "chosen": [
+        "move 4 2, move 2 1",
+        "move 1 mega, move 1 1"
+      ],
+      "legalCounts": [
+        166,
+        166
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 24,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 11,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "switch",
+          "switch"
+        ],
+        "field": {
+          "weather": "snowscape",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 0,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Sneasler",
+              "hp": 36,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass-Mega",
+              "hp": 0,
+              "max": 147,
+              "speed": 189,
+              "ability": "snowwarning",
+              "item": "froslassite",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Sneasler",
+          "move": "Fake Out",
+          "target": "p1a: Rillaboom"
+        },
+        {
+          "who": "p2a: Froslass",
+          "move": "Blizzard",
+          "target": "p1b: Sneasler"
+        },
+        {
+          "who": "p1b: Sneasler",
+          "move": "Dire Claw",
+          "target": "p2a: Froslass"
+        }
+      ]
+    },
+    {
+      "label": "snow mega=true fresh=false priority",
+      "seed": 53,
+      "chosen": [
+        "move 1 1, move 2 2",
+        "move 1 mega, move 1 1"
+      ],
+      "legalCounts": [
+        166,
+        166
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 24,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 11,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "",
+          "switch"
+        ],
+        "field": {
+          "weather": "snowscape",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 36,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass-Mega",
+              "hp": 0,
+              "max": 147,
+              "speed": 189,
+              "ability": "snowwarning",
+              "item": "froslassite",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Sneasler",
+              "hp": 113,
+              "max": 157,
+              "speed": 94,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "par",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Sneasler",
+          "move": "Fake Out",
+          "target": ""
+        },
+        {
+          "who": "p1a: Rillaboom",
+          "move": "Grassy Glide",
+          "target": "p2a: Froslass"
+        },
+        {
+          "who": "p1b: Sneasler",
+          "move": "Dire Claw",
+          "target": "p2b: Sneasler"
+        }
+      ]
+    },
+    {
+      "label": "snow mega=true fresh=false ordinary",
+      "seed": 53,
+      "chosen": [
+        "move 4 2, move 2 1",
+        "move 1 mega, move 1 1"
+      ],
+      "legalCounts": [
+        166,
+        166
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 24,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 11,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "switch",
+          ""
+        ],
+        "field": {
+          "weather": "snowscape",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 0,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Sneasler",
+              "hp": 64,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "frz",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass-Mega",
+              "hp": 20,
+              "max": 147,
+              "speed": 189,
+              "ability": "snowwarning",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Sneasler",
+          "move": "Fake Out",
+          "target": ""
+        },
+        {
+          "who": "p2a: Froslass",
+          "move": "Blizzard",
+          "target": "p1b: Sneasler"
+        }
+      ]
+    },
+    {
+      "label": "full Froslass base Wood Hammer",
+      "seed": 53,
+      "chosen": [
+        "move 2 1, move 4",
+        "move 2 2, move 4"
+      ],
+      "legalCounts": [
+        166,
+        166
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 147,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "request": [
+          "",
+          "switch"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 170,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 0,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "fnt",
+              "fainted": true
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p2b: Sneasler",
+          "move": "Protect",
+          "target": "p2b: Sneasler"
+        },
+        {
+          "who": "p1b: Sneasler",
+          "move": "Protect",
+          "target": "p1b: Sneasler"
+        },
+        {
+          "who": "p2a: Froslass",
+          "move": "Shadow Ball",
+          "target": "p1b: Sneasler"
+        },
+        {
+          "who": "p1a: Rillaboom",
+          "move": "Wood Hammer",
+          "target": "p2a: Froslass"
+        }
+      ]
+    },
+    {
+      "label": "full Froslass Mega+Snow Wood Hammer",
+      "seed": 53,
+      "chosen": [
+        "move 2 1, move 4",
+        "move 2 2 mega, move 4"
+      ],
+      "legalCounts": [
+        166,
+        166
+      ],
+      "before": {
+        "turn": 1,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 207,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass",
+              "hp": 147,
+              "max": 147,
+              "speed": 178,
+              "ability": "cursedbody",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "after": {
+        "turn": 2,
+        "request": [
+          "move",
+          "move"
+        ],
+        "field": {
+          "weather": "snowscape",
+          "terrain": "grassyterrain",
+          "room": 0
+        },
+        "p": [
+          [
+            {
+              "name": "Rillaboom",
+              "hp": 176,
+              "max": 207,
+              "speed": 105,
+              "ability": "grassysurge",
+              "item": "assaultvest",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "name": "Froslass-Mega",
+              "hp": 26,
+              "max": 147,
+              "speed": 189,
+              "ability": "snowwarning",
+              "item": "froslassite",
+              "status": "",
+              "fainted": false
+            },
+            {
+              "name": "Sneasler",
+              "hp": 157,
+              "max": 157,
+              "speed": 189,
+              "ability": "unburden",
+              "item": "whiteherb",
+              "status": "",
+              "fainted": false
+            }
+          ]
+        ]
+      },
+      "actions": [
+        {
+          "who": "p1b: Sneasler",
+          "move": "Protect",
+          "target": "p1b: Sneasler"
+        },
+        {
+          "who": "p2b: Sneasler",
+          "move": "Protect",
+          "target": "p2b: Sneasler"
+        },
+        {
+          "who": "p2a: Froslass",
+          "move": "Shadow Ball",
+          "target": "p1b: Sneasler"
+        },
+        {
+          "who": "p1a: Rillaboom",
+          "move": "Wood Hammer",
+          "target": "p2a: Froslass"
+        }
+      ]
+    }
+  ]
+}
