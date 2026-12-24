@@ -67,6 +67,9 @@ jobs:
       - name: Exercise next owned offline fixture and student games
         timeout-minutes: 6
         run: node research/meta_ui_next/campaign.cjs
+      - name: Export verified completed actor practice HTML
+        timeout-minutes: 3
+        run: node research/meta_ui_next/completed-example.cjs
       - name: Verify separate basic and experimental actor launchers
         timeout-minutes: 6
         run: python research/meta_ui_next/launcher_smoke.py

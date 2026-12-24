@@ -72,3 +72,19 @@ tools/offline_arena.cjs text eol=lf
 
 # Isolated v2 sealed research checks hash this frozen public encoder.
 research/distillation_v2/encoder.cjs text eol=lf
+
+# Preserve exact frozen meta snapshot hashes on Windows as well as Linux.
+research/shared_slate_holdout/panel.json text eol=lf
+research/meta_only/observed-sets.json text eol=lf
+research/meta_only/registration-teams.json text eol=lf
+research/meta_only/audit.json text eol=lf
+research/meta_only/ranked-garchomp.json text eol=lf
+research/meta_only/victory-road-check.json text eol=lf
+research/meta_only/vr-overlap.json text eol=lf
+research/meta_ranked/gap-study.json text eol=lf
+research/meta_ranked/native-gap-audit.json text eol=lf
+research/meta_ranked/summary.json text eol=lf
+research/meta_ranked/cross-check.json text eol=lf
+research/meta_marginal/catalog.json text eol=lf
+research/meta_trajectories/public-showdown-manifest.json text eol=lf
+research/md_rule_audit/results.json text eol=lf

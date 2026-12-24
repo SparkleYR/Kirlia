@@ -1,0 +1,16 @@
+{
+  "status": "all local applicable regressions complete; hosted/browser pending",
+  "nativePin": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "targetedNode": {"total":47,"passed":47,"failed":0},
+  "dataAuditNode": {"total":1,"passed":1,"failed":0},
+  "freshnessPython": {"total":10,"passed":10,"failed":0},
+  "existingBridge": {"total":343,"passed":335,"todo":8,"skipped":0,"failed":0},
+  "existingPython": {"total":479,"passed":464,"skippedNamedOptional":15,"failures":0,"errors":0},
+  "existingCppCTests": {"total":1,"passed":1,"failed":0},
+  "correctedNativeSmokes": {"complete":18,"analysisUnavailable":0,"actorDecisions":27,"actorComputed":27},
+  "launcherEquivalents": {"platform":"Linux","total":4,"passed":4},
+  "hostedWindowsActualLaunchers": "pending CI",
+  "realBrowser": "not locally verified: local Chromium absent; cloud file protocol prohibited",
+  "completedActorCommanderExample": {"turns":4,"phases":8,"actorComputed":8,"actorFallbacks":0,"htmlBytes":35175,"publicTranscriptSha256":"823429bb45ce23b1f70ffbdf67dd41c8099dc8e0b0fdc793a191b24086a0cc32","scope":"actual generated verified offline game replay"},
+  "sourceReleaseGate": "no claims of esports superiority; separate research branch, prior released trainer unchanged"
+}

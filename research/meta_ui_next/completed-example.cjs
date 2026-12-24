@@ -11,9 +11,9 @@ function playback(frames){
 }
 async function produce(){
  if(process.argv.slice(2).length)throw Error('This example accepts no external source or options.');
- const frames=[];const r=await run(options(['--seed','121','--commander-example','--pace-ms','0']),{onPage:s=>frames.push(s)});
+ const frames=[];const r=await run(options(['--seed','121','--commander-example','--experimental-actor','--pace-ms','0']),{onPage:s=>frames.push(s)});
  if(!r.complete||r.unavailable)throw Error('Complete, independently replayed local game and all assessments required.');
- const file=path.join(path.dirname(r.page),'Commander corrected practice example.html');await atomic(file,playback(frames));
+ const file=path.join(path.dirname(r.page),'Corrected Commander actor practice.html');await atomic(file,playback(frames));
  console.log(file);return {file,result:r,logHash:JSON.parse(fs.readFileSync(r.log)).public_transcript_sha256};
 }
 module.exports={playback,produce};if(require.main===module)produce().catch(e=>{console.error(e.message);process.exitCode=1;});
