@@ -1,6 +1,7 @@
 """Read-only audit of an already closed archive, not a monitor or planner."""
 from collections import Counter
 try:
+    from .completed_hp import CompletedHP
     from .completed_action_windows import ActionWindows
     from .completed_opponent_moves import CompletedOpponentMoves
     from .completed_commander import CommanderReview, PARTNERS
@@ -10,6 +11,7 @@ try:
     from .completed_strategy_evidence import ArchivedStrategy
     from .completed_state_contracts import ClosedStateContracts
 except ImportError:
+    from completed_hp import CompletedHP
     from completed_action_windows import ActionWindows
     from completed_opponent_moves import CompletedOpponentMoves
     from completed_commander import CommanderReview, PARTNERS
@@ -37,9 +39,12 @@ class SessionReview:
         self.opponent_moves = CompletedOpponentMoves(data) if species_names else None
         self.action_windows = ActionWindows(data) if species_names else None
         self.contracts = ClosedStateContracts(data)
+        self.hp = CompletedHP(data) if species_names else None
         self.reentry = Reentry(data) if species_names else None
 
     def feed(self,row):
+        if self.hp:
+            self.hp.feed(row)
         if self.reentry:
             self.reentry.feed(row)
         if self.action_windows:
@@ -153,6 +158,8 @@ class SessionReview:
                    decisions=windows,
                    strategy_evidence=self.strategy.report(),
                    state_contract_warnings=self.contracts.report())
+        if self.hp:
+            out['low_hp_reconstruction'] = self.hp.report()
         if self.reentry:
             out['opponent_reentries'] = self.reentry.rows
         if self.action_windows:

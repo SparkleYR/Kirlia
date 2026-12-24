@@ -6,7 +6,10 @@ const {guess}=require('./bench_public_view.cjs');
 const {publicLines,board}=require('./offline_arena.cjs');
 const id=x=>String(x||'').toLowerCase().replace(/[^a-z0-9]/g,'');
 const slot=x=>/^(p[12][ab]):/.exec(String(x||''))?.[1];
-const condition=x=>/^\d+(?:\/\d+)?(?: [a-z]+)?$/.test(String(x||''));
+// In both pinned Champions engines a positive HP bar floors at 1/100;
+// the only native zero is '0 fnt'. A bare/rounded zero is not a death event.
+const condition=x=>/^(?:0 fnt|[1-9]\d*\/[1-9]\d*[gyr]?(?: [a-z]+)?)$/.test(x);
+const fraction=x=>{const [a,b]=x.split(' ')[0].split('/');return Number(a)/parseInt(b,10);};
 const fields=new Set(['trickroom','magicroom','wonderroom','gravity','watersport','mudsport','fairylock']);
 const terrains=new Set(['grassyterrain','electricterrain','mistyterrain','psychicterrain']);
 const changes=new Set(['skillswap','entrainment','roleplay','simplebeam','worryseed','mummy','lingeringaroma','wanderingspirit','receiver','powerofalchemy','trace']);
@@ -23,12 +26,18 @@ function normalize(lines){
    if(!k||!/^[01]$/.test(what)){issues.push('ambiguous public swap');continue;}
    const j=k.slice(0,2)+'ab'[+what];[alias[k],alias[j]]=[alias[j],alias[k]];[raw[k],raw[j]]=[raw[j],raw[k]];continue;
   }
-  if(k&&['switch','drag','replace'].includes(kind))raw[k]={species:id(what?.split(',')[0]),hp:extra};
+  if(k&&['switch','drag','replace'].includes(kind)){
+   if(!condition(extra))issues.push('unsupported native HP condition');
+   raw[k]={species:id(what?.split(',')[0]),hp:extra};
+  }
   if(k&&['detailschange','-formechange'].includes(kind)&&raw[k])raw[k].species=id(what?.split(',')[0]);
   if(k&&kind==='faint')hp(who,'0 fnt');
   if(['-damage','-heal','-sethp'].includes(kind)){
    const pairs=[];let j=2;
-   while(slot(f[j])&&condition(f[j+1])){pairs.push([f[j],f[j+1]]);hp(f[j],f[j+1]);j+=2;}
+   while(slot(f[j])){
+    if(!condition(f[j+1])){issues.push('unsupported native HP condition');break;}
+    pairs.push([f[j],f[j+1]]);hp(f[j],f[j+1]);j+=2;
+   }
    if(pairs.length>1){for(const pair of pairs)out.push(['',kind,...pair,...f.slice(j)].map(rename).join('|'));continue;}
   }
   out.push(f.map(rename).join('|'));
@@ -37,7 +46,7 @@ function normalize(lines){
 }
 function reduce(dex,lines,seat,ownTeam){
  const own='p'+(seat+1),roster=new Map(ownTeam.map(m=>[id(m.species),m])),slots={},records={p1:{},p2:{}},effects={},sides={p1:{},p2:{}},pairs={},issues=[];
- let turn=0,last=null,foeMega=false;
+ let turn=0,last=null,foeMega=false;const pendingSash=new Set();
  const native=sp=>new Set(Object.values(dex.species.get(sp).abilities||{}).map(id));
  const get=x=>slots[slot(x)],gas=()=>Object.values(slots).some(r=>r?.gas);
  const fresh=(r,entry)=>Object.assign(r,{entry,entryActions:0,slotMutation:false,active:true,boosts:{},volatiles:{},lost:null,suppressed:false,replaced:false,gas:false,embargo:false,guardTurn:null,guardChain:0,last_move:null,actionTurn:null});
@@ -48,11 +57,16 @@ function reduce(dex,lines,seat,ownTeam){
   if(r.replaced)r.lost=null;else if(native(r.species).has(a))r.registeredAbility=a;
  };
  const clearLink=(key,r)=>{const p=pairs[key];if(p&&(p.host===r||p.partner===r))delete pairs[key];};
- const depart=(r,side)=>{if(!r)return;guardHistory.clear(r);r.active=false;r.entry=null;r.entryActions=null;r.last_move=null;r.boosts={};r.volatiles={};r.lost=null;r.gas=false;r.suppressed=false;r.replaced=false;r.ability=r.registeredAbility||null;r.ability_evidence=r.ability?'known registration or prior reveal':null;clearLink(side,r);};
- const health=(r,v)=>{
-  if(!r||!v)return;const [h,status]=v.split(' '),[a,b]=h.split('/').map(Number);
-  if(b>0)r.hp=a/b;else if(a===0)r.hp=0;
-  r.status=status==='fnt'?null:status||null;r.fainted=r.hp===0||status==='fnt';
+ const depart=(r,side)=>{if(!r)return;delete r.sashOne;pendingSash.delete(r);guardHistory.clear(r);r.active=false;r.entry=null;r.entryActions=null;r.last_move=null;r.boosts={};r.volatiles={};r.lost=null;r.gas=false;r.suppressed=false;r.replaced=false;r.ability=r.registeredAbility||null;r.ability_evidence=r.ability?'known registration or prior reveal':null;clearLink(side,r);};
+ const health=(r,v,kind)=>{
+  if(!r)return;
+  const pending=pendingSash.delete(r);delete r.sashOne;
+  if(!condition(v)){issues.push('unsupported native HP condition');return;}
+  r.fainted=v==='0 fnt';r.hp=r.fainted?0:fraction(v);
+  r.status=r.fainted?null:v.split(' ')[1]||null;
+  // 1/100 by itself is an interval. Only an actual, untagged Sash
+  // activation followed by that survivor's damage on this move proves 1 HP.
+  if(pending&&kind==='-damage'&&v.startsWith('1/'))r.sashOne=true;
  };
  const start=(key,name,durations)=>effects[key]={id:name,remaining:durations,ticks:0};
  const tick=()=>{for(const r of [...Object.values(effects),...Object.values(sides.p1),...Object.values(sides.p2)])if(r.remaining)r.ticks++;};
@@ -62,6 +76,7 @@ function reduce(dex,lines,seat,ownTeam){
  };
  for(const line of lines){
   const f=line.split('|'),[,k,who,what,extra,...tail]=f,pos=slot(who),side=pos?.slice(0,2);let r=slots[pos];
+  if(['move','cant','turn','upkeep'].includes(k))pendingSash.clear();
   if(k==='turn'){turn=+who;last=null;continue;}if(k==='upkeep'){
    tick();last=null;
    for(const rec of new Set(Object.values(slots))){
@@ -119,12 +134,13 @@ function reduce(dex,lines,seat,ownTeam){
    if(lock?.turn===turn&&r.actionTurn!==turn)lock.remaining=[3,3];
    r.actionTurn=turn;
   }
-  if(r&&['-damage','-heal','-sethp'].includes(k))health(r,what);
+  if(r&&['-damage','-heal','-sethp'].includes(k))health(r,what,k);
   if(r&&k==='faint'){r.hp=0;r.fainted=true;depart(r,side);}
   if(r&&k==='-status')r.status=what;if(r&&k==='-curestatus')r.status=null;
   if(r&&k==='-mega'){if(side!==own)foeMega=true;if(extra)r.item=id(extra);}
   if(r&&k==='-item'){r.item=id(what);r.lost=null;}
   if(r&&k==='-enditem'){
+   if(r.active&&r.hp===1&&id(what)==='focussash'&&f.length===4)pendingSash.add(r);
    r.item='';const cause=f.slice(4).find(x=>x.startsWith('[from] '));
    const supported=!cause||['fromgem','fromstealeat','frommovefling','frommoveknockoff','frommovecorrosivegas','frommoveincinerate','frommovetrick','frommoveswitcheroo','frommovethief','frommovecovet','fromabilitypickpocket','fromabilitymagician'].includes(id(cause));
    r.lost=supported&&r.active&&!r.suppressed&&!r.replaced&&!gas()?{turn,source:'observed current-entry item loss; Unburden depends on modeled ability'}:null;
@@ -272,6 +288,7 @@ function buildSample({b,i,ownTeam,revision,lines=publicLines(b)}){
    witnessed_slots:r.witnessedSlots??[],copied_slots:!!r.slotMutation&&r.active,
    entry_action_state:!r.active?'inactive':r.entryActions===null?'unknown':r.entryActions===0?'fresh':'spent',
    item_active:r.item===null?null:r.item!==''};
+  if(r.sashOne)x.one_hp_from_sash=true;
   if(r.item!==null)x.item=r.item;if(r.ability&&r.ability_evidence){x.ability=r.ability;x.ability_evidence=r.ability_evidence;}
   if(r.suppressed)x.ability_suppressed=true;if(r.replaced)x.ability_replaced=true;
   const lock=x.volatiles.encore;
@@ -324,6 +341,7 @@ function correctForecast(request,sample){
     if(known.item!==undefined)row.item=known.item;
     if(known.item_active===false)row.item_active=false;
    }
+   if(known.one_hp_from_sash)row.one_hp_from_sash=true;else delete row.one_hp_from_sash;
    // A complete simulator prefix disproves a stale chain on EITHER side.
    for(const k of ['protected_turn','protect_chain'])if(known[k]===undefined)delete row[k];
   }

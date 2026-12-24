@@ -28,11 +28,14 @@ function createPosition(owner,scenario,ledger,index=0){
  }
  const b=base(owner,scenario,input,index);
  try{
-  let refresh=false;
+  let refresh=false,healthChanged=false;
   for(const [n,side] of b.sides.entries())for(const m of side.active){
    if(!m||m.fainted)continue;
    const rec=ledger.pokemon?.[n?'opponent':'own']?.[m.species.id];
    if(!rec)continue;
+   // The public 1/100 bucket can represent multiple integer HP totals.
+   // A witnessed Sash proc removes that uncertainty for this active stint.
+   if(rec.one_hp_from_sash&&m.hp!==1){m.hp=1;healthChanged=true;}
    if(m.volatiles.stall&&rec.protected_turn===ledger.turn-1&&rec.protect_chain>0){
     // The successful turn's residual already consumed one of the two ticks.
     m.volatiles.stall.duration=1;
@@ -56,8 +59,8 @@ function createPosition(owner,scenario,ledger,index=0){
     b.runEvent('DisableMove',m);
     for(const v of m.moveSlots)b.singleEvent('DisableMove',b.dex.getActiveMove(v.id),null,m);
    }
-   b.makeRequest('move');
   }
+  if(refresh||healthChanged)b.makeRequest('move');
   return b;
  }catch(err){b.destroy();throw err;}
 }

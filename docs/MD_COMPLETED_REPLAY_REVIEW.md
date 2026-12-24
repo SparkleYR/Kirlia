@@ -82,3 +82,20 @@ with species names enabled. The JSON field
 These checks abstain on missing corroboration, mirrored species, incomplete
 opposing rosters or interrupted capture. They do not change the archive, rank
 actions, modify the simulator, or learn between games.
+
+### A rounded empty bar is not a witnessed faint
+
+The real-species completed review (`Review completed battles.cmd`) exposes
+`low_hp_reconstruction` when a matching result screen and terminal result are
+present. It distinguishes a visible rounded `≈0% (bar)` from **no HP reading**
+on a named slot with a recorded but unconfirmed KO. At that reading the KO is
+unconfirmed, not disproved. Later evidence in the same turn and uninterrupted
+entry is dated separately: an exact survival banner, named move execution, or
+printed positive percentage. Two independent, closely spaced captures corroborate
+it; a single clean frame stays tentative. A confirmed KO cannot be undone by a
+stale HUD. A displayed percentage is not an exact hit-point count.
+
+When available, the first saved reference's displayed adverse-reply actors are
+listed, not treated as a complete list of simulated replies. No missing choices,
+player inputs, alternative wins, or device fixes are inferred. The recorded
+journal, live state and recommendation availability are not changed.
