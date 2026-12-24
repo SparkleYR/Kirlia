@@ -112,6 +112,7 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0, practice=false
               ['observed activation banner','observed fire power banner'].includes(observed.volatiles[name]?.source) :
               mon.hasAbility('flashfire'))) mon.addVolatile('flashfire',mon);
           if (name==='recharge') name='mustrecharge';
+          if (name==='encore' && practice && hasWitnessedEncore(observed.volatiles[name])) continue;
           if (['taunt','encore','disable','substitute','confusion','leechseed','yawn','protect','mustrecharge'].includes(name)) {
             mon.addVolatile(name,mon);
             const seen=observed.volatiles[name];
@@ -178,10 +179,25 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0, practice=false
   } catch(error) { battle.destroy(); throw error; }
 }
 
+function hasWitnessedEncore(lock) {
+  if (!lock || !lock.move) return false;
+  if (['native-own','spectator-lock'].includes(lock.source)) {
+    const span = lock.remaining;
+    return Array.isArray(span) && span.length===2 && span.every(x=>Number.isInteger(x) && x>=1 && x<=4) && span[0]<=span[1];
+  }
+  return lock.source==='observed text';
+}
+
 function restoreLiveEffects(battle, ledger, index) {
   for (const mon of battle.getAllActive()) {
     const seen = ledger.pokemon?.[SIDES[mon.side.n]]?.[mon.species.id]?.volatiles;
-    const change = seen?.typechange, trap = seen?.partiallytrapped;
+    const change = seen?.typechange, trap = seen?.partiallytrapped, lock = seen?.encore;
+    if (hasWitnessedEncore(lock) && mon.hasMove(lock.move)) {
+      const duration = ['native-own','spectator-lock'].includes(lock.source)
+        ? lock.remaining[index%2]
+        : Math.max(1, Math.min(3, 3 - Math.max(0, (ledger.turn || 1) - (lock.turn || ledger.turn || 1))));
+      mon.volatiles.encore = battle.initEffectState({id:'encore',target:mon,move:lock.move,duration});
+    }
     if (change?.consumed) {
       if (!['protean','libero'].includes(change.ability) || change.ability!==mon.ability ||
           !battle.dex.types.get(change.type).exists || !mon.setType(change.type)) throw Error('Incompatible type change');
@@ -676,6 +692,13 @@ function impact(battle,side,action,table) {
   return jointImpact([damageCells(side,action,table)]);
 }
 
+function canFake(source, target) {
+  return Boolean(source && !source.fainted && !source.volatiles?.commanding &&
+    target && !target.fainted && !target.volatiles?.commanding &&
+    source.activeMoveActions === 0 &&
+    (!target.hasType('Ghost') || source.hasAbility(['scrappy','mindseye']) || target.volatiles?.foresight));
+}
+
 function tacticalPairs(battle,side,legal,table) {
   const pairs=new Map(), cache=new Map();
   const cells=a=>{
@@ -691,15 +714,17 @@ function tacticalPairs(battle,side,legal,table) {
     const wind=actions.find(a=>a.move==='tailwind');
     const pivot=actions.find(a=>a.kind==='switch');
     const hit=actions.find(a=>a.move && a!==fake && battle.dex.moves.get(a.move).category!=='Status');
+    const fakeValid=fake && canFake(battle.sides[side].active[fake.slot],
+      battle.sides[1-side].active.find(m=>m && m.species.id===fake.target));
     let group;
     if (guard && hit && !battle.sides[side].active[guard.slot].volatiles.stall) {
       const coverage=side && table.some(d=>d.side===side && d.actor===hit.actor &&
         d.move===hit.move && d.target===hit.target && d.min>=d.target_hp && d.safe_alternative);
       group='guard '+guard.slot+' '+(hit.target || 'spread')+(coverage?' safe KO':'');
-    } else if (!side && wind && fake) group='wind fake '+fake.target;
+    } else if (!side && wind && fakeValid) group='wind fake '+fake.target;
     else if (!side && wind && pivot) group='wind switch '+pivot.switch_to;
     else if (!side && wind && guard) group='wind guard';
-    else if (!side && fake && hit) group='fake hit '+fake.target;
+    else if (!side && fakeValid && hit) group='fake hit '+fake.target;
     else if (!side && hit && actions.some(a=>a.move==='haze')) group='haze '+(hit.target||'spread');
     else if (!side && pivot && hit) group='pivot '+pivot.slot+' '+pivot.switch_to+' '+(hit.target||'spread');
     else if (!side && actions.every(a=>a.target_side==='foe') && actions[0].target===actions[1].target &&
@@ -723,11 +748,59 @@ function replyWeight(battle,scenario,action,table) {
   return weight;
 }
 
+// Per-target Encore replies (for each active ally with a known valid last move)
+// and per-target Fake Out candidates (Ghost-aware via canFake), paired with
+// partner damage, plus opposing Wide Guard paired with partner damage.
+function supportCoverage(battle, side, legal, table) {
+  const ownSide=battle.sides[side], foeSide=battle.sides[1-side];
+  const best=new Map();
+  const isHit=a=>a.move && a.move!=='fakeout' && a.target_side!=='ally' &&
+    battle.dex.moves.get(a.move).category!=='Status';
+  for (const cmd of legal) {
+    const actions=choiceDetails(battle,side,cmd);
+    if (actions.some(a=>a.target_side==='ally' && battle.dex.moves.get(a.move).category!=='Status')) continue;
+    const score=actions.reduce((sum,a)=>sum+(a.move ? impact(battle,side,a,table) : 0),0);
+    const hasHit=a=>actions.some(other=>other!==a && isHit(other));
+    for (const a of actions) {
+      if (side===1 && a.move==='encore' && a.target_side==='foe' && a.target) {
+        const target=foeSide.active.find(m=>m && !m.fainted && !m.volatiles?.commanding && m.species.id===a.target);
+        if (target?.lastMove && target.hasMove(target.lastMove.id)) {
+          const key=`encore:${a.target}:${hasHit(a) ? 'hit' : 'any'}`;
+          if (!best.has(key) || best.get(key).score<score) best.set(key,{cmd,score});
+        }
+      }
+      if (side===0 && a.move==='fakeout' && a.target_side==='foe' && a.target) {
+        const source=ownSide.active[a.slot];
+        const target=foeSide.active.find(m=>m && !m.fainted && !m.volatiles?.commanding && m.species.id===a.target);
+        if (canFake(source,target) && hasHit(a)) {
+          const key=`fake:${a.target}`;
+          if (!best.has(key) || best.get(key).score<score) best.set(key,{cmd,score});
+        }
+      }
+      if (side===1 && a.move==='wideguard' && hasHit(a)) {
+        const key='wide:hit';
+        if (!best.has(key) || best.get(key).score<score) best.set(key,{cmd,score});
+      }
+    }
+  }
+  const out=[], covered=new Set();
+  for (const [key,entry] of [...best.entries()].sort((a,b)=>b[1].score-a[1].score)) {
+    if (key.startsWith('encore:')) {
+      const target=key.split(':')[1];
+      if (key.endsWith(':any') && best.has(`encore:${target}:hit`)) continue;
+      if (covered.has(target)) continue;
+      covered.add(target);
+    }
+    out.push(entry.cmd);
+  }
+  return out;
+}
+
 // Reserve one valid joint reply per observed team tactic and available Mega.
 // A damage-only ranking can miss Trick Room or Snow Warning + Aurora Veil.
 function compositionReplies(battle, legal, table) {
   const tactics = new Set(['trickroom','tailwind','auroraveil','reflect','lightscreen','followme','ragepowder',
-    'wideguard','quickguard','fakeout','firstimpression']);
+    'wideguard','quickguard','encore','fakeout','firstimpression']);
   const guards = new Set(['quickguard','wideguard']);
   const entry = new Set(['fakeout','firstimpression']);
   const best = new Map();
@@ -867,6 +940,9 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
         for (const cmd of compositionReplies(battle,legal[1],table)) {
           if (!columns.includes(cmd)) columns.push(cmd);
         }
+        for (const cmd of supportCoverage(battle,1,legal[1],table)) {
+          if (!columns.includes(cmd)) columns.push(cmd);
+        }
         const foeMoves = new Set(columns.flatMap(cmd=>choiceDetails(battle,1,cmd).map(a=>a.move)));
         for (const [guard,blocked] of [
           ['quickguard', a=>a.priority>0 && a.target_side==='foe'],
@@ -884,7 +960,10 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
       const responses = columns.map(choice=>({choice,actions:choiceDetails(battle,1,choice)}));
       const commands=new Map(legal[0].map(cmd=>[ownChoiceKey(battle,cmd),cmd]));
       const guards=manual ? guardAlternatives(battle,commands,table) : new Map();
-      const tactics=manual ? tacticalPairs(battle,0,legal[0],table).map(cmd=>ownChoiceKey(battle,cmd)) : [];
+      const tactics=manual ? [...new Set([
+        ...tacticalPairs(battle,0,legal[0],table),
+        ...(practice ? supportCoverage(battle,0,legal[0],table) : []),
+      ])].map(cmd=>ownChoiceKey(battle,cmd)) : [];
       const details=new Map(legal[0].map(cmd=>[ownChoiceKey(battle,cmd),choiceDetails(battle,0,cmd)]));
       screens.push({commands,proposed:rows.map(cmd=>ownChoiceKey(battle,cmd)),columns,guards,tactics,details,guardBypasses});
       all.push({index:scenarioIndex,damage:table,speeds,responses,legal_joint:legal.map(rows=>rows.length),screened_joint:[0,columns.length]});
@@ -1307,4 +1386,4 @@ function checkOpenings(owner, {teams, lineups}) {
   } finally {root.destroy();}
 }
 
-module.exports = {analyzeLive,createPosition,value,liveChoices,ownChoiceKey,sharedFollowups,checkOpenings,jointImpact,replyWeights};
+module.exports = {analyzeLive,createPosition,value,liveChoices,ownChoiceKey,sharedFollowups,checkOpenings,jointImpact,replyWeights,canFake,supportCoverage};

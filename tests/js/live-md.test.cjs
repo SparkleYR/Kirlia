@@ -6,7 +6,7 @@ const {EventEmitter} = require('node:events');
 const {Simulator} = require('../../src/python/kirlia/simulator/bridge.cjs');
 const {LiveWorker} = require('../../src/python/kirlia/simulator/live-worker.cjs');
 const {menu} = require('../../src/python/kirlia/simulator/live-menu.cjs');
-const {createPosition,analyzeLive,value,liveChoices,ownChoiceKey} = require('../../src/python/kirlia/simulator/live-model.cjs');
+const {createPosition,analyzeLive,value,liveChoices,ownChoiceKey,canFake,supportCoverage} = require('../../src/python/kirlia/simulator/live-model.cjs');
 const root = 'out/engine/md-live/upstream';
 const owner = fs.existsSync(root+'/dist/sim/index.js') &&
   new Simulator(root,'gen9championsvgc2026regmd','live-md');
@@ -273,5 +273,67 @@ native('opt-in review accepts only complete lines and identified endgames',()=>{
     const result=reviewBoard(req,'move 1 1, pass',mode);
     assert.equal(result.complete,true,result.reason);
     assert(result.nodes>0);
+  }
+});
+
+native('live support coverage keeps per-target Encore, Ghost-aware Fake Out and Wide Guard',()=>{
+  for (const reverse of [false,true]) {
+    const own=reverse
+      ? [mon('incineroar','intimidate','flareblitz','protect'),mon('rillaboom','grassysurge','fakeout','woodhammer')]
+      : [mon('rillaboom','grassysurge','fakeout','woodhammer'),mon('incineroar','intimidate','flareblitz','protect')];
+    const opponent=[mon('whimsicott','prankster','encore','tailwind','moonblast'),
+      mon('gengarmega','shadowtag','shadowball','sludgebomb')];
+    const ledger={turn:2,pokemon:{
+      own:{rillaboom:{last_move:'woodhammer',active_turns:0},incineroar:{last_move:'protect',active_turns:0}},
+      opponent:{whimsicott:{active_turns:1},gengarmega:{active_turns:1}},
+    }};
+    const model=analyzeLive(owner,{...practice,scenarios:[{own,opponent}],ledger,joint:true,depth:1});
+    const responses=model.scenarios[0].responses;
+    for (const target of ['rillaboom','incineroar']) {
+      assert(responses.some(r=>r.actions.some(a=>a.move==='encore' && a.target===target) &&
+        r.actions.some(a=>a.actor==='gengarmega' && a.move!=='protect')),
+        `missing encore reply targeting ${target} (reverse=${reverse})`);
+    }
+    const b=createPosition(owner,{own,opponent},ledger,0,true);
+    try {
+      const rilla=b.p1.active.find(m=>m.species.id==='rillaboom');
+      const whim=b.p2.active.find(m=>m.species.id==='whimsicott');
+      const gengar=b.p2.active.find(m=>m.species.id==='gengarmega');
+      assert.equal(canFake(rilla,whim),true);
+      assert.equal(canFake(rilla,gengar),false);
+      rilla.activeMoveActions=1;
+      assert.equal(canFake(rilla,whim),false);
+    } finally {b.destroy();}
+  }
+  const scrappyTeam=[mon('kangaskhan','scrappy','fakeout','doubleedge'),mon('incineroar','intimidate','flareblitz','protect')];
+  const ghostFoe=[mon('gengarmega','shadowtag','shadowball'),mon('pelipper','drizzle','wideguard','hurricane')];
+  const b2=createPosition(owner,{own:scrappyTeam,opponent:ghostFoe},{turn:1,pokemon:{
+    own:{kangaskhan:{active_turns:0},incineroar:{active_turns:0}},
+    opponent:{gengarmega:{active_turns:1},pelipper:{active_turns:1}}}},0,true);
+  try {
+    assert.equal(canFake(b2.p1.active[0],b2.p2.active[0]),true);
+    const wide=supportCoverage(b2,1,owner.legal(b2,1),[]);
+    assert(wide.some(c=>c.includes('move 1') && c.includes('move 1')));
+  } finally {b2.destroy();}
+});
+
+native('witnessed Encore restores exact locked move and duration without throwing on OCR text',()=>{
+  const scenario={own:[mon('incineroar','intimidate','protect','flareblitz'),mon('rillaboom','grassysurge','woodhammer')],
+    opponent:[mon('whimsicott','prankster','encore','moonblast')]};
+  for (const encore of [
+    {source:'spectator-lock',move:'protect',remaining:[2,3]},
+    {source:'observed text',move:'protect',turn:2},
+  ]) {
+    const ledger={turn:3,pokemon:{own:{incineroar:{last_move:'protect',volatiles:{encore}}}}};
+    const b=createPosition(owner,scenario,ledger,0,true);
+    try {
+      const incin=b.p1.active[0];
+      assert.equal(incin.volatiles.encore.move,'protect');
+      assert.equal(incin.volatiles.encore.duration,2);
+      const flare=incin.moveSlots.find(m=>m.id==='flareblitz');
+      const prot=incin.moveSlots.find(m=>m.id==='protect');
+      assert.equal(flare.disabled,true);
+      assert.equal(prot.disabled,false);
+    } finally {b.destroy();}
   }
 });

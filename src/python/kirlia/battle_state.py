@@ -410,7 +410,10 @@ class BattleLedger:
                     if name == 'protect' and self.practice_guards:
                         continue
                     if any(phrase in lower for phrase in phrases):
-                        record['volatiles'][name] = {'source': 'observed text', 'turn': self.turn}
+                        entry = {'source': 'observed text', 'turn': self.turn}
+                        if name == 'encore' and record.get('last_move'):
+                            entry['move'] = record['last_move']
+                        record['volatiles'][name] = entry
                 for name, phrase in (('confusion', 'snapped out of'), ('taunt', 'taunt wore off'),
                     ('encore', 'encore ended'), ('disable', 'no longer disabled'), ('substitute', 'substitute faded')):
                     if phrase in lower:
