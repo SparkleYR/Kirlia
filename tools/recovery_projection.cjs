@@ -313,6 +313,11 @@ function correctForecast(request,sample){
     for(const k of ['hp','status','boosts','fainted','confirmed_faint','was_active','last_move','protected_turn','protect_chain','item_active','ability','ability_evidence','ability_suppressed','ability_replaced'])if(known[k]!==undefined&&known[k]!==null)row[k]=structuredClone(known[k]);
     // Unknown occupancy must not inherit the forecaster's optimistic zero.
     row.active_turns=known.active_turns;
+    // A new entry has no last move for Encore/Choice locking even if the
+    // mon demonstrated that move before switching. Retain its moveset.
+    if(known.entry_action_state==='fresh'&&known.last_move==null){
+     row.last_move=null;delete row.last_move_turn;
+    }
     if(known.entry_action_state)row.entry_action_state=known.entry_action_state;
     row.status=known.status??null;
     if(known.volatiles)row.volatiles=structuredClone(known.volatiles);

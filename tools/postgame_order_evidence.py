@@ -8,6 +8,29 @@ from kirlia.advisor import identifier
 import re
 
 
+def _order_field(state):
+    # The menu can precede a Surge switch or same-turn speed control. A
+    # timer ticking down without expiring does not change the order rules.
+    field = state.get('field') or {}
+    sides = state.get('sides') or {}
+    return ((field.get('terrain') or {}).get('id'), bool(field.get('trickroom')),
+            bool((sides.get('own') or {}).get('tailwind')),
+            bool((sides.get('opponent') or {}).get('tailwind')))
+
+
+def _envelopes(rows):
+    # A base and each conditional Mega hypothesis have the same side/actor
+    # key. Do not silently choose the last row as the form that executed.
+    envelopes = {}
+    for row in rows:
+        key = ('own' if row['side']==0 else 'opponent', row['actor'])
+        lo, hi = row['min'], row['max']
+        if key in envelopes:
+            lo, hi = min(lo,envelopes[key][0]), max(hi,envelopes[key][1])
+        envelopes[key] = [lo, hi]
+    return envelopes
+
+
 class OrderReview:
     def __init__(self, data):
         self.data = data
@@ -81,7 +104,7 @@ class OrderReview:
                 break
 
     def feed(self,row):
-        if row['kind'] in ('capture_gap','capture_error'):
+        if row['kind'] in ('capture_gap','capture_error','recognition_error'):
             self.discontinuous=True
             return
         if row['kind'] not in ('engine_observation','event_ocr'):return
@@ -102,9 +125,12 @@ class OrderReview:
                     if d['side']==0:
                         ranges[d['actor'],d['move'],d['target']].append([d['min'],d['max']])
                 eff=bool(bs.get('field',{}).get('trickroom') or any(v.get('tailwind') for v in bs.get('sides',{}).values()))
-                self.board=dict(speeds={('own' if m['side']==0 else 'opponent',m['actor']):[m['min'],m['max']] for m in speeds},
+                self.board=dict(speeds=_envelopes(speeds),order_field=_order_field(bs),
                     priorities=pri,origin=origin,intent={('own',a['actor']):a['move'] for a in plans[0].get('actions',[]) if a.get('move')},
                     order_effect=eff,actions=plans[0].get('actions',[]),ranges=ranges)
+        if (self.board and next_turn==self.turn and 'field' in bs and 'sides' in bs
+                and _order_field(bs)!=self.board['order_field']):
+            self.board['order_effect']=True
         if self.board and 'forms' in bs:
             for base,form in bs['forms'].get('opponent',{}).items():
                 if self.forms.get('opponent',{}).get(base)==form:continue
@@ -124,4 +150,4 @@ class OrderReview:
     def report(self):
         self._finish()
         return dict(audited_turns=self.audited,apparent_order_tensions=self.finished,conditional_form_ranges=self.form_ranges,
-            limits='Uses corroborated OCR and displayed raw speed intervals, not a hidden item/ability, selected input or video proof. No inference across Trick Room/Tailwind.')
+            limits='Uses corroborated OCR and displayed raw speed intervals, not a hidden item/ability, selected input or video proof. Conditional forms retain their full envelope. No ordering claim across observed terrain changes or Trick Room/Tailwind.')

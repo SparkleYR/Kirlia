@@ -4,7 +4,7 @@ const {ClockWatchdog}=require('./clock_watchdog.cjs');
 const {decide}=require('./recovery_decision.cjs');
 const {wrap}=require('./recovery_slot_remap.cjs');
 const {eligible}=require('./practice_winpath_policy.cjs');
-function transport(a,v,health,tele){
+function transport(a,v,health,tele,relevant=()=>true){
  return {
   invalidate(r){a.invalidate(r);v.invalidate(r);},isCurrent(r){return a.isCurrent(r)&&v.isCurrent(r);},
   async decide(args){
@@ -12,7 +12,7 @@ function transport(a,v,health,tele){
    // can retire the verifier only, never this worker or its next-turn answer.
    const out=await a.decide(args);
    const base=out.incumbent?.actions?.[0]?.slate?.[0];
-   if(out.stale||out.timed_out||!out.incumbent?.complete||!eligible(args.request)||!Array.isArray(base))return out;
+   if(out.stale||out.timed_out||!out.incumbent?.complete||!eligible(args.request)||!Array.isArray(base)||!relevant(args.request,base))return out;
    if(!health.available){tele.winpath_exit='verifier parked';return out;}
    const cap=args.options.maxChoose-out.nodes_observed_at_cutoff;
    const cutoff=args.deadlineAt-300;
@@ -40,7 +40,7 @@ function transport(a,v,health,tele){
   }
  };
 }
-async function start(o,verifierModule=require.resolve('./practice_winpath_policy.cjs')){
+async function start(o,verifierModule=require.resolve('./practice_winpath_policy.cjs'),controller='offline-winpath-v1',relevant=()=>true){
  const i=o['bot-side']==='trainer'?0:1,a=new ClockWatchdog({policyModule:require.resolve('./recovery_actor_policy.cjs')}),
   v=new ClockWatchdog({policyModule:verifierModule}),health={available:true};
  const close=()=>Promise.all([a.close(),v.close()]),t=performance.now(),setup={};
@@ -50,9 +50,9 @@ async function start(o,verifierModule=require.resolve('./practice_winpath_policy
  const journal=[],stats={computed:0,fallback:0,refined:0,expired:0,first_ms:[],final_ms:[]};
  return {i,setup,journal,stats,close,async choose(b,registered,revision,turnStart=performance.now(),legal=null){
   legal=legal||require('./recovery_menu.cjs').arenaLegal(require('./strategy_eval.cjs').owner,b,i);
-  const tele={};const z=await decide({b,i,ownTeam:registered[i],revision,watchdog:wrap(transport(a,v,health,tele),b,i,legal,tele),
+  const tele={};const z=await decide({b,i,ownTeam:registered[i],revision,watchdog:wrap(transport(a,v,health,tele,relevant),b,i,legal,tele),
    deadlineMs:3000,budget:480,turnStart,legal,excludeUnsupported:true});
-  const r={...z.record,...tele,controller:'offline-winpath-v1'};
+  const r={...z.record,...tele,controller};
   if(tele.winpath){r.completed_batches=1;r.reason='completed matched win-path comparison';}
   else if(tele.winpath_exit&&!r.generic_fallback)r.reason='retained actor: '+tele.winpath_exit;
   stats[r.generic_fallback?'fallback':'computed']++;if(r.changed_from_actor)stats.refined++;if(r.expired)stats.expired++;

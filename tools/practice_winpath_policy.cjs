@@ -45,7 +45,7 @@ function outcome(root,row,lane,check){
   return !b.ended?null:b.winner===b.p1.name?1:b.winner===b.p2.name?0:.5;
  }finally{b.destroy();}
 }
-function runWithNominees(nominateRows,req,arm,emit=()=>{},opt={}){
+function runWithNominees(nominateRows,req,arm,emit=()=>{},opt={},compare=race){
  const cutoff=performance.now()+Math.max(0,Math.min(opt.remainingMsAtDispatch??3000,opt.softMs??2700)-70);
  if(arm!=='winpath-verify'||!eligible(req)||!req.incumbent?.length)return {complete:false,reason:'outside public endgame scope'};
  const max=opt.maxChoose??480;let n=0,b;
@@ -57,7 +57,7 @@ function runWithNominees(nominateRows,req,arm,emit=()=>{},opt={}){
   check();b=createPosition(owner,req.scenarios[0],req.ledger);
   const pub=privateWorldBoard(b),anchor=menuMap(b.p1,owner.legal(b,0),pub).get(key(req.incumbent));
   if(!anchor)return abstain('unmapped anchor');
-  const rows=nominateRows(b,anchor),r=race(rows,anchor,(row,lane)=>outcome(b,row,lane,check));
+  const rows=nominateRows(b,anchor),r=compare(rows,anchor,(row,lane)=>outcome(b,row,lane,check),b);
   const selected=actions(b.p1,r.best,pub);check();if(!selected)return abstain('unmapped output');
   const {best,...data}=r,update={stage:'winpath-grid',reason:r.exit,nodes:n,complete:true,
    actions:[{slate:[selected],compared_against:req.incumbent}],progress:{...data,rows:rows.length,changed:best!==anchor}};

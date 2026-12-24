@@ -1,0 +1,772 @@
+{
+  "schema": 1,
+  "source": "handmade guards + two archived offline M-D registrations; no phone data",
+  "continuation_seeds": [
+    41479,
+    42509,
+    43117,
+    44449
+  ],
+  "cases": [
+    {
+      "id": "tailwind-expiry",
+      "role": 1,
+      "actor": "move 1 1, move 1 2",
+      "revised": "move 2, move 2",
+      "decision_ms": 263.495312,
+      "actor_ms": 55.52442300000007,
+      "native": 28,
+      "reason": "paired terminal gain",
+      "sensitive": true,
+      "actor_score": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "revised_score": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "scores": {
+        "move 1 1, move 1 2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "move 2, move 2": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "move 1 1, move 2": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "tailwind-expiry",
+      "role": 2,
+      "actor": "move 1, move 1",
+      "revised": "move 1, move 1",
+      "decision_ms": 37.75836500000014,
+      "actor_ms": 27.226504000000205,
+      "native": 2,
+      "reason": "no guard or proven speed-control expiry",
+      "sensitive": false,
+      "actor_score": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "revised_score": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "scores": {
+        "move 1, move 1": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "trick-room-expiry",
+      "role": 1,
+      "actor": "move 1 1, move 1 2",
+      "revised": "move 2, move 2",
+      "decision_ms": 196.88026899999977,
+      "actor_ms": 23.282990000000154,
+      "native": 28,
+      "reason": "paired terminal gain",
+      "sensitive": true,
+      "actor_score": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "revised_score": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "scores": {
+        "move 1 1, move 1 2": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "move 2, move 2": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "move 1 1, move 2": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "trick-room-expiry",
+      "role": 2,
+      "actor": "move 1, move 1",
+      "revised": "move 1, move 1",
+      "decision_ms": 14.331196999999975,
+      "actor_ms": 7.174265000000105,
+      "native": 4,
+      "reason": "no competing row",
+      "sensitive": false,
+      "actor_score": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "revised_score": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "scores": {
+        "move 1, move 1": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "solo-poison-cleanup",
+      "role": 1,
+      "actor": "move 1, pass",
+      "revised": "move 1, pass",
+      "decision_ms": 17.73643200000015,
+      "actor_ms": 13.847710000000006,
+      "native": 2,
+      "reason": "no guard or proven speed-control expiry",
+      "sensitive": false,
+      "actor_score": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "revised_score": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "scores": {
+        "move 1, pass": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "solo-poison-cleanup",
+      "role": 2,
+      "actor": "move 1 1, move 1 1",
+      "revised": "move 1 1, move 1 1",
+      "decision_ms": 33.1088179999997,
+      "actor_ms": 18.009693999999854,
+      "native": 2,
+      "reason": "no guard or proven speed-control expiry",
+      "sensitive": false,
+      "actor_score": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "revised_score": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "scores": {
+        "move 1 1, move 1 1": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "repeat-for-wind",
+      "role": 1,
+      "actor": "move 1, pass",
+      "revised": "move 2, pass",
+      "decision_ms": 363.77729899999986,
+      "actor_ms": 9.840707999999722,
+      "native": 76,
+      "reason": "paired terminal gain",
+      "sensitive": true,
+      "actor_score": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "revised_score": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scores": {
+        "move 1, pass": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "move 2, pass": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "repeat-for-wind",
+      "role": 2,
+      "actor": "move 1 1, move 1 1",
+      "revised": "move 1 1, move 1 1",
+      "decision_ms": 25.117573999999877,
+      "actor_ms": 18.7509629999995,
+      "native": 2,
+      "reason": "no guard or proven speed-control expiry",
+      "sensitive": false,
+      "actor_score": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "revised_score": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "scores": {
+        "move 1 1, move 1 1": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "games": [
+    {
+      "id": "recovery-top-2",
+      "seed": 43661,
+      "bring": "1256",
+      "seat": 0,
+      "arm": "actor",
+      "score": 0,
+      "turns": 6,
+      "hash": "49ac941330193f6aaaf0e18510da497fcad345fd8622b96cf5de0665e8990d76",
+      "ms": 4519.168066,
+      "cpu_ms": 4441.748,
+      "replay": true,
+      "policy": [
+        {
+          "first": 604.0521660000004,
+          "final": 605.7534620000006,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 1
+        },
+        {
+          "first": 128.0854589999999,
+          "final": 128.4309860000003,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 2
+        },
+        {
+          "first": 120.34535799999958,
+          "final": 121.37432499999977,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 3
+        },
+        {
+          "first": 51.12673899999936,
+          "final": 51.574115999999776,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 4
+        },
+        {
+          "first": 76.51962800000001,
+          "final": 77.84112300000015,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 5
+        },
+        {
+          "first": 46.99521199999981,
+          "final": 47.323175999999876,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 6
+        }
+      ]
+    },
+    {
+      "id": "recovery-top-2",
+      "seed": 43661,
+      "bring": "1256",
+      "seat": 0,
+      "arm": "winpath",
+      "score": 0,
+      "turns": 6,
+      "hash": "49ac941330193f6aaaf0e18510da497fcad345fd8622b96cf5de0665e8990d76",
+      "ms": 6534.974193,
+      "cpu_ms": 6061.742,
+      "replay": true,
+      "policy": [
+        {
+          "first": 227.1743119999992,
+          "final": 227.75511000000006,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 1
+        },
+        {
+          "first": 83.02041800000006,
+          "final": 83.17267299999912,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 2
+        },
+        {
+          "first": 55.09059200000047,
+          "final": 55.896240000000034,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 3
+        },
+        {
+          "first": 48.41366900000139,
+          "final": 48.688444000001255,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 4
+        },
+        {
+          "first": 194.9753669999991,
+          "final": 200.25777799999923,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 5
+        },
+        {
+          "first": 23.551261000000522,
+          "final": 23.90461200000027,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 6
+        }
+      ]
+    },
+    {
+      "id": "recovery-top-2",
+      "seed": 43661,
+      "bring": "1256",
+      "seat": 1,
+      "arm": "winpath",
+      "score": 0,
+      "turns": 6,
+      "hash": "81bea551ac0a6d6a8c8780412684538d44c6c2d31773abbf010a53cfc05776dc",
+      "ms": 3561.82682,
+      "cpu_ms": 3492.548,
+      "replay": true,
+      "policy": [
+        {
+          "first": 151.91922700000032,
+          "final": 152.0125220000009,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 1
+        },
+        {
+          "first": 90.85404999999992,
+          "final": 90.94860700000027,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 2
+        },
+        {
+          "first": 41.7738989999998,
+          "final": 42.734637999999904,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 3
+        },
+        {
+          "first": 40.96000300000014,
+          "final": 41.22250399999939,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 4
+        },
+        {
+          "first": 55.508694000000105,
+          "final": 55.98332300000038,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 5
+        },
+        {
+          "first": 29.172104999999647,
+          "final": 29.36218100000042,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 6
+        }
+      ]
+    },
+    {
+      "id": "recovery-top-2",
+      "seed": 43661,
+      "bring": "1256",
+      "seat": 1,
+      "arm": "actor",
+      "score": 0,
+      "turns": 6,
+      "hash": "81bea551ac0a6d6a8c8780412684538d44c6c2d31773abbf010a53cfc05776dc",
+      "ms": 4271.155115000001,
+      "cpu_ms": 4162.112,
+      "replay": true,
+      "policy": [
+        {
+          "first": 295.1540010000026,
+          "final": 295.2744870000024,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 1
+        },
+        {
+          "first": 117.95423300000039,
+          "final": 118.27544499999931,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 2
+        },
+        {
+          "first": 54.40295999999944,
+          "final": 56.202699999998,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 3
+        },
+        {
+          "first": 69.39180200000192,
+          "final": 69.49624700000277,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 4
+        },
+        {
+          "first": 62.83383099999992,
+          "final": 63.34711200000311,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 5
+        },
+        {
+          "first": 19.910604000000603,
+          "final": 20.002066000000923,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 6
+        }
+      ]
+    },
+    {
+      "id": "recovery-top-5",
+      "seed": 51043,
+      "bring": "1423",
+      "seat": 0,
+      "arm": "winpath",
+      "score": 1,
+      "turns": 4,
+      "hash": "75c46539df321924ca4f52391a6a021ed006268f301635bfb43dfd3e1e87cc50",
+      "ms": 4258.9428929999995,
+      "cpu_ms": 4144.432,
+      "replay": true,
+      "policy": [
+        {
+          "first": 228.31798499999786,
+          "final": 228.52854899999875,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 1
+        },
+        {
+          "first": 121.01084900000205,
+          "final": 121.11013499999899,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 2
+        },
+        {
+          "first": 103.84556800000064,
+          "final": 104.26914100000067,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 3
+        },
+        {
+          "first": 47.042482000000746,
+          "final": 48.66843700000027,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 4
+        }
+      ]
+    },
+    {
+      "id": "recovery-top-5",
+      "seed": 51043,
+      "bring": "1423",
+      "seat": 0,
+      "arm": "actor",
+      "score": 1,
+      "turns": 4,
+      "hash": "75c46539df321924ca4f52391a6a021ed006268f301635bfb43dfd3e1e87cc50",
+      "ms": 3226.356557000003,
+      "cpu_ms": 3150.511,
+      "replay": true,
+      "policy": [
+        {
+          "first": 329.3156490000001,
+          "final": 329.43614499999967,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 1
+        },
+        {
+          "first": 91.64249999999811,
+          "final": 91.81736799999999,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 2
+        },
+        {
+          "first": 188.40079799999876,
+          "final": 190.717396,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 3
+        },
+        {
+          "first": 74.02351600000111,
+          "final": 74.30803899999955,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 4
+        }
+      ]
+    },
+    {
+      "id": "recovery-top-5",
+      "seed": 51043,
+      "bring": "1423",
+      "seat": 1,
+      "arm": "actor",
+      "score": 1,
+      "turns": 4,
+      "hash": "c82d9941b90a72b05ff3a2f902f880ab499cf3154c23aa2b8eb094887db48461",
+      "ms": 3201.767976000003,
+      "cpu_ms": 3138.605,
+      "replay": true,
+      "policy": [
+        {
+          "first": 202.86700399999972,
+          "final": 202.98249000000214,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 1
+        },
+        {
+          "first": 117.11999399999695,
+          "final": 117.47583999999915,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 2
+        },
+        {
+          "first": 91.32573100000081,
+          "final": 91.40288599999985,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 3
+        },
+        {
+          "first": 56.67686499999763,
+          "final": 56.86740099999952,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 4
+        }
+      ]
+    },
+    {
+      "id": "recovery-top-5",
+      "seed": 51043,
+      "bring": "1423",
+      "seat": 1,
+      "arm": "winpath",
+      "score": 1,
+      "turns": 4,
+      "hash": "c82d9941b90a72b05ff3a2f902f880ab499cf3154c23aa2b8eb094887db48461",
+      "ms": 4495.910585999998,
+      "cpu_ms": 4384.687,
+      "replay": true,
+      "policy": [
+        {
+          "first": 187.3578570000027,
+          "final": 187.47281199999998,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 1
+        },
+        {
+          "first": 90.14840299999923,
+          "final": 90.5160509999987,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 2
+        },
+        {
+          "first": 101.21544700000231,
+          "final": 101.30874100000074,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 3
+        },
+        {
+          "first": 63.38940900000307,
+          "final": 63.747620000001916,
+          "calls": 2,
+          "fall": false,
+          "expired": false,
+          "changed": false,
+          "turn": 4
+        }
+      ]
+    }
+  ]
+}

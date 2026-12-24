@@ -5,6 +5,7 @@ try:
     from .completed_opponent_moves import CompletedOpponentMoves
     from .completed_commander import CommanderReview, PARTNERS
     from .completed_species_hud import SpeciesHUD
+    from .completed_reentry import Reentry
     from .completed_item_loss import ItemLossEvidence
     from .completed_strategy_evidence import ArchivedStrategy
     from .completed_state_contracts import ClosedStateContracts
@@ -13,6 +14,7 @@ except ImportError:
     from completed_opponent_moves import CompletedOpponentMoves
     from completed_commander import CommanderReview, PARTNERS
     from completed_species_hud import SpeciesHUD
+    from completed_reentry import Reentry
     from completed_item_loss import ItemLossEvidence
     from completed_strategy_evidence import ArchivedStrategy
     from completed_state_contracts import ClosedStateContracts
@@ -35,8 +37,11 @@ class SessionReview:
         self.opponent_moves = CompletedOpponentMoves(data) if species_names else None
         self.action_windows = ActionWindows(data) if species_names else None
         self.contracts = ClosedStateContracts(data)
+        self.reentry = Reentry(data) if species_names else None
 
     def feed(self,row):
+        if self.reentry:
+            self.reentry.feed(row)
         if self.action_windows:
             self.action_windows.feed(row)
         self.commander.feed(row)
@@ -114,6 +119,8 @@ class SessionReview:
         snapshot = view.get('battle_state') or {}
         if ledger.turn != snapshot.get('turn'):
             return changes
+        if self.reentry:
+            self.reentry.apply(ledger)
         for side in ('own','opponent'):
             replace = self.commander.corrected(side,view)
             rec = ledger.mons.get(side,{}).get('dondozo') or {}
@@ -146,6 +153,8 @@ class SessionReview:
                    decisions=windows,
                    strategy_evidence=self.strategy.report(),
                    state_contract_warnings=self.contracts.report())
+        if self.reentry:
+            out['opponent_reentries'] = self.reentry.rows
         if self.action_windows:
             out['action_window_evidence'] = self.action_windows.report()
         if self.opponent_moves:

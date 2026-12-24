@@ -6,7 +6,7 @@ const {owner,sim,rankPairs}=require('./strategy_eval.cjs');
 const {createPosition}=require('./practice_native_position.cjs');
 const {actions,key,menuMap,privateWorldBoard}=require('./recovery_actions.cjs');
 const {nativeLegal}=require('./practice_progress_policy.cjs');
-const {singleProtectMenu,personal}=require('./practice_one_protect.cjs');
+const {personal}=require('../src/python/kirlia/simulator/single-protect.cjs');
 const {advance,follow}=require('./practice_survival_policy.cjs');
 const spreads=new Set(['allAdjacent','allAdjacentFoes']);
 const uniq=xs=>[...new Set(xs.filter(Boolean))];
@@ -19,7 +19,7 @@ function canFake(source,target){
   (!target.hasType('Ghost')||source.hasAbility(['scrappy','mindseye'])||target.volatiles.foresight);
 }
 function menu(b,i){
- const s=b.sides[i],pub=privateWorldBoard(b),legal=i?nativeLegal(b,i):singleProtectMenu(s.activeRequest,nativeLegal(b,i));
+ const s=b.sides[i],pub=privateWorldBoard(b),legal=nativeLegal(b,i);
  const set=new Set(legal),order=uniq([...rankPairs(b,s,'heuristic').map(x=>x.choice).filter(x=>set.has(x)),...legal]);
  return order.map(c=>({c,t:(actions(s,c,pub)||[]).map(a=>{
   const u=s.active[a.slot],v=a.target_side==='foe'?s.foe.active.find(m=>live(m)&&m.species.id===a.target):null,m=b.dex.moves.get(a.move||'');

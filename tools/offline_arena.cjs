@@ -1,7 +1,6 @@
 'use strict';
 // A two-seat native M-D match; never an adapter for an external battle.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const {singleProtectMenu}=require('./practice_one_protect.cjs');
 const {createInterface}=require('node:readline');
 const {arenaLegal,hasRevivalRequest,describeSwitch,describeTarget}=require('./recovery_menu.cjs');
 const {Simulator}=require('../src/python/kirlia/simulator/bridge.cjs');
@@ -38,6 +37,7 @@ node tools/offline_arena.cjs [--team FILE] [--opponent ID] [--seed 0..65535] [--
   --opponent ID     synthetic or reconstructed rated team; see --list (default: rain-1)
   --self-play       play a complete native battle with no prompts
   --actor           use the shipped frozen move actor on a public world (no external weights)
+  --guard-challenger  experimental terminal comparison of guarded and attacking endgame lines
   --survival-challenger  experimental early-turn native survival comparison
   --plan-challenger  experimental offline two-turn tactical plan comparison (no extra weights)
   --actor-first     experimental optional matched reply verification; needs --models and --database
@@ -53,7 +53,7 @@ function parse(args){
  const o={opponent:'rain-1',seed:23},seen=new Set();
  for(let i=0;i<args.length;i++){
   const k=args[i];if(seen.has(k))throw Error('Duplicate option: '+k);seen.add(k);
-  if(['--list','--help','--self-play','--lean','--actor','--actor-first','--plan-challenger','--survival-challenger'].includes(k)){o[k.slice(2)]=true;continue;}
+  if(['--list','--help','--self-play','--lean','--actor','--actor-first','--plan-challenger','--survival-challenger','--guard-challenger'].includes(k)){o[k.slice(2)]=true;continue;}
   if(!['--seed','--team','--opponent','--save','--replay','--models','--database','--opponent-bring','--bot-side'].includes(k))throw Error('Unknown option: '+k);
   const v=args[++i];if(!v||v.startsWith('--'))throw Error('Missing value for '+k);o[k.slice(2)]=v;
  }
@@ -64,8 +64,8 @@ function parse(args){
  if(o['opponent-bring']&&(!/^[1-6]{4}$/.test(o['opponent-bring'])||new Set(o['opponent-bring']).size!==4))throw Error('--opponent-bring requires four distinct slots');
  if(!known(o.opponent))throw Error('Unknown opponent; use --list');
  if(o.replay&&seen.size!==1)throw Error('--replay cannot be combined with match options');
- if([o.lean,o.actor,o['actor-first'],o['plan-challenger'],o['survival-challenger']].filter(Boolean).length>1)throw Error('Choose a single offline policy');
- if(o['bot-side']&&(!o['self-play']||!(o.actor||o['actor-first']||o['plan-challenger']||o['survival-challenger'])||!['trainer','opponent'].includes(o['bot-side'])))throw Error('--bot-side trainer|opponent requires --self-play and an actor mode');
+ if([o.lean,o.actor,o['actor-first'],o['plan-challenger'],o['survival-challenger'],o['guard-challenger']].filter(Boolean).length>1)throw Error('Choose a single offline policy');
+ if(o['bot-side']&&(!o['self-play']||!(o.actor||o['actor-first']||o['plan-challenger']||o['survival-challenger']||o['guard-challenger'])||!['trainer','opponent'].includes(o['bot-side'])))throw Error('--bot-side trainer|opponent requires --self-play and an actor mode');
  const aux=o.lean||o['actor-first'];if(!!aux!==!!(o.models&&o.database)||(!aux&&(o.models||o.database)))throw Error('--lean or --actor-first requires both --models DIR and --database FILE');
  return o;
 }
@@ -210,7 +210,7 @@ async function run(o,{ask=async()=>null,print=()=>{},startModel=null}={}){
  if(o.save&&fs.existsSync(o.save))throw Error('Save path already exists; choose a new file');
  const owner=runtime(),seed=replay?.seed??o.seed,opp=replay?.opponent??o.opponent;
  const own=team(owner,replay?.team??(o.team?read(o.team):require('../src/python/kirlia/resources/md-practice.json').paste));
- const foe=team(owner,opponentTeam(opp)),registered=[own,foe],steps=[],guardOverrides=[];
+ const foe=team(owner,opponentTeam(opp)),registered=[own,foe],steps=[];
  if(replay&&(replay.revision!==owner.runtime.revision||replay.opponent_hash!==digest(foe)))throw Error('Replay simulator or opposing preset differs');
  const b=new owner.sim.Battle({formatid:FORMAT,seed:[525,seed,733,(seed*419)%65536],send(){},
   p1:{name:'Trainer',team:structuredClone(own)},p2:{name:'Kirlia',team:structuredClone(foe)}});
@@ -223,8 +223,8 @@ async function run(o,{ask=async()=>null,print=()=>{},startModel=null}={}){
  }
  try{
   if(o.lean)lean=await require('./offline_arena_lean.cjs').start(o);
-  else if(!replay&&(o.actor||o['actor-first']||o['plan-challenger']||o['survival-challenger']))lean=await (startModel||(o['survival-challenger']?require('./practice_survival_bot.cjs'):o['plan-challenger']?require('./practice_progress_bot.cjs'):o.actor?require('./recovery_slot_remap_bot.cjs'):require('./recovery_actor.cjs')).start)(o);
-  print('M-D local practice | seed '+seed+' | '+opp+(replay?' | saved match':o.lean?' | experimental lean opponent':o['survival-challenger']?' | experimental early survival':o['plan-challenger']?' | experimental two-turn progress challenger':o['actor-first']?' | actor with optional verification':o.actor?' | public actor':' | public-rule opponent'));
+  else if(!replay&&(o.actor||o['actor-first']||o['plan-challenger']||o['survival-challenger']||o['guard-challenger']))lean=await (startModel||(o['guard-challenger']?require('./practice_guard_terminal.cjs'):o['survival-challenger']?require('./practice_survival_bot.cjs'):o['plan-challenger']?require('./practice_progress_bot.cjs'):o.actor?require('./recovery_slot_remap_bot.cjs'):require('./recovery_actor.cjs')).start)(o);
+  print('M-D local practice | seed '+seed+' | '+opp+(replay?' | saved match':o.lean?' | experimental lean opponent':o['guard-challenger']?' | experimental guard/endgame':o['survival-challenger']?' | experimental early survival':o['plan-challenger']?' | experimental two-turn progress challenger':o['actor-first']?' | actor with optional verification':o.actor?' | public actor':' | public-rule opponent'));
   while(!b.ended&&steps.length<MAX_REQUESTS){
    const pub=show(),phase=b.sides.map(s=>s.requestState||''),cmds=[null,null],row=replay?.steps[steps.length];
    if(replay&&!row){if(replay.report.status==='quit'){status='quit';break;}throw Error('Replay ends before terminal result');}
@@ -232,25 +232,14 @@ async function run(o,{ask=async()=>null,print=()=>{},startModel=null}={}){
    for(let i=0;i<2;i++){
     if(!phase[i]){if(row?.commands[i]!=null)throw Error('Recorded action for waiting seat');continue;}
     const turnStart=performance.now(),legal=arenaLegal(owner,b,i);
-    const automatedMove=!replay&&(i===1||o['self-play'])&&phase[i]==='move';
-    const policyMenu=automatedMove?singleProtectMenu(b.sides[i].activeRequest,legal):legal;
     let c;
     if(replay)c=row.commands[i];
     else if(!i&&!o['self-play'])c=await human(b,i,legal,pub,ask,print);
     else if(phase[i]==='teampreview')c=i===1&&o['opponent-bring']?'team '+o['opponent-bring']:previewCmd(b,i,pub);
-    else if(lean&&i===(lean.i??1)&&phase[i]==='move')c=await lean.choose(b,registered,steps.length,turnStart,policyMenu);
-    else c=ruleCmd(b,i,policyMenu,pub);
+    else if(lean&&i===(lean.i??1)&&phase[i]==='move')c=await lean.choose(b,registered,steps.length,turnStart,legal);
+    else c=ruleCmd(b,i,legal,pub);
     if(c===null&&!i&&!replay&&!o['self-play']){status='quit';break;}
     if(!legal.includes(c))throw Error((replay?'Replay':'Policy')+' produced an illegal native command at request '+steps.length);
-    // Legacy planners may return a native choice from their own unfiltered
-    // menu. Use a permitted rule fallback; never silently accept two guards.
-    if(policyMenu!==legal&&!policyMenu.includes(c)){
-     const proposed=c;
-     c=ruleCmd(b,i,policyMenu,pub);
-     if(!policyMenu.includes(c))throw Error('No permitted offline policy fallback');
-     guardOverrides.push({turn:b.turn,revision:steps.length,seat:b.sides[i].id,proposed,submitted:c});
-     print('Turn '+b.turn+' '+b.sides[i].id+': replaced a double Protect proposal with a legal practice fallback.');
-    }
     cmds[i]=c;
    }
    if(status)break;
@@ -263,13 +252,12 @@ async function run(o,{ask=async()=>null,print=()=>{},startModel=null}={}){
   print('Postgame: '+(result.outcome||status)+' | '+result.turns+' turns | '+result.replacements+' replacement requests | fainted: Trainer '+result.fainted.trainer+', Kirlia '+result.fainted.kirlia);
   if(result.opening.trainer.length)print('Opening: '+result.opening.trainer.join(' + ')+' vs '+result.opening.kirlia.join(' + '));
   if(result.faint_events.length)print('Faints: '+result.faint_events.map(e=>'T'+e.turn+' '+e.side+' '+e.display).join('; '));
-  if(lean){const st=lean.stats;print((o.lean?'Lean opponent':o['survival-challenger']?'Survival challenger':o['plan-challenger']?'Progress challenger':o.actor?'Public actor':'Actor-first')+': '+st.computed+' computed / '+st.fallback+' fallback decisions');
+  if(lean){const st=lean.stats;print((o.lean?'Lean opponent':o['guard-challenger']?'Guard/endgame challenger':o['survival-challenger']?'Survival challenger':o['plan-challenger']?'Progress challenger':o.actor?'Public actor':'Actor-first')+': '+st.computed+' computed / '+st.fallback+' fallback decisions');
    if(st.first_ms){const p95=a=>a.length?Math.ceil([...a].sort((a,b)=>a-b)[Math.ceil(.95*a.length)-1])+' ms':'unavailable';
     print('Postgame timing: first valid p95 '+p95(st.first_ms)+', final p95 '+p95(st.final_ms)+'; '+st.refined+' revised; '+st.expired+' expired');}
   }
-  if(guardOverrides.length)print('Practice constraint replacements: '+guardOverrides.length+' double Protect proposal(s); separate from model/deadline fallbacks.');
   if(o.save){const record={version:VERSION,revision:owner.runtime.revision,format:FORMAT,seed,opponent:opp,opponent_hash:digest(foe),team:own,steps,report:result,
-   practice_constraints:{single_protect:{override_count:guardOverrides.length,overrides:guardOverrides}}};
+   practice_constraints:{guard_menu:"native"}};
    if(lean?.journal)record.offline_policy={schema:1,controller:lean.controller??(o['survival-challenger']?'survival-challenger':o['plan-challenger']?'progress-challenger':o['actor-first']?'actor-first':'public-actor'),side:o['bot-side']||'opponent',setup:lean.setup,decisions:lean.journal};
    fs.writeFileSync(o.save,JSON.stringify(record,null,2)+'\n',{flag:'wx',mode:0o600});print('Saved local replay: '+o.save);}
   if(replay)print('Replay verified against the pinned simulator.');

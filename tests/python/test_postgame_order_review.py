@@ -81,3 +81,18 @@ class PostgameOrderTests(unittest.TestCase):
         rows=r.report()['conditional_form_ranges']
         self.assertEqual(len(rows),1);self.assertEqual(rows[0]['displayed_base_range'],[.5,.7])
         self.assertNotIn('post_mega_range',rows[0])
+
+    def test_unresolved_mega_envelopes_are_independent_of_row_order(self):
+        for reverse in (True, False):
+            v = view()
+            v['speed_estimates'][0].update(min=90,max=90)
+            v['speed_estimates'].append(dict(side=0,actor='primarina',conditional_mega='Hypothetical',min=150,max=150))
+            if reverse:v['speed_estimates'].reverse()
+            self.assertFalse(observe(build(v), 'The opposing Goodra used Dragon Pulse!', 'Primarina used Moonblast!'))
+
+    def test_prior_menu_priority_invalid_after_surge_switch(self):
+        v=view();v['battle_state']['field']['terrain']={'id':'grassyterrain','remaining':[3,6]}
+        r=build(v)
+        v['battle_state']['field']['terrain']={'id':'psychicterrain','remaining':[5,8]}
+        r.feed({'kind':'engine_observation','observation':v,'ocr':{'height':100,'lines':[]}})
+        self.assertFalse(observe(r,'The opposing Goodra used Dragon Pulse!','Primarina used Moonblast!'))

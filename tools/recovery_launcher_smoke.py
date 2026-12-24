@@ -1,4 +1,4 @@
-"""Exercise the baseline, optional survival, switch exposure and replay launchers in a fresh GitHub Actions checkout."""
+"""Exercise the baseline, experimental local controllers and replay launchers in a fresh GitHub Actions checkout."""
 import hashlib
 import json
 import os
@@ -15,10 +15,14 @@ def launch(mode):
         name = {"watch": "Watch and save offline practice.cmd",
                 "survival": "Watch early survival practice.cmd",
                 "switch": "Watch switch exposure practice.cmd",
+                "guard": "Watch guard endgame practice.cmd",
+                "reserve": "Watch threat-aware practice.cmd",
                 "replay": "Replay last offline practice.cmd"}[mode]
         command = f'cmd.exe /d /c call "{name}"'
     else:
-        command = (["node", "tools/practice_switch_watch.cjs"] if mode == "switch"
+        command = (["node", "tools/practice_spread_watch.cjs"] if mode == "reserve"
+                   else ["node", "tools/practice_guard_watch.cjs"] if mode == "guard"
+                   else ["node", "tools/practice_switch_watch.cjs"] if mode == "switch"
                    else ["node", "tools/recovery_watch.cjs", mode])
     done = subprocess.run(command, cwd=ROOT, stdin=subprocess.DEVNULL, timeout=180,
                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
@@ -37,7 +41,8 @@ def main():
         raise SystemExit("Refusing to read or replace existing saved practice.")
     saved = {}
     for mode, controller in (("watch", "public-actor"), ("survival", "survival-challenger"),
-                             ("switch", "switch-entry-challenger")):
+                             ("switch", "switch-entry-challenger"), ("guard", "guard-terminal-challenger"),
+                             ("reserve", "public-actor-with-spread-reserve")):
         launch(mode)
         files = set(folder.glob("practice-*.json"))
         new = files - set(saved)
@@ -50,7 +55,7 @@ def main():
             or record.get("offline_policy", {}).get("side") != "trainer"
             or record["offline_policy"].get("controller") != controller
             or not record["offline_policy"].get("decisions")
-            or "single_protect" not in record.get("practice_constraints", {})
+            or record.get("practice_constraints", {}).get("guard_menu") != "native"
             or not record.get("opponent", "").startswith("recovery-top-")
             or record.get("report", {}).get("status") != "complete"):
             raise RuntimeError(f"{mode} did not finish a local practice battle")
