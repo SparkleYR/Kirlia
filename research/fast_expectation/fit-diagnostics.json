@@ -1,0 +1,56 @@
+{
+  "constantLOOGMSE": 0.157109375,
+  "largestPossibleRawPrediction": 0.06243116289315288,
+  "smallestConfidenceThreshold": 0.1,
+  "allThresholdsUnreachable": true,
+  "fitGroups": {
+    "rain-snow-pivot": {
+      "forks": 4,
+      "anchorWins": 2,
+      "bestFixedRootWins": 6,
+      "features": 1
+    },
+    "tailwind-pressure": {
+      "forks": 4,
+      "anchorWins": 5,
+      "bestFixedRootWins": 7,
+      "features": 4
+    },
+    "room-bulky-fire": {
+      "forks": 4,
+      "anchorWins": 4,
+      "bestFixedRootWins": 5,
+      "features": 4
+    },
+    "screen-diverse-offense": {
+      "forks": 4,
+      "anchorWins": 8,
+      "bestFixedRootWins": 8,
+      "features": 2
+    },
+    "snow-rain-pivot": {
+      "forks": 4,
+      "anchorWins": 4,
+      "bestFixedRootWins": 5,
+      "features": 2
+    },
+    "commander-tempo": {
+      "forks": 4,
+      "anchorWins": 8,
+      "bestFixedRootWins": 8,
+      "features": 4
+    }
+  },
+  "actualAnchorWins": 31,
+  "actualHindsightFixedRootWins": 39,
+  "actualRootOutcomes": 48,
+  "resolvedPairCounts": {
+    "3": 7,
+    "4": 27
+  },
+  "identityCoverage": {
+    "{'legalCombinations': 6, 'represented': 2, 'unknownIdentityTail': 0.6666666666666667}": 6,
+    "{'legalCombinations': 3, 'represented': 2, 'unknownIdentityTail': 0.33333333333333337}": 10,
+    "{'legalCombinations': 1, 'represented': 1, 'unknownIdentityTail': 0}": 1
+  }
+}

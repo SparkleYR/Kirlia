@@ -1,0 +1,348 @@
+{
+  "planned": 24,
+  "started": 24,
+  "firstAttemptResolved": 24,
+  "complete": 24,
+  "failures": [],
+  "uniqueNativeVerifiedEvaluations": 34,
+  "stock": {
+    "wins": 16,
+    "draws": 0,
+    "losses": 8
+  },
+  "arms": {
+    "3000": {
+      "wins": 16,
+      "draws": 0,
+      "losses": 8,
+      "score": 16,
+      "stockScore": 16,
+      "pairedDeltaPP": 0,
+      "changed": 0,
+      "changedWinDelta": 0,
+      "positivePairs": 0,
+      "negativePairs": 0,
+      "fallbackReasons": {
+        "deadline-stock-fallback": 13,
+        "worker-stock-fallback": 11
+      },
+      "fallbackFailureMessages": {},
+      "completeScreens": 0,
+      "completeConfirmations": 0,
+      "deadlineFlags": 13,
+      "nearWatchdogFallback": 11,
+      "decisionOverBudget": 13,
+      "returnOverBudget": 24,
+      "anchorComputedMs": {
+        "median": 4.571,
+        "p95": 15.609,
+        "max": 20.396
+      },
+      "decisionMs": {
+        "median": 3000.02,
+        "p95": 3010.328,
+        "max": 3088.23
+      },
+      "returnMsIncludingTeardown": {
+        "median": 3110.401,
+        "p95": 3499.308,
+        "max": 3556.599
+      },
+      "completedRolloutGames": 203,
+      "rootNativeCommandCallsLowerBound": 3498,
+      "focalRosterDeltasPP": {
+        "group-1": 0,
+        "group-2": 0,
+        "group-3": 0,
+        "group-4": 0,
+        "group-5": 0,
+        "group-6": 0
+      },
+      "unorderedMatchupDeltasPP": {
+        "group-1 vs group-2": 0,
+        "group-1 vs group-3": 0,
+        "group-2 vs group-3": 0,
+        "group-2 vs group-4": 0,
+        "group-3 vs group-4": 0,
+        "group-3 vs group-5": 0,
+        "group-4 vs group-5": 0,
+        "group-4 vs group-6": 0,
+        "group-5 vs group-6": 0,
+        "group-1 vs group-5": 0,
+        "group-1 vs group-6": 0,
+        "group-2 vs group-6": 0
+      },
+      "descriptiveRosterBootstrap95PP": [
+        0,
+        0
+      ],
+      "byOpponentArchetype": {
+        "Trick Room": {
+          "n": 4,
+          "winsNew": 0,
+          "winsStock": 0,
+          "changed": 0
+        },
+        "Rain": {
+          "n": 4,
+          "winsNew": 4,
+          "winsStock": 4,
+          "changed": 0
+        },
+        "Sun": {
+          "n": 4,
+          "winsNew": 4,
+          "winsStock": 4,
+          "changed": 0
+        },
+        "Priority/terrain": {
+          "n": 4,
+          "winsNew": 4,
+          "winsStock": 4,
+          "changed": 0
+        },
+        "General": {
+          "n": 4,
+          "winsNew": 2,
+          "winsStock": 2,
+          "changed": 0
+        },
+        "Commander": {
+          "n": 4,
+          "winsNew": 2,
+          "winsStock": 2,
+          "changed": 0
+        }
+      },
+      "changedCells": []
+    },
+    "18000": {
+      "wins": 18,
+      "draws": 0,
+      "losses": 6,
+      "score": 18,
+      "stockScore": 16,
+      "pairedDeltaPP": 8.333333333333332,
+      "changed": 10,
+      "changedWinDelta": 2,
+      "positivePairs": 2,
+      "negativePairs": 0,
+      "fallbackReasons": {
+        "screen-no-robust-gain": 6,
+        "confirmation-complete": 10,
+        "confirmation-no-robust-gain": 8
+      },
+      "fallbackFailureMessages": {},
+      "completeScreens": 24,
+      "completeConfirmations": 18,
+      "deadlineFlags": 0,
+      "nearWatchdogFallback": 0,
+      "decisionOverBudget": 0,
+      "returnOverBudget": 0,
+      "anchorComputedMs": {
+        "median": 5.068,
+        "p95": 28.867,
+        "max": 60.42
+      },
+      "decisionMs": {
+        "median": 6322.981,
+        "p95": 9770.34,
+        "max": 10222.853
+      },
+      "returnMsIncludingTeardown": {
+        "median": 6329.789,
+        "p95": 9834.435,
+        "max": 10316.489
+      },
+      "completedRolloutGames": 768,
+      "rootNativeCommandCallsLowerBound": 12432,
+      "focalRosterDeltasPP": {
+        "group-1": 0,
+        "group-2": 0,
+        "group-3": 0,
+        "group-4": 0,
+        "group-5": 0,
+        "group-6": 50.0
+      },
+      "unorderedMatchupDeltasPP": {
+        "group-1 vs group-2": 0,
+        "group-1 vs group-3": 0,
+        "group-2 vs group-3": 0,
+        "group-2 vs group-4": 0,
+        "group-3 vs group-4": 0,
+        "group-3 vs group-5": 0,
+        "group-4 vs group-5": 0,
+        "group-4 vs group-6": 0,
+        "group-5 vs group-6": 0,
+        "group-1 vs group-5": 0,
+        "group-1 vs group-6": 100,
+        "group-2 vs group-6": 0
+      },
+      "descriptiveRosterBootstrap95PP": [
+        0,
+        25.0
+      ],
+      "byOpponentArchetype": {
+        "Trick Room": {
+          "n": 4,
+          "winsNew": 0,
+          "winsStock": 0,
+          "changed": 2
+        },
+        "Rain": {
+          "n": 4,
+          "winsNew": 4,
+          "winsStock": 4,
+          "changed": 2
+        },
+        "Sun": {
+          "n": 4,
+          "winsNew": 4,
+          "winsStock": 4,
+          "changed": 2
+        },
+        "Priority/terrain": {
+          "n": 4,
+          "winsNew": 4,
+          "winsStock": 4,
+          "changed": 2
+        },
+        "General": {
+          "n": 4,
+          "winsNew": 2,
+          "winsStock": 2,
+          "changed": 0
+        },
+        "Commander": {
+          "n": 4,
+          "winsNew": 4,
+          "winsStock": 2,
+          "changed": 2
+        }
+      },
+      "changedCells": [
+        {
+          "c": {
+            "i": 0,
+            "j": 2,
+            "seedIndex": 1,
+            "swap": false
+          },
+          "anchor": "5613",
+          "new": "3456",
+          "base": 1,
+          "newScore": 1
+        },
+        {
+          "c": {
+            "i": 0,
+            "j": 2,
+            "seedIndex": 1,
+            "swap": true
+          },
+          "anchor": "5613",
+          "new": "3456",
+          "base": 1,
+          "newScore": 1
+        },
+        {
+          "c": {
+            "i": 1,
+            "j": 3,
+            "seedIndex": 1,
+            "swap": false
+          },
+          "anchor": "2356",
+          "new": "2536",
+          "base": 1,
+          "newScore": 1
+        },
+        {
+          "c": {
+            "i": 1,
+            "j": 3,
+            "seedIndex": 1,
+            "swap": true
+          },
+          "anchor": "2356",
+          "new": "2536",
+          "base": 1,
+          "newScore": 1
+        },
+        {
+          "c": {
+            "i": 3,
+            "j": 4,
+            "seedIndex": 0,
+            "swap": false
+          },
+          "anchor": "2356",
+          "new": "1236",
+          "base": 1,
+          "newScore": 1
+        },
+        {
+          "c": {
+            "i": 3,
+            "j": 4,
+            "seedIndex": 0,
+            "swap": true
+          },
+          "anchor": "2356",
+          "new": "1236",
+          "base": 1,
+          "newScore": 1
+        },
+        {
+          "c": {
+            "i": 5,
+            "j": 0,
+            "seedIndex": 0,
+            "swap": false
+          },
+          "anchor": "2534",
+          "new": "1435",
+          "base": 0,
+          "newScore": 1
+        },
+        {
+          "c": {
+            "i": 5,
+            "j": 0,
+            "seedIndex": 0,
+            "swap": true
+          },
+          "anchor": "2534",
+          "new": "1435",
+          "base": 0,
+          "newScore": 1
+        },
+        {
+          "c": {
+            "i": 5,
+            "j": 1,
+            "seedIndex": 1,
+            "swap": false
+          },
+          "anchor": "2456",
+          "new": "5623",
+          "base": 0,
+          "newScore": 0
+        },
+        {
+          "c": {
+            "i": 5,
+            "j": 1,
+            "seedIndex": 1,
+            "swap": true
+          },
+          "anchor": "2456",
+          "new": "5623",
+          "base": 0,
+          "newScore": 0
+        }
+      ]
+    }
+  },
+  "uncertaintyWarning": "Descriptive cluster resampling of focal roster, not independent event or confidence claim; the same rosters recur across both roles, six focal rosters in only three events. Same-plan arms share exact native replay, no replicated independence."
+}

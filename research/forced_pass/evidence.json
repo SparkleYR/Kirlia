@@ -1,0 +1,53 @@
+{
+  "affected": 6,
+  "affectedSeats": [
+    0,
+    1
+  ],
+  "executedTrueOrders": 12,
+  "executedSourceWorldOrders": 12,
+  "sourceAbstentions": {
+    "insufficient compatible public member mass": 2,
+    "no legal source-linked item/form combination": 1
+  },
+  "simultaneousGateRetained": 18,
+  "otherPacketsIdentical": 14,
+  "examples": [
+    {
+      "seat": 0,
+      "species": "heatran",
+      "orders": 2,
+      "sourceWorldOrderChecks": 0
+    },
+    {
+      "seat": 1,
+      "species": "heatran",
+      "orders": 2,
+      "sourceWorldOrderChecks": 0
+    },
+    {
+      "seat": 0,
+      "species": "primarina",
+      "orders": 2,
+      "sourceWorldOrderChecks": 0
+    },
+    {
+      "seat": 1,
+      "species": "primarina",
+      "orders": 2,
+      "sourceWorldOrderChecks": 4
+    },
+    {
+      "seat": 0,
+      "species": "primarina",
+      "orders": 2,
+      "sourceWorldOrderChecks": 4
+    },
+    {
+      "seat": 1,
+      "species": "primarina",
+      "orders": 2,
+      "sourceWorldOrderChecks": 4
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "schema": "kirlia.md.ranked-gap-summary.v1",
+  "speciesAudited": 44,
+  "failures": [],
+  "ranksMatched": 44,
+  "coverage": {
+    "move": {
+      "reported": 440,
+      "covered": 409,
+      "absent": 31,
+      "gapExamplesWithPositiveDisplayedShare": 28
+    },
+    "held_item": {
+      "reported": 440,
+      "covered": 229,
+      "absent": 211,
+      "gapExamplesWithPositiveDisplayedShare": 111
+    },
+    "stat_alignment": {
+      "reported": 440,
+      "covered": 214,
+      "absent": 226,
+      "gapExamplesWithPositiveDisplayedShare": 124
+    },
+    "ability": {
+      "reported": 95,
+      "covered": 72,
+      "absent": 23,
+      "gapExamplesWithPositiveDisplayedShare": 22
+    }
+  },
+  "statPoints": {
+    "rows": 440,
+    "valid": 440,
+    "invalid": 0,
+    "speciesWithMultipleSpeedValues": 40,
+    "speciesWithReportedZeroSpeedPoints": 31,
+    "speciesWithReported32SpeedPoints": 35
+  },
+  "megaForms": {
+    "displayedMappedStoneRows": 23,
+    "mappedStoneRowsPresentInJointPrior": 23,
+    "mappedStoneRowsAbsentInJointPrior": 0
+  },
+  "nativeWitnessStatuses": {
+    "single-field legal witness": 491
+  },
+  "topMissingPositiveExamples": [
+    {
+      "species": "Regice",
+      "category": "held_item",
+      "name": "Leftovers",
+      "rank": 4,
+      "reportedPercent": 8.6,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Armarouge",
+      "category": "move",
+      "name": "Scorching Sands",
+      "rank": 10,
+      "reportedPercent": 7.6,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Gengar",
+      "category": "held_item",
+      "name": "Focus Sash",
+      "rank": 2,
+      "reportedPercent": 7.5,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Grimmsnarl",
+      "category": "move",
+      "name": "Scary Face",
+      "rank": 6,
+      "reportedPercent": 7.5,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Latias",
+      "category": "move",
+      "name": "Stored Power",
+      "rank": 10,
+      "reportedPercent": 7.3,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Gengar",
+      "category": "move",
+      "name": "Sludge Wave",
+      "rank": 8,
+      "reportedPercent": 6.2,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Glimmora",
+      "category": "held_item",
+      "name": "Shuca Berry",
+      "rank": 5,
+      "reportedPercent": 5.8,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Glimmora",
+      "category": "move",
+      "name": "Toxic Spikes",
+      "rank": 6,
+      "reportedPercent": 5.7,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Staraptor",
+      "category": "move",
+      "name": "U-turn",
+      "rank": 8,
+      "reportedPercent": 5.5,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Staraptor",
+      "category": "held_item",
+      "name": "Choice Scarf",
+      "rank": 2,
+      "reportedPercent": 5.1,
+      "mechanicalStatus": "single-field legal witness",
+      "mechanism": "speed multiplier while active"
+    },
+    {
+      "species": "Tyranitar",
+      "category": "move",
+      "name": "Earthquake",
+      "rank": 8,
+      "reportedPercent": 4.9,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Glimmora",
+      "category": "move",
+      "name": "Sludge Wave",
+      "rank": 7,
+      "reportedPercent": 4.7,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Salamence",
+      "category": "move",
+      "name": "Heat Wave",
+      "rank": 9,
+      "reportedPercent": 4.1,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Pelipper",
+      "category": "move",
+      "name": "Rain Dance",
+      "rank": 10,
+      "reportedPercent": 4.0,
+      "mechanicalStatus": "single-field legal witness"
+    },
+    {
+      "species": "Excadrill",
+      "category": "move",
+      "name": "Megahorn",
+      "rank": 6,
+      "reportedPercent": 3.6,
+      "mechanicalStatus": "single-field legal witness"
+    }
+  ],
+  "unknowns": "Coverage counts reported top-list labels, including rounded 0.0% rows, never player/battle frequencies. Positive-gap example count is a lower bound because only first three missing rows per category store numeric values. Speed-point lists and independent stat marginals do not supply full joint builds."
+}

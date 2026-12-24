@@ -1,0 +1,82 @@
+{
+  "full": [],
+  "package": "0.3.0",
+  "format": "gen9championsvgc2026regmd",
+  "native_reference": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "cases": [
+    {
+      "case": "z-v-mega-speed",
+      "expectation": "match",
+      "state_diffs": [],
+      "summary_fields_identical": true,
+      "selected_event_lines_identical": true,
+      "first_diff": null,
+      "native_line": null,
+      "pikapro_line": null,
+      "native_lines": 15,
+      "pikapro_lines": 15
+    },
+    {
+      "case": "z-v-commander-spread",
+      "expectation": "match",
+      "state_diffs": [],
+      "summary_fields_identical": true,
+      "selected_event_lines_identical": true,
+      "first_diff": null,
+      "native_line": null,
+      "pikapro_line": null,
+      "native_lines": 20,
+      "pikapro_lines": 20
+    },
+    {
+      "case": "commander-single-target-hyper-voice",
+      "expectation": "match",
+      "state_diffs": [],
+      "summary_fields_identical": true,
+      "selected_event_lines_identical": true,
+      "first_diff": null,
+      "native_line": null,
+      "pikapro_line": null,
+      "native_lines": 19,
+      "pikapro_lines": 19
+    },
+    {
+      "case": "flash-fire-through-mega",
+      "expectation": "match",
+      "state_diffs": [],
+      "summary_fields_identical": true,
+      "selected_event_lines_identical": true,
+      "first_diff": null,
+      "native_line": null,
+      "pikapro_line": null,
+      "native_lines": 20,
+      "pikapro_lines": 20
+    },
+    {
+      "case": "pin-drift-flash-fire-skill-swap",
+      "expectation": "known pin divergence",
+      "state_diffs": [
+        {
+          "seat": 1,
+          "species": "Salamence",
+          "fields": {
+            "hp": [
+              101,
+              124
+            ]
+          }
+        }
+      ],
+      "summary_fields_identical": false,
+      "selected_event_lines_identical": false,
+      "first_diff": 16,
+      "native_line": "|-damage|p2b: Salamence|58/100",
+      "pikapro_line": "|-damage|p2b: Salamence|72/100",
+      "native_lines": 18,
+      "pikapro_lines": 18
+    }
+  ],
+  "pikapro_ms": 13.224979993538,
+  "native_ms": 1413.149796,
+  "loops": 100
+}

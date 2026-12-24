@@ -1,0 +1,15 @@
+{
+ "schema":"kirlia.public-order.development.v2",
+ "native":"362d3972f02ecc7a1cf69de7d4415e37754202df",
+ "test_dates":["2026-12-16","2026-12-13"],
+ "cal_dates":["2026-12-12","2026-12-10"],
+ "train_before":"2026-12-10",
+ "seeds":[32071,44701],
+ "own_orders":["2514","6351"],
+ "opp_orders":["1236","2451"],
+ "seats":[0,1],
+ "turns":[1,2,3,4,5],
+ "limit":160,
+ "selection":"Independent development panel from earlier date cohorts than first study; no old test event, no old six-roster adjacent/account/exact-copy reuse. Drop test/cal account and unordered exact joint-six from train; strict species-six split too. All training chronologically older than calibration/test. Two highest legal distinct-account eligible test rows per event, frozen without scores. Both seeds/orders/seats and all available prefixes. All native simulations only, no historical player moves.",
+ "gates":"No true unknown set input. Independently capture native pending action queue snapshots in scoring oracle only, compare exact move-priority/speed at selection for every extracted cross-side pair. Measure no true known set or actual simulated SP eliminated, number of prefixes with actual same-priority compatible candidate narrowing, posterior NLL/Brier/90%-category coverage, UNKNOWN and event-level leave-one-out range versus old model. Distinguish extracted pairs from certified same-priority observations. No promotion if false removal/queue mismatch or no generalization."
+}

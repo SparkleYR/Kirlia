@@ -1,0 +1,118 @@
+{
+  "host": "AMD EPYC 7763 64-Core Processor",
+  "node": "v24.24.0",
+  "pin": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "events": [
+    {
+      "id": "rain-pivot",
+      "turns": 4,
+      "pairedStart": true,
+      "pairedLate": true,
+      "transcript": "77e53e5b649a7e95cfb7e6c9369751d346a60506d1df910613db520e3dac63e2"
+    },
+    {
+      "id": "sun-control",
+      "turns": 7,
+      "pairedStart": true,
+      "pairedLate": true,
+      "transcript": "c04713ee3f5cbdab3fb3c64ba530c4486e4df3c197c5f9a29a62822d503202b3"
+    },
+    {
+      "id": "sand-pressure",
+      "turns": 7,
+      "pairedStart": true,
+      "pairedLate": true,
+      "transcript": "dd9de87a9ec8b57d3631f42dbf082f9a8602baa259f73e4068d5fe74726cb871"
+    },
+    {
+      "id": "screen-setup",
+      "turns": 5,
+      "pairedStart": true,
+      "pairedLate": true,
+      "transcript": "88e69fd3214f9e8fae3c4638c6797c5167febea456c3866763c6b91aef67ba2b"
+    },
+    {
+      "id": "speed-tailwind",
+      "turns": 10,
+      "pairedStart": true,
+      "pairedLate": true,
+      "transcript": "5a0cc2fd81ff2f078a44fd254b0458d27c9c43a84efa7f988d5846a1e8e704d3"
+    },
+    {
+      "id": "snow-pressure",
+      "turns": 4,
+      "pairedStart": true,
+      "pairedLate": true,
+      "transcript": "09490de4c3cc7bb806b78e3ecfa12cbe9958cd09a4cec4b316f46fc6dacb8d05"
+    },
+    {
+      "id": "hard-room",
+      "turns": 8,
+      "pairedStart": true,
+      "pairedLate": true,
+      "transcript": "35009dad2c6f8868e11e734b9c5225623c7a364634e141629cc9f438602329ce"
+    },
+    {
+      "id": "commander-rain",
+      "turns": 7,
+      "pairedStart": true,
+      "pairedLate": true,
+      "transcript": "d1f465e6529c1718c4a228d7f3bda94625e75d23244e9e285983dcc5364f1fbe"
+    }
+  ],
+  "decisions": {
+    "n": 420,
+    "oldMedian": 9.159673000000112,
+    "oldP95": 30.23601199999939,
+    "fastMedian": 4.903646999999182,
+    "fastP95": 15.864999999999782,
+    "oldTotalMs": 4760.798819999979,
+    "fastTotalMs": 2467.204726000037,
+    "oldProbes": 23316,
+    "fastProbes": 603,
+    "direct": 324,
+    "fallback": 96,
+    "exceptions": [
+      {
+        "label": "Revival Blessing exceptional menu",
+        "error": "No legal joint choices generated for p1 (switch)"
+      },
+      {
+        "label": "Revival Blessing exceptional menu",
+        "error": "No legal joint choices generated for p1 (switch)"
+      },
+      {
+        "label": "Revival Blessing exceptional menu",
+        "error": "No legal joint choices generated for p1 (switch)"
+      }
+    ]
+  },
+  "moveOnly": {
+    "n": 324,
+    "oldMedian": 10.363516999999774,
+    "oldP95": 35.47777899999983,
+    "fastMedian": 5.499649999997928,
+    "fastP95": 16.911911000000146,
+    "oldTotalMs": 4520.089754999995,
+    "fastTotalMs": 2209.8613750000295,
+    "oldProbes": 23037,
+    "fastProbes": 324,
+    "direct": 324,
+    "fallback": 0,
+    "exceptions": []
+  },
+  "pairedRollouts": {
+    "n": 16,
+    "oldMedian": 220.2809019999986,
+    "oldP95": 635.4043959999999,
+    "fastMedian": 143.96290399999998,
+    "fastP95": 331.85892799999965,
+    "oldTotalMs": 4115.590391000002,
+    "fastTotalMs": 2678.6679449999947,
+    "oldProbes": 0,
+    "fastProbes": 0,
+    "direct": 216,
+    "fallback": 49,
+    "exceptions": []
+  }
+}

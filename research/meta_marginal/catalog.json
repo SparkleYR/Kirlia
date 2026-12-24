@@ -1,0 +1,2213 @@
+{
+  "schema": "kirlia.md.ranked-marginal-extension.v1",
+  "date": "2026-12-23",
+  "upstreamPopulation": "pokemon-champions-in-game-ranked-doubles-M9",
+  "attribution": "Battle data provided by Pokémon Champions Battle Data (https://championsbattledata.com/), unofficial.",
+  "sourceStudySha256": "3cadc250283944f6d63bc2067fcc6fa33412a17c9d5db526c92e6a2da2a897e9",
+  "nativeAuditSha256": "3a7a19943350c9cecd9824a603ac2600f38e4856c7d75f0d060e69f8b9d89b45",
+  "priorSha256": "e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55",
+  "selection": "Strictly positive displayed missing field with native single-field witness; selected material mechanism, at most five/species, at most three/category; no joint build or field weight.",
+  "eligible": 103,
+  "selected": 99,
+  "species": {
+    "rillaboom": {
+      "species": "Rillaboom",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Rillaboom.csv",
+      "sourceSha256": "c3dbdaa9c6b07a0b5aee37fb504763c5f7f512af24003da634b48c179a28ff9e",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Terrain Extender",
+          "id": "terrainextender",
+          "reportedPercent": 0.2,
+          "rank": 10,
+          "tier": 100,
+          "conditional": {
+            "kind": "duration",
+            "conditions": [
+              {
+                "field": "grassyterrain",
+                "ordinary": 5,
+                "ifItemActiveAtCreation": 8
+              },
+              {
+                "field": "psychicterrain",
+                "ordinary": 5,
+                "ifItemActiveAtCreation": 8
+              },
+              {
+                "field": "electricterrain",
+                "ordinary": 5,
+                "ifItemActiveAtCreation": 8
+              },
+              {
+                "field": "mistyterrain",
+                "ordinary": 5,
+                "ifItemActiveAtCreation": 8
+              }
+            ],
+            "condition": "If the holder is the relevant setter and this item was active when the effect was created; not the actual remaining timer."
+          }
+        }
+      ]
+    },
+    "sneasler": {
+      "species": "Sneasler",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Sneasler.csv",
+      "sourceSha256": "12dcf8bdbb03371a8672518886f9da3afa55b935c63654386dbde6b8cb1d1e51",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "stat_alignment",
+          "label": "Brave",
+          "id": "brave",
+          "reportedPercent": 0.8,
+          "rank": 3,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Sneasler": {
+                "min": 126,
+                "max": 154,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "whimsicott": {
+      "species": "Whimsicott",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Whimsicott.csv",
+      "sourceSha256": "f5bb04c56887d4ed2bd2e729836311e2770eb76a40a84a9eef34781c7afc922a",
+      "eligible": 2,
+      "facts": [
+        {
+          "field": "ability",
+          "label": "Chlorophyll",
+          "id": "chlorophyll",
+          "reportedPercent": 1,
+          "rank": 2,
+          "tier": 85,
+          "conditional": {
+            "kind": "ability-condition",
+            "condition": "When active in qualifying sun, Chlorophyll can boost Speed."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Quiet",
+          "id": "quiet",
+          "reportedPercent": 0.7,
+          "rank": 5,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Whimsicott": {
+                "min": 122,
+                "max": 151,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "primarina": {
+      "species": "Primarina",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Primarina.csv",
+      "sourceSha256": "04dc2ba9b948e697a6bb2610c9770d58c937d13556e47b0140e80ffce9415695",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Quick Claw",
+          "id": "quickclaw",
+          "reportedPercent": 0.4,
+          "rank": 10,
+          "tier": 94,
+          "conditional": {
+            "kind": "fractional-order",
+            "condition": "An active Quick Claw can sometimes change order within the same priority bracket; not extra Speed and not a guaranteed activation."
+          }
+        }
+      ]
+    },
+    "regidrago": {
+      "species": "Regidrago",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Regidrago.csv",
+      "sourceSha256": "0d2dcd0eac46bc5164c016dda5e25788fbbfb9d892835caa0e49af77da4e4f2b",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Quick Claw",
+          "id": "quickclaw",
+          "reportedPercent": 0.3,
+          "rank": 7,
+          "tier": 94,
+          "conditional": {
+            "kind": "fractional-order",
+            "condition": "An active Quick Claw can sometimes change order within the same priority bracket; not extra Speed and not a guaranteed activation."
+          }
+        }
+      ]
+    },
+    "regieleki": {
+      "species": "Regieleki",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Regieleki.csv",
+      "sourceSha256": "996f7b8ebc847348e953712bfb06e50a30c8660d7b8e8282c0f8ad78dbd9c30e",
+      "eligible": 2,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Shuca Berry",
+          "id": "shucaberry",
+          "reportedPercent": 0.3,
+          "rank": 10,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "An active unconsumed Shuca Berry can reduce qualifying super-effective Ground damage."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Hasty",
+          "id": "hasty",
+          "reportedPercent": 0.5,
+          "rank": 6,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Regieleki": {
+                "min": 242,
+                "max": 277,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "basculegion": {
+      "species": "Basculegion",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Basculegion.csv",
+      "sourceSha256": "11be5cd3f8befc3ceaeaeb0cd6dd5bcad08034b29177fd6385267a733b53399d",
+      "eligible": 2,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Quick Claw",
+          "id": "quickclaw",
+          "reportedPercent": 0.3,
+          "rank": 10,
+          "tier": 94,
+          "conditional": {
+            "kind": "fractional-order",
+            "condition": "An active Quick Claw can sometimes change order within the same priority bracket; not extra Speed and not a guaranteed activation."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Brave",
+          "id": "brave",
+          "reportedPercent": 0.8,
+          "rank": 3,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Basculegion": {
+                "min": 88,
+                "max": 117,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "raichu": {
+      "species": "Raichu",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Raichu.csv",
+      "sourceSha256": "1773966931d4fd01488685d132598700e1ff2a6916f666cda0655cf18ab67626",
+      "eligible": 2,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Focus Sash",
+          "id": "focussash",
+          "reportedPercent": 1.3,
+          "rank": 3,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "At full HP with active Focus Sash, a single otherwise lethal qualifying hit can leave 1 HP; later hits or other effects can still KO."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Air Balloon",
+          "id": "airballoon",
+          "reportedPercent": 0.2,
+          "rank": 5,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "An active Air Balloon can grant Ground immunity until popped; gravity and other mechanics can change grounding."
+          }
+        }
+      ]
+    },
+    "garchomp": {
+      "species": "Garchomp",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Garchomp.csv",
+      "sourceSha256": "c736386da134a8476576eed66f009b6493537a1d7eb6b9e0d4ae9de2293a69e0",
+      "eligible": 3,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Rocky Helmet",
+          "id": "rockyhelmet",
+          "reportedPercent": 2.7,
+          "rank": 6,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "An eligible contact hit into an active Rocky Helmet can damage the attacker."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Focus Sash",
+          "id": "focussash",
+          "reportedPercent": 1.3,
+          "rank": 9,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "At full HP with active Focus Sash, a single otherwise lethal qualifying hit can leave 1 HP; later hits or other effects can still KO."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Brave",
+          "id": "brave",
+          "reportedPercent": 0.7,
+          "rank": 5,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Garchomp": {
+                "min": 109,
+                "max": 138,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Garchomp-Mega": {
+                "min": 100,
+                "max": 129,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Garchomp-Mega-Z": {
+                "min": 153,
+                "max": 182,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "froslass": {
+      "species": "Froslass",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Froslass.csv",
+      "sourceSha256": "bce75f985ba92bad2e67e805bbddd1039e76abb23c1df6b08a1790e686762090",
+      "eligible": 2,
+      "facts": [
+        {
+          "field": "move",
+          "label": "Rain Dance",
+          "id": "raindance",
+          "reportedPercent": 0.8,
+          "rank": 10,
+          "tier": 90,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Water",
+            "moveCategory": "Status",
+            "basePriority": 0,
+            "targetPattern": "all",
+            "weather": "RainDance",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Focus Sash",
+          "id": "focussash",
+          "reportedPercent": 0.1,
+          "rank": 2,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "At full HP with active Focus Sash, a single otherwise lethal qualifying hit can leave 1 HP; later hits or other effects can still KO."
+          }
+        }
+      ]
+    },
+    "charizard": {
+      "species": "Charizard",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Charizard.csv",
+      "sourceSha256": "6ddfdc6839eda338bdf03f063f6dad51692ef029d5c86b6fda0251f54f30e022",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 0.1,
+          "rank": 5,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Charizard",
+            "multiplier": 1.5,
+            "range": {
+              "min": 162,
+              "max": 250,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        }
+      ]
+    },
+    "farigiraf": {
+      "species": "Farigiraf",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Farigiraf.csv",
+      "sourceSha256": "5b9f258153532f62ab54c5865f684f007c8d0b4fd85a7dfcb02decb416c6c60e",
+      "eligible": 4,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 0.8,
+          "rank": 9,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Farigiraf",
+            "multiplier": 1.5,
+            "range": {
+              "min": 108,
+              "max": 184,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Focus Sash",
+          "id": "focussash",
+          "reportedPercent": 2.2,
+          "rank": 4,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "At full HP with active Focus Sash, a single otherwise lethal qualifying hit can leave 1 HP; later hits or other effects can still KO."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Rocky Helmet",
+          "id": "rockyhelmet",
+          "reportedPercent": 0.9,
+          "rank": 8,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "An eligible contact hit into an active Rocky Helmet can damage the attacker."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Timid",
+          "id": "timid",
+          "reportedPercent": 1.3,
+          "rank": 7,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Farigiraf": {
+                "min": 88,
+                "max": 123,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "indeedeef": {
+      "species": "Indeedee-F",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Indeedee-F.csv",
+      "sourceSha256": "20a4a8ef8b86a652e281ed11643ef914e66ca26c4a6e931dbb5f1de39837b6e6",
+      "eligible": 4,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Terrain Extender",
+          "id": "terrainextender",
+          "reportedPercent": 3.1,
+          "rank": 5,
+          "tier": 100,
+          "conditional": {
+            "kind": "duration",
+            "conditions": [
+              {
+                "field": "grassyterrain",
+                "ordinary": 5,
+                "ifItemActiveAtCreation": 8
+              },
+              {
+                "field": "psychicterrain",
+                "ordinary": 5,
+                "ifItemActiveAtCreation": 8
+              },
+              {
+                "field": "electricterrain",
+                "ordinary": 5,
+                "ifItemActiveAtCreation": 8
+              },
+              {
+                "field": "mistyterrain",
+                "ordinary": 5,
+                "ifItemActiveAtCreation": 8
+              }
+            ],
+            "condition": "If the holder is the relevant setter and this item was active when the effect was created; not the actual remaining timer."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Eject Button",
+          "id": "ejectbutton",
+          "reportedPercent": 2,
+          "rank": 6,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "A qualifying damaging move can trigger a switch via active Eject Button if switching is possible."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Focus Sash",
+          "id": "focussash",
+          "reportedPercent": 1.9,
+          "rank": 7,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "At full HP with active Focus Sash, a single otherwise lethal qualifying hit can leave 1 HP; later hits or other effects can still KO."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Quiet",
+          "id": "quiet",
+          "reportedPercent": 1.6,
+          "rank": 6,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Indeedee-F": {
+                "min": 94,
+                "max": 123,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "kingambit": {
+      "species": "Kingambit",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Kingambit.csv",
+      "sourceSha256": "033c9114d87b191b2dee073545db480b440d5ed7c3b05d35ad9c45defc056de0",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "stat_alignment",
+          "label": "Jolly",
+          "id": "jolly",
+          "reportedPercent": 0.5,
+          "rank": 4,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Kingambit": {
+                "min": 77,
+                "max": 112,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "staraptor": {
+      "species": "Staraptor",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Staraptor.csv",
+      "sourceSha256": "001fbfc63191cbc3ad0f1c8d67539142292e1a132a466a3500509d6817d9e6c0",
+      "eligible": 6,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 5.1,
+          "rank": 2,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Staraptor",
+            "multiplier": 1.5,
+            "range": {
+              "min": 162,
+              "max": 250,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Iron Ball",
+          "id": "ironball",
+          "reportedPercent": 0.2,
+          "rank": 3,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Staraptor",
+            "multiplier": 0.5,
+            "range": {
+              "min": 54,
+              "max": 83,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "ability",
+          "label": "Reckless",
+          "id": "reckless",
+          "reportedPercent": 2.5,
+          "rank": 2,
+          "tier": 85,
+          "conditional": {
+            "kind": "ability-condition",
+            "condition": "Active Reckless can boost qualifying recoil/crash attack power; not all moves."
+          }
+        },
+        {
+          "field": "move",
+          "label": "U-turn",
+          "id": "uturn",
+          "reportedPercent": 5.5,
+          "rank": 8,
+          "tier": 82,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Bug",
+            "moveCategory": "Physical",
+            "basePriority": 0,
+            "targetPattern": "normal",
+            "switchEffect": true,
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Brave",
+          "id": "brave",
+          "reportedPercent": 0.6,
+          "rank": 4,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Staraptor": {
+                "min": 108,
+                "max": 136,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Staraptor-Mega": {
+                "min": 117,
+                "max": 145,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "salamence": {
+      "species": "Salamence",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Salamence.csv",
+      "sourceSha256": "15bbd3f4595f021d1c4fc155cfa4457d2dfe77d1486379af4097aa4fcb6d23b5",
+      "eligible": 4,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 0.2,
+          "rank": 4,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Salamence",
+            "multiplier": 1.5,
+            "range": {
+              "min": 162,
+              "max": 250,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "ability",
+          "label": "Moxie",
+          "id": "moxie",
+          "reportedPercent": 0.8,
+          "rank": 2,
+          "tier": 85,
+          "conditional": {
+            "kind": "ability-condition",
+            "condition": "A qualifying knockout by its attack can increase Attack with active Moxie."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Focus Sash",
+          "id": "focussash",
+          "reportedPercent": 0.3,
+          "rank": 3,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "At full HP with active Focus Sash, a single otherwise lethal qualifying hit can leave 1 HP; later hits or other effects can still KO."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Heat Wave",
+          "id": "heatwave",
+          "reportedPercent": 4.1,
+          "rank": 9,
+          "tier": 64,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Fire",
+            "moveCategory": "Special",
+            "basePriority": 0,
+            "targetPattern": "allAdjacentFoes",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        }
+      ]
+    },
+    "gholdengo": {
+      "species": "Gholdengo",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Gholdengo.csv",
+      "sourceSha256": "bdb0e003149384b0271136440361543d2c9bd704f27dd6c49246f3b52df959ac",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Air Balloon",
+          "id": "airballoon",
+          "reportedPercent": 0.8,
+          "rank": 8,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "An active Air Balloon can grant Ground immunity until popped; gravity and other mechanics can change grounding."
+          }
+        }
+      ]
+    },
+    "pelipper": {
+      "species": "Pelipper",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Pelipper.csv",
+      "sourceSha256": "5919e1eb781504934acc59db6347da9ba0add98ad313e67317d9d1ac1d833432",
+      "eligible": 3,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Quick Claw",
+          "id": "quickclaw",
+          "reportedPercent": 1.1,
+          "rank": 6,
+          "tier": 94,
+          "conditional": {
+            "kind": "fractional-order",
+            "condition": "An active Quick Claw can sometimes change order within the same priority bracket; not extra Speed and not a guaranteed activation."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Rain Dance",
+          "id": "raindance",
+          "reportedPercent": 4,
+          "rank": 10,
+          "tier": 90,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Water",
+            "moveCategory": "Status",
+            "basePriority": 0,
+            "targetPattern": "all",
+            "weather": "RainDance",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Sassy",
+          "id": "sassy",
+          "reportedPercent": 0.5,
+          "rank": 7,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Pelipper": {
+                "min": 76,
+                "max": 105,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "archaludon": {
+      "species": "Archaludon",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Archaludon.csv",
+      "sourceSha256": "feafb850249aeaba8e495c6720f98b07343daf3974a005bf5be3a2a02aeddb57",
+      "eligible": 2,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 1,
+          "rank": 5,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Archaludon",
+            "multiplier": 1.5,
+            "range": {
+              "min": 141,
+              "max": 225,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Sassy",
+          "id": "sassy",
+          "reportedPercent": 1,
+          "rank": 6,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Archaludon": {
+                "min": 94,
+                "max": 123,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "ninetalesalola": {
+      "species": "Ninetales-Alola",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Ninetales-Alola.csv",
+      "sourceSha256": "162c466674f4279af8fbc87777cfd0e610378ea8ebb3ceef0349314e6e3d7756",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Icy Rock",
+          "id": "icyrock",
+          "reportedPercent": 0.8,
+          "rank": 7,
+          "tier": 100,
+          "conditional": {
+            "kind": "duration",
+            "conditions": [
+              {
+                "field": "snowscape",
+                "ordinary": 5,
+                "ifItemActiveAtCreation": 8
+              }
+            ],
+            "condition": "If the holder is the relevant setter and this item was active when the effect was created; not the actual remaining timer."
+          }
+        }
+      ]
+    },
+    "golisopod": {
+      "species": "Golisopod",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Golisopod.csv",
+      "sourceSha256": "c6f306f23553d7b9d431b74ae4ff8619b7738940e6c7876ef5abade58864213f",
+      "eligible": 2,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Quick Claw",
+          "id": "quickclaw",
+          "reportedPercent": 0.1,
+          "rank": 8,
+          "tier": 94,
+          "conditional": {
+            "kind": "fractional-order",
+            "condition": "An active Quick Claw can sometimes change order within the same priority bracket; not extra Speed and not a guaranteed activation."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Sassy",
+          "id": "sassy",
+          "reportedPercent": 1.2,
+          "rank": 4,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Golisopod": {
+                "min": 54,
+                "max": 82,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Golisopod-Mega": {
+                "min": 54,
+                "max": 82,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "tyranitar": {
+      "species": "Tyranitar",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Tyranitar.csv",
+      "sourceSha256": "dc6d7f7a7897c09b3e79fef5547d07fd4221e5cf60f7fb4871a477f2573d2ecb",
+      "eligible": 5,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 1.9,
+          "rank": 5,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Tyranitar",
+            "multiplier": 1.5,
+            "range": {
+              "min": 108,
+              "max": 186,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "ability",
+          "label": "Unnerve",
+          "id": "unnerve",
+          "reportedPercent": 1.4,
+          "rank": 2,
+          "tier": 85,
+          "conditional": {
+            "kind": "ability-condition",
+            "condition": "Active Unnerve can prevent opposing Berries from being eaten."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Relaxed",
+          "id": "relaxed",
+          "reportedPercent": 0.5,
+          "rank": 6,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Tyranitar": {
+                "min": 72,
+                "max": 101,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Tyranitar-Mega": {
+                "min": 81,
+                "max": 110,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Earthquake",
+          "id": "earthquake",
+          "reportedPercent": 4.9,
+          "rank": 8,
+          "tier": 64,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Ground",
+            "moveCategory": "Physical",
+            "basePriority": 0,
+            "targetPattern": "allAdjacent",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Fire Punch",
+          "id": "firepunch",
+          "reportedPercent": 3,
+          "rank": 10,
+          "tier": 64,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Fire",
+            "moveCategory": "Physical",
+            "basePriority": 0,
+            "targetPattern": "normal",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        }
+      ]
+    },
+    "metagross": {
+      "species": "Metagross",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Metagross.csv",
+      "sourceSha256": "d0fa584da08a85b8ec9ad39038b6c76fa31f82c1e7f5537e15844cf611b624a3",
+      "eligible": 2,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 0.4,
+          "rank": 7,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Metagross",
+            "multiplier": 1.5,
+            "range": {
+              "min": 121,
+              "max": 201,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Brave",
+          "id": "brave",
+          "reportedPercent": 1.5,
+          "rank": 3,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Metagross": {
+                "min": 81,
+                "max": 109,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Metagross-Mega": {
+                "min": 117,
+                "max": 145,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "sinistcha": {
+      "species": "Sinistcha",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Sinistcha.csv",
+      "sourceSha256": "cd2ac3dbcd9d09b7f0d187f565c0ead95df1f8ba349bc2e2a532af22e769f132",
+      "eligible": 4,
+      "facts": [
+        {
+          "field": "ability",
+          "label": "Heatproof",
+          "id": "heatproof",
+          "reportedPercent": 2.7,
+          "rank": 2,
+          "tier": 85,
+          "conditional": {
+            "kind": "ability-condition",
+            "condition": "Active Heatproof can reduce qualifying Fire damage; exact damage depends on the move and field."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Psych Up",
+          "id": "psychup",
+          "reportedPercent": 2.6,
+          "rank": 8,
+          "tier": 78,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Normal",
+            "moveCategory": "Status",
+            "basePriority": 0,
+            "targetPattern": "normal",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Calm Mind",
+          "id": "calmmind",
+          "reportedPercent": 1.3,
+          "rank": 10,
+          "tier": 78,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Psychic",
+            "moveCategory": "Status",
+            "basePriority": 0,
+            "targetPattern": "self",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Eject Button",
+          "id": "ejectbutton",
+          "reportedPercent": 2.3,
+          "rank": 9,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "A qualifying damaging move can trigger a switch via active Eject Button if switching is possible."
+          }
+        }
+      ]
+    },
+    "dondozo": {
+      "species": "Dondozo",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Dondozo.csv",
+      "sourceSha256": "ef62e70ec8fcdffc1fee618f3ddd3d00af116ca3815239208c76def0fdd3bc92",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Rocky Helmet",
+          "id": "rockyhelmet",
+          "reportedPercent": 1.1,
+          "rank": 6,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "An eligible contact hit into an active Rocky Helmet can damage the attacker."
+          }
+        }
+      ]
+    },
+    "sylveon": {
+      "species": "Sylveon",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Sylveon.csv",
+      "sourceSha256": "4acd5c672230967ca3854f00151681640ec8f209360c96397bc1732594fc5ff4",
+      "eligible": 3,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 0.8,
+          "rank": 8,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Sylveon",
+            "multiplier": 1.5,
+            "range": {
+              "min": 108,
+              "max": 184,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Quick Claw",
+          "id": "quickclaw",
+          "reportedPercent": 1.4,
+          "rank": 7,
+          "tier": 94,
+          "conditional": {
+            "kind": "fractional-order",
+            "condition": "An active Quick Claw can sometimes change order within the same priority bracket; not extra Speed and not a guaranteed activation."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Relaxed",
+          "id": "relaxed",
+          "reportedPercent": 0.6,
+          "rank": 6,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Sylveon": {
+                "min": 72,
+                "max": 100,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "floetteeternal": {
+      "species": "Floette-Eternal",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Floette-Eternal.csv",
+      "sourceSha256": "4cd7d80e04aff1ffc14d334d1abff8cce24d9c41e6b3ec14109c8bfa19743545",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 0.6,
+          "rank": 2,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Floette-Eternal",
+            "multiplier": 1.5,
+            "range": {
+              "min": 150,
+              "max": 237,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        }
+      ]
+    },
+    "armarouge": {
+      "species": "Armarouge",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Armarouge.csv",
+      "sourceSha256": "09275d9a1408253375dffc7c7e1e56a0c463222e750c940114d676b80d03475c",
+      "eligible": 2,
+      "facts": [
+        {
+          "field": "stat_alignment",
+          "label": "Sassy",
+          "id": "sassy",
+          "reportedPercent": 0.5,
+          "rank": 6,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Armarouge": {
+                "min": 85,
+                "max": 114,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Scorching Sands",
+          "id": "scorchingsands",
+          "reportedPercent": 7.6,
+          "rank": 10,
+          "tier": 64,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Ground",
+            "moveCategory": "Special",
+            "basePriority": 0,
+            "targetPattern": "normal",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        }
+      ]
+    },
+    "tatsugiri": {
+      "species": "Tatsugiri",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Tatsugiri.csv",
+      "sourceSha256": "d46c85daac01aa8b5deba7b6975dcb9c409b7b8a637910eff38d95a7a76f8787",
+      "eligible": 2,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Quick Claw",
+          "id": "quickclaw",
+          "reportedPercent": 0.2,
+          "rank": 10,
+          "tier": 94,
+          "conditional": {
+            "kind": "fractional-order",
+            "condition": "An active Quick Claw can sometimes change order within the same priority bracket; not extra Speed and not a guaranteed activation."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Hasty",
+          "id": "hasty",
+          "reportedPercent": 1.9,
+          "rank": 3,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Tatsugiri": {
+                "min": 112,
+                "max": 147,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Tatsugiri-Curly-Mega": {
+                "min": 123,
+                "max": 158,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Tatsugiri-Droopy-Mega": {
+                "min": 123,
+                "max": 158,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Tatsugiri-Stretchy-Mega": {
+                "min": 123,
+                "max": 158,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "milotic": {
+      "species": "Milotic",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Milotic.csv",
+      "sourceSha256": "2c64c05a6e8bd21f8f4078f97f576af3181a171c86f6a7b2cdbd33f8d9a59dbd",
+      "eligible": 4,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 1.3,
+          "rank": 7,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Milotic",
+            "multiplier": 1.5,
+            "range": {
+              "min": 135,
+              "max": 219,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Quiet",
+          "id": "quiet",
+          "reportedPercent": 2.3,
+          "rank": 5,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Milotic": {
+                "min": 90,
+                "max": 119,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Relaxed",
+          "id": "relaxed",
+          "reportedPercent": 1.1,
+          "rank": 6,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Milotic": {
+                "min": 90,
+                "max": 119,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Sassy",
+          "id": "sassy",
+          "reportedPercent": 1,
+          "rank": 7,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Milotic": {
+                "min": 90,
+                "max": 119,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "latias": {
+      "species": "Latias",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Latias.csv",
+      "sourceSha256": "37ef4342899d518b2a5afbdfc818bdf88f75d272e38c9e7975985b208170dc03",
+      "eligible": 2,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Focus Sash",
+          "id": "focussash",
+          "reportedPercent": 1.3,
+          "rank": 9,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "At full HP with active Focus Sash, a single otherwise lethal qualifying hit can leave 1 HP; later hits or other effects can still KO."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Stored Power",
+          "id": "storedpower",
+          "reportedPercent": 7.3,
+          "rank": 10,
+          "tier": 64,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Psychic",
+            "moveCategory": "Special",
+            "basePriority": 0,
+            "targetPattern": "normal",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        }
+      ]
+    },
+    "excadrill": {
+      "species": "Excadrill",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Excadrill.csv",
+      "sourceSha256": "e72e3d05eea6e0544d3d39423c4bb462571eeeb08e558d1cf2356f025c96b003",
+      "eligible": 4,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 1.4,
+          "rank": 5,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Excadrill",
+            "multiplier": 1.5,
+            "range": {
+              "min": 145,
+              "max": 231,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Iron Ball",
+          "id": "ironball",
+          "reportedPercent": 0.2,
+          "rank": 9,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Excadrill",
+            "multiplier": 0.5,
+            "range": {
+              "min": 48,
+              "max": 77,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Brave",
+          "id": "brave",
+          "reportedPercent": 0.6,
+          "rank": 3,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Excadrill": {
+                "min": 97,
+                "max": 126,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Excadrill-Mega": {
+                "min": 110,
+                "max": 139,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Megahorn",
+          "id": "megahorn",
+          "reportedPercent": 3.6,
+          "rank": 6,
+          "tier": 64,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Bug",
+            "moveCategory": "Physical",
+            "basePriority": 0,
+            "targetPattern": "normal",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        }
+      ]
+    },
+    "grimmsnarl": {
+      "species": "Grimmsnarl",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Grimmsnarl.csv",
+      "sourceSha256": "7fbecc1f26dcfaa8706090e8cdf65d0d75b5784bc1e3dec01358e97ce772ddf6",
+      "eligible": 7,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Iron Ball",
+          "id": "ironball",
+          "reportedPercent": 0.5,
+          "rank": 9,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Grimmsnarl",
+            "multiplier": 0.5,
+            "range": {
+              "min": 36,
+              "max": 61,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Scary Face",
+          "id": "scaryface",
+          "reportedPercent": 7.5,
+          "rank": 6,
+          "tier": 92,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Normal",
+            "moveCategory": "Status",
+            "basePriority": 0,
+            "targetPattern": "normal",
+            "speedStageChangeIfApplied": -2,
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        },
+        {
+          "field": "ability",
+          "label": "Pickpocket",
+          "id": "pickpocket",
+          "reportedPercent": 0.6,
+          "rank": 3,
+          "tier": 85,
+          "conditional": {
+            "kind": "ability-condition",
+            "condition": "Qualifying contact with active Pickpocket can lead to held-item transfer; not guaranteed."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Taunt",
+          "id": "taunt",
+          "reportedPercent": 3.4,
+          "rank": 10,
+          "tier": 78,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Dark",
+            "moveCategory": "Status",
+            "basePriority": 0,
+            "targetPattern": "normal",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Brave",
+          "id": "brave",
+          "reportedPercent": 2.3,
+          "rank": 5,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Grimmsnarl": {
+                "min": 72,
+                "max": 100,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "gardevoir": {
+      "species": "Gardevoir",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Gardevoir.csv",
+      "sourceSha256": "c144d69be0871b1ea9a7d14c4fefb0d3d832c157b93dbe07d5d2a1b37cc036b6",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 1.4,
+          "rank": 2,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Gardevoir",
+            "multiplier": 1.5,
+            "range": {
+              "min": 135,
+              "max": 217,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        }
+      ]
+    },
+    "gengar": {
+      "species": "Gengar",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Gengar.csv",
+      "sourceSha256": "bd5cdf5bb7f20fda979604243890ed062170f8df2044cecf34aa67c9021f5217",
+      "eligible": 5,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 0.7,
+          "rank": 3,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Gengar",
+            "multiplier": 1.5,
+            "range": {
+              "min": 175,
+              "max": 267,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Quick Claw",
+          "id": "quickclaw",
+          "reportedPercent": 0.1,
+          "rank": 10,
+          "tier": 94,
+          "conditional": {
+            "kind": "fractional-order",
+            "condition": "An active Quick Claw can sometimes change order within the same priority bracket; not extra Speed and not a guaranteed activation."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Focus Sash",
+          "id": "focussash",
+          "reportedPercent": 7.5,
+          "rank": 2,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "At full HP with active Focus Sash, a single otherwise lethal qualifying hit can leave 1 HP; later hits or other effects can still KO."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Quiet",
+          "id": "quiet",
+          "reportedPercent": 0.6,
+          "rank": 5,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Gengar": {
+                "min": 117,
+                "max": 145,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Gengar-Mega": {
+                "min": 135,
+                "max": 163,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Sludge Wave",
+          "id": "sludgewave",
+          "reportedPercent": 6.2,
+          "rank": 8,
+          "tier": 64,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Poison",
+            "moveCategory": "Special",
+            "basePriority": 0,
+            "targetPattern": "allAdjacent",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        }
+      ]
+    },
+    "glimmora": {
+      "species": "Glimmora",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Glimmora.csv",
+      "sourceSha256": "cfbc2da40faf9632c2ee42949e6ea5174745f8cd027737a5a35c79a35a3a59df",
+      "eligible": 6,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Choice Scarf",
+          "id": "choicescarf",
+          "reportedPercent": 0.6,
+          "rank": 8,
+          "tier": 95,
+          "conditional": {
+            "kind": "intrinsic-speed-item",
+            "form": "Glimmora",
+            "multiplier": 1.5,
+            "range": {
+              "min": 142,
+              "max": 226,
+              "speedPointEnvelope": [
+                0,
+                32
+              ]
+            },
+            "condition": "Unboosted level-50 current base form, unknown legal nature and Speed points, item active, no other Speed modifiers. Not current field order."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Toxic Spikes",
+          "id": "toxicspikes",
+          "reportedPercent": 5.7,
+          "rank": 6,
+          "tier": 78,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Poison",
+            "moveCategory": "Status",
+            "basePriority": 0,
+            "targetPattern": "foeSide",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Shuca Berry",
+          "id": "shucaberry",
+          "reportedPercent": 5.8,
+          "rank": 5,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "An active unconsumed Shuca Berry can reduce qualifying super-effective Ground damage."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Air Balloon",
+          "id": "airballoon",
+          "reportedPercent": 1.8,
+          "rank": 6,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "An active Air Balloon can grant Ground immunity until popped; gravity and other mechanics can change grounding."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Quiet",
+          "id": "quiet",
+          "reportedPercent": 0.5,
+          "rank": 5,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Glimmora": {
+                "min": 95,
+                "max": 124,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Glimmora-Mega": {
+                "min": 108,
+                "max": 137,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "regice": {
+      "species": "Regice",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Regice.csv",
+      "sourceSha256": "966899a0beba3d124fba84f781983bbc36e33eda12853f442b056a8e8d53cf0a",
+      "eligible": 2,
+      "facts": [
+        {
+          "field": "stat_alignment",
+          "label": "Quiet",
+          "id": "quiet",
+          "reportedPercent": 3.7,
+          "rank": 3,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Regice": {
+                "min": 63,
+                "max": 91,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Relaxed",
+          "id": "relaxed",
+          "reportedPercent": 1,
+          "rank": 5,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Regice": {
+                "min": 63,
+                "max": 91,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "talonflame": {
+      "species": "Talonflame",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Talonflame.csv",
+      "sourceSha256": "2b08fb528a9b663c1769ef34912c4d66b96723a7438ec3706524c2474364eb0f",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "stat_alignment",
+          "label": "Hasty",
+          "id": "hasty",
+          "reportedPercent": 1.1,
+          "rank": 6,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Talonflame": {
+                "min": 160,
+                "max": 195,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    },
+    "camerupt": {
+      "species": "Camerupt",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Camerupt.csv",
+      "sourceSha256": "1610f831e8ecc109a7f533e0e430e74b6e4049dfc0219f2ce366e760b663c544",
+      "eligible": 4,
+      "facts": [
+        {
+          "field": "held_item",
+          "label": "Quick Claw",
+          "id": "quickclaw",
+          "reportedPercent": 0.1,
+          "rank": 5,
+          "tier": 94,
+          "conditional": {
+            "kind": "fractional-order",
+            "condition": "An active Quick Claw can sometimes change order within the same priority bracket; not extra Speed and not a guaranteed activation."
+          }
+        },
+        {
+          "field": "held_item",
+          "label": "Focus Sash",
+          "id": "focussash",
+          "reportedPercent": 0.1,
+          "rank": 4,
+          "tier": 76,
+          "conditional": {
+            "kind": "item-interaction",
+            "condition": "At full HP with active Focus Sash, a single otherwise lethal qualifying hit can leave 1 HP; later hits or other effects can still KO."
+          }
+        },
+        {
+          "field": "stat_alignment",
+          "label": "Brave",
+          "id": "brave",
+          "reportedPercent": 0.5,
+          "rank": 3,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Camerupt": {
+                "min": 54,
+                "max": 82,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Camerupt-Mega": {
+                "min": 36,
+                "max": 64,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        },
+        {
+          "field": "move",
+          "label": "Flamethrower",
+          "id": "flamethrower",
+          "reportedPercent": 3.5,
+          "rank": 6,
+          "tier": 64,
+          "conditional": {
+            "kind": "move-property",
+            "type": "Fire",
+            "moveCategory": "Special",
+            "basePriority": 0,
+            "targetPattern": "normal",
+            "condition": "Properties of the move if known and legally selected. Actual priority, target, execution, effect and damage depend on board, locks, ability, item and later actions."
+          }
+        }
+      ]
+    },
+    "venusaur": {
+      "species": "Venusaur",
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Venusaur.csv",
+      "sourceSha256": "b45ba046d079c087d2356ed0ea68a603e3015081149c7016ebd6f52cdf8fdf0d",
+      "eligible": 1,
+      "facts": [
+        {
+          "field": "stat_alignment",
+          "label": "Quiet",
+          "id": "quiet",
+          "reportedPercent": 4.4,
+          "rank": 5,
+          "tier": 74,
+          "conditional": {
+            "kind": "intrinsic-speed-nature",
+            "rangeByForm": {
+              "Venusaur": {
+                "min": 90,
+                "max": 118,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              },
+              "Venusaur-Mega": {
+                "min": 90,
+                "max": 118,
+                "speedPointEnvelope": [
+                  0,
+                  32
+                ]
+              }
+            },
+            "condition": "Unboosted level-50 Speed given this one nature with unknown legal Speed points; item/ability/field state unspecified."
+          }
+        }
+      ]
+    }
+  }
+}

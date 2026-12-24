@@ -1,0 +1,1101 @@
+{
+  "games": 64,
+  "prefixes": 290,
+  "inputSha": {
+    "prior": "e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55",
+    "registrations": "1267faacc31813bf410e3dd68e1def796ec56d05b3eded8886ffd4bbcac981d3",
+    "protocol": "2afcf602bf65f90dea575f7fe9a46225f10aa844109a1dad7ff37a4e1f6679ee",
+    "orderModel": "a12512c20885c5c6938a79539564f87158c3e6cbf351c0ada9eab46bfd03b0b6",
+    "batch": "4d04f112df063f78f50cf34540445ae6bf17616f9a196e05b8d8a18ec099a0f1"
+  },
+  "campaigns": {
+    "jointCopyPurged": {
+      "train": 756,
+      "cal": 126,
+      "test": 337,
+      "removed": {
+        "train": 296,
+        "cal": 30,
+        "test": 4
+      },
+      "oldPanelOverlap": 0,
+      "calibration": {
+        "wholeUnknown": 0.8,
+        "memberUnknown": 0.3498828868394086,
+        "events": [
+          [
+            "6aeb39360c463890f304b1c9",
+            {
+              "team": 0,
+              "nt": 44,
+              "member": 204,
+              "nm": 264
+            }
+          ],
+          [
+            "6b171d6613afd1a6745463e2",
+            {
+              "team": 0,
+              "nt": 46,
+              "member": 206,
+              "nm": 276
+            }
+          ],
+          [
+            "6b175cf213afd1a6745467a2",
+            {
+              "team": 0,
+              "nt": 36,
+              "member": 158,
+              "nm": 216
+            }
+          ]
+        ]
+      },
+      "summary": {
+        "reveals": {
+          "prefixes": 290,
+          "memberLabels": 1740,
+          "nll": 2.048738086998815,
+          "brier": 0.8207808271679863,
+          "credible90": 0.9482758620689655,
+          "unknown": 0.3969872677143381,
+          "trueUnknown": 0.2425287356321839,
+          "top3": 0.5770114942528736,
+          "known": 1318,
+          "falseRemoved": 0,
+          "knownSpCompared": 1318,
+          "knownSpFalse": 0,
+          "pointCount": 33,
+          "withOrders": 4,
+          "withCertified": 0,
+          "withNarrowing": 0,
+          "orders": 4,
+          "ms": {
+            "median": 1.9850769999998192,
+            "p95": 10.294918000000052
+          }
+        },
+        "team": {
+          "prefixes": 290,
+          "memberLabels": 1740,
+          "nll": 2.0294443885186593,
+          "brier": 0.8065501780440164,
+          "credible90": 0.9126436781609195,
+          "unknown": 0.3969872677143381,
+          "trueUnknown": 0.2425287356321839,
+          "top3": 0.5770114942528736,
+          "known": 1318,
+          "falseRemoved": 0,
+          "knownSpCompared": 1318,
+          "knownSpFalse": 0,
+          "pointCount": 33,
+          "withOrders": 4,
+          "withCertified": 0,
+          "withNarrowing": 0,
+          "orders": 4,
+          "ms": {
+            "median": 1.8266010000002098,
+            "p95": 10.211590999999771
+          }
+        },
+        "order": {
+          "prefixes": 290,
+          "memberLabels": 1740,
+          "nll": 2.02898812046513,
+          "brier": 0.8062965699139342,
+          "credible90": 0.9126436781609195,
+          "unknown": 0.3971981866282491,
+          "trueUnknown": 0.2425287356321839,
+          "top3": 0.5770114942528736,
+          "known": 1318,
+          "falseRemoved": 0,
+          "knownSpCompared": 1318,
+          "knownSpFalse": 0,
+          "pointCount": 33,
+          "withOrders": 4,
+          "withCertified": 0,
+          "withNarrowing": 0,
+          "orders": 4,
+          "ms": {
+            "median": 1.9513639999995576,
+            "p95": 10.588056999999935
+          }
+        },
+        "order2": {
+          "prefixes": 290,
+          "memberLabels": 1740,
+          "nll": 2.012497984438471,
+          "brier": 0.7957604760319933,
+          "credible90": 0.9126436781609195,
+          "unknown": 0.4067563187168926,
+          "trueUnknown": 0.2425287356321839,
+          "top3": 0.5770114942528736,
+          "known": 1318,
+          "falseRemoved": 0,
+          "knownSpCompared": 1318,
+          "knownSpFalse": 0,
+          "pointCount": 31.868740515933233,
+          "withOrders": 212,
+          "withCertified": 212,
+          "withNarrowing": 163,
+          "orders": 698,
+          "ms": {
+            "median": 11.976906999999983,
+            "p95": 44.13731299999927
+          }
+        }
+      },
+      "perEvent": {
+        "6afff3f6e0b5cca158bb96d1": {
+          "reveals": {
+            "prefixes": 70,
+            "memberLabels": 420,
+            "nll": 2.560049462414584,
+            "brier": 0.8758884652055562,
+            "credible90": 0.8904761904761904,
+            "unknown": 0.39142575690152026,
+            "trueUnknown": 0.3333333333333333,
+            "top3": 0.319047619047619,
+            "known": 280,
+            "falseRemoved": 0,
+            "knownSpCompared": 280,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 4,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 4,
+            "ms": {
+              "median": 1.8758319999999458,
+              "p95": 9.725952000000234
+            }
+          },
+          "team": {
+            "prefixes": 70,
+            "memberLabels": 420,
+            "nll": 2.6755686494616473,
+            "brier": 0.9004830456755045,
+            "credible90": 0.8095238095238095,
+            "unknown": 0.39142575690152026,
+            "trueUnknown": 0.3333333333333333,
+            "top3": 0.319047619047619,
+            "known": 280,
+            "falseRemoved": 0,
+            "knownSpCompared": 280,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 4,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 4,
+            "ms": {
+              "median": 1.8205689999999777,
+              "p95": 5.5114699999999175
+            }
+          },
+          "order": {
+            "prefixes": 70,
+            "memberLabels": 420,
+            "nll": 2.6736783960970274,
+            "brier": 0.8994323834223068,
+            "credible90": 0.8095238095238095,
+            "unknown": 0.3922995638305799,
+            "trueUnknown": 0.3333333333333333,
+            "top3": 0.319047619047619,
+            "known": 280,
+            "falseRemoved": 0,
+            "knownSpCompared": 280,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 4,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 4,
+            "ms": {
+              "median": 1.9195139999999355,
+              "p95": 7.116647000000057
+            }
+          },
+          "order2": {
+            "prefixes": 70,
+            "memberLabels": 420,
+            "nll": 2.6615941525052866,
+            "brier": 0.8933869264677368,
+            "credible90": 0.8095238095238095,
+            "unknown": 0.3979272558615922,
+            "trueUnknown": 0.3333333333333333,
+            "top3": 0.319047619047619,
+            "known": 280,
+            "falseRemoved": 0,
+            "knownSpCompared": 280,
+            "knownSpFalse": 0,
+            "pointCount": 31.7,
+            "withOrders": 52,
+            "withCertified": 52,
+            "withNarrowing": 34,
+            "orders": 178,
+            "ms": {
+              "median": 11.352307999999994,
+              "p95": 42.28784600000017
+            }
+          }
+        },
+        "6b0698daada8eea1c94d233d": {
+          "reveals": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 1.6493968166251423,
+            "brier": 0.7756861439299442,
+            "credible90": 1,
+            "unknown": 0.3781916335961476,
+            "trueUnknown": 0.08333333333333333,
+            "top3": 0.9166666666666666,
+            "known": 418,
+            "falseRemoved": 0,
+            "knownSpCompared": 418,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 2.1812150000000656,
+              "p95": 11.38895599999978
+            }
+          },
+          "team": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 1.3788677747093494,
+            "brier": 0.6862508100255628,
+            "credible90": 1,
+            "unknown": 0.3781916335961476,
+            "trueUnknown": 0.08333333333333333,
+            "top3": 0.9166666666666666,
+            "known": 418,
+            "falseRemoved": 0,
+            "knownSpCompared": 418,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 2.0427050000002964,
+              "p95": 10.415854000000763
+            }
+          },
+          "order": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 1.3788677747093494,
+            "brier": 0.6862508100255628,
+            "credible90": 1,
+            "unknown": 0.3781916335961476,
+            "trueUnknown": 0.08333333333333333,
+            "top3": 0.9166666666666666,
+            "known": 418,
+            "falseRemoved": 0,
+            "knownSpCompared": 418,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 2.1123560000000907,
+              "p95": 13.913695000000189
+            }
+          },
+          "order2": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 1.3783705787508067,
+            "brier": 0.6863890676594276,
+            "credible90": 1,
+            "unknown": 0.37844435091210543,
+            "trueUnknown": 0.08333333333333333,
+            "top3": 0.9166666666666666,
+            "known": 418,
+            "falseRemoved": 0,
+            "knownSpCompared": 418,
+            "knownSpFalse": 0,
+            "pointCount": 32.33971291866029,
+            "withOrders": 56,
+            "withCertified": 56,
+            "withNarrowing": 44,
+            "orders": 186,
+            "ms": {
+              "median": 11.758057000000008,
+              "p95": 47.30862700000034
+            }
+          }
+        },
+        "6b16324a10f9412be58b7a34": {
+          "reveals": {
+            "prefixes": 68,
+            "memberLabels": 408,
+            "nll": 1.3677156869679945,
+            "brier": 0.639129644766282,
+            "credible90": 1,
+            "unknown": 0.4063401371623801,
+            "trueUnknown": 0.5980392156862745,
+            "top3": 0.3235294117647059,
+            "known": 164,
+            "falseRemoved": 0,
+            "knownSpCompared": 164,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.6776209999998173,
+              "p95": 9.513664999999492
+            }
+          },
+          "team": {
+            "prefixes": 68,
+            "memberLabels": 408,
+            "nll": 1.3677156869679945,
+            "brier": 0.639129644766282,
+            "credible90": 1,
+            "unknown": 0.4063401371623801,
+            "trueUnknown": 0.5980392156862745,
+            "top3": 0.3235294117647059,
+            "known": 164,
+            "falseRemoved": 0,
+            "knownSpCompared": 164,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.6223079999999754,
+              "p95": 10.377171999999518
+            }
+          },
+          "order": {
+            "prefixes": 68,
+            "memberLabels": 408,
+            "nll": 1.3677156869679945,
+            "brier": 0.639129644766282,
+            "credible90": 1,
+            "unknown": 0.4063401371623801,
+            "trueUnknown": 0.5980392156862745,
+            "top3": 0.3235294117647059,
+            "known": 164,
+            "falseRemoved": 0,
+            "knownSpCompared": 164,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.6403520000003482,
+              "p95": 14.351443999999901
+            }
+          },
+          "order2": {
+            "prefixes": 68,
+            "memberLabels": 408,
+            "nll": 1.314490308001952,
+            "brier": 0.6001237445890064,
+            "credible90": 1,
+            "unknown": 0.4390378834693982,
+            "trueUnknown": 0.5980392156862745,
+            "top3": 0.3235294117647059,
+            "known": 164,
+            "falseRemoved": 0,
+            "knownSpCompared": 164,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 44,
+            "withCertified": 44,
+            "withNarrowing": 44,
+            "orders": 132,
+            "ms": {
+              "median": 10.454235999999582,
+              "p95": 40.620222999999896
+            }
+          }
+        },
+        "6b1e01250b0fde77631dcba8": {
+          "reveals": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 2.586470501096036,
+            "brier": 0.9776484806782186,
+            "credible90": 0.9035087719298246,
+            "unknown": 0.41253698912769043,
+            "trueUnknown": 0,
+            "top3": 0.7017543859649122,
+            "known": 456,
+            "falseRemoved": 0,
+            "knownSpCompared": 456,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 2.038767000000007,
+              "p95": 10.59682199999952
+            }
+          },
+          "team": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 2.676979600215269,
+            "brier": 0.9901297503872616,
+            "credible90": 0.8421052631578947,
+            "unknown": 0.41253698912769043,
+            "trueUnknown": 0,
+            "top3": 0.7017543859649122,
+            "known": 456,
+            "falseRemoved": 0,
+            "knownSpCompared": 456,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 2.0071179999995366,
+              "p95": 9.669074999999793
+            }
+          },
+          "order": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 2.676979600215269,
+            "brier": 0.9901297503872616,
+            "credible90": 0.8421052631578947,
+            "unknown": 0.41253698912769043,
+            "trueUnknown": 0,
+            "top3": 0.7017543859649122,
+            "known": 456,
+            "falseRemoved": 0,
+            "knownSpCompared": 456,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.9742059999998673,
+              "p95": 10.306918000000223
+            }
+          },
+          "order2": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 2.673306840560412,
+            "brier": 0.9902561766101226,
+            "credible90": 0.8421052631578947,
+            "unknown": 0.4143168127940832,
+            "trueUnknown": 0,
+            "top3": 0.7017543859649122,
+            "known": 456,
+            "falseRemoved": 0,
+            "knownSpCompared": 456,
+            "knownSpFalse": 0,
+            "pointCount": 31.13377192982456,
+            "withOrders": 60,
+            "withCertified": 60,
+            "withNarrowing": 41,
+            "orders": 202,
+            "ms": {
+              "median": 12.567992000000231,
+              "p95": 56.63605699999971
+            }
+          }
+        }
+      },
+      "oracle": {
+        "nativeCompared": 698,
+        "nativeMismatch": 0,
+        "sameActualPriority": 696,
+        "certifiedTrue": 696,
+        "falseTruePoint": 0
+      },
+      "witnesses": [],
+      "leaveOne": [
+        {
+          "omitted": "6afff3f6e0b5cca158bb96d1",
+          "deltaNll": -0.019131778193147264
+        },
+        {
+          "omitted": "6b0698daada8eea1c94d233d",
+          "deltaNll": -0.022994127404213287
+        },
+        {
+          "omitted": "6b16324a10f9412be58b7a34",
+          "deltaNll": -0.005418066401713384
+        },
+        {
+          "omitted": "6b1e01250b0fde77631dcba8",
+          "deltaNll": -0.02193560617210862
+        }
+      ]
+    },
+    "strict": {
+      "train": 550,
+      "cal": 92,
+      "test": 337,
+      "removed": {
+        "train": 502,
+        "cal": 64,
+        "test": 4
+      },
+      "oldPanelOverlap": 0,
+      "calibration": {
+        "wholeUnknown": 0.8,
+        "memberUnknown": 0.38462962962962965,
+        "events": [
+          [
+            "6aeb39360c463890f304b1c9",
+            {
+              "team": 0,
+              "nt": 36,
+              "member": 160,
+              "nm": 216
+            }
+          ],
+          [
+            "6b171d6613afd1a6745463e2",
+            {
+              "team": 0,
+              "nt": 36,
+              "member": 150,
+              "nm": 216
+            }
+          ],
+          [
+            "6b175cf213afd1a6745467a2",
+            {
+              "team": 0,
+              "nt": 20,
+              "member": 77,
+              "nm": 120
+            }
+          ]
+        ]
+      },
+      "summary": {
+        "reveals": {
+          "prefixes": 290,
+          "memberLabels": 1740,
+          "nll": 2.0967678549565503,
+          "brier": 0.8381500762146984,
+          "credible90": 0.9482758620689655,
+          "unknown": 0.4325791485003789,
+          "trueUnknown": 0.26436781609195403,
+          "top3": 0.539080459770115,
+          "known": 1280,
+          "falseRemoved": 0,
+          "knownSpCompared": 1280,
+          "knownSpFalse": 0,
+          "pointCount": 33,
+          "withOrders": 4,
+          "withCertified": 0,
+          "withNarrowing": 0,
+          "orders": 4,
+          "ms": {
+            "median": 1.5503439999993134,
+            "p95": 5.355169000000387
+          }
+        },
+        "team": {
+          "prefixes": 290,
+          "memberLabels": 1740,
+          "nll": 2.0967678549565503,
+          "brier": 0.8381500762146984,
+          "credible90": 0.9482758620689655,
+          "unknown": 0.4325791485003789,
+          "trueUnknown": 0.26436781609195403,
+          "top3": 0.539080459770115,
+          "known": 1280,
+          "falseRemoved": 0,
+          "knownSpCompared": 1280,
+          "knownSpFalse": 0,
+          "pointCount": 33,
+          "withOrders": 4,
+          "withCertified": 0,
+          "withNarrowing": 0,
+          "orders": 4,
+          "ms": {
+            "median": 1.5043470000000525,
+            "p95": 5.05091899999934
+          }
+        },
+        "order": {
+          "prefixes": 290,
+          "memberLabels": 1740,
+          "nll": 2.096432252497018,
+          "brier": 0.8379774567164938,
+          "credible90": 0.9482758620689655,
+          "unknown": 0.4327419233123502,
+          "trueUnknown": 0.26436781609195403,
+          "top3": 0.539080459770115,
+          "known": 1280,
+          "falseRemoved": 0,
+          "knownSpCompared": 1280,
+          "knownSpFalse": 0,
+          "pointCount": 33,
+          "withOrders": 4,
+          "withCertified": 0,
+          "withNarrowing": 0,
+          "orders": 4,
+          "ms": {
+            "median": 1.445917000000918,
+            "p95": 5.109959999999774
+          }
+        },
+        "order2": {
+          "prefixes": 290,
+          "memberLabels": 1740,
+          "nll": 2.081539492073747,
+          "brier": 0.829352633920895,
+          "credible90": 0.9459770114942528,
+          "unknown": 0.4418099047915662,
+          "trueUnknown": 0.26436781609195403,
+          "top3": 0.5402298850574713,
+          "known": 1280,
+          "falseRemoved": 0,
+          "knownSpCompared": 1280,
+          "knownSpFalse": 0,
+          "pointCount": 31.92890625,
+          "withOrders": 212,
+          "withCertified": 212,
+          "withNarrowing": 153,
+          "orders": 698,
+          "ms": {
+            "median": 7.480799999999363,
+            "p95": 23.992293000001155
+          }
+        }
+      },
+      "perEvent": {
+        "6afff3f6e0b5cca158bb96d1": {
+          "reveals": {
+            "prefixes": 70,
+            "memberLabels": 420,
+            "nll": 2.513592502563481,
+            "brier": 0.8887979262080434,
+            "credible90": 0.9619047619047619,
+            "unknown": 0.42653574213157786,
+            "trueUnknown": 0.3333333333333333,
+            "top3": 0.30952380952380953,
+            "known": 280,
+            "falseRemoved": 0,
+            "knownSpCompared": 280,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 4,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 4,
+            "ms": {
+              "median": 1.5079139999998006,
+              "p95": 2.5725579999998445
+            }
+          },
+          "team": {
+            "prefixes": 70,
+            "memberLabels": 420,
+            "nll": 2.513592502563481,
+            "brier": 0.8887979262080434,
+            "credible90": 0.9619047619047619,
+            "unknown": 0.42653574213157786,
+            "trueUnknown": 0.3333333333333333,
+            "top3": 0.30952380952380953,
+            "known": 280,
+            "falseRemoved": 0,
+            "knownSpCompared": 280,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 4,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 4,
+            "ms": {
+              "median": 1.5595309999989695,
+              "p95": 5.05091899999934
+            }
+          },
+          "order": {
+            "prefixes": 70,
+            "memberLabels": 420,
+            "nll": 2.5122021495168463,
+            "brier": 0.8880827882869105,
+            "credible90": 0.9619047619047619,
+            "unknown": 0.42721009492402984,
+            "trueUnknown": 0.3333333333333333,
+            "top3": 0.30952380952380953,
+            "known": 280,
+            "falseRemoved": 0,
+            "knownSpCompared": 280,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 4,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 4,
+            "ms": {
+              "median": 1.4811449999997421,
+              "p95": 5.089802999998938
+            }
+          },
+          "order2": {
+            "prefixes": 70,
+            "memberLabels": 420,
+            "nll": 2.502571262155999,
+            "brier": 0.8838087859173874,
+            "credible90": 0.9523809523809523,
+            "unknown": 0.4319000188221236,
+            "trueUnknown": 0.3333333333333333,
+            "top3": 0.3142857142857143,
+            "known": 280,
+            "falseRemoved": 0,
+            "knownSpCompared": 280,
+            "knownSpFalse": 0,
+            "pointCount": 31.7,
+            "withOrders": 52,
+            "withCertified": 52,
+            "withNarrowing": 34,
+            "orders": 178,
+            "ms": {
+              "median": 7.771565000000919,
+              "p95": 22.23876999999993
+            }
+          }
+        },
+        "6b0698daada8eea1c94d233d": {
+          "reveals": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 1.763349088426734,
+            "brier": 0.7869473231750372,
+            "credible90": 0.9692982456140351,
+            "unknown": 0.41753226444582214,
+            "trueUnknown": 0.16666666666666666,
+            "top3": 0.7807017543859649,
+            "known": 380,
+            "falseRemoved": 0,
+            "knownSpCompared": 380,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.6357140000000072,
+              "p95": 6.1338269999996555
+            }
+          },
+          "team": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 1.763349088426734,
+            "brier": 0.7869473231750372,
+            "credible90": 0.9692982456140351,
+            "unknown": 0.41753226444582214,
+            "trueUnknown": 0.16666666666666666,
+            "top3": 0.7807017543859649,
+            "known": 380,
+            "falseRemoved": 0,
+            "knownSpCompared": 380,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.5234829999990325,
+              "p95": 5.8482029999995575
+            }
+          },
+          "order": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 1.763349088426734,
+            "brier": 0.7869473231750372,
+            "credible90": 0.9692982456140351,
+            "unknown": 0.41753226444582214,
+            "trueUnknown": 0.16666666666666666,
+            "top3": 0.7807017543859649,
+            "known": 380,
+            "falseRemoved": 0,
+            "knownSpCompared": 380,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.4920750000001135,
+              "p95": 6.120642999998381
+            }
+          },
+          "order2": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 1.762657941548023,
+            "brier": 0.7869681577730017,
+            "credible90": 0.9692982456140351,
+            "unknown": 0.4178609268350142,
+            "trueUnknown": 0.16666666666666666,
+            "top3": 0.7807017543859649,
+            "known": 380,
+            "falseRemoved": 0,
+            "knownSpCompared": 380,
+            "knownSpFalse": 0,
+            "pointCount": 32.589473684210525,
+            "withOrders": 56,
+            "withCertified": 56,
+            "withNarrowing": 34,
+            "orders": 186,
+            "ms": {
+              "median": 7.961691000000428,
+              "p95": 20.691932000001543
+            }
+          }
+        },
+        "6b16324a10f9412be58b7a34": {
+          "reveals": {
+            "prefixes": 68,
+            "memberLabels": 408,
+            "nll": 1.350793257091627,
+            "brier": 0.6293918186310237,
+            "credible90": 1,
+            "unknown": 0.4390378093417686,
+            "trueUnknown": 0.5980392156862745,
+            "top3": 0.3235294117647059,
+            "known": 164,
+            "falseRemoved": 0,
+            "knownSpCompared": 164,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.2394309999999678,
+              "p95": 1.8477199999997538
+            }
+          },
+          "team": {
+            "prefixes": 68,
+            "memberLabels": 408,
+            "nll": 1.350793257091627,
+            "brier": 0.6293918186310237,
+            "credible90": 1,
+            "unknown": 0.4390378093417686,
+            "trueUnknown": 0.5980392156862745,
+            "top3": 0.3235294117647059,
+            "known": 164,
+            "falseRemoved": 0,
+            "knownSpCompared": 164,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.2019709999985935,
+              "p95": 5.171795000000202
+            }
+          },
+          "order": {
+            "prefixes": 68,
+            "memberLabels": 408,
+            "nll": 1.350793257091627,
+            "brier": 0.6293918186310237,
+            "credible90": 1,
+            "unknown": 0.4390378093417686,
+            "trueUnknown": 0.5980392156862745,
+            "top3": 0.3235294117647059,
+            "known": 164,
+            "falseRemoved": 0,
+            "knownSpCompared": 164,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.236695999999938,
+              "p95": 1.5961799999986397
+            }
+          },
+          "order2": {
+            "prefixes": 68,
+            "memberLabels": 408,
+            "nll": 1.3029979553023592,
+            "brier": 0.5950105953107815,
+            "credible90": 1,
+            "unknown": 0.4697108506765341,
+            "trueUnknown": 0.5980392156862745,
+            "top3": 0.3235294117647059,
+            "known": 164,
+            "falseRemoved": 0,
+            "knownSpCompared": 164,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 44,
+            "withCertified": 44,
+            "withNarrowing": 44,
+            "orders": 132,
+            "ms": {
+              "median": 4.205666000001656,
+              "p95": 15.379001999999673
+            }
+          }
+        },
+        "6b1e01250b0fde77631dcba8": {
+          "reveals": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 2.7137201388853778,
+            "brier": 1.0294871978880016,
+            "credible90": 0.868421052631579,
+            "unknown": 0.44741352608915225,
+            "trueUnknown": 0,
+            "top3": 0.7017543859649122,
+            "known": 456,
+            "falseRemoved": 0,
+            "knownSpCompared": 456,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.7947910000002594,
+              "p95": 5.88674600000013
+            }
+          },
+          "team": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 2.7137201388853778,
+            "brier": 1.0294871978880016,
+            "credible90": 0.868421052631579,
+            "unknown": 0.44741352608915225,
+            "trueUnknown": 0,
+            "top3": 0.7017543859649122,
+            "known": 456,
+            "falseRemoved": 0,
+            "knownSpCompared": 456,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.598162999998749,
+              "p95": 3.572991999999431
+            }
+          },
+          "order": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 2.7137201388853778,
+            "brier": 1.0294871978880016,
+            "credible90": 0.868421052631579,
+            "unknown": 0.44741352608915225,
+            "trueUnknown": 0,
+            "top3": 0.7017543859649122,
+            "known": 456,
+            "falseRemoved": 0,
+            "knownSpCompared": 456,
+            "knownSpFalse": 0,
+            "pointCount": 33,
+            "withOrders": 0,
+            "withCertified": 0,
+            "withNarrowing": 0,
+            "orders": 0,
+            "ms": {
+              "median": 1.5795379999999568,
+              "p95": 5.6726440000002185
+            }
+          },
+          "order2": {
+            "prefixes": 76,
+            "memberLabels": 456,
+            "nll": 2.709218418845422,
+            "brier": 1.0312545835652907,
+            "credible90": 0.868421052631579,
+            "unknown": 0.4499224050860378,
+            "trueUnknown": 0,
+            "top3": 0.7017543859649122,
+            "known": 456,
+            "falseRemoved": 0,
+            "knownSpCompared": 456,
+            "knownSpFalse": 0,
+            "pointCount": 31.13377192982456,
+            "withOrders": 60,
+            "withCertified": 60,
+            "withNarrowing": 41,
+            "orders": 202,
+            "ms": {
+              "median": 8.078188999999838,
+              "p95": 44.217532999999094
+            }
+          }
+        }
+      },
+      "oracle": {
+        "nativeCompared": 698,
+        "nativeMismatch": 0,
+        "sameActualPriority": 696,
+        "certifiedTrue": 696,
+        "falseTruePoint": 0
+      },
+      "witnesses": [],
+      "leaveOne": [
+        {
+          "omitted": "6afff3f6e0b5cca158bb96d1",
+          "deltaNll": -0.017662722902644923
+        },
+        {
+          "omitted": "6b0698daada8eea1c94d233d",
+          "deltaNll": -0.020642636396690433
+        },
+        {
+          "omitted": "6b16324a10f9412be58b7a34",
+          "deltaNll": -0.004941251426504811
+        },
+        {
+          "omitted": "6b1e01250b0fde77631dcba8",
+          "deltaNll": -0.019372445342942097
+        }
+      ]
+    }
+  },
+  "independentReplay": {
+    "games": 64,
+    "prefixes": 290
+  }
+}

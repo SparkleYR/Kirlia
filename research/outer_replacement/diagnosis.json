@@ -1,0 +1,6 @@
+{
+  "mapping: ownForce=true/true; bench=1; native=switch 3, pass | pass, switch 3": 2,
+  "simultaneous gate: native opponent request=switch; opposingForce=true,false": 12,
+  "mapping: ownForce=true/true; bench=1; native=switch 4, pass | pass, switch 4": 4,
+  "simultaneous gate: native opponent request=switch; opposingForce=false,true": 6
+}

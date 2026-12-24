@@ -1,0 +1,12 @@
+"""Separate event vs manufactured-roster metrics; no combination as independent tournament evidence."""
+import collections,gzip,json,math,pathlib,statistics,sys
+HERE=pathlib.Path(__file__).resolve().parent
+def luved(p):
+    games=p['games'];rows=[r for g in games if 'failed' not in g for r in g['records']];X=[r['publicRecord'] for r in rows]
+    def pr(v):return {'p50':round(statistics.median(v),2),'p95':round(sorted(v)[math.ceil(.95*len(v))-1],2)}
+    def score(r,cmd):return sum(x for x in next(z['scores'] for z in r['cells'] if z['cmd']==cmd) if x is not None)
+    def totals(rs):return {'boards':len(rs),'checks':sum(len(r['cells'][0]['scores']) for r in rs),'stock':sum(score(r,r['publicRecord']['stock']) for r in rs),'candidate':sum(score(r,r['publicRecord']['choice']) for r in rs),'hindsight':sum(max(score(r,z['cmd']) for z in r['cells']) for r in rs),'censoredAcrossAllChoices':sum(x is None for r in rs for z in r['cells'] for x in z['scores'])}
+    return {'games':len(games),'failedGames':sum('failed' in g for g in games),'firstAnswerWarmMs':round(p['warmMs'],2),'firstOfType':totals([r for r in rows if r.get('firstOfType',True)]),'supportConditionedAdditions':totals([r for r in rows if not r.get('firstOfType',True)]),**totals(rows),'reason':dict(collections.Counter(r['reason'] for r in X)),'oneSlot':sum(r['type']==1 for r in rows),'twoSlots':sum(r['type']==2 for r in rows),'completed':sum(r['completed'] for r in X),'attempted':sum(r['attempted'] for r in X),'retainedStock':sum(not r['changed'] for r in X),'late':sum(r['finalMs']>=3000 for r in X),'genericFallback':0 if all(r['stock'] in row['legal'] for r,row in zip(X,rows)) else None,'firstStockMs':pr([r['firstMs'] for r in X]),'finalMs':pr([r['finalMs'] for r in X]),'baselineMs':pr([r['stockMs'] for r in rows]),'maxNative':max(r['native'] for r in X),'reportedNative':sum(r['native'] for r in X),'perRoster':[dict(roster=k,**totals([r for g in games if g['c']['roster']==k for r in g.get('records',[])])) for k in sorted({g['c']['roster'] for g in games})]}
+def main():
+    out={k:luved(json.loads(gzip.decompress((HERE/(k+'-first.json.gz')).read_bytes()))) for k in ('event','synthetic')};(HERE/'summary.json').write_text(json.dumps(out,indent=2)+'\n');print({k:(v['boards'],v['oneSlot'],v['twoSlots'],v['firstStockMs'],v['finalMs'],v['stock'],v['candidate'],v['hindsight'],v['maxNative']) for k,v in out.items()})
+if __name__=='__main__':main()

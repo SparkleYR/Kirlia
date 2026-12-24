@@ -1,0 +1,6 @@
+'use strict';
+// Read archived simulated positions only, after first-attempt policy scoring.
+const fs=require('node:fs'),z=require('node:zlib'),{origin}=require('./trial.cjs'),{step,ours}=require('../../tools/strategy_eval.cjs'),{publicLines}=require('../../tools/offline_arena.cjs'),C=require('./controller.cjs');
+const counts={};for(const file of process.argv.slice(2)){const o=JSON.parse(z.gunzipSync(fs.readFileSync(file)));for(const g of o.games){const {b}=origin(g.c);try{const dd=new Map(g.rows.map(r=>[r.at,r]));for(const [t,joint] of g.steps.entries()){const r=dd.get(t);if(r){const i=g.c.seat,q=C.packet(b,i,ours,t,r.legal,r.stock),s=b.sides[i],foe=b.sides[1-i];if(q.reason==='incomplete native slot map'){const k='mapping: ownForce='+s.activeRequest.forceSwitch.join('/')+'; bench='+s.pokemon.filter(x=>!x.fainted&&!x.isActive).length+'; native='+r.legal.join(' | ');counts[k]=(counts[k]||0)+1;}
+ if(q.reason==='simultaneous opposing replacement not known'){const k='simultaneous gate: native opponent request='+foe.requestState+'; opposingForce='+String(foe.activeRequest?.forceSwitch||[]);counts[k]=(counts[k]||0)+1;}}step(b,joint);}}finally{b.destroy();}}}
+console.log(JSON.stringify(counts,null,2));

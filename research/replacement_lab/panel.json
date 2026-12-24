@@ -1,0 +1,441 @@
+{
+  "rosters": [
+    {
+      "k": "commander",
+      "event": "6b232b570b0fde77631dfa92",
+      "place": 10,
+      "refs": [
+        {
+          "family": "staraptor",
+          "index": 1
+        },
+        {
+          "family": "whimsicott",
+          "index": 13
+        },
+        {
+          "family": "glimmora",
+          "index": 0
+        },
+        {
+          "family": "dragapult",
+          "index": 1
+        },
+        {
+          "family": "dondozo",
+          "index": 2
+        },
+        {
+          "family": "tatsugiri",
+          "index": 20
+        }
+      ],
+      "team": [
+        {
+          "species": "Staraptor",
+          "item": "Staraptite",
+          "ability": "Intimidate",
+          "nature": "Jolly",
+          "moves": [
+            "Brave Bird",
+            "Close Combat",
+            "Protect",
+            "Roost"
+          ],
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Whimsicott",
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "moves": [
+            "Encore",
+            "Helping Hand",
+            "Moonblast",
+            "Tailwind"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Glimmora",
+          "item": "Glimmoranite",
+          "ability": "Toxic Debris",
+          "nature": "Modest",
+          "moves": [
+            "Earth Power",
+            "Power Gem",
+            "Sludge Bomb",
+            "Spiky Shield"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Dragapult",
+          "item": "Life Orb",
+          "ability": "Clear Body",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Protect",
+            "Shadow Ball",
+            "Will-O-Wisp"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Dondozo",
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "nature": "Jolly",
+          "moves": [
+            "Earthquake",
+            "Order Up",
+            "Protect",
+            "Wave Crash"
+          ],
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Tatsugiri",
+          "item": "Choice Scarf",
+          "ability": "Commander",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Helping Hand",
+            "Icy Wind",
+            "Muddy Water"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spe": 2
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "k": "priority",
+      "event": "6afff40aada8eea1c94ce8cc",
+      "place": 12,
+      "refs": [
+        {
+          "family": "primarina",
+          "index": 3
+        },
+        {
+          "family": "rillaboom",
+          "index": 0
+        },
+        {
+          "family": "incineroar",
+          "index": 10
+        },
+        {
+          "family": "farigiraf",
+          "index": 1
+        },
+        {
+          "family": "camerupt",
+          "index": 0
+        },
+        {
+          "family": "regieleki",
+          "index": 34
+        }
+      ],
+      "team": [
+        {
+          "species": "Primarina",
+          "item": "Grassy Seed",
+          "ability": "Liquid Voice",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "High Horsepower",
+            "Wood Hammer"
+          ],
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Incineroar",
+          "item": "Mirror Herb",
+          "ability": "Intimidate",
+          "nature": "Adamant",
+          "moves": [
+            "Darkest Lariat",
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot"
+          ],
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Bold",
+          "moves": [
+            "Helping Hand",
+            "Protect",
+            "Psychic",
+            "Trick Room"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Camerupt",
+          "item": "Cameruptite",
+          "ability": "Solid Rock",
+          "nature": "Quiet",
+          "moves": [
+            "Ancient Power",
+            "Earth Power",
+            "Heat Wave",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Regieleki",
+          "item": "Choice Specs",
+          "ability": "Transistor",
+          "nature": "Modest",
+          "moves": [
+            "Electroweb",
+            "Thunder",
+            "Thunderbolt",
+            "Volt Switch"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spe": 2
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "k": "defensive",
+      "event": "6b240ad7d3a8bbad6366be01",
+      "place": 16,
+      "refs": [
+        {
+          "family": "floette",
+          "index": 0
+        },
+        {
+          "family": "incineroar",
+          "index": 3
+        },
+        {
+          "family": "rillaboom",
+          "index": 0
+        },
+        {
+          "family": "dondozo",
+          "index": 36
+        },
+        {
+          "family": "tatsugiri",
+          "index": 22
+        },
+        {
+          "family": "raichu",
+          "index": 0
+        }
+      ],
+      "team": [
+        {
+          "species": "Floette-Eternal",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Dazzling Gleam",
+            "Moonblast",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Impish",
+          "moves": [
+            "Darkest Lariat",
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot"
+          ],
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "High Horsepower",
+            "Wood Hammer"
+          ],
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Dondozo",
+          "item": "Life Orb",
+          "ability": "Unaware",
+          "nature": "Jolly",
+          "moves": [
+            "Body Press",
+            "Protect",
+            "Rock Slide",
+            "Wave Crash"
+          ],
+          "evs": {
+            "hp": 32,
+            "atk": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Tatsugiri",
+          "item": "Focus Sash",
+          "ability": "Commander",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Icy Wind",
+            "Muddy Water",
+            "Protect"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spe": 2
+          },
+          "level": 50
+        },
+        {
+          "species": "Raichu",
+          "item": "Raichunite Y",
+          "ability": "Lightning Rod",
+          "nature": "Timid",
+          "moves": [
+            "Fake Out",
+            "Focus Blast",
+            "Protect",
+            "Zap Cannon"
+          ],
+          "evs": {
+            "hp": 32,
+            "spa": 32,
+            "spe": 2
+          },
+          "level": 50
+        }
+      ]
+    }
+  ],
+  "absent": [
+    "dragon",
+    "weather",
+    "open"
+  ],
+  "excludedSix": 18,
+  "seeds": [
+    13043,
+    52363
+  ],
+  "ordinalOrders": [
+    "1234",
+    "5613"
+  ]
+}

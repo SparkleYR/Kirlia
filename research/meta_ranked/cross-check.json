@@ -1,0 +1,37 @@
+{
+  "schema": "kirlia.md.ranked-provider-crosscheck.v1",
+  "population": "pokemon-champions-in-game-ranked-doubles-M9",
+  "independentBattleSamples": false,
+  "sources": [
+    {
+      "provider": "Pokémon Champions Battle Data",
+      "url": "https://championsbattledata.com/",
+      "sourceDate": "2026-12-23",
+      "methodology": "Unofficial in-game Battle Data transcription; see linked source audit.",
+      "rillaboom": {"rank": 1, "Grassy Glide": 97.8, "Assault Vest": 78.6, "Terrain Extender": 0.2, "Adamant": 88.6},
+      "garchomp": {"rank": 11, "Life Orb": 28.2, "Garchompite Z": 27.8, "Choice Scarf": 19.2, "Garchompite": 2.6}
+    },
+    {
+      "provider": "MunchStats",
+      "url": "https://www.munchstats.com/champions/doubles/Rillaboom",
+      "methodologyUrl": "https://www.munchstats.com/about/",
+      "sourceTimestamp": "2026-12-23T14:05:00Z",
+      "methodology": "Publisher says it directly captures the same in-game public ranked screens independently rather than reading CBD. Different transcription, not a new underlying player sample.",
+      "rillaboom": {"rank": 1, "Grassy Glide": 97.8, "Assault Vest": 78.6, "Terrain Extender": 0.2, "Adamant": 88.6},
+      "garchompSource": "https://www.munchstats.com/champions/doubles/Garchomp",
+      "garchomp": {"rank": 11, "Life Orb": 28.3, "Garchompite Z": 27.8, "Choice Scarf": 19.1, "Garchompite": 2.6}
+    },
+    {
+      "provider": "Pokéginer",
+      "url": "https://www.pokeginer.com/en/battle-data/",
+      "sourceDate": "2026-12-09",
+      "syncTimestamp": "2026-12-10T13:01:00Z",
+      "methodology": "Public fallback explicitly attributes details to Pokémon Champions Battle Data API. Dec9 snapshot is older than the target Dec23 snapshot.",
+      "visibleFallbackRanks": {"Rillaboom": 1, "Heatran": 2, "Sneasler": 3, "Regidrago": 5, "Primarina": 6},
+      "olderRegidragoListedItemsExamples": ["Dragon Fang", "Life Orb", "Choice Scarf", "Choice Specs", "Iron Ball"],
+      "notADec23NumericReplication": true
+    }
+  ],
+  "denominator": null,
+  "note": "Exact Rillaboom agreement on selected fields; small Garchomp differences in Life Orb and Scarf. These are separate dated presentations of the same in-game population, never average or add. Pokéginer's 576 cached records are provider entries, not counted games."
+}

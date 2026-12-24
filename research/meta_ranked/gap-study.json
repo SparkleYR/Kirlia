@@ -1,0 +1,6900 @@
+{
+  "schema": "kirlia.md.ranked-gap-study.v1",
+  "date": "2026-12-23",
+  "regulation": "M-D",
+  "season": "M9",
+  "format": "Doubles",
+  "attribution": "Battle data provided by Pokémon Champions Battle Data (https://championsbattledata.com/), unofficial.",
+  "apiGuide": "https://championsbattledata.com/api_guide",
+  "apiRules": "https://championsbattledata.com/api-rules/",
+  "officialSeason": "https://champions-news.pokemon-home.com/en/page/884.html",
+  "upstreamPopulation": "pokemon-champions-in-game-ranked-doubles-M9",
+  "sampleSize": null,
+  "jointBuildEvidence": false,
+  "rankSource": "https://championsbattledata.com/api/rankings?season=M9&format=Doubles&limit=50",
+  "rankSourceSha256": "faa313112302b8d45d85bb7369f332a0ebda2ce8ae43a0596ef24964ff091a17",
+  "indexGeneratedAt": "2026-12-23T21:55:59.023Z",
+  "rankedSpeciesTotalReported": 288,
+  "selection": "Ranks 1–40 plus ranks 41,43,45,49 for further speed control, Trick Room, sun and redirection coverage.",
+  "priorSha256": "e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55",
+  "priorAcceptedTeams": 1824,
+  "records": [
+    {
+      "species": "Rillaboom",
+      "showdownId": "rillaboom",
+      "indexRank": 1,
+      "datedRank": 1,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Rillaboom.csv",
+      "sha256": "c3dbdaa9c6b07a0b5aee37fb504763c5f7f512af24003da634b48c179a28ff9e",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 1095,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Grassy Glide",
+            "rank": 1,
+            "reportedPercent": 97.8
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Assault Vest",
+            "rank": 1,
+            "reportedPercent": 78.6
+          },
+          "absentNames": [
+            "Terrain Extender"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Terrain Extender",
+              "rank": 10,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 8,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Adamant",
+            "rank": 1,
+            "reportedPercent": 88.6
+          },
+          "absentNames": [
+            "Naughty",
+            "Lonely"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Naughty",
+              "rank": 8,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Lonely",
+              "rank": 9,
+              "reportedPercent": 0.1
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Grassy Surge",
+            "rank": 1,
+            "reportedPercent": 99.9
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Grassy Seed",
+          "rank": 5,
+          "reportedPercent": 1.2
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          9,
+          13,
+          14,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            32,
+            0,
+            0,
+            0,
+            2
+          ],
+          "rank": 1,
+          "reportedPercent": 7.8
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Sneasler",
+      "showdownId": "sneasler",
+      "indexRank": 2,
+      "datedRank": 2,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Sneasler.csv",
+      "sha256": "12dcf8bdbb03371a8672518886f9da3afa55b935c63654386dbde6b8cb1d1e51",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 767,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Close Combat",
+            "rank": 1,
+            "reportedPercent": 99.4
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "White Herb",
+            "rank": 1,
+            "reportedPercent": 44.5
+          },
+          "absentNames": [
+            "Lum Berry"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Lum Berry",
+              "rank": 9,
+              "reportedPercent": 0.6
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Adamant",
+            "rank": 1,
+            "reportedPercent": 70.8
+          },
+          "absentNames": [
+            "Brave",
+            "Naughty",
+            "Lonely",
+            "Careful"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Brave",
+              "rank": 3,
+              "reportedPercent": 0.8
+            },
+            {
+              "name": "Naughty",
+              "rank": 5,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Lonely",
+              "rank": 6,
+              "reportedPercent": 0.3
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Unburden",
+            "rank": 1,
+            "reportedPercent": 91.4
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "White Herb",
+          "rank": 1,
+          "reportedPercent": 44.5
+        },
+        {
+          "name": "Grassy Seed",
+          "rank": 2,
+          "reportedPercent": 22.3
+        },
+        {
+          "name": "Psychic Seed",
+          "rank": 3,
+          "reportedPercent": 16.6
+        },
+        {
+          "name": "Electric Seed",
+          "rank": 5,
+          "reportedPercent": 2.3
+        },
+        {
+          "name": "Iron Ball",
+          "rank": 8,
+          "reportedPercent": 0.8
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          15,
+          18,
+          30,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            32,
+            0,
+            0,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 38.0
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Heatran",
+      "showdownId": "heatran",
+      "indexRank": 3,
+      "datedRank": 3,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Heatran.csv",
+      "sha256": "77b4579f3d31e4a57cf715f15b28d73858ba9d4a4c352d4c7b024f9b3e3a9444",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 678,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Earth Power",
+            "rank": 1,
+            "reportedPercent": 96.6
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Shuca Berry",
+            "rank": 1,
+            "reportedPercent": 55.4
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 84.6
+          },
+          "absentNames": [
+            "Sassy",
+            "Mild",
+            "Brave",
+            "Adamant"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Sassy",
+              "rank": 7,
+              "reportedPercent": 0.2
+            },
+            {
+              "name": "Mild",
+              "rank": 8,
+              "reportedPercent": 0.0
+            },
+            {
+              "name": "Brave",
+              "rank": 9,
+              "reportedPercent": 0.0
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Flash Fire",
+            "rank": 1,
+            "reportedPercent": 98.4
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Heatranite",
+          "rank": 2,
+          "reportedPercent": 19.1
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          1,
+          2,
+          8,
+          11,
+          18,
+          24,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            0,
+            0,
+            32,
+            0,
+            2
+          ],
+          "rank": 1,
+          "reportedPercent": 12.2
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Whimsicott",
+      "showdownId": "whimsicott",
+      "indexRank": 4,
+      "datedRank": 4,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Whimsicott.csv",
+      "sha256": "f5bb04c56887d4ed2bd2e729836311e2770eb76a40a84a9eef34781c7afc922a",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 411,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Tailwind",
+            "rank": 1,
+            "reportedPercent": 98.2
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Focus Sash",
+            "rank": 1,
+            "reportedPercent": 88.1
+          },
+          "absentNames": [
+            "Sitrus Berry",
+            "Life Orb",
+            "Bright Powder",
+            "Eject Button"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Sitrus Berry",
+              "rank": 5,
+              "reportedPercent": 1.0
+            },
+            {
+              "name": "Life Orb",
+              "rank": 6,
+              "reportedPercent": 0.9
+            },
+            {
+              "name": "Bright Powder",
+              "rank": 8,
+              "reportedPercent": 0.6
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Timid",
+            "rank": 1,
+            "reportedPercent": 81.8
+          },
+          "absentNames": [
+            "Quiet",
+            "Hasty",
+            "Mild",
+            "Sassy",
+            "Naive"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Quiet",
+              "rank": 5,
+              "reportedPercent": 0.7
+            },
+            {
+              "name": "Hasty",
+              "rank": 6,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Mild",
+              "rank": 7,
+              "reportedPercent": 0.3
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Prankster",
+            "rank": 1,
+            "reportedPercent": 98.7
+          },
+          "absentNames": [
+            "Chlorophyll",
+            "Infiltrator"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Chlorophyll",
+              "rank": 2,
+              "reportedPercent": 1.0
+            },
+            {
+              "name": "Infiltrator",
+              "rank": 3,
+              "reportedPercent": 0.3
+            }
+          ]
+        }
+      },
+      "timingItems": [],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 61.9
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Primarina",
+      "showdownId": "primarina",
+      "indexRank": 5,
+      "datedRank": 5,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Primarina.csv",
+      "sha256": "04dc2ba9b948e697a6bb2610c9770d58c937d13556e47b0140e80ffce9415695",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 430,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Hyper Voice",
+            "rank": 1,
+            "reportedPercent": 97.7
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Leftovers",
+            "rank": 1,
+            "reportedPercent": 47.8
+          },
+          "absentNames": [
+            "Quick Claw"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Quick Claw",
+              "rank": 10,
+              "reportedPercent": 0.4
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 7,
+          "absentFromExactSpeciesPrior": 3,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 81.3
+          },
+          "absentNames": [
+            "Mild",
+            "Hasty",
+            "Gentle"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Mild",
+              "rank": 8,
+              "reportedPercent": 0.2
+            },
+            {
+              "name": "Hasty",
+              "rank": 9,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Gentle",
+              "rank": 10,
+              "reportedPercent": 0.0
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Liquid Voice",
+            "rank": 1,
+            "reportedPercent": 98.1
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Grassy Seed",
+          "rank": 7,
+          "reportedPercent": 3.0
+        },
+        {
+          "name": "Quick Claw",
+          "rank": 10,
+          "reportedPercent": 0.4
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          1,
+          2,
+          11,
+          15,
+          16,
+          17
+        ],
+        "leadingSpread": {
+          "points": [
+            21,
+            0,
+            24,
+            5,
+            0,
+            16
+          ],
+          "rank": 1,
+          "reportedPercent": 8.3
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Regidrago",
+      "showdownId": "regidrago",
+      "indexRank": 6,
+      "datedRank": 6,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Regidrago.csv",
+      "sha256": "0d2dcd0eac46bc5164c016dda5e25788fbbfb9d892835caa0e49af77da4e4f2b",
+      "displayedRows": 51,
+      "priorExactSpeciesRegistrations": 375,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Dragon Energy",
+            "rank": 1,
+            "reportedPercent": 99.9
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Dragon Fang",
+            "rank": 1,
+            "reportedPercent": 40.0
+          },
+          "absentNames": [
+            "Sitrus Berry",
+            "Quick Claw",
+            "Assault Vest",
+            "Leftovers"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Sitrus Berry",
+              "rank": 6,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Quick Claw",
+              "rank": 7,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Assault Vest",
+              "rank": 8,
+              "reportedPercent": 0.3
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 7,
+          "leadingReported": {
+            "name": "Timid",
+            "rank": 1,
+            "reportedPercent": 62.4
+          },
+          "absentNames": [
+            "Hasty",
+            "Mild",
+            "Naive",
+            "Adamant",
+            "Rash",
+            "Jolly",
+            "Calm"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Hasty",
+              "rank": 4,
+              "reportedPercent": 0.2
+            },
+            {
+              "name": "Mild",
+              "rank": 5,
+              "reportedPercent": 0.2
+            },
+            {
+              "name": "Naive",
+              "rank": 6,
+              "reportedPercent": 0.1
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 1,
+          "numericPercentRows": 1,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Dragon's Maw",
+            "rank": 1,
+            "reportedPercent": 100.0
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Choice Scarf",
+          "rank": 3,
+          "reportedPercent": 20.5
+        },
+        {
+          "name": "Iron Ball",
+          "rank": 5,
+          "reportedPercent": 1.4
+        },
+        {
+          "name": "Quick Claw",
+          "rank": 7,
+          "reportedPercent": 0.3
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          22,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 52.2
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Regieleki",
+      "showdownId": "regieleki",
+      "indexRank": 7,
+      "datedRank": 7,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Regieleki.csv",
+      "sha256": "996f7b8ebc847348e953712bfb06e50a30c8660d7b8e8282c0f8ad78dbd9c30e",
+      "displayedRows": 51,
+      "priorExactSpeciesRegistrations": 312,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Electroweb",
+            "rank": 1,
+            "reportedPercent": 90.1
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 8,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Focus Sash",
+            "rank": 1,
+            "reportedPercent": 56.8
+          },
+          "absentNames": [
+            "Normal Gem",
+            "Shuca Berry"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Normal Gem",
+              "rank": 9,
+              "reportedPercent": 0.5
+            },
+            {
+              "name": "Shuca Berry",
+              "rank": 10,
+              "reportedPercent": 0.3
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Timid",
+            "rank": 1,
+            "reportedPercent": 58.8
+          },
+          "absentNames": [
+            "Hasty",
+            "Mild",
+            "Jolly",
+            "Quiet",
+            "Bold"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Hasty",
+              "rank": 6,
+              "reportedPercent": 0.5
+            },
+            {
+              "name": "Mild",
+              "rank": 7,
+              "reportedPercent": 0.5
+            },
+            {
+              "name": "Jolly",
+              "rank": 8,
+              "reportedPercent": 0.4
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 1,
+          "numericPercentRows": 1,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Transistor",
+            "rank": 1,
+            "reportedPercent": 100.0
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Choice Scarf",
+          "rank": 5,
+          "reportedPercent": 2.5
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          2,
+          4,
+          12,
+          20,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 69.4
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Incineroar",
+      "showdownId": "incineroar",
+      "indexRank": 8,
+      "datedRank": 8,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Incineroar.csv",
+      "sha256": "1e000650204d919a5f1cecc46e342f4bf1d4133113f9398f17693bb95ccf7b50",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 344,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Fake Out",
+            "rank": 1,
+            "reportedPercent": 98.1
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Sitrus Berry",
+            "rank": 1,
+            "reportedPercent": 63.5
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Careful",
+            "rank": 1,
+            "reportedPercent": 37.5
+          },
+          "absentNames": [
+            "Naughty"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Naughty",
+              "rank": 9,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Intimidate",
+            "rank": 1,
+            "reportedPercent": 99.7
+          },
+          "absentNames": [
+            "Blaze"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Blaze",
+              "rank": 2,
+              "reportedPercent": 0.3
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "White Herb",
+          "rank": 10,
+          "reportedPercent": 1.6
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          10
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            0,
+            14,
+            0,
+            20,
+            0
+          ],
+          "rank": 1,
+          "reportedPercent": 12.0
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Basculegion",
+      "showdownId": "basculegion",
+      "indexRank": 9,
+      "datedRank": 9,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Basculegion.csv",
+      "sha256": "11be5cd3f8befc3ceaeaeb0cd6dd5bcad08034b29177fd6385267a733b53399d",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 396,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Last Respects",
+            "rank": 1,
+            "reportedPercent": 99.9
+          },
+          "absentNames": [
+            "Ice Fang"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Ice Fang",
+              "rank": 8,
+              "reportedPercent": 1.5
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Choice Scarf",
+            "rank": 1,
+            "reportedPercent": 47.4
+          },
+          "absentNames": [
+            "Quick Claw"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Quick Claw",
+              "rank": 10,
+              "reportedPercent": 0.3
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 7,
+          "leadingReported": {
+            "name": "Jolly",
+            "rank": 1,
+            "reportedPercent": 50.8
+          },
+          "absentNames": [
+            "Brave",
+            "Naughty",
+            "Lonely",
+            "Hasty",
+            "Timid",
+            "Naive",
+            "Careful"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Brave",
+              "rank": 3,
+              "reportedPercent": 0.8
+            },
+            {
+              "name": "Naughty",
+              "rank": 4,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Lonely",
+              "rank": 5,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Adaptability",
+            "rank": 1,
+            "reportedPercent": 91.1
+          },
+          "absentNames": [
+            "Mold Breaker"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Mold Breaker",
+              "rank": 3,
+              "reportedPercent": 0.2
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Choice Scarf",
+          "rank": 1,
+          "reportedPercent": 47.4
+        },
+        {
+          "name": "Quick Claw",
+          "rank": 10,
+          "reportedPercent": 0.3
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          15,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            32,
+            0,
+            0,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 31.3
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Raichu",
+      "showdownId": "raichu",
+      "indexRank": 10,
+      "datedRank": 10,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Raichu.csv",
+      "sha256": "1773966931d4fd01488685d132598700e1ff2a6916f666cda0655cf18ab67626",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 414,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Fake Out",
+            "rank": 1,
+            "reportedPercent": 88.5
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 8,
+          "leadingReported": {
+            "name": "Raichunite Y",
+            "rank": 1,
+            "reportedPercent": 78.6
+          },
+          "absentNames": [
+            "Focus Sash",
+            "Assault Vest",
+            "Air Balloon",
+            "Magnet",
+            "Sitrus Berry",
+            "Shuca Berry",
+            "Life Orb",
+            "Bright Powder"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Focus Sash",
+              "rank": 3,
+              "reportedPercent": 1.3
+            },
+            {
+              "name": "Assault Vest",
+              "rank": 4,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Air Balloon",
+              "rank": 5,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Timid",
+            "rank": 1,
+            "reportedPercent": 76.1
+          },
+          "absentNames": [
+            "Bold",
+            "Naive",
+            "Mild",
+            "Calm",
+            "Impish"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Bold",
+              "rank": 6,
+              "reportedPercent": 0.4
+            },
+            {
+              "name": "Naive",
+              "rank": 7,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Mild",
+              "rank": 8,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Lightning Rod",
+            "rank": 1,
+            "reportedPercent": 97.5
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Raichunite Y",
+          "rank": 1,
+          "reportedPercent": 78.6
+        },
+        {
+          "name": "Raichunite X",
+          "rank": 2,
+          "reportedPercent": 18.5
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          23,
+          24,
+          26,
+          29,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 18.4
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Garchomp",
+      "showdownId": "garchomp",
+      "indexRank": 11,
+      "datedRank": 11,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Garchomp.csv",
+      "sha256": "c736386da134a8476576eed66f009b6493537a1d7eb6b9e0d4ae9de2293a69e0",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 321,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Protect",
+            "rank": 1,
+            "reportedPercent": 63.8
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 7,
+          "absentFromExactSpeciesPrior": 3,
+          "leadingReported": {
+            "name": "Life Orb",
+            "rank": 1,
+            "reportedPercent": 28.2
+          },
+          "absentNames": [
+            "Rocky Helmet",
+            "Focus Sash",
+            "Haban Berry"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Rocky Helmet",
+              "rank": 6,
+              "reportedPercent": 2.7
+            },
+            {
+              "name": "Focus Sash",
+              "rank": 9,
+              "reportedPercent": 1.3
+            },
+            {
+              "name": "Haban Berry",
+              "rank": 10,
+              "reportedPercent": 0.8
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 7,
+          "absentFromExactSpeciesPrior": 3,
+          "leadingReported": {
+            "name": "Jolly",
+            "rank": 1,
+            "reportedPercent": 37.0
+          },
+          "absentNames": [
+            "Brave",
+            "Impish",
+            "Lonely"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Brave",
+              "rank": 5,
+              "reportedPercent": 0.7
+            },
+            {
+              "name": "Impish",
+              "rank": 6,
+              "reportedPercent": 0.4
+            },
+            {
+              "name": "Lonely",
+              "rank": 10,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Rough Skin",
+            "rank": 1,
+            "reportedPercent": 97.1
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Garchompite Z",
+          "rank": 2,
+          "reportedPercent": 27.8
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 3,
+          "reportedPercent": 19.2
+        },
+        {
+          "name": "Garchompite",
+          "rank": 7,
+          "reportedPercent": 2.6
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            32,
+            0,
+            0,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 33.0
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Froslass",
+      "showdownId": "froslass",
+      "indexRank": 12,
+      "datedRank": 12,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Froslass.csv",
+      "sha256": "bce75f985ba92bad2e67e805bbddd1039e76abb23c1df6b08a1790e686762090",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 297,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Blizzard",
+            "rank": 1,
+            "reportedPercent": 99.7
+          },
+          "absentNames": [
+            "Rain Dance"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Rain Dance",
+              "rank": 10,
+              "reportedPercent": 0.8
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 9,
+          "leadingReported": {
+            "name": "Froslassite",
+            "rank": 1,
+            "reportedPercent": 99.7
+          },
+          "absentNames": [
+            "Focus Sash",
+            "Bright Powder",
+            "Choice Scarf",
+            "Light Clay",
+            "Never-Melt Ice",
+            "Life Orb",
+            "Quick Claw",
+            "Sitrus Berry",
+            "Assault Vest"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Focus Sash",
+              "rank": 2,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Bright Powder",
+              "rank": 3,
+              "reportedPercent": 0.0
+            },
+            {
+              "name": "Choice Scarf",
+              "rank": 4,
+              "reportedPercent": 0.0
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Timid",
+            "rank": 1,
+            "reportedPercent": 74.8
+          },
+          "absentNames": [
+            "Mild",
+            "Bold",
+            "Jolly",
+            "Quiet",
+            "Naive",
+            "Gentle"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Mild",
+              "rank": 3,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Bold",
+              "rank": 6,
+              "reportedPercent": 0.2
+            },
+            {
+              "name": "Jolly",
+              "rank": 7,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Cursed Body",
+            "rank": 1,
+            "reportedPercent": 80.6
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Froslassite",
+          "rank": 1,
+          "reportedPercent": 99.7
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 4,
+          "reportedPercent": 0.0
+        },
+        {
+          "name": "Quick Claw",
+          "rank": 8,
+          "reportedPercent": 0.0
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          28,
+          30,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 25.4
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Charizard",
+      "showdownId": "charizard",
+      "indexRank": 13,
+      "datedRank": 13,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Charizard.csv",
+      "sha256": "6ddfdc6839eda338bdf03f063f6dad51692ef029d5c86b6fda0251f54f30e022",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 281,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Protect",
+            "rank": 1,
+            "reportedPercent": 94.2
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 8,
+          "leadingReported": {
+            "name": "Charizardite Y",
+            "rank": 1,
+            "reportedPercent": 95.4
+          },
+          "absentNames": [
+            "Choice Specs",
+            "Life Orb",
+            "Choice Scarf",
+            "Charcoal",
+            "Sitrus Berry",
+            "Leftovers",
+            "Focus Sash",
+            "Assault Vest"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Choice Specs",
+              "rank": 3,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Life Orb",
+              "rank": 4,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Choice Scarf",
+              "rank": 5,
+              "reportedPercent": 0.1
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 68.5
+          },
+          "absentNames": [
+            "Mild",
+            "Calm",
+            "Hasty",
+            "Brave"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Mild",
+              "rank": 7,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Calm",
+              "rank": 8,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Hasty",
+              "rank": 9,
+              "reportedPercent": 0.3
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Blaze",
+            "rank": 1,
+            "reportedPercent": 79.3
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Charizardite Y",
+          "rank": 1,
+          "reportedPercent": 95.4
+        },
+        {
+          "name": "Charizardite X",
+          "rank": 2,
+          "reportedPercent": 3.4
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 5,
+          "reportedPercent": 0.1
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          13,
+          19,
+          21,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 22.9
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Farigiraf",
+      "showdownId": "farigiraf",
+      "indexRank": 14,
+      "datedRank": 14,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Farigiraf.csv",
+      "sha256": "5b9f258153532f62ab54c5865f684f007c8d0b4fd85a7dfcb02decb416c6c60e",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 284,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Trick Room",
+            "rank": 1,
+            "reportedPercent": 94.6
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Sitrus Berry",
+            "rank": 1,
+            "reportedPercent": 76.3
+          },
+          "absentNames": [
+            "Focus Sash",
+            "Mental Herb",
+            "Rocky Helmet",
+            "Choice Scarf",
+            "Twisted Spoon"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Focus Sash",
+              "rank": 4,
+              "reportedPercent": 2.2
+            },
+            {
+              "name": "Mental Herb",
+              "rank": 5,
+              "reportedPercent": 1.7
+            },
+            {
+              "name": "Rocky Helmet",
+              "rank": 8,
+              "reportedPercent": 0.9
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 8,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Bold",
+            "rank": 1,
+            "reportedPercent": 29.0
+          },
+          "absentNames": [
+            "Timid",
+            "Mild"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Timid",
+              "rank": 7,
+              "reportedPercent": 1.3
+            },
+            {
+              "name": "Mild",
+              "rank": 10,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Armor Tail",
+            "rank": 1,
+            "reportedPercent": 98.7
+          },
+          "absentNames": [
+            "Sap Sipper",
+            "Cud Chew"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Sap Sipper",
+              "rank": 2,
+              "reportedPercent": 0.8
+            },
+            {
+              "name": "Cud Chew",
+              "rank": 3,
+              "reportedPercent": 0.5
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Grassy Seed",
+          "rank": 6,
+          "reportedPercent": 1.4
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 9,
+          "reportedPercent": 0.8
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0
+        ],
+        "leadingSpread": {
+          "points": [
+            29,
+            0,
+            14,
+            0,
+            23,
+            0
+          ],
+          "rank": 1,
+          "reportedPercent": 5.9
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Indeedee-F",
+      "showdownId": "indeedeef",
+      "indexRank": 15,
+      "datedRank": 15,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Indeedee-F.csv",
+      "sha256": "20a4a8ef8b86a652e281ed11643ef914e66ca26c4a6e931dbb5f1de39837b6e6",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 163,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Follow Me",
+            "rank": 1,
+            "reportedPercent": 98.4
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Rocky Helmet",
+            "rank": 1,
+            "reportedPercent": 41.0
+          },
+          "absentNames": [
+            "Terrain Extender",
+            "Eject Button",
+            "Focus Sash",
+            "Leftovers",
+            "Bright Powder",
+            "Mental Herb"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Terrain Extender",
+              "rank": 5,
+              "reportedPercent": 3.1
+            },
+            {
+              "name": "Eject Button",
+              "rank": 6,
+              "reportedPercent": 2.0
+            },
+            {
+              "name": "Focus Sash",
+              "rank": 7,
+              "reportedPercent": 1.9
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Bold",
+            "rank": 1,
+            "reportedPercent": 43.5
+          },
+          "absentNames": [
+            "Quiet",
+            "Impish",
+            "Mild",
+            "Careful"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Quiet",
+              "rank": 6,
+              "reportedPercent": 1.6
+            },
+            {
+              "name": "Impish",
+              "rank": 8,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Mild",
+              "rank": 9,
+              "reportedPercent": 0.1
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Psychic Surge",
+            "rank": 1,
+            "reportedPercent": 99.5
+          },
+          "absentNames": [
+            "Synchronize",
+            "Own Tempo"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Synchronize",
+              "rank": 2,
+              "reportedPercent": 0.4
+            },
+            {
+              "name": "Own Tempo",
+              "rank": 3,
+              "reportedPercent": 0.1
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Psychic Seed",
+          "rank": 3,
+          "reportedPercent": 18.2
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          1,
+          2
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            0,
+            32,
+            0,
+            2,
+            0
+          ],
+          "rank": 1,
+          "reportedPercent": 61.1
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Kingambit",
+      "showdownId": "kingambit",
+      "indexRank": 16,
+      "datedRank": 16,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Kingambit.csv",
+      "sha256": "033c9114d87b191b2dee073545db480b440d5ed7c3b05d35ad9c45defc056de0",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 298,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Sucker Punch",
+            "rank": 1,
+            "reportedPercent": 98.4
+          },
+          "absentNames": [
+            "Poison Jab"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Poison Jab",
+              "rank": 8,
+              "reportedPercent": 0.5
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 8,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Life Orb",
+            "rank": 1,
+            "reportedPercent": 33.3
+          },
+          "absentNames": [
+            "Sitrus Berry",
+            "Expert Belt"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Sitrus Berry",
+              "rank": 8,
+              "reportedPercent": 0.4
+            },
+            {
+              "name": "Expert Belt",
+              "rank": 10,
+              "reportedPercent": 0.3
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 7,
+          "leadingReported": {
+            "name": "Adamant",
+            "rank": 1,
+            "reportedPercent": 86.1
+          },
+          "absentNames": [
+            "Careful",
+            "Jolly",
+            "Impish",
+            "Naughty",
+            "Relaxed",
+            "Lonely",
+            "Lax"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Careful",
+              "rank": 3,
+              "reportedPercent": 0.6
+            },
+            {
+              "name": "Jolly",
+              "rank": 4,
+              "reportedPercent": 0.5
+            },
+            {
+              "name": "Impish",
+              "rank": 5,
+              "reportedPercent": 0.5
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Defiant",
+            "rank": 1,
+            "reportedPercent": 94.6
+          },
+          "absentNames": [
+            "Pressure"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Pressure",
+              "rank": 3,
+              "reportedPercent": 0.1
+            }
+          ]
+        }
+      },
+      "timingItems": [],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          1,
+          2,
+          6,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            32,
+            0,
+            0,
+            2,
+            0
+          ],
+          "rank": 1,
+          "reportedPercent": 19.0
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Staraptor",
+      "showdownId": "staraptor",
+      "indexRank": 17,
+      "datedRank": 17,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Staraptor.csv",
+      "sha256": "001fbfc63191cbc3ad0f1c8d67539142292e1a132a466a3500509d6817d9e6c0",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 204,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Close Combat",
+            "rank": 1,
+            "reportedPercent": 98.8
+          },
+          "absentNames": [
+            "U-turn"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "U-turn",
+              "rank": 8,
+              "reportedPercent": 5.5
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 9,
+          "leadingReported": {
+            "name": "Staraptite",
+            "rank": 1,
+            "reportedPercent": 93.9
+          },
+          "absentNames": [
+            "Choice Scarf",
+            "Iron Ball",
+            "Focus Sash",
+            "Life Orb",
+            "Sharp Beak",
+            "Choice Band",
+            "Sitrus Berry",
+            "Assault Vest",
+            "Quick Claw"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Choice Scarf",
+              "rank": 2,
+              "reportedPercent": 5.1
+            },
+            {
+              "name": "Iron Ball",
+              "rank": 3,
+              "reportedPercent": 0.2
+            },
+            {
+              "name": "Focus Sash",
+              "rank": 4,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Jolly",
+            "rank": 1,
+            "reportedPercent": 77.7
+          },
+          "absentNames": [
+            "Brave",
+            "Hasty",
+            "Naughty",
+            "Lonely",
+            "Naive"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Brave",
+              "rank": 4,
+              "reportedPercent": 0.6
+            },
+            {
+              "name": "Hasty",
+              "rank": 6,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Naughty",
+              "rank": 7,
+              "reportedPercent": 0.3
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Intimidate",
+            "rank": 1,
+            "reportedPercent": 97.5
+          },
+          "absentNames": [
+            "Reckless"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Reckless",
+              "rank": 2,
+              "reportedPercent": 2.5
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Staraptite",
+          "rank": 1,
+          "reportedPercent": 93.9
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 2,
+          "reportedPercent": 5.1
+        },
+        {
+          "name": "Iron Ball",
+          "rank": 3,
+          "reportedPercent": 0.2
+        },
+        {
+          "name": "Quick Claw",
+          "rank": 10,
+          "reportedPercent": 0.0
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            32,
+            0,
+            0,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 17.2
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Salamence",
+      "showdownId": "salamence",
+      "indexRank": 18,
+      "datedRank": 18,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Salamence.csv",
+      "sha256": "15bbd3f4595f021d1c4fc155cfa4457d2dfe77d1486379af4097aa4fcb6d23b5",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 220,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Protect",
+            "rank": 1,
+            "reportedPercent": 94.5
+          },
+          "absentNames": [
+            "Heat Wave"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Heat Wave",
+              "rank": 9,
+              "reportedPercent": 4.1
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 9,
+          "leadingReported": {
+            "name": "Salamencite",
+            "rank": 1,
+            "reportedPercent": 97.5
+          },
+          "absentNames": [
+            "Life Orb",
+            "Focus Sash",
+            "Choice Scarf",
+            "Sitrus Berry",
+            "Yache Berry",
+            "Assault Vest",
+            "Haban Berry",
+            "Rocky Helmet",
+            "Leftovers"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Life Orb",
+              "rank": 2,
+              "reportedPercent": 0.5
+            },
+            {
+              "name": "Focus Sash",
+              "rank": 3,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Choice Scarf",
+              "rank": 4,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Timid",
+            "rank": 1,
+            "reportedPercent": 58.0
+          },
+          "absentNames": [
+            "Mild",
+            "Lonely",
+            "Naughty",
+            "Serious"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Mild",
+              "rank": 7,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Lonely",
+              "rank": 8,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Naughty",
+              "rank": 9,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Intimidate",
+            "rank": 1,
+            "reportedPercent": 99.2
+          },
+          "absentNames": [
+            "Moxie"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Moxie",
+              "rank": 2,
+              "reportedPercent": 0.8
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Salamencite",
+          "rank": 1,
+          "reportedPercent": 97.5
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 4,
+          "reportedPercent": 0.2
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          24,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 33.2
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Gholdengo",
+      "showdownId": "gholdengo",
+      "indexRank": 19,
+      "datedRank": 19,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Gholdengo.csv",
+      "sha256": "bdb0e003149384b0271136440361543d2c9bd704f27dd6c49246f3b52df959ac",
+      "displayedRows": 51,
+      "priorExactSpeciesRegistrations": 212,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Make It Rain",
+            "rank": 1,
+            "reportedPercent": 99.4
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 7,
+          "absentFromExactSpeciesPrior": 3,
+          "leadingReported": {
+            "name": "Life Orb",
+            "rank": 1,
+            "reportedPercent": 43.1
+          },
+          "absentNames": [
+            "Air Balloon",
+            "Assault Vest",
+            "Sitrus Berry"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Air Balloon",
+              "rank": 8,
+              "reportedPercent": 0.8
+            },
+            {
+              "name": "Assault Vest",
+              "rank": 9,
+              "reportedPercent": 0.7
+            },
+            {
+              "name": "Sitrus Berry",
+              "rank": 10,
+              "reportedPercent": 0.7
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 72.5
+          },
+          "absentNames": [
+            "Bold",
+            "Relaxed",
+            "Gentle",
+            "Sassy"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Bold",
+              "rank": 5,
+              "reportedPercent": 0.5
+            },
+            {
+              "name": "Relaxed",
+              "rank": 8,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Gentle",
+              "rank": 9,
+              "reportedPercent": 0.0
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 1,
+          "numericPercentRows": 1,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Good as Gold",
+            "rank": 1,
+            "reportedPercent": 100.0
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Choice Scarf",
+          "rank": 3,
+          "reportedPercent": 7.0
+        },
+        {
+          "name": "White Herb",
+          "rank": 5,
+          "reportedPercent": 2.7
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          10,
+          12,
+          14,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 24.5
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Pelipper",
+      "showdownId": "pelipper",
+      "indexRank": 20,
+      "datedRank": 20,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Pelipper.csv",
+      "sha256": "5919e1eb781504934acc59db6347da9ba0add98ad313e67317d9d1ac1d833432",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 117,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Hurricane",
+            "rank": 1,
+            "reportedPercent": 97.7
+          },
+          "absentNames": [
+            "Rain Dance"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Rain Dance",
+              "rank": 10,
+              "reportedPercent": 4.0
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Focus Sash",
+            "rank": 1,
+            "reportedPercent": 41.2
+          },
+          "absentNames": [
+            "Quick Claw",
+            "Mystic Water",
+            "Leftovers",
+            "Rocky Helmet"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Quick Claw",
+              "rank": 6,
+              "reportedPercent": 1.1
+            },
+            {
+              "name": "Mystic Water",
+              "rank": 7,
+              "reportedPercent": 1.0
+            },
+            {
+              "name": "Leftovers",
+              "rank": 8,
+              "reportedPercent": 0.9
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 7,
+          "absentFromExactSpeciesPrior": 3,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 46.7
+          },
+          "absentNames": [
+            "Sassy",
+            "Hasty",
+            "Naive"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Sassy",
+              "rank": 7,
+              "reportedPercent": 0.5
+            },
+            {
+              "name": "Hasty",
+              "rank": 9,
+              "reportedPercent": 0.2
+            },
+            {
+              "name": "Naive",
+              "rank": 10,
+              "reportedPercent": 0.1
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Drizzle",
+            "rank": 1,
+            "reportedPercent": 99.9
+          },
+          "absentNames": [
+            "Rain Dish"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Rain Dish",
+              "rank": 3,
+              "reportedPercent": 0.0
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Choice Scarf",
+          "rank": 4,
+          "reportedPercent": 3.5
+        },
+        {
+          "name": "Quick Claw",
+          "rank": 6,
+          "reportedPercent": 1.1
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          11,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 27.7
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Archaludon",
+      "showdownId": "archaludon",
+      "indexRank": 21,
+      "datedRank": 21,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Archaludon.csv",
+      "sha256": "feafb850249aeaba8e495c6720f98b07343daf3974a005bf5be3a2a02aeddb57",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 111,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 8,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Electro Shot",
+            "rank": 1,
+            "reportedPercent": 94.0
+          },
+          "absentNames": [
+            "Dark Pulse",
+            "Steel Beam"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Dark Pulse",
+              "rank": 9,
+              "reportedPercent": 1.9
+            },
+            {
+              "name": "Steel Beam",
+              "rank": 10,
+              "reportedPercent": 1.2
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 7,
+          "leadingReported": {
+            "name": "Assault Vest",
+            "rank": 1,
+            "reportedPercent": 48.0
+          },
+          "absentNames": [
+            "Chople Berry",
+            "Choice Scarf",
+            "Weakness Policy",
+            "Choice Specs",
+            "Life Orb",
+            "White Herb",
+            "Magnet"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Chople Berry",
+              "rank": 4,
+              "reportedPercent": 1.1
+            },
+            {
+              "name": "Choice Scarf",
+              "rank": 5,
+              "reportedPercent": 1.0
+            },
+            {
+              "name": "Weakness Policy",
+              "rank": 6,
+              "reportedPercent": 0.9
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 45.2
+          },
+          "absentNames": [
+            "Sassy",
+            "Relaxed",
+            "Mild",
+            "Gentle",
+            "Hasty"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Sassy",
+              "rank": 6,
+              "reportedPercent": 1.0
+            },
+            {
+              "name": "Relaxed",
+              "rank": 7,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Mild",
+              "rank": 8,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Stamina",
+            "rank": 1,
+            "reportedPercent": 96.1
+          },
+          "absentNames": [
+            "Stalwart"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Stalwart",
+              "rank": 3,
+              "reportedPercent": 1.2
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Choice Scarf",
+          "rank": 5,
+          "reportedPercent": 1.0
+        },
+        {
+          "name": "White Herb",
+          "rank": 9,
+          "reportedPercent": 0.4
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          3,
+          8,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            0,
+            0,
+            0,
+            32,
+            2
+          ],
+          "rank": 1,
+          "reportedPercent": 4.3
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Ninetales-Alola",
+      "showdownId": "ninetalesalola",
+      "indexRank": 22,
+      "datedRank": 22,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Ninetales-Alola.csv",
+      "sha256": "162c466674f4279af8fbc87777cfd0e610378ea8ebb3ceef0349314e6e3d7756",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 133,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Blizzard",
+            "rank": 1,
+            "reportedPercent": 96.1
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Light Clay",
+            "rank": 1,
+            "reportedPercent": 69.6
+          },
+          "absentNames": [
+            "Life Orb",
+            "Icy Rock",
+            "Babiri Berry",
+            "Bright Powder"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Life Orb",
+              "rank": 5,
+              "reportedPercent": 1.3
+            },
+            {
+              "name": "Icy Rock",
+              "rank": 7,
+              "reportedPercent": 0.8
+            },
+            {
+              "name": "Babiri Berry",
+              "rank": 9,
+              "reportedPercent": 0.5
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Timid",
+            "rank": 1,
+            "reportedPercent": 86.4
+          },
+          "absentNames": [
+            "Calm",
+            "Mild",
+            "Quiet",
+            "Relaxed",
+            "Jolly",
+            "Sassy"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Calm",
+              "rank": 4,
+              "reportedPercent": 0.8
+            },
+            {
+              "name": "Mild",
+              "rank": 6,
+              "reportedPercent": 0.4
+            },
+            {
+              "name": "Quiet",
+              "rank": 7,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Snow Warning",
+            "rank": 1,
+            "reportedPercent": 99.6
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Choice Scarf",
+          "rank": 4,
+          "reportedPercent": 3.1
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          24,
+          29,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 24.5
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Golisopod",
+      "showdownId": "golisopod",
+      "indexRank": 23,
+      "datedRank": 23,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Golisopod.csv",
+      "sha256": "c6f306f23553d7b9d431b74ae4ff8619b7738940e6c7876ef5abade58864213f",
+      "displayedRows": 51,
+      "priorExactSpeciesRegistrations": 72,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Leech Life",
+            "rank": 1,
+            "reportedPercent": 94.5
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 8,
+          "leadingReported": {
+            "name": "Golisopite",
+            "rank": 1,
+            "reportedPercent": 96.6
+          },
+          "absentNames": [
+            "Assault Vest",
+            "Sitrus Berry",
+            "Choice Band",
+            "Silver Powder",
+            "Leftovers",
+            "Quick Claw",
+            "Eject Button",
+            "Expert Belt"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Assault Vest",
+              "rank": 3,
+              "reportedPercent": 0.7
+            },
+            {
+              "name": "Sitrus Berry",
+              "rank": 4,
+              "reportedPercent": 0.5
+            },
+            {
+              "name": "Choice Band",
+              "rank": 5,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 7,
+          "leadingReported": {
+            "name": "Adamant",
+            "rank": 1,
+            "reportedPercent": 67.1
+          },
+          "absentNames": [
+            "Careful",
+            "Sassy",
+            "Impish",
+            "Jolly",
+            "Relaxed",
+            "Naughty",
+            "Lonely"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Careful",
+              "rank": 3,
+              "reportedPercent": 2.4
+            },
+            {
+              "name": "Sassy",
+              "rank": 4,
+              "reportedPercent": 1.2
+            },
+            {
+              "name": "Impish",
+              "rank": 5,
+              "reportedPercent": 0.8
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 1,
+          "numericPercentRows": 1,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Emergency Exit",
+            "rank": 1,
+            "reportedPercent": 100.0
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Golisopite",
+          "rank": 1,
+          "reportedPercent": 96.6
+        },
+        {
+          "name": "Quick Claw",
+          "rank": 8,
+          "reportedPercent": 0.1
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          1,
+          2,
+          14
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            32,
+            0,
+            0,
+            2,
+            0
+          ],
+          "rank": 1,
+          "reportedPercent": 38.4
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Tyranitar",
+      "showdownId": "tyranitar",
+      "indexRank": 24,
+      "datedRank": 24,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Tyranitar.csv",
+      "sha256": "dc6d7f7a7897c09b3e79fef5547d07fd4221e5cf60f7fb4871a477f2573d2ecb",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 129,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 8,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Rock Slide",
+            "rank": 1,
+            "reportedPercent": 96.9
+          },
+          "absentNames": [
+            "Earthquake",
+            "Fire Punch"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Earthquake",
+              "rank": 8,
+              "reportedPercent": 4.9
+            },
+            {
+              "name": "Fire Punch",
+              "rank": 10,
+              "reportedPercent": 3.0
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Tyranitarite",
+            "rank": 1,
+            "reportedPercent": 69.7
+          },
+          "absentNames": [
+            "Choice Scarf",
+            "Life Orb",
+            "Choice Band",
+            "Sitrus Berry",
+            "Leftovers"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Choice Scarf",
+              "rank": 5,
+              "reportedPercent": 1.9
+            },
+            {
+              "name": "Life Orb",
+              "rank": 6,
+              "reportedPercent": 1.9
+            },
+            {
+              "name": "Choice Band",
+              "rank": 8,
+              "reportedPercent": 1.2
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Adamant",
+            "rank": 1,
+            "reportedPercent": 44.8
+          },
+          "absentNames": [
+            "Careful",
+            "Impish",
+            "Relaxed",
+            "Quiet",
+            "Modest",
+            "Lonely"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Careful",
+              "rank": 4,
+              "reportedPercent": 2.5
+            },
+            {
+              "name": "Impish",
+              "rank": 5,
+              "reportedPercent": 2.4
+            },
+            {
+              "name": "Relaxed",
+              "rank": 6,
+              "reportedPercent": 0.5
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Sand Stream",
+            "rank": 1,
+            "reportedPercent": 98.6
+          },
+          "absentNames": [
+            "Unnerve"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Unnerve",
+              "rank": 2,
+              "reportedPercent": 1.4
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Tyranitarite",
+          "rank": 1,
+          "reportedPercent": 69.7
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 5,
+          "reportedPercent": 1.9
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            18,
+            16,
+            0,
+            0,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 18.7
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Metagross",
+      "showdownId": "metagross",
+      "indexRank": 25,
+      "datedRank": 25,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Metagross.csv",
+      "sha256": "d0fa584da08a85b8ec9ad39038b6c76fa31f82c1e7f5537e15844cf611b624a3",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 92,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Psychic Fangs",
+            "rank": 1,
+            "reportedPercent": 94.4
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 8,
+          "leadingReported": {
+            "name": "Metagrossite",
+            "rank": 1,
+            "reportedPercent": 88.4
+          },
+          "absentNames": [
+            "Weakness Policy",
+            "Choice Band",
+            "Life Orb",
+            "Normal Gem",
+            "Choice Scarf",
+            "Leftovers",
+            "Sitrus Berry",
+            "Metal Coat"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Weakness Policy",
+              "rank": 3,
+              "reportedPercent": 1.3
+            },
+            {
+              "name": "Choice Band",
+              "rank": 4,
+              "reportedPercent": 1.1
+            },
+            {
+              "name": "Life Orb",
+              "rank": 5,
+              "reportedPercent": 1.1
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 7,
+          "leadingReported": {
+            "name": "Adamant",
+            "rank": 1,
+            "reportedPercent": 58.4
+          },
+          "absentNames": [
+            "Brave",
+            "Careful",
+            "Naughty",
+            "Lonely",
+            "Relaxed",
+            "Sassy",
+            "Naive"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Brave",
+              "rank": 3,
+              "reportedPercent": 1.5
+            },
+            {
+              "name": "Careful",
+              "rank": 4,
+              "reportedPercent": 1.4
+            },
+            {
+              "name": "Naughty",
+              "rank": 6,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Clear Body",
+            "rank": 1,
+            "reportedPercent": 99.4
+          },
+          "absentNames": [
+            "Light Metal"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Light Metal",
+              "rank": 2,
+              "reportedPercent": 0.6
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Metagrossite",
+          "rank": 1,
+          "reportedPercent": 88.4
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 7,
+          "reportedPercent": 0.4
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          8,
+          25,
+          27,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            32,
+            0,
+            0,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 25.4
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Sinistcha",
+      "showdownId": "sinistcha",
+      "indexRank": 26,
+      "datedRank": 26,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Sinistcha.csv",
+      "sha256": "cd2ac3dbcd9d09b7f0d187f565c0ead95df1f8ba349bc2e2a532af22e769f132",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 96,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 7,
+          "absentFromExactSpeciesPrior": 3,
+          "leadingReported": {
+            "name": "Matcha Gotcha",
+            "rank": 1,
+            "reportedPercent": 97.5
+          },
+          "absentNames": [
+            "Psych Up",
+            "Scald",
+            "Calm Mind"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Psych Up",
+              "rank": 8,
+              "reportedPercent": 2.6
+            },
+            {
+              "name": "Scald",
+              "rank": 9,
+              "reportedPercent": 2.1
+            },
+            {
+              "name": "Calm Mind",
+              "rank": 10,
+              "reportedPercent": 1.3
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 7,
+          "absentFromExactSpeciesPrior": 3,
+          "leadingReported": {
+            "name": "Sitrus Berry",
+            "rank": 1,
+            "reportedPercent": 29.6
+          },
+          "absentNames": [
+            "Big Root",
+            "Eject Button",
+            "Bright Powder"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Big Root",
+              "rank": 8,
+              "reportedPercent": 2.7
+            },
+            {
+              "name": "Eject Button",
+              "rank": 9,
+              "reportedPercent": 2.3
+            },
+            {
+              "name": "Bright Powder",
+              "rank": 10,
+              "reportedPercent": 2.2
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 7,
+          "absentFromExactSpeciesPrior": 3,
+          "leadingReported": {
+            "name": "Bold",
+            "rank": 1,
+            "reportedPercent": 49.8
+          },
+          "absentNames": [
+            "Mild",
+            "Impish",
+            "Careful"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Mild",
+              "rank": 8,
+              "reportedPercent": 0.2
+            },
+            {
+              "name": "Impish",
+              "rank": 9,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Careful",
+              "rank": 10,
+              "reportedPercent": 0.1
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Hospitality",
+            "rank": 1,
+            "reportedPercent": 97.3
+          },
+          "absentNames": [
+            "Heatproof"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Heatproof",
+              "rank": 2,
+              "reportedPercent": 2.7
+            }
+          ]
+        }
+      },
+      "timingItems": [],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          1
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            0,
+            14,
+            0,
+            20,
+            0
+          ],
+          "rank": 1,
+          "reportedPercent": 13.9
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Dondozo",
+      "showdownId": "dondozo",
+      "indexRank": 27,
+      "datedRank": 27,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Dondozo.csv",
+      "sha256": "ef62e70ec8fcdffc1fee618f3ddd3d00af116ca3815239208c76def0fdd3bc92",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 85,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Order Up",
+            "rank": 1,
+            "reportedPercent": 90.1
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Leftovers",
+            "rank": 1,
+            "reportedPercent": 77.1
+          },
+          "absentNames": [
+            "Weakness Policy",
+            "Rocky Helmet",
+            "Chesto Berry",
+            "Choice Band",
+            "Lum Berry",
+            "White Herb"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Weakness Policy",
+              "rank": 5,
+              "reportedPercent": 1.2
+            },
+            {
+              "name": "Rocky Helmet",
+              "rank": 6,
+              "reportedPercent": 1.1
+            },
+            {
+              "name": "Chesto Berry",
+              "rank": 7,
+              "reportedPercent": 0.9
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 7,
+          "absentFromExactSpeciesPrior": 3,
+          "leadingReported": {
+            "name": "Adamant",
+            "rank": 1,
+            "reportedPercent": 58.7
+          },
+          "absentNames": [
+            "Naughty",
+            "Lonely",
+            "Modest"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Naughty",
+              "rank": 8,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Lonely",
+              "rank": 9,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Modest",
+              "rank": 10,
+              "reportedPercent": 0.3
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Unaware",
+            "rank": 1,
+            "reportedPercent": 84.6
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "White Herb",
+          "rank": 10,
+          "reportedPercent": 0.4
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          14,
+          24,
+          31,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            32,
+            0,
+            0,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 10.2
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Sylveon",
+      "showdownId": "sylveon",
+      "indexRank": 28,
+      "datedRank": 28,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Sylveon.csv",
+      "sha256": "4acd5c672230967ca3854f00151681640ec8f209360c96397bc1732594fc5ff4",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 69,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Hyper Voice",
+            "rank": 1,
+            "reportedPercent": 99.2
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Fairy Feather",
+            "rank": 1,
+            "reportedPercent": 65.0
+          },
+          "absentNames": [
+            "Assault Vest",
+            "Quick Claw",
+            "Choice Scarf",
+            "Focus Sash",
+            "Metronome"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Assault Vest",
+              "rank": 6,
+              "reportedPercent": 1.5
+            },
+            {
+              "name": "Quick Claw",
+              "rank": 7,
+              "reportedPercent": 1.4
+            },
+            {
+              "name": "Choice Scarf",
+              "rank": 8,
+              "reportedPercent": 0.8
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 70.4
+          },
+          "absentNames": [
+            "Calm",
+            "Relaxed",
+            "Mild",
+            "Sassy",
+            "Hasty",
+            "Rash"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Calm",
+              "rank": 5,
+              "reportedPercent": 0.9
+            },
+            {
+              "name": "Relaxed",
+              "rank": 6,
+              "reportedPercent": 0.6
+            },
+            {
+              "name": "Mild",
+              "rank": 7,
+              "reportedPercent": 0.4
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Pixilate",
+            "rank": 1,
+            "reportedPercent": 99.7
+          },
+          "absentNames": [
+            "Cute Charm"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Cute Charm",
+              "rank": 2,
+              "reportedPercent": 0.3
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Quick Claw",
+          "rank": 7,
+          "reportedPercent": 1.4
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 8,
+          "reportedPercent": 0.8
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          7,
+          10,
+          15,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            0,
+            2,
+            32,
+            0,
+            0
+          ],
+          "rank": 1,
+          "reportedPercent": 13.9
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Floette-Eternal",
+      "showdownId": "floetteeternal",
+      "indexRank": 29,
+      "datedRank": 29,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Floette-Eternal.csv",
+      "sha256": "4cd7d80e04aff1ffc14d334d1abff8cce24d9c41e6b3ec14109c8bfa19743545",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 218,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 8,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Protect",
+            "rank": 1,
+            "reportedPercent": 97.0
+          },
+          "absentNames": [
+            "Synthesis",
+            "Giga Drain"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Synthesis",
+              "rank": 8,
+              "reportedPercent": 1.2
+            },
+            {
+              "name": "Giga Drain",
+              "rank": 9,
+              "reportedPercent": 1.0
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 8,
+          "leadingReported": {
+            "name": "Floettite",
+            "rank": 1,
+            "reportedPercent": 98.4
+          },
+          "absentNames": [
+            "Choice Scarf",
+            "Choice Specs",
+            "Life Orb",
+            "Mirror Herb",
+            "Assault Vest",
+            "Shuca Berry",
+            "Leftovers",
+            "Kebia Berry"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Choice Scarf",
+              "rank": 2,
+              "reportedPercent": 0.6
+            },
+            {
+              "name": "Choice Specs",
+              "rank": 3,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Life Orb",
+              "rank": 5,
+              "reportedPercent": 0.0
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 7,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 83.3
+          },
+          "absentNames": [
+            "Quiet",
+            "Calm",
+            "Relaxed",
+            "Naive",
+            "Lax",
+            "Jolly",
+            "Serious"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Quiet",
+              "rank": 4,
+              "reportedPercent": 0.3
+            },
+            {
+              "name": "Calm",
+              "rank": 5,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Relaxed",
+              "rank": 6,
+              "reportedPercent": 0.1
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Flower Veil",
+            "rank": 1,
+            "reportedPercent": 99.0
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Floettite",
+          "rank": 1,
+          "reportedPercent": 98.4
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 2,
+          "reportedPercent": 0.6
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          9,
+          15,
+          22,
+          25,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 14.0
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Armarouge",
+      "showdownId": "armarouge",
+      "indexRank": 30,
+      "datedRank": 30,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Armarouge.csv",
+      "sha256": "09275d9a1408253375dffc7c7e1e56a0c463222e750c940114d676b80d03475c",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 37,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Expanding Force",
+            "rank": 1,
+            "reportedPercent": 89.6
+          },
+          "absentNames": [
+            "Scorching Sands"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Scorching Sands",
+              "rank": 10,
+              "reportedPercent": 7.6
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Weakness Policy",
+            "rank": 1,
+            "reportedPercent": 66.8
+          },
+          "absentNames": [
+            "Psychic Seed",
+            "Assault Vest",
+            "Charcoal",
+            "Choice Specs"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Psychic Seed",
+              "rank": 4,
+              "reportedPercent": 1.5
+            },
+            {
+              "name": "Assault Vest",
+              "rank": 8,
+              "reportedPercent": 0.7
+            },
+            {
+              "name": "Charcoal",
+              "rank": 9,
+              "reportedPercent": 0.6
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 60.9
+          },
+          "absentNames": [
+            "Bold",
+            "Sassy",
+            "Mild",
+            "Hasty",
+            "Naive"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Bold",
+              "rank": 4,
+              "reportedPercent": 1.1
+            },
+            {
+              "name": "Sassy",
+              "rank": 6,
+              "reportedPercent": 0.5
+            },
+            {
+              "name": "Mild",
+              "rank": 7,
+              "reportedPercent": 0.3
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Weak Armor",
+            "rank": 1,
+            "reportedPercent": 74.2
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Psychic Seed",
+          "rank": 4,
+          "reportedPercent": 1.5
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          21,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 37.2
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Tatsugiri",
+      "showdownId": "tatsugiri",
+      "indexRank": 31,
+      "datedRank": 31,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Tatsugiri.csv",
+      "sha256": "d46c85daac01aa8b5deba7b6975dcb9c409b7b8a637910eff38d95a7a76f8787",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 93,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Protect",
+            "rank": 1,
+            "reportedPercent": 81.9
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 8,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Tatsugirinite",
+            "rank": 1,
+            "reportedPercent": 69.2
+          },
+          "absentNames": [
+            "Life Orb",
+            "Quick Claw"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Life Orb",
+              "rank": 6,
+              "reportedPercent": 0.6
+            },
+            {
+              "name": "Quick Claw",
+              "rank": 10,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Timid",
+            "rank": 1,
+            "reportedPercent": 46.9
+          },
+          "absentNames": [
+            "Hasty",
+            "Mild",
+            "Calm",
+            "Quiet",
+            "Naive"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Hasty",
+              "rank": 3,
+              "reportedPercent": 1.9
+            },
+            {
+              "name": "Mild",
+              "rank": 5,
+              "reportedPercent": 0.8
+            },
+            {
+              "name": "Calm",
+              "rank": 6,
+              "reportedPercent": 0.7
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Commander",
+            "rank": 1,
+            "reportedPercent": 82.7
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Tatsugirinite",
+          "rank": 1,
+          "reportedPercent": 69.2
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 4,
+          "reportedPercent": 6.1
+        },
+        {
+          "name": "Quick Claw",
+          "rank": 10,
+          "reportedPercent": 0.2
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          22,
+          25,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 44.3
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Milotic",
+      "showdownId": "milotic",
+      "indexRank": 32,
+      "datedRank": 32,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Milotic.csv",
+      "sha256": "2c64c05a6e8bd21f8f4078f97f576af3181a171c86f6a7b2cdbd33f8d9a59dbd",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 95,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Scald",
+            "rank": 1,
+            "reportedPercent": 71.7
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Leftovers",
+            "rank": 1,
+            "reportedPercent": 51.3
+          },
+          "absentNames": [
+            "Assault Vest",
+            "Choice Scarf",
+            "Mystic Water",
+            "Grassy Seed"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Assault Vest",
+              "rank": 6,
+              "reportedPercent": 1.5
+            },
+            {
+              "name": "Choice Scarf",
+              "rank": 7,
+              "reportedPercent": 1.3
+            },
+            {
+              "name": "Mystic Water",
+              "rank": 8,
+              "reportedPercent": 1.2
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Calm",
+            "rank": 1,
+            "reportedPercent": 38.8
+          },
+          "absentNames": [
+            "Quiet",
+            "Relaxed",
+            "Sassy",
+            "Mild",
+            "Careful",
+            "Adamant"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Quiet",
+              "rank": 5,
+              "reportedPercent": 2.3
+            },
+            {
+              "name": "Relaxed",
+              "rank": 6,
+              "reportedPercent": 1.1
+            },
+            {
+              "name": "Sassy",
+              "rank": 7,
+              "reportedPercent": 1.0
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Competitive",
+            "rank": 1,
+            "reportedPercent": 96.0
+          },
+          "absentNames": [
+            "Cute Charm"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Cute Charm",
+              "rank": 3,
+              "reportedPercent": 0.4
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Adrenaline Orb",
+          "rank": 5,
+          "reportedPercent": 2.1
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 7,
+          "reportedPercent": 1.3
+        },
+        {
+          "name": "Grassy Seed",
+          "rank": 9,
+          "reportedPercent": 1.1
+        },
+        {
+          "name": "Psychic Seed",
+          "rank": 10,
+          "reportedPercent": 0.7
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          4,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            0,
+            17,
+            8,
+            5,
+            4
+          ],
+          "rank": 1,
+          "reportedPercent": 12.4
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Latias",
+      "showdownId": "latias",
+      "indexRank": 33,
+      "datedRank": 33,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Latias.csv",
+      "sha256": "37ef4342899d518b2a5afbdfc818bdf88f75d272e38c9e7975985b208170dc03",
+      "displayedRows": 51,
+      "priorExactSpeciesRegistrations": 133,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Mist Ball",
+            "rank": 1,
+            "reportedPercent": 89.9
+          },
+          "absentNames": [
+            "Stored Power"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Stored Power",
+              "rank": 10,
+              "reportedPercent": 7.3
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Latiasite",
+            "rank": 1,
+            "reportedPercent": 59.6
+          },
+          "absentNames": [
+            "Life Orb",
+            "Weakness Policy",
+            "Focus Sash",
+            "Assault Vest"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Life Orb",
+              "rank": 7,
+              "reportedPercent": 1.7
+            },
+            {
+              "name": "Weakness Policy",
+              "rank": 8,
+              "reportedPercent": 1.3
+            },
+            {
+              "name": "Focus Sash",
+              "rank": 9,
+              "reportedPercent": 1.3
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Timid",
+            "rank": 1,
+            "reportedPercent": 74.1
+          },
+          "absentNames": [
+            "Relaxed",
+            "Jolly",
+            "Naive",
+            "Quiet",
+            "Adamant",
+            "Sassy"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Relaxed",
+              "rank": 5,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Jolly",
+              "rank": 6,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Naive",
+              "rank": 7,
+              "reportedPercent": 0.1
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 1,
+          "numericPercentRows": 1,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Levitate",
+            "rank": 1,
+            "reportedPercent": 100.0
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Latiasite",
+          "rank": 1,
+          "reportedPercent": 59.6
+        },
+        {
+          "name": "Grassy Seed",
+          "rank": 6,
+          "reportedPercent": 2.3
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          7,
+          25,
+          26,
+          28,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 19.1
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Excadrill",
+      "showdownId": "excadrill",
+      "indexRank": 34,
+      "datedRank": 34,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Excadrill.csv",
+      "sha256": "e72e3d05eea6e0544d3d39423c4bb462571eeeb08e558d1cf2356f025c96b003",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 117,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 8,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Iron Head",
+            "rank": 1,
+            "reportedPercent": 98.4
+          },
+          "absentNames": [
+            "Megahorn",
+            "Drill Run"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Megahorn",
+              "rank": 6,
+              "reportedPercent": 3.6
+            },
+            {
+              "name": "Drill Run",
+              "rank": 9,
+              "reportedPercent": 1.8
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Focus Sash",
+            "rank": 1,
+            "reportedPercent": 84.6
+          },
+          "absentNames": [
+            "Choice Band",
+            "Choice Scarf",
+            "Assault Vest",
+            "Soft Sand",
+            "Iron Ball",
+            "Chople Berry"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Choice Band",
+              "rank": 4,
+              "reportedPercent": 1.7
+            },
+            {
+              "name": "Choice Scarf",
+              "rank": 5,
+              "reportedPercent": 1.4
+            },
+            {
+              "name": "Assault Vest",
+              "rank": 6,
+              "reportedPercent": 0.4
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 8,
+          "leadingReported": {
+            "name": "Adamant",
+            "rank": 1,
+            "reportedPercent": 69.0
+          },
+          "absentNames": [
+            "Brave",
+            "Lonely",
+            "Naughty",
+            "Impish",
+            "Naive",
+            "Hasty",
+            "Careful",
+            "Timid"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Brave",
+              "rank": 3,
+              "reportedPercent": 0.6
+            },
+            {
+              "name": "Lonely",
+              "rank": 4,
+              "reportedPercent": 0.5
+            },
+            {
+              "name": "Naughty",
+              "rank": 5,
+              "reportedPercent": 0.4
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Sand Rush",
+            "rank": 1,
+            "reportedPercent": 94.8
+          },
+          "absentNames": [
+            "Sand Force"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Sand Force",
+              "rank": 3,
+              "reportedPercent": 1.4
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Excadrite",
+          "rank": 3,
+          "reportedPercent": 2.7
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 5,
+          "reportedPercent": 1.4
+        },
+        {
+          "name": "Iron Ball",
+          "rank": 9,
+          "reportedPercent": 0.2
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            32,
+            0,
+            0,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 56.0
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Latios",
+      "showdownId": "latios",
+      "indexRank": 35,
+      "datedRank": 35,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Latios.csv",
+      "sha256": "2082a84c745a56a6d05b174a4460d2704f0ed15f4593f621a9b59d53fa7d710f",
+      "displayedRows": 51,
+      "priorExactSpeciesRegistrations": 64,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Luster Purge",
+            "rank": 1,
+            "reportedPercent": 93.3
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 8,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Latiosite",
+            "rank": 1,
+            "reportedPercent": 29.5
+          },
+          "absentNames": [
+            "White Herb",
+            "Colbur Berry"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "White Herb",
+              "rank": 9,
+              "reportedPercent": 1.0
+            },
+            {
+              "name": "Colbur Berry",
+              "rank": 10,
+              "reportedPercent": 0.9
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Timid",
+            "rank": 1,
+            "reportedPercent": 79.1
+          },
+          "absentNames": [
+            "Bold",
+            "Calm",
+            "Naive",
+            "Quiet",
+            "Serious",
+            "Adamant"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Bold",
+              "rank": 3,
+              "reportedPercent": 0.9
+            },
+            {
+              "name": "Calm",
+              "rank": 4,
+              "reportedPercent": 0.5
+            },
+            {
+              "name": "Naive",
+              "rank": 5,
+              "reportedPercent": 0.1
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 1,
+          "numericPercentRows": 1,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Levitate",
+            "rank": 1,
+            "reportedPercent": 100.0
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Latiosite",
+          "rank": 1,
+          "reportedPercent": 29.5
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 2,
+          "reportedPercent": 23.7
+        },
+        {
+          "name": "White Herb",
+          "rank": 9,
+          "reportedPercent": 1.0
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          25,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 69.6
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Grimmsnarl",
+      "showdownId": "grimmsnarl",
+      "indexRank": 36,
+      "datedRank": 36,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Grimmsnarl.csv",
+      "sha256": "7fbecc1f26dcfaa8706090e8cdf65d0d75b5784bc1e3dec01358e97ce772ddf6",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 57,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 8,
+          "absentFromExactSpeciesPrior": 2,
+          "leadingReported": {
+            "name": "Parting Shot",
+            "rank": 1,
+            "reportedPercent": 85.7
+          },
+          "absentNames": [
+            "Scary Face",
+            "Taunt"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Scary Face",
+              "rank": 6,
+              "reportedPercent": 7.5
+            },
+            {
+              "name": "Taunt",
+              "rank": 10,
+              "reportedPercent": 3.4
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 7,
+          "leadingReported": {
+            "name": "Light Clay",
+            "rank": 1,
+            "reportedPercent": 80.3
+          },
+          "absentNames": [
+            "Roseli Berry",
+            "Life Orb",
+            "Rocky Helmet",
+            "Focus Sash",
+            "Black Glasses",
+            "Iron Ball",
+            "Fairy Feather"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Roseli Berry",
+              "rank": 3,
+              "reportedPercent": 2.6
+            },
+            {
+              "name": "Life Orb",
+              "rank": 4,
+              "reportedPercent": 1.7
+            },
+            {
+              "name": "Rocky Helmet",
+              "rank": 6,
+              "reportedPercent": 1.3
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Careful",
+            "rank": 1,
+            "reportedPercent": 43.9
+          },
+          "absentNames": [
+            "Brave",
+            "Calm",
+            "Jolly",
+            "Bold",
+            "Lonely"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Brave",
+              "rank": 5,
+              "reportedPercent": 2.3
+            },
+            {
+              "name": "Calm",
+              "rank": 7,
+              "reportedPercent": 2.0
+            },
+            {
+              "name": "Jolly",
+              "rank": 8,
+              "reportedPercent": 1.4
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Prankster",
+            "rank": 1,
+            "reportedPercent": 98.6
+          },
+          "absentNames": [
+            "Pickpocket"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Pickpocket",
+              "rank": 3,
+              "reportedPercent": 0.6
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Iron Ball",
+          "rank": 9,
+          "reportedPercent": 0.5
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            0,
+            19,
+            0,
+            15,
+            0
+          ],
+          "rank": 1,
+          "reportedPercent": 14.7
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Gardevoir",
+      "showdownId": "gardevoir",
+      "indexRank": 37,
+      "datedRank": 37,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Gardevoir.csv",
+      "sha256": "c144d69be0871b1ea9a7d14c4fefb0d3d832c157b93dbe07d5d2a1b37cc036b6",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 59,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Hyper Voice",
+            "rank": 1,
+            "reportedPercent": 91.0
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 8,
+          "leadingReported": {
+            "name": "Gardevoirite",
+            "rank": 1,
+            "reportedPercent": 94.0
+          },
+          "absentNames": [
+            "Choice Scarf",
+            "Life Orb",
+            "Sitrus Berry",
+            "Fairy Feather",
+            "Choice Specs",
+            "Kebia Berry",
+            "Assault Vest",
+            "Expert Belt"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Choice Scarf",
+              "rank": 2,
+              "reportedPercent": 1.4
+            },
+            {
+              "name": "Life Orb",
+              "rank": 4,
+              "reportedPercent": 0.6
+            },
+            {
+              "name": "Sitrus Berry",
+              "rank": 5,
+              "reportedPercent": 0.3
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 65.8
+          },
+          "absentNames": [
+            "Calm",
+            "Relaxed",
+            "Mild",
+            "Sassy",
+            "Hasty",
+            "Gentle"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Calm",
+              "rank": 5,
+              "reportedPercent": 0.6
+            },
+            {
+              "name": "Relaxed",
+              "rank": 6,
+              "reportedPercent": 0.4
+            },
+            {
+              "name": "Mild",
+              "rank": 7,
+              "reportedPercent": 0.4
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Trace",
+            "rank": 1,
+            "reportedPercent": 70.5
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Gardevoirite",
+          "rank": 1,
+          "reportedPercent": 94.0
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 2,
+          "reportedPercent": 1.4
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          11,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 29.4
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Gengar",
+      "showdownId": "gengar",
+      "indexRank": 38,
+      "datedRank": 38,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Gengar.csv",
+      "sha256": "bd5cdf5bb7f20fda979604243890ed062170f8df2044cecf34aa67c9021f5217",
+      "displayedRows": 51,
+      "priorExactSpeciesRegistrations": 97,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 9,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Shadow Ball",
+            "rank": 1,
+            "reportedPercent": 94.8
+          },
+          "absentNames": [
+            "Sludge Wave"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Sludge Wave",
+              "rank": 8,
+              "reportedPercent": 6.2
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 9,
+          "leadingReported": {
+            "name": "Gengarite",
+            "rank": 1,
+            "reportedPercent": 88.6
+          },
+          "absentNames": [
+            "Focus Sash",
+            "Choice Scarf",
+            "Life Orb",
+            "Choice Specs",
+            "Air Balloon",
+            "Wise Glasses",
+            "Spell Tag",
+            "Sitrus Berry",
+            "Quick Claw"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Focus Sash",
+              "rank": 2,
+              "reportedPercent": 7.5
+            },
+            {
+              "name": "Choice Scarf",
+              "rank": 3,
+              "reportedPercent": 0.7
+            },
+            {
+              "name": "Life Orb",
+              "rank": 4,
+              "reportedPercent": 0.7
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Timid",
+            "rank": 1,
+            "reportedPercent": 62.4
+          },
+          "absentNames": [
+            "Quiet",
+            "Hasty",
+            "Mild",
+            "Jolly",
+            "Relaxed",
+            "Naive"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Quiet",
+              "rank": 5,
+              "reportedPercent": 0.6
+            },
+            {
+              "name": "Hasty",
+              "rank": 6,
+              "reportedPercent": 0.4
+            },
+            {
+              "name": "Mild",
+              "rank": 7,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 1,
+          "numericPercentRows": 1,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Cursed Body",
+            "rank": 1,
+            "reportedPercent": 100.0
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Gengarite",
+          "rank": 1,
+          "reportedPercent": 88.6
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 3,
+          "reportedPercent": 0.7
+        },
+        {
+          "name": "Quick Claw",
+          "rank": 10,
+          "reportedPercent": 0.1
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          8,
+          11,
+          30,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 23.5
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Glimmora",
+      "showdownId": "glimmora",
+      "indexRank": 39,
+      "datedRank": 39,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Glimmora.csv",
+      "sha256": "cfbc2da40faf9632c2ee42949e6ea5174745f8cd027737a5a35c79a35a3a59df",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 74,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Power Gem",
+            "rank": 1,
+            "reportedPercent": 92.4
+          },
+          "absentNames": [
+            "Toxic Spikes",
+            "Sludge Wave",
+            "Venoshock",
+            "Toxic",
+            "Energy Ball"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Toxic Spikes",
+              "rank": 6,
+              "reportedPercent": 5.7
+            },
+            {
+              "name": "Sludge Wave",
+              "rank": 7,
+              "reportedPercent": 4.7
+            },
+            {
+              "name": "Venoshock",
+              "rank": 8,
+              "reportedPercent": 2.8
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Glimmoranite",
+            "rank": 1,
+            "reportedPercent": 35.8
+          },
+          "absentNames": [
+            "Shuca Berry",
+            "Air Balloon",
+            "Sitrus Berry",
+            "Choice Scarf",
+            "Expert Belt",
+            "Red Card"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Shuca Berry",
+              "rank": 5,
+              "reportedPercent": 5.8
+            },
+            {
+              "name": "Air Balloon",
+              "rank": 6,
+              "reportedPercent": 1.8
+            },
+            {
+              "name": "Sitrus Berry",
+              "rank": 7,
+              "reportedPercent": 0.6
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 8,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 50.8
+          },
+          "absentNames": [
+            "Bold",
+            "Calm",
+            "Quiet",
+            "Jolly",
+            "Adamant",
+            "Hasty",
+            "Naive",
+            "Sassy"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Bold",
+              "rank": 3,
+              "reportedPercent": 4.3
+            },
+            {
+              "name": "Calm",
+              "rank": 4,
+              "reportedPercent": 4.2
+            },
+            {
+              "name": "Quiet",
+              "rank": 5,
+              "reportedPercent": 0.5
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Toxic Debris",
+            "rank": 1,
+            "reportedPercent": 97.4
+          },
+          "absentNames": [
+            "Corrosion"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Corrosion",
+              "rank": 2,
+              "reportedPercent": 2.6
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Glimmoranite",
+          "rank": 1,
+          "reportedPercent": 35.8
+        },
+        {
+          "name": "Choice Scarf",
+          "rank": 8,
+          "reportedPercent": 0.6
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          18,
+          27,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 31.3
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Regice",
+      "showdownId": "regice",
+      "indexRank": 40,
+      "datedRank": 40,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Regice.csv",
+      "sha256": "966899a0beba3d124fba84f781983bbc36e33eda12853f442b056a8e8d53cf0a",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 20,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Thunderbolt",
+            "rank": 1,
+            "reportedPercent": 87.3
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Weakness Policy",
+            "rank": 1,
+            "reportedPercent": 45.9
+          },
+          "absentNames": [
+            "Leftovers",
+            "Never-Melt Ice",
+            "Wise Glasses",
+            "Shell Bell"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Leftovers",
+              "rank": 4,
+              "reportedPercent": 8.6
+            },
+            {
+              "name": "Never-Melt Ice",
+              "rank": 5,
+              "reportedPercent": 1.8
+            },
+            {
+              "name": "Wise Glasses",
+              "rank": 9,
+              "reportedPercent": 0.4
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 7,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 85.0
+          },
+          "absentNames": [
+            "Quiet",
+            "Relaxed",
+            "Sassy",
+            "Timid",
+            "Brave",
+            "Impish",
+            "Quirky"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Quiet",
+              "rank": 3,
+              "reportedPercent": 3.7
+            },
+            {
+              "name": "Relaxed",
+              "rank": 5,
+              "reportedPercent": 1.0
+            },
+            {
+              "name": "Sassy",
+              "rank": 6,
+              "reportedPercent": 0.4
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Ice Body",
+            "rank": 1,
+            "reportedPercent": 81.2
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Grassy Seed",
+          "rank": 8,
+          "reportedPercent": 0.6
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          4
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            0,
+            0,
+            32,
+            0,
+            2
+          ],
+          "rank": 1,
+          "reportedPercent": 34.5
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Talonflame",
+      "showdownId": "talonflame",
+      "indexRank": 41,
+      "datedRank": 41,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Talonflame.csv",
+      "sha256": "2b08fb528a9b663c1769ef34912c4d66b96723a7438ec3706524c2474364eb0f",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 29,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Tailwind",
+            "rank": 1,
+            "reportedPercent": 97.8
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Sharp Beak",
+            "rank": 1,
+            "reportedPercent": 33.6
+          },
+          "absentNames": [
+            "Mental Herb",
+            "Wide Lens",
+            "Sitrus Berry",
+            "Leftovers",
+            "Choice Band"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Mental Herb",
+              "rank": 5,
+              "reportedPercent": 1.3
+            },
+            {
+              "name": "Wide Lens",
+              "rank": 7,
+              "reportedPercent": 1.1
+            },
+            {
+              "name": "Sitrus Berry",
+              "rank": 8,
+              "reportedPercent": 1.0
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 5,
+          "absentFromExactSpeciesPrior": 5,
+          "leadingReported": {
+            "name": "Jolly",
+            "rank": 1,
+            "reportedPercent": 73.8
+          },
+          "absentNames": [
+            "Modest",
+            "Hasty",
+            "Lonely",
+            "Naughty",
+            "Careful"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Modest",
+              "rank": 5,
+              "reportedPercent": 1.2
+            },
+            {
+              "name": "Hasty",
+              "rank": 6,
+              "reportedPercent": 1.1
+            },
+            {
+              "name": "Lonely",
+              "rank": 7,
+              "reportedPercent": 0.5
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Gale Wings",
+            "rank": 1,
+            "reportedPercent": 98.9
+          },
+          "absentNames": [
+            "Flame Body"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Flame Body",
+              "rank": 2,
+              "reportedPercent": 1.1
+            }
+          ]
+        }
+      },
+      "timingItems": [],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          23,
+          27,
+          28,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            32,
+            0,
+            0,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 57.1
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Camerupt",
+      "showdownId": "camerupt",
+      "indexRank": 43,
+      "datedRank": 43,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Camerupt.csv",
+      "sha256": "1610f831e8ecc109a7f533e0e430e74b6e4049dfc0219f2ce366e760b663c544",
+      "displayedRows": 53,
+      "priorExactSpeciesRegistrations": 82,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Earth Power",
+            "rank": 1,
+            "reportedPercent": 98.7
+          },
+          "absentNames": [
+            "Flamethrower",
+            "Rock Slide",
+            "Solar Beam",
+            "Earthquake"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Flamethrower",
+              "rank": 6,
+              "reportedPercent": 3.5
+            },
+            {
+              "name": "Rock Slide",
+              "rank": 8,
+              "reportedPercent": 1.3
+            },
+            {
+              "name": "Solar Beam",
+              "rank": 9,
+              "reportedPercent": 1.0
+            }
+          ]
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 9,
+          "leadingReported": {
+            "name": "Cameruptite",
+            "rank": 1,
+            "reportedPercent": 98.6
+          },
+          "absentNames": [
+            "Life Orb",
+            "Charcoal",
+            "Focus Sash",
+            "Quick Claw",
+            "Sitrus Berry",
+            "Assault Vest",
+            "Wide Lens",
+            "Passho Berry",
+            "Shuca Berry"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Life Orb",
+              "rank": 2,
+              "reportedPercent": 0.4
+            },
+            {
+              "name": "Charcoal",
+              "rank": 3,
+              "reportedPercent": 0.1
+            },
+            {
+              "name": "Focus Sash",
+              "rank": 4,
+              "reportedPercent": 0.1
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Quiet",
+            "rank": 1,
+            "reportedPercent": 90.7
+          },
+          "absentNames": [
+            "Brave",
+            "Calm",
+            "Mild",
+            "Bold",
+            "Timid",
+            "Adamant"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Brave",
+              "rank": 3,
+              "reportedPercent": 0.5
+            },
+            {
+              "name": "Calm",
+              "rank": 6,
+              "reportedPercent": 0.2
+            },
+            {
+              "name": "Mild",
+              "rank": 7,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 3,
+          "numericPercentRows": 3,
+          "coveredByExactSpeciesPrior": 3,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Solid Rock",
+            "rank": 1,
+            "reportedPercent": 92.5
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Cameruptite",
+          "rank": 1,
+          "reportedPercent": 98.6
+        },
+        {
+          "name": "Quick Claw",
+          "rank": 5,
+          "reportedPercent": 0.1
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            0,
+            2,
+            32,
+            0,
+            0
+          ],
+          "rank": 1,
+          "reportedPercent": 54.1
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Venusaur",
+      "showdownId": "venusaur",
+      "indexRank": 45,
+      "datedRank": 45,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Venusaur.csv",
+      "sha256": "b45ba046d079c087d2356ed0ea68a603e3015081149c7016ebd6f52cdf8fdf0d",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 64,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Sludge Bomb",
+            "rank": 1,
+            "reportedPercent": 89.7
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 6,
+          "absentFromExactSpeciesPrior": 4,
+          "leadingReported": {
+            "name": "Venusaurite",
+            "rank": 1,
+            "reportedPercent": 44.9
+          },
+          "absentNames": [
+            "Assault Vest",
+            "Miracle Seed",
+            "Occa Berry",
+            "Choice Specs"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Assault Vest",
+              "rank": 7,
+              "reportedPercent": 1.6
+            },
+            {
+              "name": "Miracle Seed",
+              "rank": 8,
+              "reportedPercent": 1.1
+            },
+            {
+              "name": "Occa Berry",
+              "rank": 9,
+              "reportedPercent": 1.1
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 68.4
+          },
+          "absentNames": [
+            "Quiet",
+            "Mild",
+            "Sassy",
+            "Hasty",
+            "Relaxed",
+            "Adamant"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Quiet",
+              "rank": 5,
+              "reportedPercent": 4.4
+            },
+            {
+              "name": "Mild",
+              "rank": 6,
+              "reportedPercent": 0.4
+            },
+            {
+              "name": "Sassy",
+              "rank": 7,
+              "reportedPercent": 0.4
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 2,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Chlorophyll",
+            "rank": 1,
+            "reportedPercent": 94.4
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Venusaurite",
+          "rank": 1,
+          "reportedPercent": 44.9
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          8,
+          12,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            2,
+            0,
+            0,
+            32,
+            0,
+            32
+          ],
+          "rank": 1,
+          "reportedPercent": 26.1
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    },
+    {
+      "species": "Volcarona",
+      "showdownId": "volcarona",
+      "indexRank": 49,
+      "datedRank": 49,
+      "source": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Volcarona.csv",
+      "sha256": "b474c389d2a412208318e1df35515de9e5987081676834002d95de5f2cf8c37f",
+      "displayedRows": 52,
+      "priorExactSpeciesRegistrations": 46,
+      "populationN": null,
+      "scope": "Single-species marginal top lists; no pairings, no exact denominator or activation rates.",
+      "coverage": {
+        "move": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 10,
+          "absentFromExactSpeciesPrior": 0,
+          "leadingReported": {
+            "name": "Protect",
+            "rank": 1,
+            "reportedPercent": 64.7
+          },
+          "absentNames": [],
+          "largestGapExamples": []
+        },
+        "held_item": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 7,
+          "absentFromExactSpeciesPrior": 3,
+          "leadingReported": {
+            "name": "Leftovers",
+            "rank": 1,
+            "reportedPercent": 27.8
+          },
+          "absentNames": [
+            "Charcoal",
+            "Choice Specs",
+            "Expert Belt"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Charcoal",
+              "rank": 8,
+              "reportedPercent": 1.2
+            },
+            {
+              "name": "Choice Specs",
+              "rank": 9,
+              "reportedPercent": 0.8
+            },
+            {
+              "name": "Expert Belt",
+              "rank": 10,
+              "reportedPercent": 0.6
+            }
+          ]
+        },
+        "stat_alignment": {
+          "rowCount": 10,
+          "numericPercentRows": 10,
+          "coveredByExactSpeciesPrior": 4,
+          "absentFromExactSpeciesPrior": 6,
+          "leadingReported": {
+            "name": "Modest",
+            "rank": 1,
+            "reportedPercent": 43.2
+          },
+          "absentNames": [
+            "Mild",
+            "Quiet",
+            "Relaxed",
+            "Hasty",
+            "Gentle",
+            "Jolly"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Mild",
+              "rank": 5,
+              "reportedPercent": 0.4
+            },
+            {
+              "name": "Quiet",
+              "rank": 6,
+              "reportedPercent": 0.4
+            },
+            {
+              "name": "Relaxed",
+              "rank": 7,
+              "reportedPercent": 0.2
+            }
+          ]
+        },
+        "ability": {
+          "rowCount": 2,
+          "numericPercentRows": 2,
+          "coveredByExactSpeciesPrior": 1,
+          "absentFromExactSpeciesPrior": 1,
+          "leadingReported": {
+            "name": "Flame Body",
+            "rank": 1,
+            "reportedPercent": 97.6
+          },
+          "absentNames": [
+            "Swarm"
+          ],
+          "largestGapExamples": [
+            {
+              "name": "Swarm",
+              "rank": 2,
+              "reportedPercent": 2.4
+            }
+          ]
+        }
+      },
+      "timingItems": [
+        {
+          "name": "Grassy Seed",
+          "rank": 3,
+          "reportedPercent": 15.1
+        }
+      ],
+      "statPointSupport": {
+        "rowCount": 10,
+        "validRows": 10,
+        "invalidOrMissingRows": 0,
+        "numericPercentRows": 10,
+        "speedPointValuesReported": [
+          0,
+          2,
+          17,
+          23,
+          24,
+          32
+        ],
+        "leadingSpread": {
+          "points": [
+            32,
+            0,
+            32,
+            0,
+            2,
+            0
+          ],
+          "rank": 1,
+          "reportedPercent": 8.4
+        },
+        "jointWithItemNatureMoves": false
+      },
+      "teammateRankRows": {
+        "rowCount": 10,
+        "numericPercentRows": 0
+      }
+    }
+  ],
+  "failures": []
+}

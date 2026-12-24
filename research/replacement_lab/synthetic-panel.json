@@ -1,0 +1,1125 @@
+{
+  "rosters": [
+    {
+      "k": "commanderA",
+      "refs": [
+        {
+          "family": "dondozo",
+          "index": 39
+        },
+        {
+          "family": "tatsugiri",
+          "index": 61
+        },
+        {
+          "family": "latios",
+          "index": 16
+        },
+        {
+          "family": "excadrill",
+          "index": 14
+        },
+        {
+          "family": "raichu",
+          "index": 1
+        },
+        {
+          "family": "venusaur",
+          "index": 6
+        }
+      ],
+      "team": [
+        {
+          "species": "Dondozo",
+          "item": "Sitrus Berry",
+          "ability": "Unaware",
+          "nature": "Adamant",
+          "moves": [
+            "Earthquake",
+            "Order Up",
+            "Protect",
+            "Wave Crash"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Tatsugiri-Droopy",
+          "item": "Tatsugirinite",
+          "ability": "Commander",
+          "nature": "Timid",
+          "moves": [
+            "Dragon Pulse",
+            "Muddy Water",
+            "Protect",
+            "Taunt"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Latios",
+          "item": "Assault Vest",
+          "ability": "Levitate",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Icy Wind",
+            "Luster Purge",
+            "Shadow Ball"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Excadrill",
+          "item": "Muscle Band",
+          "ability": "Sand Rush",
+          "nature": "Adamant",
+          "moves": [
+            "High Horsepower",
+            "Iron Head",
+            "Protect",
+            "Swords Dance"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Raichu",
+          "item": "Raichunite X",
+          "ability": "Lightning Rod",
+          "nature": "Jolly",
+          "moves": [
+            "Fake Out",
+            "Feint",
+            "Volt Switch",
+            "Volt Tackle"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Venusaur",
+          "item": "Venusaurite",
+          "ability": "Chlorophyll",
+          "nature": "Modest",
+          "moves": [
+            "Giga Drain",
+            "Protect",
+            "Sleep Powder",
+            "Sludge Bomb"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "k": "commanderB",
+      "refs": [
+        {
+          "family": "dondozo",
+          "index": 29
+        },
+        {
+          "family": "tatsugiri",
+          "index": 47
+        },
+        {
+          "family": "farigiraf",
+          "index": 4
+        },
+        {
+          "family": "tyranitar",
+          "index": 23
+        },
+        {
+          "family": "mimikyu",
+          "index": 1
+        },
+        {
+          "family": "alakazam",
+          "index": 2
+        }
+      ],
+      "team": [
+        {
+          "species": "Dondozo",
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "nature": "Impish",
+          "moves": [
+            "Body Press",
+            "Liquidation",
+            "Order Up",
+            "Protect"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Tatsugiri",
+          "item": "Haban Berry",
+          "ability": "Commander",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Helping Hand",
+            "Muddy Water",
+            "Protect"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Bold",
+          "moves": [
+            "Helping Hand",
+            "Psychic",
+            "Thunderbolt",
+            "Trick Room"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Tyranitar",
+          "item": "Chople Berry",
+          "ability": "Sand Stream",
+          "nature": "Adamant",
+          "moves": [
+            "High Horsepower",
+            "Knock Off",
+            "Protect",
+            "Rock Slide"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Mimikyu",
+          "item": "Scope Lens",
+          "ability": "Disguise",
+          "nature": "Careful",
+          "moves": [
+            "Shadow Claw",
+            "Taunt",
+            "Trick Room",
+            "Will-O-Wisp"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Alakazam",
+          "item": "Focus Sash",
+          "ability": "Inner Focus",
+          "nature": "Timid",
+          "moves": [
+            "Ally Switch",
+            "Dazzling Gleam",
+            "Expanding Force",
+            "Speed Swap"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "k": "defensiveA",
+      "refs": [
+        {
+          "family": "incineroar",
+          "index": 8
+        },
+        {
+          "family": "rotom",
+          "index": 3
+        },
+        {
+          "family": "scrafty",
+          "index": 2
+        },
+        {
+          "family": "sneasler",
+          "index": 29
+        },
+        {
+          "family": "staraptor",
+          "index": 5
+        },
+        {
+          "family": "dondozo",
+          "index": 26
+        }
+      ],
+      "team": [
+        {
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "moves": [
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot",
+            "Snarl"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Rotom-Heat",
+          "item": "Choice Scarf",
+          "ability": "Levitate",
+          "nature": "Timid",
+          "moves": [
+            "Dark Pulse",
+            "Discharge",
+            "Overheat",
+            "Volt Switch"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Scrafty",
+          "item": "Scraftinite",
+          "ability": "Intimidate",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Drain Punch",
+            "Fake Out",
+            "Knock Off"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Gunk Shot",
+            "Protect",
+            "Rock Tomb"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Staraptor",
+          "item": "Staraptite",
+          "ability": "Intimidate",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dual Wingbeat",
+            "Protect",
+            "Roost"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Dondozo",
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "nature": "Careful",
+          "moves": [
+            "Earthquake",
+            "Order Up",
+            "Protect",
+            "Substitute"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "k": "defensiveB",
+      "refs": [
+        {
+          "family": "rillaboom",
+          "index": 61
+        },
+        {
+          "family": "primarina",
+          "index": 6
+        },
+        {
+          "family": "metagross",
+          "index": 10
+        },
+        {
+          "family": "tyranitar",
+          "index": 23
+        },
+        {
+          "family": "sneasler",
+          "index": 11
+        },
+        {
+          "family": "regieleki",
+          "index": 53
+        }
+      ],
+      "team": [
+        {
+          "species": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "Knock Off",
+            "Wood Hammer"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Primarina",
+          "item": "Life Orb",
+          "ability": "Liquid Voice",
+          "nature": "Modest",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Metagross",
+          "item": "Assault Vest",
+          "ability": "Clear Body",
+          "nature": "Adamant",
+          "moves": [
+            "Bullet Punch",
+            "Meteor Mash",
+            "Psychic Fangs",
+            "Stomping Tantrum"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Tyranitar",
+          "item": "Chople Berry",
+          "ability": "Sand Stream",
+          "nature": "Adamant",
+          "moves": [
+            "High Horsepower",
+            "Knock Off",
+            "Protect",
+            "Rock Slide"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Fake Out",
+            "Rock Tomb"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Regieleki",
+          "item": "Focus Sash",
+          "ability": "Transistor",
+          "nature": "Timid",
+          "moves": [
+            "Electroweb",
+            "Safeguard",
+            "Thunderbolt",
+            "Volt Switch"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "k": "room",
+      "refs": [
+        {
+          "family": "farigiraf",
+          "index": 48
+        },
+        {
+          "family": "torkoal",
+          "index": 8
+        },
+        {
+          "family": "charizard",
+          "index": 5
+        },
+        {
+          "family": "dondozo",
+          "index": 10
+        },
+        {
+          "family": "flamigo",
+          "index": 1
+        },
+        {
+          "family": "raichu",
+          "index": 2
+        }
+      ],
+      "team": [
+        {
+          "species": "Farigiraf",
+          "item": "Colbur Berry",
+          "ability": "Armor Tail",
+          "nature": "Sassy",
+          "moves": [
+            "Helping Hand",
+            "Protect",
+            "Thunderbolt",
+            "Trick Room"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Torkoal",
+          "item": "Charcoal",
+          "ability": "Drought",
+          "nature": "Modest",
+          "moves": [
+            "Earth Power",
+            "Eruption",
+            "Heat Wave",
+            "Protect"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Charizard",
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "nature": "Timid",
+          "moves": [
+            "Ancient Power",
+            "Heat Wave",
+            "Protect",
+            "Weather Ball"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Dondozo",
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "nature": "Jolly",
+          "moves": [
+            "Avalanche",
+            "Earthquake",
+            "Order Up",
+            "Protect"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Flamigo",
+          "item": "Choice Band",
+          "ability": "Scrappy",
+          "nature": "Jolly",
+          "moves": [
+            "Brave Bird",
+            "Close Combat",
+            "Throat Chop",
+            "U-turn"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Raichu",
+          "item": "Raichunite Y",
+          "ability": "Lightning Rod",
+          "nature": "Timid",
+          "moves": [
+            "Encore",
+            "Focus Blast",
+            "Protect",
+            "Zap Cannon"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "k": "tailwind",
+      "refs": [
+        {
+          "family": "whimsicott",
+          "index": 61
+        },
+        {
+          "family": "regidrago",
+          "index": 0
+        },
+        {
+          "family": "chandelure",
+          "index": 3
+        },
+        {
+          "family": "mawile",
+          "index": 5
+        },
+        {
+          "family": "charizard",
+          "index": 36
+        },
+        {
+          "family": "toxapex",
+          "index": 0
+        }
+      ],
+      "team": [
+        {
+          "species": "Whimsicott",
+          "item": "Occa Berry",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "moves": [
+            "Charm",
+            "Light Screen",
+            "Moonblast",
+            "Tailwind"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Regidrago",
+          "item": "Life Orb",
+          "ability": "Dragon's Maw",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Dragon Energy",
+            "Earth Power",
+            "Protect"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Chandelure",
+          "item": "Chandelurite",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Shadow Ball",
+            "Substitute"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Mawile",
+          "item": "Mawilite",
+          "ability": "Hyper Cutter",
+          "nature": "Brave",
+          "moves": [
+            "Iron Head",
+            "Play Rough",
+            "Protect",
+            "Sucker Punch"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Charizard",
+          "item": "Charizardite Y",
+          "ability": "Solar Power",
+          "nature": "Timid",
+          "moves": [
+            "Dragon Pulse",
+            "Heat Wave",
+            "Protect",
+            "Solar Beam"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Toxapex",
+          "item": "Leftovers",
+          "ability": "Regenerator",
+          "nature": "Bold",
+          "moves": [
+            "Baneful Bunker",
+            "Infestation",
+            "Toxic",
+            "Wide Guard"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "k": "rain",
+      "refs": [
+        {
+          "family": "pelipper",
+          "index": 38
+        },
+        {
+          "family": "basculegion",
+          "index": 18
+        },
+        {
+          "family": "dragonite",
+          "index": 18
+        },
+        {
+          "family": "tatsugiri",
+          "index": 32
+        },
+        {
+          "family": "armarouge",
+          "index": 0
+        },
+        {
+          "family": "gardevoir",
+          "index": 12
+        }
+      ],
+      "team": [
+        {
+          "species": "Pelipper",
+          "item": "Life Orb",
+          "ability": "Drizzle",
+          "nature": "Timid",
+          "moves": [
+            "Hurricane",
+            "Tailwind",
+            "Weather Ball",
+            "Wide Guard"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Swift Swim",
+          "nature": "Jolly",
+          "moves": [
+            "Aqua Jet",
+            "Flip Turn",
+            "Last Respects",
+            "Wave Crash"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Dragonite",
+          "item": "Choice Band",
+          "ability": "Inner Focus",
+          "nature": "Adamant",
+          "moves": [
+            "Extreme Speed",
+            "Ice Spinner",
+            "Low Kick",
+            "Outrage"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Tatsugiri",
+          "item": "Tatsugirinite",
+          "ability": "Commander",
+          "nature": "Modest",
+          "moves": [
+            "Dragon Pulse",
+            "Icy Wind",
+            "Muddy Water",
+            "Protect"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Armarouge",
+          "item": "Focus Sash",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "moves": [
+            "Armor Cannon",
+            "Expanding Force",
+            "Protect",
+            "Wide Guard"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Gardevoir",
+          "item": "Gardevoirite",
+          "ability": "Synchronize",
+          "nature": "Modest",
+          "moves": [
+            "Aura Sphere",
+            "Expanding Force",
+            "Hyper Voice",
+            "Protect"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "k": "sand",
+      "refs": [
+        {
+          "family": "tyranitar",
+          "index": 15
+        },
+        {
+          "family": "excadrill",
+          "index": 0
+        },
+        {
+          "family": "gengar",
+          "index": 10
+        },
+        {
+          "family": "farigiraf",
+          "index": 5
+        },
+        {
+          "family": "inteleon",
+          "index": 0
+        },
+        {
+          "family": "typhlosion",
+          "index": 0
+        }
+      ],
+      "team": [
+        {
+          "species": "Tyranitar",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "nature": "Jolly",
+          "moves": [
+            "Crunch",
+            "Dragon Dance",
+            "Protect",
+            "Rock Slide"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Excadrill",
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "nature": "Adamant",
+          "moves": [
+            "High Horsepower",
+            "Iron Head",
+            "Protect",
+            "Rock Slide"
+          ],
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Gengar",
+          "item": "Gengarite",
+          "ability": "Cursed Body",
+          "nature": "Timid",
+          "moves": [
+            "Destiny Bond",
+            "Protect",
+            "Shadow Ball",
+            "Sludge Bomb"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Calm",
+          "moves": [
+            "Helping Hand",
+            "Psychic",
+            "Thunderbolt",
+            "Trick Room"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Inteleon",
+          "item": "Scope Lens",
+          "ability": "Sniper",
+          "nature": "Modest",
+          "moves": [
+            "Focus Energy",
+            "Protect",
+            "Scald",
+            "Snipe Shot"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Typhlosion-Hisui",
+          "item": "Charcoal",
+          "ability": "Blaze",
+          "nature": "Timid",
+          "moves": [
+            "Eruption",
+            "Flamethrower",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    }
+  ],
+  "missed": [],
+  "seeds": [
+    8117,
+    62869
+  ],
+  "ordinalOrders": [
+    "1234",
+    "1256"
+  ]
+}

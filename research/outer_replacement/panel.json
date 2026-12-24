@@ -1,0 +1,1171 @@
+{
+  "rows": [
+    {
+      "tag": "rain",
+      "core": [
+        "pelipper",
+        "archaludon"
+      ],
+      "six": "archaludon|clefable|drampa|pelipper|regieleki|tatsugiri",
+      "refs": [
+        {
+          "family": "pelipper",
+          "index": 7
+        },
+        {
+          "family": "archaludon",
+          "index": 30
+        },
+        {
+          "family": "clefable",
+          "index": 6
+        },
+        {
+          "family": "regieleki",
+          "index": 61
+        },
+        {
+          "family": "drampa",
+          "index": 0
+        },
+        {
+          "family": "tatsugiri",
+          "index": 63
+        }
+      ],
+      "team": [
+        {
+          "species": "Pelipper",
+          "item": "Focus Sash",
+          "ability": "Drizzle",
+          "moves": [
+            "Hurricane",
+            "Protect",
+            "Tailwind",
+            "Weather Ball"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Archaludon",
+          "item": "Quick Claw",
+          "ability": "Sturdy",
+          "moves": [
+            "Dragon Pulse",
+            "Electro Shot",
+            "Swords Dance",
+            "Thunder"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Clefable",
+          "item": "Babiri Berry",
+          "ability": "Unaware",
+          "moves": [
+            "Follow Me",
+            "Helping Hand",
+            "Moonblast",
+            "Protect"
+          ],
+          "nature": "Calm",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Regieleki",
+          "item": "Life Orb",
+          "ability": "Transistor",
+          "moves": [
+            "Electroweb",
+            "Protect",
+            "Rising Voltage",
+            "Volt Switch"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Drampa",
+          "item": "Drampanite",
+          "ability": "Cloud Nine",
+          "moves": [
+            "Dragon Pulse",
+            "Earth Power",
+            "Flamethrower",
+            "Protect"
+          ],
+          "nature": "Quiet",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Tatsugiri-Droopy",
+          "item": "Tatsugirinite",
+          "ability": "Storm Drain",
+          "moves": [
+            "Draco Meteor",
+            "Icy Wind",
+            "Muddy Water",
+            "Protect"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "tag": "snow",
+      "core": [
+        "froslass",
+        "regice"
+      ],
+      "six": "cobalion|dragonite|farigiraf|froslass|regice|sneasler",
+      "refs": [
+        {
+          "family": "froslass",
+          "index": 1
+        },
+        {
+          "family": "regice",
+          "index": 15
+        },
+        {
+          "family": "cobalion",
+          "index": 1
+        },
+        {
+          "family": "dragonite",
+          "index": 7
+        },
+        {
+          "family": "sneasler",
+          "index": 1
+        },
+        {
+          "family": "farigiraf",
+          "index": 110
+        }
+      ],
+      "team": [
+        {
+          "species": "Froslass",
+          "item": "Froslassite",
+          "ability": "Cursed Body",
+          "moves": [
+            "Aurora Veil",
+            "Blizzard",
+            "Protect",
+            "Shadow Ball"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Regice",
+          "item": "Life Orb",
+          "ability": "Clear Body",
+          "moves": [
+            "Ice Beam",
+            "Protect",
+            "Psych Up",
+            "Thunderbolt"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Cobalion",
+          "item": "Leftovers",
+          "ability": "Justified",
+          "moves": [
+            "Body Press",
+            "Iron Defense",
+            "Iron Head",
+            "Protect"
+          ],
+          "nature": "Impish",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Dragonite",
+          "item": "Dragoninite",
+          "ability": "Inner Focus",
+          "moves": [
+            "Aerial Ace",
+            "Extreme Speed",
+            "Outrage",
+            "Stomping Tantrum"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "moves": [
+            "Close Combat",
+            "Fake Out",
+            "Gunk Shot",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "moves": [
+            "Hyper Voice",
+            "Protect",
+            "Psychic",
+            "Trick Room"
+          ],
+          "nature": "Sassy",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "tag": "sand",
+      "core": [
+        "tyranitar",
+        "excadrill"
+      ],
+      "six": "charizard|excadrill|primarina|sneasler|tyranitar|venusaur",
+      "refs": [
+        {
+          "family": "tyranitar",
+          "index": 6
+        },
+        {
+          "family": "excadrill",
+          "index": 3
+        },
+        {
+          "family": "charizard",
+          "index": 14
+        },
+        {
+          "family": "venusaur",
+          "index": 12
+        },
+        {
+          "family": "primarina",
+          "index": 3
+        },
+        {
+          "family": "sneasler",
+          "index": 30
+        }
+      ],
+      "team": [
+        {
+          "species": "Tyranitar",
+          "item": "Chople Berry",
+          "ability": "Sand Stream",
+          "moves": [
+            "Knock Off",
+            "Low Kick",
+            "Protect",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Excadrill",
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "moves": [
+            "Earthquake",
+            "High Horsepower",
+            "Iron Head",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Charizard",
+          "item": "Charizardite Y",
+          "ability": "Solar Power",
+          "moves": [
+            "Ancient Power",
+            "Heat Wave",
+            "Protect",
+            "Weather Ball"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Venusaur",
+          "item": "Venusaurite",
+          "ability": "Chlorophyll",
+          "moves": [
+            "Earth Power",
+            "Leaf Storm",
+            "Sludge Bomb",
+            "Weather Ball"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Primarina",
+          "item": "Grassy Seed",
+          "ability": "Liquid Voice",
+          "moves": [
+            "Calm Mind",
+            "Hyper Voice",
+            "Moonblast",
+            "Protect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "moves": [
+            "Close Combat",
+            "Fake Out",
+            "Gunk Shot",
+            "Protect"
+          ],
+          "nature": "Jolly",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "tag": "commander",
+      "core": [
+        "dondozo",
+        "tatsugiri"
+      ],
+      "six": "dondozo|gengar|heatran|mawile|rhyperior|tatsugiri",
+      "refs": [
+        {
+          "family": "dondozo",
+          "index": 3
+        },
+        {
+          "family": "tatsugiri",
+          "index": 50
+        },
+        {
+          "family": "heatran",
+          "index": 40
+        },
+        {
+          "family": "mawile",
+          "index": 0
+        },
+        {
+          "family": "rhyperior",
+          "index": 5
+        },
+        {
+          "family": "gengar",
+          "index": 2
+        }
+      ],
+      "team": [
+        {
+          "species": "Dondozo",
+          "item": "Leftovers",
+          "ability": "Oblivious",
+          "moves": [
+            "Earthquake",
+            "Order Up",
+            "Protect",
+            "Wave Crash"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Tatsugiri",
+          "item": "Toxic Orb",
+          "ability": "Commander",
+          "moves": [
+            "Draco Meteor",
+            "Endure",
+            "Protect",
+            "Taunt"
+          ],
+          "nature": "Rash",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Heatran",
+          "item": "Shuca Berry",
+          "ability": "Flash Fire",
+          "moves": [
+            "Earth Power",
+            "Magma Storm",
+            "Protect",
+            "Substitute"
+          ],
+          "nature": "Calm",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Mawile",
+          "item": "Mawilite",
+          "ability": "Hyper Cutter",
+          "moves": [
+            "Iron Head",
+            "Play Rough",
+            "Protect",
+            "Sucker Punch"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Rhyperior",
+          "item": "Life Orb",
+          "ability": "Solid Rock",
+          "moves": [
+            "High Horsepower",
+            "Protect",
+            "Rock Slide",
+            "Rock Wrecker"
+          ],
+          "nature": "Brave",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Gengar",
+          "item": "Gengarite",
+          "ability": "Cursed Body",
+          "moves": [
+            "Perish Song",
+            "Protect",
+            "Shadow Ball",
+            "Sludge Bomb"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "tag": "room",
+      "core": [
+        "farigiraf",
+        "torkoal"
+      ],
+      "six": "baxcalibur|farigiraf|flamigo|indeedee|torkoal|typhlosion",
+      "refs": [
+        {
+          "family": "farigiraf",
+          "index": 19
+        },
+        {
+          "family": "torkoal",
+          "index": 8
+        },
+        {
+          "family": "typhlosion",
+          "index": 5
+        },
+        {
+          "family": "flamigo",
+          "index": 8
+        },
+        {
+          "family": "indeedee",
+          "index": 32
+        },
+        {
+          "family": "baxcalibur",
+          "index": 0
+        }
+      ],
+      "team": [
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "moves": [
+            "Helping Hand",
+            "Psychic",
+            "Roar",
+            "Trick Room"
+          ],
+          "nature": "Calm",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Torkoal",
+          "item": "Charcoal",
+          "ability": "Drought",
+          "moves": [
+            "Earth Power",
+            "Eruption",
+            "Heat Wave",
+            "Protect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Typhlosion-Hisui",
+          "item": "Choice Scarf",
+          "ability": "Blaze",
+          "moves": [
+            "Eruption",
+            "Heat Wave",
+            "Overheat",
+            "Shadow Ball"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Flamigo",
+          "item": "Expert Belt",
+          "ability": "Scrappy",
+          "moves": [
+            "Brave Bird",
+            "Close Combat",
+            "Detect",
+            "Wide Guard"
+          ],
+          "nature": "Jolly",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Indeedee-F",
+          "item": "Colbur Berry",
+          "ability": "Psychic Surge",
+          "moves": [
+            "Dazzling Gleam",
+            "Imprison",
+            "Protect",
+            "Trick Room"
+          ],
+          "nature": "Bold",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Baxcalibur",
+          "item": "Baxcalibrite",
+          "ability": "Thermal Exchange",
+          "moves": [
+            "Glaive Rush",
+            "High Horsepower",
+            "Ice Shard",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "tag": "tailwind",
+      "core": [
+        "whimsicott",
+        "regidrago"
+      ],
+      "six": "hawlucha|regidrago|regigigas|regirock|tatsugiri|whimsicott",
+      "refs": [
+        {
+          "family": "whimsicott",
+          "index": 26
+        },
+        {
+          "family": "regidrago",
+          "index": 18
+        },
+        {
+          "family": "regigigas",
+          "index": 9
+        },
+        {
+          "family": "tatsugiri",
+          "index": 69
+        },
+        {
+          "family": "regirock",
+          "index": 0
+        },
+        {
+          "family": "hawlucha",
+          "index": 2
+        }
+      ],
+      "team": [
+        {
+          "species": "Whimsicott",
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "moves": [
+            "Endeavor",
+            "Moonblast",
+            "Protect",
+            "Tailwind"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Regidrago",
+          "item": "Choice Scarf",
+          "ability": "Dragon's Maw",
+          "moves": [
+            "Ancient Power",
+            "Dragon Energy",
+            "Dragon Pulse",
+            "Earth Power"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Regigigas",
+          "item": "Sitrus Berry",
+          "ability": "Slow Start",
+          "moves": [
+            "Crush Grip",
+            "Protect",
+            "Thunder Wave",
+            "Wide Guard"
+          ],
+          "nature": "Impish",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Tatsugiri-Stretchy",
+          "item": "Tatsugirinite",
+          "ability": "Commander",
+          "moves": [
+            "Draco Meteor",
+            "Icy Wind",
+            "Muddy Water",
+            "Protect"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Regirock",
+          "item": "Grassy Seed",
+          "ability": "Clear Body",
+          "moves": [
+            "Body Press",
+            "Iron Defense",
+            "Protect",
+            "Rock Slide"
+          ],
+          "nature": "Impish",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Hawlucha",
+          "item": "Mirror Herb",
+          "ability": "Unburden",
+          "moves": [
+            "Acrobatics",
+            "Drain Punch",
+            "Entrainment",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "tag": "defensive",
+      "core": [
+        "milotic",
+        "incineroar"
+      ],
+      "six": "charizard|gholdengo|incineroar|latias|milotic|salamence",
+      "refs": [
+        {
+          "family": "milotic",
+          "index": 30
+        },
+        {
+          "family": "incineroar",
+          "index": 82
+        },
+        {
+          "family": "gholdengo",
+          "index": 13
+        },
+        {
+          "family": "charizard",
+          "index": 17
+        },
+        {
+          "family": "latias",
+          "index": 1
+        },
+        {
+          "family": "salamence",
+          "index": 0
+        }
+      ],
+      "team": [
+        {
+          "species": "Milotic",
+          "item": "Leftovers",
+          "ability": "Competitive",
+          "moves": [
+            "Haze",
+            "Helping Hand",
+            "Ice Beam",
+            "Scald"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "moves": [
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot",
+            "Taunt"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Gholdengo",
+          "item": "Choice Scarf",
+          "ability": "Good as Gold",
+          "moves": [
+            "Make It Rain",
+            "Shadow Ball",
+            "Steel Beam",
+            "Trick"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Charizard",
+          "item": "Charizardite Y",
+          "ability": "Solar Power",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Scorching Sands",
+            "Weather Ball"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Latias",
+          "item": "Haban Berry",
+          "ability": "Levitate",
+          "moves": [
+            "Draco Meteor",
+            "Mist Ball",
+            "Protect",
+            "Tailwind"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Salamence",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "moves": [
+            "Draco Meteor",
+            "Hyper Voice",
+            "Protect",
+            "Tailwind"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    },
+    {
+      "tag": "terrain",
+      "core": [
+        "rillaboom",
+        "sneasler"
+      ],
+      "six": "cobalion|emboar|rillaboom|sneasler|staraptor|tatsugiri",
+      "refs": [
+        {
+          "family": "rillaboom",
+          "index": 20
+        },
+        {
+          "family": "sneasler",
+          "index": 26
+        },
+        {
+          "family": "emboar",
+          "index": 2
+        },
+        {
+          "family": "tatsugiri",
+          "index": 2
+        },
+        {
+          "family": "cobalion",
+          "index": 1
+        },
+        {
+          "family": "staraptor",
+          "index": 17
+        }
+      ],
+      "team": [
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "moves": [
+            "Fake Out",
+            "High Horsepower",
+            "U-turn",
+            "Wood Hammer"
+          ],
+          "nature": "Brave",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Unburden",
+          "moves": [
+            "Close Combat",
+            "Coaching",
+            "Dire Claw",
+            "Fake Out"
+          ],
+          "nature": "Jolly",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Emboar",
+          "item": "Emboarite",
+          "ability": "Reckless",
+          "moves": [
+            "Earthquake",
+            "Heat Wave",
+            "Protect",
+            "Rock Slide"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Tatsugiri-Droopy",
+          "item": "Tatsugirinite",
+          "ability": "Commander",
+          "moves": [
+            "Draco Meteor",
+            "Icy Wind",
+            "Muddy Water",
+            "Protect"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "spa": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Cobalion",
+          "item": "Leftovers",
+          "ability": "Justified",
+          "moves": [
+            "Body Press",
+            "Iron Defense",
+            "Iron Head",
+            "Protect"
+          ],
+          "nature": "Impish",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        },
+        {
+          "species": "Staraptor",
+          "item": "Staraptite",
+          "ability": "Intimidate",
+          "moves": [
+            "Brave Bird",
+            "Close Combat",
+            "Protect",
+            "Quick Attack"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "atk": 32,
+            "hp": 16,
+            "spe": 18
+          },
+          "level": 50
+        }
+      ]
+    }
+  ],
+  "missing": [],
+  "referenceSources": {
+    "registrationSixes": 1124,
+    "otherPublicGroups": 87
+  },
+  "seeds": [
+    8501,
+    34429,
+    61717
+  ],
+  "bringMethods": [
+    "random",
+    "core",
+    "public-type"
+  ]
+}

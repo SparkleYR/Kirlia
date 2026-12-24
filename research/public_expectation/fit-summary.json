@@ -1,0 +1,37 @@
+{
+  "fitCoverage": {
+    "firstAttempts": 16,
+    "forks": 16,
+    "noFork": 0,
+    "baseFailures": [],
+    "forkTurns": {
+      "1": 8,
+      "2": 4,
+      "3": 4
+    },
+    "branchAttempts": 96,
+    "replayVerified": 96,
+    "branchFailures": [],
+    "completeFeatureForks": 4,
+    "featureReasons": {
+      "rollout soft clock 2 full cells/6 rolls": 3,
+      "rollout soft clock 1 full cells/5 rolls": 1,
+      "rollout soft clock 3 full cells/11 rolls": 2,
+      "rollout soft clock 3 full cells/9 rolls": 3,
+      "complete public scenario feature": 4,
+      "rollout soft clock 2 full cells/8 rolls": 3
+    },
+    "nominationP50": 2809.218934000004,
+    "nominationP95": 2850.014166000001,
+    "nominationMax": 2850.014166000001,
+    "nominationNativeChoose": 1856,
+    "nominationTimeout": 0
+  },
+  "fitPairs": 8,
+  "fitGroups": [
+    "sand-pressure",
+    "sun-control"
+  ],
+  "licensed": false,
+  "reason": "too few independent fit features"
+}

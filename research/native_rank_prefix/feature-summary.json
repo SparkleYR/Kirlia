@@ -1,0 +1,57 @@
+{
+  "slow": {
+    "completed": 13,
+    "groups": [
+      "rain-pivot",
+      "sand-pressure",
+      "screen-setup",
+      "sun-control"
+    ],
+    "median_ms": 2022.7429974999968,
+    "p95_ms": 2472.882716,
+    "total_ms": 30766.46402500001,
+    "native_calls": 2243
+  },
+  "fast": {
+    "completed": 15,
+    "groups": [
+      "rain-pivot",
+      "sand-pressure",
+      "screen-setup",
+      "sun-control"
+    ],
+    "median_ms": 1321.5310360000012,
+    "p95_ms": 2456.1848210000026,
+    "total_ms": 21997.937382000015,
+    "native_calls": 2339
+  },
+  "ampleSlow": {
+    "completed": 16,
+    "groups": [
+      "rain-pivot",
+      "sand-pressure",
+      "screen-setup",
+      "sun-control"
+    ],
+    "median_ms": 1800.1297249999989,
+    "p95_ms": 2508.5281010000035,
+    "total_ms": 28417.294520000025,
+    "native_calls": 2408
+  },
+  "ampleFast": {
+    "completed": 16,
+    "groups": [
+      "rain-pivot",
+      "sand-pressure",
+      "screen-setup",
+      "sun-control"
+    ],
+    "median_ms": 1225.8136380000014,
+    "p95_ms": 3800.515895000004,
+    "total_ms": 26870.513069999965,
+    "native_calls": 2408
+  },
+  "identicalTimedOverlap": 13,
+  "identicalAmple": 16,
+  "originalArchivedCompleteMatched": 4
+}

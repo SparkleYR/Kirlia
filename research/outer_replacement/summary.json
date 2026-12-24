@@ -1,0 +1,1216 @@
+{
+  "games": 32,
+  "failures": [],
+  "forced": 60,
+  "eligible": 38,
+  "warmMs": [
+    [
+      1818.07679,
+      2135.8840659999996
+    ],
+    [
+      1831.8337609999999,
+      2099.922047
+    ]
+  ],
+  "fixed": {
+    "forks": 38,
+    "stockWins": 97,
+    "wins": 97,
+    "hindsight": 107,
+    "scoringCells": 152,
+    "censoredAll": 0,
+    "changes": 0,
+    "available": 38,
+    "genericFallback": 0,
+    "over3s": 0,
+    "nativeCap": 0,
+    "cutoff": 0,
+    "first": {
+      "median": 5.0291,
+      "p95": 15.462,
+      "max": 28.1718
+    },
+    "final": {
+      "median": 7.5663,
+      "p95": 1533.1193,
+      "max": 2574.0413
+    },
+    "native": 339,
+    "nativeMax": 110,
+    "hydrationStarted": 12,
+    "anyNative": 8,
+    "nativeRolloutsCompleted": 36,
+    "knownLegalSupports": 38,
+    "allIDSourcesBuilt": 4,
+    "actualIDSourcesBuilt": 7,
+    "allIDPairedOnce": 4,
+    "actualIDPairedOnce": 7,
+    "allIDTwice": 4,
+    "identitySourceBuiltTotal": 12,
+    "identityPairedTotal": 10,
+    "conditionalGains": 4,
+    "why": {
+      "no build-complete identities": 4,
+      "member unknown screen exceeds bound": 4,
+      "unmodeled remaining Mega option": 2,
+      "incomplete native slot map": 6,
+      "uncovered public identities or incomplete builds": 2,
+      "simultaneous opposing replacement not known": 18,
+      "all alternatives eliminated by paired evidence": 2
+    },
+    "worldBuildIssues": {
+      "insufficient compatible public member mass": 4,
+      "unresolved impending Mega": 4
+    }
+  },
+  "outer": {
+    "forks": 38,
+    "stockWins": 97,
+    "wins": 97,
+    "hindsight": 107,
+    "scoringCells": 152,
+    "censoredAll": 0,
+    "changes": 0,
+    "available": 38,
+    "genericFallback": 0,
+    "over3s": 0,
+    "nativeCap": 0,
+    "cutoff": 0,
+    "first": {
+      "median": 5.1148,
+      "p95": 19.739,
+      "max": 26.1871
+    },
+    "final": {
+      "median": 10.4553,
+      "p95": 2692.2278,
+      "max": 2771.9141
+    },
+    "native": 355,
+    "nativeMax": 122,
+    "hydrationStarted": 12,
+    "anyNative": 8,
+    "nativeRolloutsCompleted": 36,
+    "knownLegalSupports": 38,
+    "allIDSourcesBuilt": 8,
+    "actualIDSourcesBuilt": 8,
+    "allIDPairedOnce": 6,
+    "actualIDPairedOnce": 8,
+    "allIDTwice": 4,
+    "identitySourceBuiltTotal": 16,
+    "identityPairedTotal": 12,
+    "conditionalGains": 4,
+    "why": {
+      "no build-complete identities": 4,
+      "member unknown screen exceeds bound": 4,
+      "unmodeled remaining Mega option": 2,
+      "incomplete native slot map": 6,
+      "halted: soft deadline": 2,
+      "simultaneous opposing replacement not known": 18,
+      "all alternatives eliminated by paired evidence": 2
+    },
+    "worldBuildIssues": {
+      "insufficient compatible public member mass": 12,
+      "unresolved impending Mega": 11,
+      "no legal source-linked item/form combination": 1
+    }
+  },
+  "byHidden": {
+    "fixed": {
+      "forks": 30,
+      "stockWins": 81,
+      "wins": 81,
+      "hindsight": 91,
+      "scoringCells": 120,
+      "censoredAll": 0,
+      "changes": 0,
+      "available": 30,
+      "genericFallback": 0,
+      "over3s": 0,
+      "nativeCap": 0,
+      "cutoff": 0,
+      "first": {
+        "median": 4.9842,
+        "p95": 14.3351,
+        "max": 15.462
+      },
+      "final": {
+        "median": 7.2666,
+        "p95": 1533.1193,
+        "max": 2574.0413
+      },
+      "native": 249,
+      "nativeMax": 110,
+      "hydrationStarted": 8,
+      "anyNative": 4,
+      "nativeRolloutsCompleted": 20,
+      "knownLegalSupports": 30,
+      "allIDSourcesBuilt": 0,
+      "actualIDSourcesBuilt": 3,
+      "allIDPairedOnce": 0,
+      "actualIDPairedOnce": 3,
+      "allIDTwice": 0,
+      "identitySourceBuiltTotal": 8,
+      "identityPairedTotal": 6,
+      "conditionalGains": 0,
+      "why": {
+        "no build-complete identities": 4,
+        "unmodeled remaining Mega option": 2,
+        "incomplete native slot map": 2,
+        "uncovered public identities or incomplete builds": 2,
+        "simultaneous opposing replacement not known": 18,
+        "all alternatives eliminated by paired evidence": 2
+      },
+      "worldBuildIssues": {
+        "insufficient compatible public member mass": 4,
+        "unresolved impending Mega": 4
+      }
+    },
+    "outer": {
+      "forks": 30,
+      "stockWins": 81,
+      "wins": 81,
+      "hindsight": 91,
+      "scoringCells": 120,
+      "censoredAll": 0,
+      "changes": 0,
+      "available": 30,
+      "genericFallback": 0,
+      "over3s": 0,
+      "nativeCap": 0,
+      "cutoff": 0,
+      "first": {
+        "median": 4.9722,
+        "p95": 10.364,
+        "max": 16.6871
+      },
+      "final": {
+        "median": 8.575,
+        "p95": 2692.2278,
+        "max": 2771.9141
+      },
+      "native": 265,
+      "nativeMax": 122,
+      "hydrationStarted": 8,
+      "anyNative": 4,
+      "nativeRolloutsCompleted": 20,
+      "knownLegalSupports": 30,
+      "allIDSourcesBuilt": 4,
+      "actualIDSourcesBuilt": 4,
+      "allIDPairedOnce": 2,
+      "actualIDPairedOnce": 4,
+      "allIDTwice": 0,
+      "identitySourceBuiltTotal": 12,
+      "identityPairedTotal": 8,
+      "conditionalGains": 0,
+      "why": {
+        "no build-complete identities": 4,
+        "unmodeled remaining Mega option": 2,
+        "incomplete native slot map": 2,
+        "halted: soft deadline": 2,
+        "simultaneous opposing replacement not known": 18,
+        "all alternatives eliminated by paired evidence": 2
+      },
+      "worldBuildIssues": {
+        "insufficient compatible public member mass": 12,
+        "unresolved impending Mega": 11,
+        "no legal source-linked item/form combination": 1
+      }
+    }
+  },
+  "byKnown": {
+    "fixed": {
+      "forks": 8,
+      "stockWins": 16,
+      "wins": 16,
+      "hindsight": 16,
+      "scoringCells": 32,
+      "censoredAll": 0,
+      "changes": 0,
+      "available": 8,
+      "genericFallback": 0,
+      "over3s": 0,
+      "nativeCap": 0,
+      "cutoff": 0,
+      "first": {
+        "median": 5.2066,
+        "p95": 28.1718,
+        "max": 28.1718
+      },
+      "final": {
+        "median": 143.3389,
+        "p95": 443.139,
+        "max": 443.139
+      },
+      "native": 90,
+      "nativeMax": 25,
+      "hydrationStarted": 4,
+      "anyNative": 4,
+      "nativeRolloutsCompleted": 16,
+      "knownLegalSupports": 8,
+      "allIDSourcesBuilt": 4,
+      "actualIDSourcesBuilt": 4,
+      "allIDPairedOnce": 4,
+      "actualIDPairedOnce": 4,
+      "allIDTwice": 4,
+      "identitySourceBuiltTotal": 4,
+      "identityPairedTotal": 4,
+      "conditionalGains": 4,
+      "why": {
+        "member unknown screen exceeds bound": 4,
+        "incomplete native slot map": 4
+      },
+      "worldBuildIssues": {}
+    },
+    "outer": {
+      "forks": 8,
+      "stockWins": 16,
+      "wins": 16,
+      "hindsight": 16,
+      "scoringCells": 32,
+      "censoredAll": 0,
+      "changes": 0,
+      "available": 8,
+      "genericFallback": 0,
+      "over3s": 0,
+      "nativeCap": 0,
+      "cutoff": 0,
+      "first": {
+        "median": 7.8173,
+        "p95": 26.1871,
+        "max": 26.1871
+      },
+      "final": {
+        "median": 145.5922,
+        "p95": 590.3226,
+        "max": 590.3226
+      },
+      "native": 90,
+      "nativeMax": 25,
+      "hydrationStarted": 4,
+      "anyNative": 4,
+      "nativeRolloutsCompleted": 16,
+      "knownLegalSupports": 8,
+      "allIDSourcesBuilt": 4,
+      "actualIDSourcesBuilt": 4,
+      "allIDPairedOnce": 4,
+      "actualIDPairedOnce": 4,
+      "allIDTwice": 4,
+      "identitySourceBuiltTotal": 4,
+      "identityPairedTotal": 4,
+      "conditionalGains": 4,
+      "why": {
+        "member unknown screen exceeds bound": 4,
+        "incomplete native slot map": 4
+      },
+      "worldBuildIssues": {}
+    }
+  },
+  "bySlot": [
+    {
+      "fixed": {
+        "forks": 30,
+        "stockWins": 89,
+        "wins": 89,
+        "hindsight": 99,
+        "scoringCells": 120,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 30,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 5.0291,
+          "p95": 14.3351,
+          "max": 15.462
+        },
+        "final": {
+          "median": 7.2786,
+          "p95": 1533.1193,
+          "max": 2574.0413
+        },
+        "native": 299,
+        "nativeMax": 110,
+        "hydrationStarted": 10,
+        "anyNative": 6,
+        "nativeRolloutsCompleted": 28,
+        "knownLegalSupports": 30,
+        "allIDSourcesBuilt": 2,
+        "actualIDSourcesBuilt": 5,
+        "allIDPairedOnce": 2,
+        "actualIDPairedOnce": 5,
+        "allIDTwice": 2,
+        "identitySourceBuiltTotal": 10,
+        "identityPairedTotal": 8,
+        "conditionalGains": 2,
+        "why": {
+          "no build-complete identities": 4,
+          "member unknown screen exceeds bound": 2,
+          "unmodeled remaining Mega option": 2,
+          "uncovered public identities or incomplete builds": 2,
+          "simultaneous opposing replacement not known": 18,
+          "all alternatives eliminated by paired evidence": 2
+        },
+        "worldBuildIssues": {
+          "insufficient compatible public member mass": 4,
+          "unresolved impending Mega": 4
+        }
+      },
+      "outer": {
+        "forks": 30,
+        "stockWins": 89,
+        "wins": 89,
+        "hindsight": 99,
+        "scoringCells": 120,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 30,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 4.9722,
+          "p95": 16.6871,
+          "max": 19.739
+        },
+        "final": {
+          "median": 10.4553,
+          "p95": 2692.2278,
+          "max": 2771.9141
+        },
+        "native": 315,
+        "nativeMax": 122,
+        "hydrationStarted": 10,
+        "anyNative": 6,
+        "nativeRolloutsCompleted": 28,
+        "knownLegalSupports": 30,
+        "allIDSourcesBuilt": 6,
+        "actualIDSourcesBuilt": 6,
+        "allIDPairedOnce": 4,
+        "actualIDPairedOnce": 6,
+        "allIDTwice": 2,
+        "identitySourceBuiltTotal": 14,
+        "identityPairedTotal": 10,
+        "conditionalGains": 2,
+        "why": {
+          "no build-complete identities": 4,
+          "member unknown screen exceeds bound": 2,
+          "unmodeled remaining Mega option": 2,
+          "halted: soft deadline": 2,
+          "simultaneous opposing replacement not known": 18,
+          "all alternatives eliminated by paired evidence": 2
+        },
+        "worldBuildIssues": {
+          "insufficient compatible public member mass": 12,
+          "unresolved impending Mega": 11,
+          "no legal source-linked item/form combination": 1
+        }
+      }
+    },
+    {
+      "fixed": {
+        "forks": 8,
+        "stockWins": 8,
+        "wins": 8,
+        "hindsight": 8,
+        "scoringCells": 32,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 8,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 4.9055,
+          "p95": 28.1718,
+          "max": 28.1718
+        },
+        "final": {
+          "median": 8.3228,
+          "p95": 443.139,
+          "max": 443.139
+        },
+        "native": 40,
+        "nativeMax": 20,
+        "hydrationStarted": 2,
+        "anyNative": 2,
+        "nativeRolloutsCompleted": 8,
+        "knownLegalSupports": 8,
+        "allIDSourcesBuilt": 2,
+        "actualIDSourcesBuilt": 2,
+        "allIDPairedOnce": 2,
+        "actualIDPairedOnce": 2,
+        "allIDTwice": 2,
+        "identitySourceBuiltTotal": 2,
+        "identityPairedTotal": 2,
+        "conditionalGains": 2,
+        "why": {
+          "incomplete native slot map": 6,
+          "member unknown screen exceeds bound": 2
+        },
+        "worldBuildIssues": {}
+      },
+      "outer": {
+        "forks": 8,
+        "stockWins": 8,
+        "wins": 8,
+        "hindsight": 8,
+        "scoringCells": 32,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 8,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 5.5707,
+          "p95": 26.1871,
+          "max": 26.1871
+        },
+        "final": {
+          "median": 11.4027,
+          "p95": 590.3226,
+          "max": 590.3226
+        },
+        "native": 40,
+        "nativeMax": 20,
+        "hydrationStarted": 2,
+        "anyNative": 2,
+        "nativeRolloutsCompleted": 8,
+        "knownLegalSupports": 8,
+        "allIDSourcesBuilt": 2,
+        "actualIDSourcesBuilt": 2,
+        "allIDPairedOnce": 2,
+        "actualIDPairedOnce": 2,
+        "allIDTwice": 2,
+        "identitySourceBuiltTotal": 2,
+        "identityPairedTotal": 2,
+        "conditionalGains": 2,
+        "why": {
+          "incomplete native slot map": 6,
+          "member unknown screen exceeds bound": 2
+        },
+        "worldBuildIssues": {}
+      }
+    }
+  ],
+  "group": {
+    "0": {
+      "fixed": {
+        "forks": 4,
+        "stockWins": 15,
+        "wins": 15,
+        "hindsight": 15,
+        "scoringCells": 16,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 4,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 8.1285,
+          "p95": 11.4694,
+          "max": 11.4694
+        },
+        "final": {
+          "median": 155.2721,
+          "p95": 436.0034,
+          "max": 436.0034
+        },
+        "native": 50,
+        "nativeMax": 25,
+        "hydrationStarted": 4,
+        "anyNative": 2,
+        "nativeRolloutsCompleted": 8,
+        "knownLegalSupports": 4,
+        "allIDSourcesBuilt": 2,
+        "actualIDSourcesBuilt": 2,
+        "allIDPairedOnce": 2,
+        "actualIDPairedOnce": 2,
+        "allIDTwice": 2,
+        "identitySourceBuiltTotal": 2,
+        "identityPairedTotal": 2,
+        "conditionalGains": 2,
+        "why": {
+          "no build-complete identities": 2,
+          "member unknown screen exceeds bound": 2
+        },
+        "worldBuildIssues": {
+          "insufficient compatible public member mass": 4
+        }
+      },
+      "outer": {
+        "forks": 4,
+        "stockWins": 15,
+        "wins": 15,
+        "hindsight": 15,
+        "scoringCells": 16,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 4,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 8.7304,
+          "p95": 19.739,
+          "max": 19.739
+        },
+        "final": {
+          "median": 168.1619,
+          "p95": 469.0184,
+          "max": 469.0184
+        },
+        "native": 50,
+        "nativeMax": 25,
+        "hydrationStarted": 4,
+        "anyNative": 2,
+        "nativeRolloutsCompleted": 8,
+        "knownLegalSupports": 4,
+        "allIDSourcesBuilt": 2,
+        "actualIDSourcesBuilt": 2,
+        "allIDPairedOnce": 2,
+        "actualIDPairedOnce": 2,
+        "allIDTwice": 2,
+        "identitySourceBuiltTotal": 2,
+        "identityPairedTotal": 2,
+        "conditionalGains": 2,
+        "why": {
+          "no build-complete identities": 2,
+          "member unknown screen exceeds bound": 2
+        },
+        "worldBuildIssues": {
+          "insufficient compatible public member mass": 12
+        }
+      }
+    },
+    "1": {
+      "fixed": {
+        "forks": 4,
+        "stockWins": 8,
+        "wins": 8,
+        "hindsight": 8,
+        "scoringCells": 16,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 4,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 5.0281,
+          "p95": 8.2043,
+          "max": 8.2043
+        },
+        "final": {
+          "median": 9.3747,
+          "p95": 26.4621,
+          "max": 26.4621
+        },
+        "native": 0,
+        "nativeMax": 0,
+        "hydrationStarted": 0,
+        "anyNative": 0,
+        "nativeRolloutsCompleted": 0,
+        "knownLegalSupports": 4,
+        "allIDSourcesBuilt": 0,
+        "actualIDSourcesBuilt": 0,
+        "allIDPairedOnce": 0,
+        "actualIDPairedOnce": 0,
+        "allIDTwice": 0,
+        "identitySourceBuiltTotal": 0,
+        "identityPairedTotal": 0,
+        "conditionalGains": 0,
+        "why": {
+          "simultaneous opposing replacement not known": 4
+        },
+        "worldBuildIssues": {}
+      },
+      "outer": {
+        "forks": 4,
+        "stockWins": 8,
+        "wins": 8,
+        "hindsight": 8,
+        "scoringCells": 16,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 4,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 7.7366,
+          "p95": 9.9775,
+          "max": 9.9775
+        },
+        "final": {
+          "median": 11.1964,
+          "p95": 14.4709,
+          "max": 14.4709
+        },
+        "native": 0,
+        "nativeMax": 0,
+        "hydrationStarted": 0,
+        "anyNative": 0,
+        "nativeRolloutsCompleted": 0,
+        "knownLegalSupports": 4,
+        "allIDSourcesBuilt": 0,
+        "actualIDSourcesBuilt": 0,
+        "allIDPairedOnce": 0,
+        "actualIDPairedOnce": 0,
+        "allIDTwice": 0,
+        "identitySourceBuiltTotal": 0,
+        "identityPairedTotal": 0,
+        "conditionalGains": 0,
+        "why": {
+          "simultaneous opposing replacement not known": 4
+        },
+        "worldBuildIssues": {}
+      }
+    },
+    "2": {
+      "fixed": {
+        "forks": 6,
+        "stockWins": 0,
+        "wins": 0,
+        "hindsight": 6,
+        "scoringCells": 24,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 6,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 5.0465,
+          "p95": 14.3351,
+          "max": 14.3351
+        },
+        "final": {
+          "median": 9.2092,
+          "p95": 2574.0413,
+          "max": 2574.0413
+        },
+        "native": 205,
+        "nativeMax": 110,
+        "hydrationStarted": 2,
+        "anyNative": 2,
+        "nativeRolloutsCompleted": 16,
+        "knownLegalSupports": 6,
+        "allIDSourcesBuilt": 0,
+        "actualIDSourcesBuilt": 1,
+        "allIDPairedOnce": 0,
+        "actualIDPairedOnce": 1,
+        "allIDTwice": 0,
+        "identitySourceBuiltTotal": 4,
+        "identityPairedTotal": 4,
+        "conditionalGains": 0,
+        "why": {
+          "unmodeled remaining Mega option": 2,
+          "incomplete native slot map": 2,
+          "uncovered public identities or incomplete builds": 2
+        },
+        "worldBuildIssues": {}
+      },
+      "outer": {
+        "forks": 6,
+        "stockWins": 0,
+        "wins": 0,
+        "hindsight": 6,
+        "scoringCells": 24,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 6,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 5.0382,
+          "p95": 10.364,
+          "max": 10.364
+        },
+        "final": {
+          "median": 12.5119,
+          "p95": 2771.9141,
+          "max": 2771.9141
+        },
+        "native": 221,
+        "nativeMax": 122,
+        "hydrationStarted": 2,
+        "anyNative": 2,
+        "nativeRolloutsCompleted": 16,
+        "knownLegalSupports": 6,
+        "allIDSourcesBuilt": 2,
+        "actualIDSourcesBuilt": 2,
+        "allIDPairedOnce": 2,
+        "actualIDPairedOnce": 2,
+        "allIDTwice": 0,
+        "identitySourceBuiltTotal": 6,
+        "identityPairedTotal": 6,
+        "conditionalGains": 0,
+        "why": {
+          "unmodeled remaining Mega option": 2,
+          "incomplete native slot map": 2,
+          "halted: soft deadline": 2
+        },
+        "worldBuildIssues": {}
+      }
+    },
+    "3": {
+      "fixed": {
+        "forks": 4,
+        "stockWins": 16,
+        "wins": 16,
+        "hindsight": 16,
+        "scoringCells": 16,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 4,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 5.2787,
+          "p95": 8.9982,
+          "max": 8.9982
+        },
+        "final": {
+          "median": 16.016,
+          "p95": 71.933,
+          "max": 71.933
+        },
+        "native": 0,
+        "nativeMax": 0,
+        "hydrationStarted": 2,
+        "anyNative": 0,
+        "nativeRolloutsCompleted": 0,
+        "knownLegalSupports": 4,
+        "allIDSourcesBuilt": 0,
+        "actualIDSourcesBuilt": 0,
+        "allIDPairedOnce": 0,
+        "actualIDPairedOnce": 0,
+        "allIDTwice": 0,
+        "identitySourceBuiltTotal": 0,
+        "identityPairedTotal": 0,
+        "conditionalGains": 0,
+        "why": {
+          "no build-complete identities": 2,
+          "simultaneous opposing replacement not known": 2
+        },
+        "worldBuildIssues": {
+          "unresolved impending Mega": 4
+        }
+      },
+      "outer": {
+        "forks": 4,
+        "stockWins": 16,
+        "wins": 16,
+        "hindsight": 16,
+        "scoringCells": 16,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 4,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 4.8157,
+          "p95": 8.2407,
+          "max": 8.2407
+        },
+        "final": {
+          "median": 29.526,
+          "p95": 66.3942,
+          "max": 66.3942
+        },
+        "native": 0,
+        "nativeMax": 0,
+        "hydrationStarted": 2,
+        "anyNative": 0,
+        "nativeRolloutsCompleted": 0,
+        "knownLegalSupports": 4,
+        "allIDSourcesBuilt": 0,
+        "actualIDSourcesBuilt": 0,
+        "allIDPairedOnce": 0,
+        "actualIDPairedOnce": 0,
+        "allIDTwice": 0,
+        "identitySourceBuiltTotal": 0,
+        "identityPairedTotal": 0,
+        "conditionalGains": 0,
+        "why": {
+          "no build-complete identities": 2,
+          "simultaneous opposing replacement not known": 2
+        },
+        "worldBuildIssues": {
+          "unresolved impending Mega": 11,
+          "no legal source-linked item/form combination": 1
+        }
+      }
+    },
+    "4": {
+      "fixed": {
+        "forks": 8,
+        "stockWins": 12,
+        "wins": 12,
+        "hindsight": 14,
+        "scoringCells": 32,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 8,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 4.84,
+          "p95": 6.2001,
+          "max": 6.2001
+        },
+        "final": {
+          "median": 7.1516,
+          "p95": 9.316,
+          "max": 9.316
+        },
+        "native": 0,
+        "nativeMax": 0,
+        "hydrationStarted": 0,
+        "anyNative": 0,
+        "nativeRolloutsCompleted": 0,
+        "knownLegalSupports": 8,
+        "allIDSourcesBuilt": 0,
+        "actualIDSourcesBuilt": 0,
+        "allIDPairedOnce": 0,
+        "actualIDPairedOnce": 0,
+        "allIDTwice": 0,
+        "identitySourceBuiltTotal": 0,
+        "identityPairedTotal": 0,
+        "conditionalGains": 0,
+        "why": {
+          "simultaneous opposing replacement not known": 4,
+          "incomplete native slot map": 4
+        },
+        "worldBuildIssues": {}
+      },
+      "outer": {
+        "forks": 8,
+        "stockWins": 12,
+        "wins": 12,
+        "hindsight": 14,
+        "scoringCells": 32,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 8,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 4.7383,
+          "p95": 15.4241,
+          "max": 15.4241
+        },
+        "final": {
+          "median": 7.3932,
+          "p95": 19.1578,
+          "max": 19.1578
+        },
+        "native": 0,
+        "nativeMax": 0,
+        "hydrationStarted": 0,
+        "anyNative": 0,
+        "nativeRolloutsCompleted": 0,
+        "knownLegalSupports": 8,
+        "allIDSourcesBuilt": 0,
+        "actualIDSourcesBuilt": 0,
+        "allIDPairedOnce": 0,
+        "actualIDPairedOnce": 0,
+        "allIDTwice": 0,
+        "identitySourceBuiltTotal": 0,
+        "identityPairedTotal": 0,
+        "conditionalGains": 0,
+        "why": {
+          "simultaneous opposing replacement not known": 4,
+          "incomplete native slot map": 4
+        },
+        "worldBuildIssues": {}
+      }
+    },
+    "5": {
+      "fixed": {
+        "forks": 4,
+        "stockWins": 16,
+        "wins": 16,
+        "hindsight": 16,
+        "scoringCells": 16,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 4,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 4.8146,
+          "p95": 28.1718,
+          "max": 28.1718
+        },
+        "final": {
+          "median": 213.402,
+          "p95": 443.139,
+          "max": 443.139
+        },
+        "native": 40,
+        "nativeMax": 20,
+        "hydrationStarted": 2,
+        "anyNative": 2,
+        "nativeRolloutsCompleted": 8,
+        "knownLegalSupports": 4,
+        "allIDSourcesBuilt": 2,
+        "actualIDSourcesBuilt": 2,
+        "allIDPairedOnce": 2,
+        "actualIDPairedOnce": 2,
+        "allIDTwice": 2,
+        "identitySourceBuiltTotal": 2,
+        "identityPairedTotal": 2,
+        "conditionalGains": 2,
+        "why": {
+          "member unknown screen exceeds bound": 2,
+          "simultaneous opposing replacement not known": 2
+        },
+        "worldBuildIssues": {}
+      },
+      "outer": {
+        "forks": 4,
+        "stockWins": 16,
+        "wins": 16,
+        "hindsight": 16,
+        "scoringCells": 16,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 4,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 5.4193,
+          "p95": 26.1871,
+          "max": 26.1871
+        },
+        "final": {
+          "median": 248.1057,
+          "p95": 590.3226,
+          "max": 590.3226
+        },
+        "native": 40,
+        "nativeMax": 20,
+        "hydrationStarted": 2,
+        "anyNative": 2,
+        "nativeRolloutsCompleted": 8,
+        "knownLegalSupports": 4,
+        "allIDSourcesBuilt": 2,
+        "actualIDSourcesBuilt": 2,
+        "allIDPairedOnce": 2,
+        "actualIDPairedOnce": 2,
+        "allIDTwice": 2,
+        "identitySourceBuiltTotal": 2,
+        "identityPairedTotal": 2,
+        "conditionalGains": 2,
+        "why": {
+          "member unknown screen exceeds bound": 2,
+          "simultaneous opposing replacement not known": 2
+        },
+        "worldBuildIssues": {}
+      }
+    },
+    "6": {
+      "fixed": {
+        "forks": 4,
+        "stockWins": 14,
+        "wins": 14,
+        "hindsight": 16,
+        "scoringCells": 16,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 4,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 4.9364,
+          "p95": 6.5635,
+          "max": 6.5635
+        },
+        "final": {
+          "median": 7.1268,
+          "p95": 9.5811,
+          "max": 9.5811
+        },
+        "native": 0,
+        "nativeMax": 0,
+        "hydrationStarted": 0,
+        "anyNative": 0,
+        "nativeRolloutsCompleted": 0,
+        "knownLegalSupports": 4,
+        "allIDSourcesBuilt": 0,
+        "actualIDSourcesBuilt": 0,
+        "allIDPairedOnce": 0,
+        "actualIDPairedOnce": 0,
+        "allIDTwice": 0,
+        "identitySourceBuiltTotal": 0,
+        "identityPairedTotal": 0,
+        "conditionalGains": 0,
+        "why": {
+          "simultaneous opposing replacement not known": 4
+        },
+        "worldBuildIssues": {}
+      },
+      "outer": {
+        "forks": 4,
+        "stockWins": 14,
+        "wins": 14,
+        "hindsight": 16,
+        "scoringCells": 16,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 4,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 4.9416,
+          "p95": 5.1229,
+          "max": 5.1229
+        },
+        "final": {
+          "median": 6.8862,
+          "p95": 7.8241,
+          "max": 7.8241
+        },
+        "native": 0,
+        "nativeMax": 0,
+        "hydrationStarted": 0,
+        "anyNative": 0,
+        "nativeRolloutsCompleted": 0,
+        "knownLegalSupports": 4,
+        "allIDSourcesBuilt": 0,
+        "actualIDSourcesBuilt": 0,
+        "allIDPairedOnce": 0,
+        "actualIDPairedOnce": 0,
+        "allIDTwice": 0,
+        "identitySourceBuiltTotal": 0,
+        "identityPairedTotal": 0,
+        "conditionalGains": 0,
+        "why": {
+          "simultaneous opposing replacement not known": 4
+        },
+        "worldBuildIssues": {}
+      }
+    },
+    "7": {
+      "fixed": {
+        "forks": 4,
+        "stockWins": 16,
+        "wins": 16,
+        "hindsight": 16,
+        "scoringCells": 16,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 4,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 5.0448,
+          "p95": 15.462,
+          "max": 15.462
+        },
+        "final": {
+          "median": 245.3586,
+          "p95": 930.7643,
+          "max": 930.7643
+        },
+        "native": 44,
+        "nativeMax": 22,
+        "hydrationStarted": 2,
+        "anyNative": 2,
+        "nativeRolloutsCompleted": 4,
+        "knownLegalSupports": 4,
+        "allIDSourcesBuilt": 0,
+        "actualIDSourcesBuilt": 2,
+        "allIDPairedOnce": 0,
+        "actualIDPairedOnce": 2,
+        "allIDTwice": 0,
+        "identitySourceBuiltTotal": 4,
+        "identityPairedTotal": 2,
+        "conditionalGains": 0,
+        "why": {
+          "all alternatives eliminated by paired evidence": 2,
+          "simultaneous opposing replacement not known": 2
+        },
+        "worldBuildIssues": {}
+      },
+      "outer": {
+        "forks": 4,
+        "stockWins": 16,
+        "wins": 16,
+        "hindsight": 16,
+        "scoringCells": 16,
+        "censoredAll": 0,
+        "changes": 0,
+        "available": 4,
+        "genericFallback": 0,
+        "over3s": 0,
+        "nativeCap": 0,
+        "cutoff": 0,
+        "first": {
+          "median": 4.9239,
+          "p95": 16.6871,
+          "max": 16.6871
+        },
+        "final": {
+          "median": 285.6405,
+          "p95": 786.8714,
+          "max": 786.8714
+        },
+        "native": 44,
+        "nativeMax": 22,
+        "hydrationStarted": 2,
+        "anyNative": 2,
+        "nativeRolloutsCompleted": 4,
+        "knownLegalSupports": 4,
+        "allIDSourcesBuilt": 2,
+        "actualIDSourcesBuilt": 2,
+        "allIDPairedOnce": 0,
+        "actualIDPairedOnce": 2,
+        "allIDTwice": 0,
+        "identitySourceBuiltTotal": 6,
+        "identityPairedTotal": 2,
+        "conditionalGains": 0,
+        "why": {
+          "all alternatives eliminated by paired evidence": 2,
+          "simultaneous opposing replacement not known": 2
+        },
+        "worldBuildIssues": {}
+      }
+    }
+  }
+}

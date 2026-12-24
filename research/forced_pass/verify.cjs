@@ -1,0 +1,15 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),z=require('node:zlib'),assert=require('node:assert/strict'),{origin}=require('../outer_replacement/trial.cjs'),{owner,ours,step,dex}=require('../../tools/strategy_eval.cjs'),{packet}=require('../outer_replacement/controller.cjs'),{mapNativeSwitches}=require('./map.cjs'),{repairedPacket}=require('./adapter.cjs'),W=require('../outer_replacement/worlds.cjs'),{hydrate,nativeCommand}=require('../replacement_lab/switch-worlds.cjs');
+function run(){let n=0,trueOrders=0,projectedOrders=0,simulRetained=0,otherUnchanged=0;const examples=[],seats=new Set(),reasons={};for(const sh of [0,1]){const r=JSON.parse(z.gunzipSync(fs.readFileSync(path.join(__dirname,'../outer_replacement/first-'+sh+'.json.gz'))));for(const g of r.games){const {b}=origin(g.c),i=g.c.seat;try{const rows=new Map(g.rows.map(q=>[q.at,q]));for(const [t,cmd] of g.steps.entries()){const row=rows.get(t);if(row){
+ const s=b.sides[i],prior=packet(b,i,ours,t,row.legal,row.stock),newp=repairedPacket(b,i,ours,t,row.legal,row.stock);if(prior.reason!=='incomplete native slot map'){assert.deepEqual(prior,newp);if(prior.reason==='simultaneous opposing replacement not known')simulRetained++;else otherUnchanged++;}
+ else{n++;seats.add(i);const f=s.activeRequest.forceSwitch,bench=s.pokemon.filter(m=>m.hp>0&&!m.fainted&&!m.isActive);assert.deepEqual(f,[true,true]);assert.equal(bench.length,1);const id=bench[0].species.id;
+ assert(!newp.reason,newp.reason);const got=mapNativeSwitches(s,row.legal);assert.deepEqual(got,[[id,null],[null,id]]);assert.deepEqual(newp.candidates,got);assert.equal(newp.candidates.length,row.legal.length);
+ for(const bad of [['pass, pass'],['switch 1, switch 1'],['switch 7, pass'],[row.legal[0],row.legal[0]],['pass, invalid']])assert.equal(mapNativeSwitches(s,bad),null);
+ const check=(v,idx,seat)=>{const live=v.sides[seat].active.map(m=>m&&!m.fainted?m.species.id:null);assert.equal(live.filter(x=>x===id).length,1);assert.deepEqual(live,got[idx]);};
+ for(const [idx,cmd] of row.legal.entries()){const x=owner.clone(b);try{step(x,i?[null,cmd]:[cmd,null]);check(x,idx,i);trueOrders++;}finally{x.destroy();}}
+ let project=0;const w=W.create({dex,ctx:newp.ctx,sample:newp.sample});if(w.reason)reasons[w.reason]=(reasons[w.reason]||0)+1;
+ else{for(const [j,sc] of w.scenarios.entries())for(const [idx,ids] of got.entries()){const x=hydrate(sc,w.ledger,newp.force,j);try{const c=nativeCommand(x,ids);step(x,[c,null]);check(x,idx,0);projectedOrders++;project++;}finally{x.destroy();}}}
+ examples.push({seat:i,species:id,orders:2,sourceWorldOrderChecks:project});}}
+ step(b,cmd);}}finally{b.destroy();}}}
+ assert.equal(n,6);assert.equal(trueOrders,12);assert.equal(seats.size,2);assert.equal(simulRetained,18);return {affected:n,affectedSeats:[...seats].sort(),executedTrueOrders:trueOrders,executedSourceWorldOrders:projectedOrders,sourceAbstentions:reasons,simultaneousGateRetained:simulRetained,otherPacketsIdentical:otherUnchanged,examples};}
+if(require.main===module)console.log(JSON.stringify(run(),null,2));module.exports={run};

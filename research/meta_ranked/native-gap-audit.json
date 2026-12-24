@@ -1,0 +1,4375 @@
+{
+  "schema": "kirlia.md.ranked-native-gap-audit.v1",
+  "studyDate": "2026-12-23",
+  "priorSha256": "e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55",
+  "meaning": "Single change to at least one native-legal registered set has a legal set witness. This demonstrates neither a full legal six-team configuration nor a real observed joint set; no witness is not a contradiction.",
+  "records": [
+    {
+      "species": "Rillaboom",
+      "speciesRank": 1,
+      "registeredPokemon": 1095,
+      "baseSpeed": 85,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Terrain Extender",
+            "canonical": "Terrain Extender",
+            "status": "single-field legal witness",
+            "mechanism": "extends eligible terrain duration"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Naughty",
+            "canonical": "Naughty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Grassy Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 3
+        }
+      ]
+    },
+    {
+      "species": "Sneasler",
+      "speciesRank": 2,
+      "registeredPokemon": 767,
+      "baseSpeed": 120,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Lum Berry",
+            "canonical": "Lum Berry",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Brave",
+            "canonical": "Brave",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naughty",
+            "canonical": "Naughty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Careful",
+            "canonical": "Careful",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "White Herb",
+          "type": "possible item-consumption/Unburden interaction; not universally active",
+          "priorItemCount": 401
+        },
+        {
+          "item": "Grassy Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 216
+        },
+        {
+          "item": "Psychic Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 79
+        },
+        {
+          "item": "Electric Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 18
+        },
+        {
+          "item": "Iron Ball",
+          "type": "speed reduction while active",
+          "priorItemCount": 3
+        }
+      ]
+    },
+    {
+      "species": "Heatran",
+      "speciesRank": 3,
+      "registeredPokemon": 678,
+      "baseSpeed": 77,
+      "gaps": {
+        "move": [],
+        "held_item": [],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Brave",
+            "canonical": "Brave",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Adamant",
+            "canonical": "Adamant",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Heatranite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Heatran-Mega",
+          "megaBaseSpeed": 67,
+          "megaAbilities": [
+            "Water Compaction"
+          ],
+          "priorItemCount": 133
+        }
+      ]
+    },
+    {
+      "species": "Whimsicott",
+      "speciesRank": 4,
+      "registeredPokemon": 411,
+      "baseSpeed": 116,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Bright Powder",
+            "canonical": "Bright Powder",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Eject Button",
+            "canonical": "Eject Button",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Chlorophyll",
+            "canonical": "Chlorophyll",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Infiltrator",
+            "canonical": "Infiltrator",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": []
+    },
+    {
+      "species": "Primarina",
+      "speciesRank": 5,
+      "registeredPokemon": 430,
+      "baseSpeed": 60,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Quick Claw",
+            "canonical": "Quick Claw",
+            "status": "single-field legal witness",
+            "mechanism": "probabilistic action order; not a speed stat"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Gentle",
+            "canonical": "Gentle",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Grassy Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 24
+        },
+        {
+          "item": "Quick Claw",
+          "type": "probabilistic action order; not a speed stat",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Regidrago",
+      "speciesRank": 6,
+      "registeredPokemon": 375,
+      "baseSpeed": 80,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quick Claw",
+            "canonical": "Quick Claw",
+            "status": "single-field legal witness",
+            "mechanism": "probabilistic action order; not a speed stat"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Leftovers",
+            "canonical": "Leftovers",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Adamant",
+            "canonical": "Adamant",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Rash",
+            "canonical": "Rash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Jolly",
+            "canonical": "Jolly",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm",
+            "canonical": "Calm",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 62
+        },
+        {
+          "item": "Iron Ball",
+          "type": "speed reduction while active",
+          "priorItemCount": 1
+        },
+        {
+          "item": "Quick Claw",
+          "type": "probabilistic action order; not a speed stat",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Regieleki",
+      "speciesRank": 7,
+      "registeredPokemon": 312,
+      "baseSpeed": 200,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Normal Gem",
+            "canonical": "Normal Gem",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Shuca Berry",
+            "canonical": "Shuca Berry",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Jolly",
+            "canonical": "Jolly",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Bold",
+            "canonical": "Bold",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 4
+        }
+      ]
+    },
+    {
+      "species": "Incineroar",
+      "speciesRank": 8,
+      "registeredPokemon": 344,
+      "baseSpeed": 60,
+      "gaps": {
+        "move": [],
+        "held_item": [],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Naughty",
+            "canonical": "Naughty",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Blaze",
+            "canonical": "Blaze",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "White Herb",
+          "type": "possible item-consumption/Unburden interaction; not universally active",
+          "priorItemCount": 14
+        }
+      ]
+    },
+    {
+      "species": "Basculegion",
+      "speciesRank": 9,
+      "registeredPokemon": 396,
+      "baseSpeed": 78,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Ice Fang",
+            "canonical": "Ice Fang",
+            "status": "single-field legal witness",
+            "moveCategory": "Physical",
+            "priority": 0,
+            "target": "normal"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Quick Claw",
+            "canonical": "Quick Claw",
+            "status": "single-field legal witness",
+            "mechanism": "probabilistic action order; not a speed stat"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Brave",
+            "canonical": "Brave",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naughty",
+            "canonical": "Naughty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Timid",
+            "canonical": "Timid",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Careful",
+            "canonical": "Careful",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Mold Breaker",
+            "canonical": "Mold Breaker",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 166
+        },
+        {
+          "item": "Quick Claw",
+          "type": "probabilistic action order; not a speed stat",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Raichu",
+      "speciesRank": 10,
+      "registeredPokemon": 414,
+      "baseSpeed": 110,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Air Balloon",
+            "canonical": "Air Balloon",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Magnet",
+            "canonical": "Magnet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Shuca Berry",
+            "canonical": "Shuca Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Bright Powder",
+            "canonical": "Bright Powder",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Bold",
+            "canonical": "Bold",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm",
+            "canonical": "Calm",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Impish",
+            "canonical": "Impish",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Raichunite Y",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Raichu-Mega-Y",
+          "megaBaseSpeed": 130,
+          "megaAbilities": [
+            "No Guard"
+          ],
+          "priorItemCount": 377
+        },
+        {
+          "item": "Raichunite X",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Raichu-Mega-X",
+          "megaBaseSpeed": 110,
+          "megaAbilities": [
+            "Electric Surge"
+          ],
+          "priorItemCount": 37
+        }
+      ]
+    },
+    {
+      "species": "Garchomp",
+      "speciesRank": 11,
+      "registeredPokemon": 321,
+      "baseSpeed": 102,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Rocky Helmet",
+            "canonical": "Rocky Helmet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Haban Berry",
+            "canonical": "Haban Berry",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Brave",
+            "canonical": "Brave",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Impish",
+            "canonical": "Impish",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Garchompite Z",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Garchomp-Mega-Z",
+          "megaBaseSpeed": 151,
+          "megaAbilities": [
+            "Levitate"
+          ],
+          "priorItemCount": 118
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 72
+        },
+        {
+          "item": "Garchompite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Garchomp-Mega",
+          "megaBaseSpeed": 92,
+          "megaAbilities": [
+            "Sand Force"
+          ],
+          "priorItemCount": 1
+        }
+      ]
+    },
+    {
+      "species": "Froslass",
+      "speciesRank": 12,
+      "registeredPokemon": 297,
+      "baseSpeed": 110,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Rain Dance",
+            "canonical": "Rain Dance",
+            "status": "single-field legal witness",
+            "moveCategory": "Status",
+            "priority": 0,
+            "target": "all"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Bright Powder",
+            "canonical": "Bright Powder",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Light Clay",
+            "canonical": "Light Clay",
+            "status": "single-field legal witness",
+            "mechanism": "extends eligible screens duration"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Never-Melt Ice",
+            "canonical": "Never-Melt Ice",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quick Claw",
+            "canonical": "Quick Claw",
+            "status": "single-field legal witness",
+            "mechanism": "probabilistic action order; not a speed stat"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Bold",
+            "canonical": "Bold",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Jolly",
+            "canonical": "Jolly",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Gentle",
+            "canonical": "Gentle",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Froslassite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Froslass-Mega",
+          "megaBaseSpeed": 120,
+          "megaAbilities": [
+            "Snow Warning"
+          ],
+          "priorItemCount": 297
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        },
+        {
+          "item": "Quick Claw",
+          "type": "probabilistic action order; not a speed stat",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Charizard",
+      "speciesRank": 13,
+      "registeredPokemon": 281,
+      "baseSpeed": 100,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Specs",
+            "canonical": "Choice Specs",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Charcoal",
+            "canonical": "Charcoal",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Leftovers",
+            "canonical": "Leftovers",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm",
+            "canonical": "Calm",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Brave",
+            "canonical": "Brave",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Charizardite Y",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Charizard-Mega-Y",
+          "megaBaseSpeed": 100,
+          "megaAbilities": [
+            "Drought"
+          ],
+          "priorItemCount": 278
+        },
+        {
+          "item": "Charizardite X",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Charizard-Mega-X",
+          "megaBaseSpeed": 100,
+          "megaAbilities": [
+            "Tough Claws"
+          ],
+          "priorItemCount": 3
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Farigiraf",
+      "speciesRank": 14,
+      "registeredPokemon": 284,
+      "baseSpeed": 60,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mental Herb",
+            "canonical": "Mental Herb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Rocky Helmet",
+            "canonical": "Rocky Helmet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Twisted Spoon",
+            "canonical": "Twisted Spoon",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Timid",
+            "canonical": "Timid",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Sap Sipper",
+            "canonical": "Sap Sipper",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Cud Chew",
+            "canonical": "Cud Chew",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Grassy Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 7
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Indeedee-F",
+      "speciesRank": 15,
+      "registeredPokemon": 163,
+      "baseSpeed": 85,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Terrain Extender",
+            "canonical": "Terrain Extender",
+            "status": "single-field legal witness",
+            "mechanism": "extends eligible terrain duration"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Eject Button",
+            "canonical": "Eject Button",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Leftovers",
+            "canonical": "Leftovers",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Bright Powder",
+            "canonical": "Bright Powder",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mental Herb",
+            "canonical": "Mental Herb",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Impish",
+            "canonical": "Impish",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Careful",
+            "canonical": "Careful",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Synchronize",
+            "canonical": "Synchronize",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Own Tempo",
+            "canonical": "Own Tempo",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Psychic Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 23
+        }
+      ]
+    },
+    {
+      "species": "Kingambit",
+      "speciesRank": 16,
+      "registeredPokemon": 298,
+      "baseSpeed": 50,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Poison Jab",
+            "canonical": "Poison Jab",
+            "status": "single-field legal witness",
+            "moveCategory": "Physical",
+            "priority": 0,
+            "target": "normal"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Expert Belt",
+            "canonical": "Expert Belt",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Careful",
+            "canonical": "Careful",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Jolly",
+            "canonical": "Jolly",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Impish",
+            "canonical": "Impish",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naughty",
+            "canonical": "Naughty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lax",
+            "canonical": "Lax",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Pressure",
+            "canonical": "Pressure",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": []
+    },
+    {
+      "species": "Staraptor",
+      "speciesRank": 17,
+      "registeredPokemon": 204,
+      "baseSpeed": 100,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "U-turn",
+            "canonical": "U-turn",
+            "status": "single-field legal witness",
+            "moveCategory": "Physical",
+            "priority": 0,
+            "target": "normal"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Iron Ball",
+            "canonical": "Iron Ball",
+            "status": "single-field legal witness",
+            "mechanism": "speed reduction while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sharp Beak",
+            "canonical": "Sharp Beak",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Band",
+            "canonical": "Choice Band",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quick Claw",
+            "canonical": "Quick Claw",
+            "status": "single-field legal witness",
+            "mechanism": "probabilistic action order; not a speed stat"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Brave",
+            "canonical": "Brave",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naughty",
+            "canonical": "Naughty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Reckless",
+            "canonical": "Reckless",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Staraptite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Staraptor-Mega",
+          "megaBaseSpeed": 110,
+          "megaAbilities": [
+            "Contrary"
+          ],
+          "priorItemCount": 204
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        },
+        {
+          "item": "Iron Ball",
+          "type": "speed reduction while active",
+          "priorItemCount": 0
+        },
+        {
+          "item": "Quick Claw",
+          "type": "probabilistic action order; not a speed stat",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Salamence",
+      "speciesRank": 18,
+      "registeredPokemon": 220,
+      "baseSpeed": 100,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Heat Wave",
+            "canonical": "Heat Wave",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "allAdjacentFoes"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Yache Berry",
+            "canonical": "Yache Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Haban Berry",
+            "canonical": "Haban Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Rocky Helmet",
+            "canonical": "Rocky Helmet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Leftovers",
+            "canonical": "Leftovers",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naughty",
+            "canonical": "Naughty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Serious",
+            "canonical": "Serious",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Moxie",
+            "canonical": "Moxie",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Salamencite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Salamence-Mega",
+          "megaBaseSpeed": 120,
+          "megaAbilities": [
+            "Aerilate"
+          ],
+          "priorItemCount": 220
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Gholdengo",
+      "speciesRank": 19,
+      "registeredPokemon": 212,
+      "baseSpeed": 84,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Air Balloon",
+            "canonical": "Air Balloon",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Bold",
+            "canonical": "Bold",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Gentle",
+            "canonical": "Gentle",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 6
+        },
+        {
+          "item": "White Herb",
+          "type": "possible item-consumption/Unburden interaction; not universally active",
+          "priorItemCount": 2
+        }
+      ]
+    },
+    {
+      "species": "Pelipper",
+      "speciesRank": 20,
+      "registeredPokemon": 117,
+      "baseSpeed": 65,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Rain Dance",
+            "canonical": "Rain Dance",
+            "status": "single-field legal witness",
+            "moveCategory": "Status",
+            "priority": 0,
+            "target": "all"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Quick Claw",
+            "canonical": "Quick Claw",
+            "status": "single-field legal witness",
+            "mechanism": "probabilistic action order; not a speed stat"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mystic Water",
+            "canonical": "Mystic Water",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Leftovers",
+            "canonical": "Leftovers",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Rocky Helmet",
+            "canonical": "Rocky Helmet",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Rain Dish",
+            "canonical": "Rain Dish",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 3
+        },
+        {
+          "item": "Quick Claw",
+          "type": "probabilistic action order; not a speed stat",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Archaludon",
+      "speciesRank": 21,
+      "registeredPokemon": 111,
+      "baseSpeed": 85,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Dark Pulse",
+            "canonical": "Dark Pulse",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "any"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Steel Beam",
+            "canonical": "Steel Beam",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "normal"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Chople Berry",
+            "canonical": "Chople Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Weakness Policy",
+            "canonical": "Weakness Policy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Specs",
+            "canonical": "Choice Specs",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "White Herb",
+            "canonical": "White Herb",
+            "status": "single-field legal witness",
+            "mechanism": "possible item-consumption/Unburden interaction; not universally active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Magnet",
+            "canonical": "Magnet",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Gentle",
+            "canonical": "Gentle",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Stalwart",
+            "canonical": "Stalwart",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        },
+        {
+          "item": "White Herb",
+          "type": "possible item-consumption/Unburden interaction; not universally active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Ninetales-Alola",
+      "speciesRank": 22,
+      "registeredPokemon": 133,
+      "baseSpeed": 109,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Icy Rock",
+            "canonical": "Icy Rock",
+            "status": "single-field legal witness",
+            "mechanism": "extends eligible snow duration"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Babiri Berry",
+            "canonical": "Babiri Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Bright Powder",
+            "canonical": "Bright Powder",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm",
+            "canonical": "Calm",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Jolly",
+            "canonical": "Jolly",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 7
+        }
+      ]
+    },
+    {
+      "species": "Golisopod",
+      "speciesRank": 23,
+      "registeredPokemon": 72,
+      "baseSpeed": 40,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Band",
+            "canonical": "Choice Band",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Silver Powder",
+            "canonical": "Silver Powder",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Leftovers",
+            "canonical": "Leftovers",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quick Claw",
+            "canonical": "Quick Claw",
+            "status": "single-field legal witness",
+            "mechanism": "probabilistic action order; not a speed stat"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Eject Button",
+            "canonical": "Eject Button",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Expert Belt",
+            "canonical": "Expert Belt",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Careful",
+            "canonical": "Careful",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Impish",
+            "canonical": "Impish",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Jolly",
+            "canonical": "Jolly",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naughty",
+            "canonical": "Naughty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Golisopite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Golisopod-Mega",
+          "megaBaseSpeed": 40,
+          "megaAbilities": [
+            "Tough Claws"
+          ],
+          "priorItemCount": 71
+        },
+        {
+          "item": "Quick Claw",
+          "type": "probabilistic action order; not a speed stat",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Tyranitar",
+      "speciesRank": 24,
+      "registeredPokemon": 129,
+      "baseSpeed": 61,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Earthquake",
+            "canonical": "Earthquake",
+            "status": "single-field legal witness",
+            "moveCategory": "Physical",
+            "priority": 0,
+            "target": "allAdjacent"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Fire Punch",
+            "canonical": "Fire Punch",
+            "status": "single-field legal witness",
+            "moveCategory": "Physical",
+            "priority": 0,
+            "target": "normal"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Band",
+            "canonical": "Choice Band",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Leftovers",
+            "canonical": "Leftovers",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Careful",
+            "canonical": "Careful",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Impish",
+            "canonical": "Impish",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Modest",
+            "canonical": "Modest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Unnerve",
+            "canonical": "Unnerve",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Tyranitarite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Tyranitar-Mega",
+          "megaBaseSpeed": 71,
+          "megaAbilities": [
+            "Sand Stream"
+          ],
+          "priorItemCount": 116
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Metagross",
+      "speciesRank": 25,
+      "registeredPokemon": 92,
+      "baseSpeed": 70,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Weakness Policy",
+            "canonical": "Weakness Policy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Band",
+            "canonical": "Choice Band",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Normal Gem",
+            "canonical": "Normal Gem",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Leftovers",
+            "canonical": "Leftovers",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Metal Coat",
+            "canonical": "Metal Coat",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Brave",
+            "canonical": "Brave",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Careful",
+            "canonical": "Careful",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naughty",
+            "canonical": "Naughty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Light Metal",
+            "canonical": "Light Metal",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Metagrossite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Metagross-Mega",
+          "megaBaseSpeed": 110,
+          "megaAbilities": [
+            "Tough Claws"
+          ],
+          "priorItemCount": 87
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Sinistcha",
+      "speciesRank": 26,
+      "registeredPokemon": 96,
+      "baseSpeed": 70,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Psych Up",
+            "canonical": "Psych Up",
+            "status": "single-field legal witness",
+            "moveCategory": "Status",
+            "priority": 0,
+            "target": "normal"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Scald",
+            "canonical": "Scald",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "normal"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm Mind",
+            "canonical": "Calm Mind",
+            "status": "single-field legal witness",
+            "moveCategory": "Status",
+            "priority": 0,
+            "target": "self"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Big Root",
+            "canonical": "Big Root",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Eject Button",
+            "canonical": "Eject Button",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Bright Powder",
+            "canonical": "Bright Powder",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Impish",
+            "canonical": "Impish",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Careful",
+            "canonical": "Careful",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Heatproof",
+            "canonical": "Heatproof",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": []
+    },
+    {
+      "species": "Dondozo",
+      "speciesRank": 27,
+      "registeredPokemon": 85,
+      "baseSpeed": 35,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Weakness Policy",
+            "canonical": "Weakness Policy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Rocky Helmet",
+            "canonical": "Rocky Helmet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Chesto Berry",
+            "canonical": "Chesto Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Band",
+            "canonical": "Choice Band",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lum Berry",
+            "canonical": "Lum Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "White Herb",
+            "canonical": "White Herb",
+            "status": "single-field legal witness",
+            "mechanism": "possible item-consumption/Unburden interaction; not universally active"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Naughty",
+            "canonical": "Naughty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Modest",
+            "canonical": "Modest",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "White Herb",
+          "type": "possible item-consumption/Unburden interaction; not universally active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Sylveon",
+      "speciesRank": 28,
+      "registeredPokemon": 69,
+      "baseSpeed": 60,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quick Claw",
+            "canonical": "Quick Claw",
+            "status": "single-field legal witness",
+            "mechanism": "probabilistic action order; not a speed stat"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Metronome",
+            "canonical": "Metronome",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm",
+            "canonical": "Calm",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Rash",
+            "canonical": "Rash",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Cute Charm",
+            "canonical": "Cute Charm",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Quick Claw",
+          "type": "probabilistic action order; not a speed stat",
+          "priorItemCount": 0
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Floette-Eternal",
+      "speciesRank": 29,
+      "registeredPokemon": 218,
+      "baseSpeed": 92,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Synthesis",
+            "canonical": "Synthesis",
+            "status": "single-field legal witness",
+            "moveCategory": "Status",
+            "priority": 0,
+            "target": "self"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Giga Drain",
+            "canonical": "Giga Drain",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "normal"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Specs",
+            "canonical": "Choice Specs",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mirror Herb",
+            "canonical": "Mirror Herb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Shuca Berry",
+            "canonical": "Shuca Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Leftovers",
+            "canonical": "Leftovers",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Kebia Berry",
+            "canonical": "Kebia Berry",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm",
+            "canonical": "Calm",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lax",
+            "canonical": "Lax",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Jolly",
+            "canonical": "Jolly",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Serious",
+            "canonical": "Serious",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Floettite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Floette-Mega",
+          "megaBaseSpeed": 102,
+          "megaAbilities": [
+            "Fairy Aura"
+          ],
+          "priorItemCount": 217
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Armarouge",
+      "speciesRank": 30,
+      "registeredPokemon": 37,
+      "baseSpeed": 75,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Scorching Sands",
+            "canonical": "Scorching Sands",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "normal"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Psychic Seed",
+            "canonical": "Psychic Seed",
+            "status": "single-field legal witness",
+            "mechanism": "possible consumption/Unburden interaction"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Charcoal",
+            "canonical": "Charcoal",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Specs",
+            "canonical": "Choice Specs",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Bold",
+            "canonical": "Bold",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Psychic Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Tatsugiri",
+      "speciesRank": 31,
+      "registeredPokemon": 93,
+      "baseSpeed": 82,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quick Claw",
+            "canonical": "Quick Claw",
+            "status": "single-field legal witness",
+            "mechanism": "probabilistic action order; not a speed stat"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm",
+            "canonical": "Calm",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Tatsugirinite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Tatsugiri-Curly-Mega",
+          "megaBaseSpeed": 92,
+          "megaAbilities": [
+            "Special Order"
+          ],
+          "priorItemCount": 73
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 9
+        },
+        {
+          "item": "Quick Claw",
+          "type": "probabilistic action order; not a speed stat",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Milotic",
+      "speciesRank": 32,
+      "registeredPokemon": 95,
+      "baseSpeed": 81,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mystic Water",
+            "canonical": "Mystic Water",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Grassy Seed",
+            "canonical": "Grassy Seed",
+            "status": "single-field legal witness",
+            "mechanism": "possible consumption/Unburden interaction"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Careful",
+            "canonical": "Careful",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Adamant",
+            "canonical": "Adamant",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Cute Charm",
+            "canonical": "Cute Charm",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Adrenaline Orb",
+          "type": "conditional Speed boost",
+          "priorItemCount": 3
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        },
+        {
+          "item": "Grassy Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 0
+        },
+        {
+          "item": "Psychic Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 2
+        }
+      ]
+    },
+    {
+      "species": "Latias",
+      "speciesRank": 33,
+      "registeredPokemon": 133,
+      "baseSpeed": 110,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Stored Power",
+            "canonical": "Stored Power",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "normal"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Weakness Policy",
+            "canonical": "Weakness Policy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Jolly",
+            "canonical": "Jolly",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Adamant",
+            "canonical": "Adamant",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Latiasite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Latias-Mega",
+          "megaBaseSpeed": 110,
+          "megaAbilities": [
+            "Levitate"
+          ],
+          "priorItemCount": 82
+        },
+        {
+          "item": "Grassy Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 1
+        }
+      ]
+    },
+    {
+      "species": "Excadrill",
+      "speciesRank": 34,
+      "registeredPokemon": 117,
+      "baseSpeed": 88,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Megahorn",
+            "canonical": "Megahorn",
+            "status": "single-field legal witness",
+            "moveCategory": "Physical",
+            "priority": 0,
+            "target": "normal"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Drill Run",
+            "canonical": "Drill Run",
+            "status": "single-field legal witness",
+            "moveCategory": "Physical",
+            "priority": 0,
+            "target": "normal"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Band",
+            "canonical": "Choice Band",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Soft Sand",
+            "canonical": "Soft Sand",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Iron Ball",
+            "canonical": "Iron Ball",
+            "status": "single-field legal witness",
+            "mechanism": "speed reduction while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Chople Berry",
+            "canonical": "Chople Berry",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Brave",
+            "canonical": "Brave",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naughty",
+            "canonical": "Naughty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Impish",
+            "canonical": "Impish",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Careful",
+            "canonical": "Careful",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Timid",
+            "canonical": "Timid",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Sand Force",
+            "canonical": "Sand Force",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Excadrite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Excadrill-Mega",
+          "megaBaseSpeed": 103,
+          "megaAbilities": [
+            "Piercing Drill"
+          ],
+          "priorItemCount": 2
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        },
+        {
+          "item": "Iron Ball",
+          "type": "speed reduction while active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Latios",
+      "speciesRank": 35,
+      "registeredPokemon": 64,
+      "baseSpeed": 110,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "White Herb",
+            "canonical": "White Herb",
+            "status": "single-field legal witness",
+            "mechanism": "possible item-consumption/Unburden interaction; not universally active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Colbur Berry",
+            "canonical": "Colbur Berry",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Bold",
+            "canonical": "Bold",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm",
+            "canonical": "Calm",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Serious",
+            "canonical": "Serious",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Adamant",
+            "canonical": "Adamant",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Latiosite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Latios-Mega",
+          "megaBaseSpeed": 110,
+          "megaAbilities": [
+            "Levitate"
+          ],
+          "priorItemCount": 19
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 16
+        },
+        {
+          "item": "White Herb",
+          "type": "possible item-consumption/Unburden interaction; not universally active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Grimmsnarl",
+      "speciesRank": 36,
+      "registeredPokemon": 57,
+      "baseSpeed": 60,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Scary Face",
+            "canonical": "Scary Face",
+            "status": "single-field legal witness",
+            "moveCategory": "Status",
+            "priority": 0,
+            "target": "normal"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Taunt",
+            "canonical": "Taunt",
+            "status": "single-field legal witness",
+            "moveCategory": "Status",
+            "priority": 0,
+            "target": "normal"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Roseli Berry",
+            "canonical": "Roseli Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Rocky Helmet",
+            "canonical": "Rocky Helmet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Black Glasses",
+            "canonical": "Black Glasses",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Iron Ball",
+            "canonical": "Iron Ball",
+            "status": "single-field legal witness",
+            "mechanism": "speed reduction while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Fairy Feather",
+            "canonical": "Fairy Feather",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Brave",
+            "canonical": "Brave",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm",
+            "canonical": "Calm",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Jolly",
+            "canonical": "Jolly",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Bold",
+            "canonical": "Bold",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Pickpocket",
+            "canonical": "Pickpocket",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Iron Ball",
+          "type": "speed reduction while active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Gardevoir",
+      "speciesRank": 37,
+      "registeredPokemon": 59,
+      "baseSpeed": 80,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Fairy Feather",
+            "canonical": "Fairy Feather",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Specs",
+            "canonical": "Choice Specs",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Kebia Berry",
+            "canonical": "Kebia Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Expert Belt",
+            "canonical": "Expert Belt",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm",
+            "canonical": "Calm",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Gentle",
+            "canonical": "Gentle",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Gardevoirite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Gardevoir-Mega",
+          "megaBaseSpeed": 100,
+          "megaAbilities": [
+            "Pixilate"
+          ],
+          "priorItemCount": 58
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Gengar",
+      "speciesRank": 38,
+      "registeredPokemon": 97,
+      "baseSpeed": 110,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Sludge Wave",
+            "canonical": "Sludge Wave",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "allAdjacent"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Specs",
+            "canonical": "Choice Specs",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Air Balloon",
+            "canonical": "Air Balloon",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Wise Glasses",
+            "canonical": "Wise Glasses",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Spell Tag",
+            "canonical": "Spell Tag",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quick Claw",
+            "canonical": "Quick Claw",
+            "status": "single-field legal witness",
+            "mechanism": "probabilistic action order; not a speed stat"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Jolly",
+            "canonical": "Jolly",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Gengarite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Gengar-Mega",
+          "megaBaseSpeed": 130,
+          "megaAbilities": [
+            "Shadow Tag"
+          ],
+          "priorItemCount": 97
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        },
+        {
+          "item": "Quick Claw",
+          "type": "probabilistic action order; not a speed stat",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Glimmora",
+      "speciesRank": 39,
+      "registeredPokemon": 74,
+      "baseSpeed": 86,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Toxic Spikes",
+            "canonical": "Toxic Spikes",
+            "status": "single-field legal witness",
+            "moveCategory": "Status",
+            "priority": 0,
+            "target": "foeSide"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sludge Wave",
+            "canonical": "Sludge Wave",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "allAdjacent"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Venoshock",
+            "canonical": "Venoshock",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "normal"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Toxic",
+            "canonical": "Toxic",
+            "status": "single-field legal witness",
+            "moveCategory": "Status",
+            "priority": 0,
+            "target": "normal"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Energy Ball",
+            "canonical": "Energy Ball",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "normal"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Shuca Berry",
+            "canonical": "Shuca Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Air Balloon",
+            "canonical": "Air Balloon",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Scarf",
+            "canonical": "Choice Scarf",
+            "status": "single-field legal witness",
+            "mechanism": "speed multiplier while active"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Expert Belt",
+            "canonical": "Expert Belt",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Red Card",
+            "canonical": "Red Card",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Bold",
+            "canonical": "Bold",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm",
+            "canonical": "Calm",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Jolly",
+            "canonical": "Jolly",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Adamant",
+            "canonical": "Adamant",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naive",
+            "canonical": "Naive",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Corrosion",
+            "canonical": "Corrosion",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Glimmoranite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Glimmora-Mega",
+          "megaBaseSpeed": 101,
+          "megaAbilities": [
+            "Adaptability"
+          ],
+          "priorItemCount": 50
+        },
+        {
+          "item": "Choice Scarf",
+          "type": "speed multiplier while active",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Regice",
+      "speciesRank": 40,
+      "registeredPokemon": 20,
+      "baseSpeed": 50,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Leftovers",
+            "canonical": "Leftovers",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Never-Melt Ice",
+            "canonical": "Never-Melt Ice",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Wise Glasses",
+            "canonical": "Wise Glasses",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Shell Bell",
+            "canonical": "Shell Bell",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Timid",
+            "canonical": "Timid",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Brave",
+            "canonical": "Brave",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Impish",
+            "canonical": "Impish",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quirky",
+            "canonical": "Quirky",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Grassy Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 1
+        }
+      ]
+    },
+    {
+      "species": "Talonflame",
+      "speciesRank": 41,
+      "registeredPokemon": 29,
+      "baseSpeed": 126,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Mental Herb",
+            "canonical": "Mental Herb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Wide Lens",
+            "canonical": "Wide Lens",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Leftovers",
+            "canonical": "Leftovers",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Band",
+            "canonical": "Choice Band",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Modest",
+            "canonical": "Modest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Lonely",
+            "canonical": "Lonely",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Naughty",
+            "canonical": "Naughty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Careful",
+            "canonical": "Careful",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Flame Body",
+            "canonical": "Flame Body",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": []
+    },
+    {
+      "species": "Camerupt",
+      "speciesRank": 43,
+      "registeredPokemon": 82,
+      "baseSpeed": 40,
+      "gaps": {
+        "move": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Flamethrower",
+            "canonical": "Flamethrower",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "normal"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Rock Slide",
+            "canonical": "Rock Slide",
+            "status": "single-field legal witness",
+            "moveCategory": "Physical",
+            "priority": 0,
+            "target": "allAdjacentFoes"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Solar Beam",
+            "canonical": "Solar Beam",
+            "status": "single-field legal witness",
+            "moveCategory": "Special",
+            "priority": 0,
+            "target": "normal"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Earthquake",
+            "canonical": "Earthquake",
+            "status": "single-field legal witness",
+            "moveCategory": "Physical",
+            "priority": 0,
+            "target": "allAdjacent"
+          }
+        ],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Life Orb",
+            "canonical": "Life Orb",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Charcoal",
+            "canonical": "Charcoal",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Focus Sash",
+            "canonical": "Focus Sash",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quick Claw",
+            "canonical": "Quick Claw",
+            "status": "single-field legal witness",
+            "mechanism": "probabilistic action order; not a speed stat"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sitrus Berry",
+            "canonical": "Sitrus Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Wide Lens",
+            "canonical": "Wide Lens",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Passho Berry",
+            "canonical": "Passho Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Shuca Berry",
+            "canonical": "Shuca Berry",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Brave",
+            "canonical": "Brave",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Calm",
+            "canonical": "Calm",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Bold",
+            "canonical": "Bold",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Timid",
+            "canonical": "Timid",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Adamant",
+            "canonical": "Adamant",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Cameruptite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Camerupt-Mega",
+          "megaBaseSpeed": 20,
+          "megaAbilities": [
+            "Sheer Force"
+          ],
+          "priorItemCount": 82
+        },
+        {
+          "item": "Quick Claw",
+          "type": "probabilistic action order; not a speed stat",
+          "priorItemCount": 0
+        }
+      ]
+    },
+    {
+      "species": "Venusaur",
+      "speciesRank": 45,
+      "registeredPokemon": 64,
+      "baseSpeed": 80,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Assault Vest",
+            "canonical": "Assault Vest",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Miracle Seed",
+            "canonical": "Miracle Seed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Occa Berry",
+            "canonical": "Occa Berry",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Specs",
+            "canonical": "Choice Specs",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Sassy",
+            "canonical": "Sassy",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Adamant",
+            "canonical": "Adamant",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": []
+      },
+      "timing": [
+        {
+          "item": "Venusaurite",
+          "type": "Mega option if chosen/legal in observed state",
+          "form": "Venusaur-Mega",
+          "megaBaseSpeed": 80,
+          "megaAbilities": [
+            "Thick Fat"
+          ],
+          "priorItemCount": 17
+        }
+      ]
+    },
+    {
+      "species": "Volcarona",
+      "speciesRank": 49,
+      "registeredPokemon": 46,
+      "baseSpeed": 100,
+      "gaps": {
+        "move": [],
+        "held_item": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Charcoal",
+            "canonical": "Charcoal",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Choice Specs",
+            "canonical": "Choice Specs",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Expert Belt",
+            "canonical": "Expert Belt",
+            "status": "single-field legal witness"
+          }
+        ],
+        "stat_alignment": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Mild",
+            "canonical": "Mild",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Quiet",
+            "canonical": "Quiet",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Relaxed",
+            "canonical": "Relaxed",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Hasty",
+            "canonical": "Hasty",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Gentle",
+            "canonical": "Gentle",
+            "status": "single-field legal witness"
+          },
+          {
+            "nativeKnown": true,
+            "sourceName": "Jolly",
+            "canonical": "Jolly",
+            "status": "single-field legal witness"
+          }
+        ],
+        "ability": [
+          {
+            "nativeKnown": true,
+            "sourceName": "Swarm",
+            "canonical": "Swarm",
+            "status": "single-field legal witness"
+          }
+        ]
+      },
+      "timing": [
+        {
+          "item": "Grassy Seed",
+          "type": "possible consumption/Unburden interaction",
+          "priorItemCount": 7
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "single-field legal witness": 491
+  },
+  "coverage": {
+    "move": {
+      "reported": 440,
+      "covered": 409,
+      "absent": 31
+    },
+    "held_item": {
+      "reported": 440,
+      "covered": 229,
+      "absent": 211
+    },
+    "stat_alignment": {
+      "reported": 440,
+      "covered": 214,
+      "absent": 226
+    },
+    "ability": {
+      "reported": 95,
+      "covered": 72,
+      "absent": 23
+    }
+  }
+}

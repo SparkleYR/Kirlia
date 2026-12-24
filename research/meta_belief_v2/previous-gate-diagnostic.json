@@ -1,0 +1,24 @@
+{
+  "oldReasons": {
+    "fewerThanTwoObservedActions": 119,
+    "sameSideFirstActions": 75,
+    "interveningKO": 43,
+    "nonSpeedStageEvent": 25,
+    "ambientTerrain": 11,
+    "otherField": 12,
+    "ordinaryMoveGate": 18,
+    "otherInterveningEvent": 4
+  },
+  "newReasons": {
+    "sameSide": 151,
+    "candidatePair": 269,
+    "betweenIdentityOrQueue": 9
+  },
+  "overlap": {
+    "old": 0,
+    "new": 71,
+    "newPairs": 269,
+    "prefixes": 119,
+    "futureAmbiguity": 0
+  }
+}

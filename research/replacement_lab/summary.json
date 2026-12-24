@@ -1,0 +1,210 @@
+{
+  "event": {
+    "games": 12,
+    "failedGames": 0,
+    "firstAnswerWarmMs": 1614.4,
+    "firstOfType": {
+      "boards": 14,
+      "checks": 56,
+      "stock": 18,
+      "candidate": 18,
+      "hindsight": 30,
+      "censoredAcrossAllChoices": 0
+    },
+    "supportConditionedAdditions": {
+      "boards": 0,
+      "checks": 0,
+      "stock": 0,
+      "candidate": 0,
+      "hindsight": 0,
+      "censoredAcrossAllChoices": 0
+    },
+    "boards": 14,
+    "checks": 56,
+    "stock": 18,
+    "candidate": 18,
+    "hindsight": 30,
+    "censoredAcrossAllChoices": 0,
+    "reason": {
+      "opposing brought four or last two not fully accounted": 12,
+      "complete": 2
+    },
+    "oneSlot": 8,
+    "twoSlots": 6,
+    "completed": 2,
+    "attempted": 2,
+    "retainedStock": 14,
+    "late": 0,
+    "genericFallback": 0,
+    "firstStockMs": {
+      "p50": 3.56,
+      "p95": 32.68
+    },
+    "finalMs": {
+      "p50": 8.05,
+      "p95": 803.13
+    },
+    "baselineMs": {
+      "p50": 3.51,
+      "p95": 20.07
+    },
+    "maxNative": 40,
+    "reportedNative": 80,
+    "perRoster": [
+      {
+        "roster": 0,
+        "boards": 4,
+        "checks": 16,
+        "stock": 14,
+        "candidate": 14,
+        "hindsight": 16,
+        "censoredAcrossAllChoices": 0
+      },
+      {
+        "roster": 1,
+        "boards": 4,
+        "checks": 16,
+        "stock": 1,
+        "candidate": 1,
+        "hindsight": 7,
+        "censoredAcrossAllChoices": 0
+      },
+      {
+        "roster": 2,
+        "boards": 6,
+        "checks": 24,
+        "stock": 3,
+        "candidate": 3,
+        "hindsight": 7,
+        "censoredAcrossAllChoices": 0
+      }
+    ]
+  },
+  "synthetic": {
+    "games": 16,
+    "failedGames": 0,
+    "firstAnswerWarmMs": 1510.92,
+    "firstOfType": {
+      "boards": 16,
+      "checks": 64,
+      "stock": 44,
+      "candidate": 44,
+      "hindsight": 52,
+      "censoredAcrossAllChoices": 0
+    },
+    "supportConditionedAdditions": {
+      "boards": 0,
+      "checks": 0,
+      "stock": 0,
+      "candidate": 0,
+      "hindsight": 0,
+      "censoredAcrossAllChoices": 0
+    },
+    "boards": 16,
+    "checks": 64,
+    "stock": 44,
+    "candidate": 44,
+    "hindsight": 52,
+    "censoredAcrossAllChoices": 0,
+    "reason": {
+      "opposing brought four or last two not fully accounted": 10,
+      "no compatible revealed form": 2,
+      "simultaneous opposing replacement not known": 4
+    },
+    "oneSlot": 12,
+    "twoSlots": 4,
+    "completed": 0,
+    "attempted": 2,
+    "retainedStock": 16,
+    "late": 0,
+    "genericFallback": 0,
+    "firstStockMs": {
+      "p50": 3.43,
+      "p95": 21.2
+    },
+    "finalMs": {
+      "p50": 6.44,
+      "p95": 23.58
+    },
+    "baselineMs": {
+      "p50": 4.35,
+      "p95": 16.93
+    },
+    "maxNative": 0,
+    "reportedNative": 0,
+    "perRoster": [
+      {
+        "roster": 0,
+        "boards": 2,
+        "checks": 8,
+        "stock": 6,
+        "candidate": 6,
+        "hindsight": 6,
+        "censoredAcrossAllChoices": 0
+      },
+      {
+        "roster": 1,
+        "boards": 2,
+        "checks": 8,
+        "stock": 8,
+        "candidate": 8,
+        "hindsight": 8,
+        "censoredAcrossAllChoices": 0
+      },
+      {
+        "roster": 2,
+        "boards": 2,
+        "checks": 8,
+        "stock": 8,
+        "candidate": 8,
+        "hindsight": 8,
+        "censoredAcrossAllChoices": 0
+      },
+      {
+        "roster": 3,
+        "boards": 2,
+        "checks": 8,
+        "stock": 4,
+        "candidate": 4,
+        "hindsight": 4,
+        "censoredAcrossAllChoices": 0
+      },
+      {
+        "roster": 4,
+        "boards": 2,
+        "checks": 8,
+        "stock": 8,
+        "candidate": 8,
+        "hindsight": 8,
+        "censoredAcrossAllChoices": 0
+      },
+      {
+        "roster": 5,
+        "boards": 2,
+        "checks": 8,
+        "stock": 0,
+        "candidate": 0,
+        "hindsight": 8,
+        "censoredAcrossAllChoices": 0
+      },
+      {
+        "roster": 6,
+        "boards": 2,
+        "checks": 8,
+        "stock": 8,
+        "candidate": 8,
+        "hindsight": 8,
+        "censoredAcrossAllChoices": 0
+      },
+      {
+        "roster": 7,
+        "boards": 2,
+        "checks": 8,
+        "stock": 2,
+        "candidate": 2,
+        "hindsight": 2,
+        "censoredAcrossAllChoices": 0
+      }
+    ]
+  }
+}

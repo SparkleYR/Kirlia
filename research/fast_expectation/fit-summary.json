@@ -1,0 +1,52 @@
+{
+  "fitCoverage": {
+    "firstAttempts": 24,
+    "forks": 24,
+    "noFork": 0,
+    "baseFailures": [],
+    "forkTurns": {
+      "1": 8,
+      "2": 8,
+      "3": 8
+    },
+    "branchAttempts": 144,
+    "replayVerified": 144,
+    "branchFailures": [],
+    "completeFeatureForks": 17,
+    "featureReasons": {
+      "rollout soft clock 2 full cells/8 rolls": 2,
+      "rollout soft clock 2 full cells/7 rolls": 1,
+      "complete public scenario feature": 17,
+      "rollout soft clock 3 full cells/10 rolls": 2,
+      "rollout soft clock 2 full cells/6 rolls": 1,
+      "rollout soft clock 3 full cells/11 rolls": 1
+    },
+    "nominationP50": 2487.5278529999923,
+    "nominationP95": 2812.433315000002,
+    "nominationMax": 2818.3243870000006,
+    "nominationNativeChoose": 3498,
+    "nominationTimeout": 0
+  },
+  "fitPairs": 34,
+  "fitGroups": [
+    "commander-tempo",
+    "rain-snow-pivot",
+    "room-bulky-fire",
+    "screen-diverse-offense",
+    "snow-rain-pivot",
+    "tailwind-pressure"
+  ],
+  "model": {
+    "intercept": -0.07688025766659325,
+    "slope": 0.13931142055974613,
+    "weight": 0.75
+  },
+  "LOOGMSE": {
+    "0.25": 0.15925984940153134,
+    "0.5": 0.15791983343282304,
+    "0.75": 0.15592583441132393
+  },
+  "signal": true,
+  "licensed": false,
+  "reason": "needs calibration"
+}

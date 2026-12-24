@@ -51,6 +51,16 @@ jobs:
       - name: Verify research-only belief, terminal and early-fork controls
         timeout-minutes: 5
         run: node --test --test-concurrency=1 research/meta_belief/belief.test.cjs research/terminal_race/controls.test.cjs research/terminal_holdout/gates.test.cjs research/early_forks/controls.test.cjs
+      - name: Verify expanded research-only meta order and replacement controls
+        timeout-minutes: 5
+        run: node --test --test-concurrency=1 research/meta_belief_v2/order.test.cjs research/meta_ranked/native_audit.test.cjs research/replacement_lab/controls.test.cjs research/backline_audit/controls.test.cjs research/outer_replacement/controls.test.cjs research/reserve_support/support.test.cjs
+      - name: Materialize sealed preview development inputs
+        run: node research/preview_plan_race/seal.cjs
+      - name: Verify offline marginal and preview refinement research controls
+        timeout-minutes: 5
+        run: node --test --test-concurrency=1 research/meta_marginal/extension.test.cjs research/preview_plan_race/controls.test.cjs research/preview_plan_race/progressive.test.cjs
+      - name: Verify ranked audit transformations
+        run: python -m unittest discover -s research/meta_ranked -p test_study.py
       - name: Verify public trajectory parser and pinned prior audit
         run: python -m unittest discover -s research/meta_trajectories -p test_manifest.py
       - name: Exercise complete offline HTML practice and public replay

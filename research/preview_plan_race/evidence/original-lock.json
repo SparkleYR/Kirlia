@@ -1,0 +1,24 @@
+{
+  "schema": "preview-race-lock-v1",
+  "budgetMs": [
+    3000,
+    18000
+  ],
+  "native": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "sources": {
+    "seal.cjs": "44d3d9d405c71ef8cf922862616fafba77b1fa4ad8769025d1f2ba31cd5ad4eb",
+    "common.cjs": "70e72c0732a7158581fb3b2984130919f51c8cfb8030f94996ecaec538ee93f6",
+    "policy.cjs": "0a9fe0baf74e9520fbb06f43f422174c1925d86f99803b9364952d5de7940b6a",
+    "game.cjs": "c0dee906f58a4bcaf8bc99a46dfecc349992628ac6969f55c7b27378743751ca",
+    "hypotheses.cjs": "2552a24fac1f56bea17123342b9706daac906a960f085acda6c482ac64b8a0a5",
+    "race.cjs": "a999dc82e682a0af347c9a14b11a75befba6ad9e8b1733de8919804ab2d2a17b",
+    "campaign.cjs": "aed082923b3f1bde90cc164bd52d0746207a4b6d7e565b62efd1bc1ae0b3aa48",
+    "out/panel.json": "2f237d2a5b985b95bf0d01778465cfdd06a4e6f77cc80ff8dc119dba5142f7cd",
+    "out/training.json": "e0eb4f34a5f740a1f3aefe5dfe6266114f7ef699d707075ec8ab9fa71f1300f2"
+  },
+  "seed": [
+    44829,
+    55103
+  ],
+  "previewSeed": "Independent deterministic hash of own registration + public opposing species; never actual battle random seed"
+}

@@ -1,0 +1,10 @@
+{
+  "scope": "Selected observed-case real native wiring only, no new outcome evidence",
+  "offline_case": {"i": 0, "j": 2, "seedIndex": 1, "swap": false},
+  "cpu": 1,
+  "node": "v24.24.0",
+  "revision": 123,
+  "initial": {"stage":"stock-anchor","order":"5613","elapsed_ms":84.303606},
+  "resolved": {"stage":"refined","order":"3456","elapsed_ms":7991.752222,"reason":"confirmation-complete"},
+  "accepted_before_deadline_ms":18000
+}
