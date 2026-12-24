@@ -1,0 +1,36 @@
+{
+  "schema": "kirlia.meta.latest-observation.v1",
+  "checkedAtUtc": "2026-12-24T04:23:35Z",
+  "season": "M-9",
+  "regulation": "M-D",
+  "format": "Doubles",
+  "upstreamPopulation": "pokemon-champions-in-game-ranked-doubles-M9",
+  "method": "Bounded manual public metadata check; one ranking entry plus one Garchomp latest-day response, no raw response retained or complete cohort refetched.",
+  "official": {
+    "seasonNotice": "https://champions-news.pokemon-home.com/en/page/884.html",
+    "seasonSha256": "dd29ec0a482c192b52ab5741986c856af4375bec874d1f4c751e45fe6d20dbe6",
+    "regulationNotice": "https://champions-news.pokemon-home.com/en/page/878.html",
+    "regulationSha256": "5057c77bf5e6a6a95bd1584fa868d91942043e7a2d1b5c4fdc1772ca6b05d08a",
+    "semanticWindowsMatched": true
+  },
+  "ranking": {
+    "url": "https://championsbattledata.com/api/rankings?season=M9&format=Doubles&limit=1",
+    "responseSha256": "cc48119bebeb95db7a4fa598b17ff2334af10bb1e8f0424ea1ee9bc7e79bb5b9",
+    "generatedAtUtc": "2026-12-23T21:55:59.023Z",
+    "dataVersion": "20261223215559023",
+    "speciesRanksReported": 288
+  },
+  "dailyProbe": {
+    "url": "https://championsbattledata.com/api/battle/Doubles/garchomp?season=M9&days=1",
+    "responseSha256": "cde68aa100a7f7290de20bbae1c0a6e9c233e33cd1e60498cdbc179ba3656e85",
+    "species": "Garchomp",
+    "latestDate": "2026-12-23",
+    "reportedSource": "pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Garchomp.csv",
+    "scope": "One dated species probe and separate ranking generation timestamp; no claim all species updated at same instant."
+  },
+  "otherPresentations": [
+    {"provider": "MunchStats", "source": "https://www.munchstats.com/champions/doubles/Rillaboom", "observedTimestampUtc": "2026-12-23T14:05:00Z", "upstreamPopulation": "pokemon-champions-in-game-ranked-doubles-M9", "method": "Public page timestamp checked"},
+    {"provider": "Pokéginer", "source": "https://www.pokeginer.com/en/battle-data/", "sourceDate": "2026-12-09", "siteSyncedUtc": "2026-12-10T13:01:00Z", "upstreamPopulation": "pokemon-champions-in-game-ranked-doubles-M9", "method": "Public fallback, not sync backend verified"}
+  ],
+  "conclusion": "No newer dated daily observation verified. Recheck only when later daily metadata appears or at next season/regulation boundary."
+}

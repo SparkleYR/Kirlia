@@ -1,0 +1,113 @@
+{
+  "prefix_steps": 7,
+  "turn": 5,
+  "root_pairs": [
+    [
+      "move 1 -2, move 1",
+      "switch 3, move 2"
+    ],
+    [
+      "move 1 -2, move 2",
+      "switch 3, move 2"
+    ]
+  ],
+  "low_cap": {
+    "complete": false,
+    "values": null,
+    "ledger": [
+      {
+        "root": [
+          "move 1 -2, move 1",
+          "switch 3, move 2"
+        ],
+        "status": "discarded",
+        "reason": "DiscardedBranch",
+        "partial_attempts": [
+          []
+        ]
+      }
+    ],
+    "calls": 3,
+    "elapsed_ms": 7.230807008454576,
+    "reason": "submission/time budget exhausted"
+  },
+  "paired": [
+    {
+      "mode": "native",
+      "result": {
+        "complete": false,
+        "values": null,
+        "ledger": [
+          {
+            "root": [
+              "move 1 -2, move 1",
+              "switch 3, move 2"
+            ],
+            "status": "complete",
+            "turn": 17,
+            "visible_rejections": 0
+          },
+          {
+            "root": [
+              "move 1 -2, move 2",
+              "switch 3, move 2"
+            ],
+            "status": "discarded",
+            "reason": "DiscardedBranch",
+            "partial_attempts": [
+              [
+                {
+                  "seat": 0,
+                  "cmd": "move 2 1, move 4",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 2 1, switch 3",
+                  "kind": "accepted"
+                }
+              ]
+            ]
+          }
+        ],
+        "calls": 59,
+        "elapsed_ms": 3009.152611994068,
+        "reason": "phase completed after deadline"
+      }
+    },
+    {
+      "mode": "rust",
+      "result": {
+        "complete": true,
+        "values": [
+          0.0,
+          0.0
+        ],
+        "ledger": [
+          {
+            "root": [
+              "move 1 -2, move 1",
+              "switch 3, move 2"
+            ],
+            "status": "complete",
+            "value": 0.0,
+            "turn": 17,
+            "visible_rejections": 0
+          },
+          {
+            "root": [
+              "move 1 -2, move 2",
+              "switch 3, move 2"
+            ],
+            "status": "complete",
+            "value": 0.0,
+            "turn": 17,
+            "visible_rejections": 0
+          }
+        ],
+        "calls": 56,
+        "elapsed_ms": 71.62179599981755
+      }
+    }
+  ]
+}

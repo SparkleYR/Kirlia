@@ -1,0 +1,9 @@
+{
+  "original_visible_disabled_control": "2842ded37140f5fe99d876926e76850b93d98d89",
+  "result": "initial Protect-both raw command absent from own request menu; RetryController discarded before submission, so this was not a hidden-last-slot rejection",
+  "original_error": "retry.DiscardedBranch: invalid visible initial choice",
+  "separate_last_slot_control": "1f470f666b6f2b2847c4f6099a7cdf6dd8ac317c",
+  "first_last_slot_reporting_error": "NameError: name 'public_prefix' is not defined (first directed sequence had already passed transition/control assertions; no game or outcome-driven change)",
+  "reporter_fix": "519cbcd3340c0b372d46203c15d4d2c65b2fecf6",
+  "result_after_reporter_fix": "2/2 deterministic directed cases with identical own-update fingerprints and capped discard; earlier 24/12 first attempts untouched"
+}

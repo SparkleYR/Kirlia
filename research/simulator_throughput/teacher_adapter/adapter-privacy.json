@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "hidden_build_preview_same": true,
+    "hidden_build_after_preview_same": true,
+    "hidden_build_policy_same": true,
+    "future_rng_same_view": true,
+    "future_rng_same_policy": true,
+    "unseen_different_pending_choices_same_view": true,
+    "unseen_different_pending_choices_same_policy": true,
+    "opponents_request_wrong_side_rejected": true,
+    "private_protocol_rejected": true,
+    "outside_exact_team_scope_matched_native": true,
+    "native_unknown_same_own_preview": true,
+    "policy_cannot_mutate_controller_request": true,
+    "bad_raw_choice_rejected_before_submit": true,
+    "fallback_prefix_restores_public_view": true,
+    "fallback_complete_terminal_same": true
+  },
+  "passed": 15,
+  "total": 15
+}

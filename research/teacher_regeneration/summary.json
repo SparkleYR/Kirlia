@@ -1,0 +1,56 @@
+{
+  "oldNative": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "candidateNative": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "sourceArchives": {
+    "manifest": "4cf4ae441120e03437e470658f0137b8d024ba25b52012d89be0d53ae6a929ca",
+    "public": "59c4b55e51b9063268b2d29d6af496339e4e0eb759ac2eb0980d356f1487ab38",
+    "syntheticReplay": "35db60342f5f73acafcad45bf72926d555df3e0a5394dac90a07af34960d9f2a"
+  },
+  "contexts": 44,
+  "groups": 11,
+  "oldExactBases": 44,
+  "oldExactAlternates": 43,
+  "baseStatus": {
+    "observable-equivalent": 34,
+    "observed-context-diverged": 10
+  },
+  "archivedPairEquivalent": 33,
+  "selectedRootLegalChanged": 0,
+  "baseOwnRequestChanged": 3,
+  "freshPairStatus": {
+    "fresh-paired-public-source-ready": 33,
+    "base-prefix-diverged": 10,
+    "no-fresh-observably-equivalent-pair": 1
+  },
+  "freshPairTypes": {
+    "source-linked-speed-stress": 13,
+    "source-linked-set": 11,
+    "alternate-bring": 9
+  },
+  "splitCounts": {
+    "train": {
+      "fresh-paired-public-source-ready": 25,
+      "base-prefix-diverged": 6,
+      "no-fresh-observably-equivalent-pair": 1
+    },
+    "calibrate": {
+      "fresh-paired-public-source-ready": 2,
+      "base-prefix-diverged": 2
+    },
+    "evaluate": {
+      "fresh-paired-public-source-ready": 6,
+      "base-prefix-diverged": 2
+    }
+  },
+  "trials": 300,
+  "failureReasons": {
+    "not-distinct-from-base-or-old-alternate": 39,
+    "archived-raw-command-not-legal-seat-1": 56,
+    "public-own-request-menu-difference": 87,
+    "archived-raw-command-not-legal-seat-0": 67,
+    "previous-archived-pair-excluded": 1,
+    "unexpected-archived-command-seat-1": 17
+  },
+  "freshSeedBlocks": 528,
+  "labelsGenerated": 0
+}

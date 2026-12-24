@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "request_snapshots": 8,
+    "exact_views": 8,
+    "exact_archived_menu": 8,
+    "games": 1,
+    "exact_final_prefix": 1
+  },
+  "examples": [],
+  "native_rpc": 6,
+  "native_rpc_s": 0.8790908709925134
+}

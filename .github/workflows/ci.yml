@@ -61,6 +61,12 @@ jobs:
         run: node --test --test-concurrency=1 research/meta_marginal/extension.test.cjs research/preview_plan_race/controls.test.cjs research/preview_plan_race/progressive.test.cjs
       - name: Verify public regret and frozen official-rule evidence
         run: node --test --test-concurrency=1 research/policy_regret/controls.test.cjs research/md_rule_audit/audit-results.test.cjs
+      - name: Verify corrected teacher structural and corpus integrity controls
+        run: node --test --test-concurrency=1 research/teacher_regeneration/controls.test.cjs
+      - name: Verify frozen offline meta freshness
+        run: python -m unittest discover -s research/meta_freshness -p test_guard.py
+      - name: Verify archived teacher adapter evidence hashes
+        run: python research/simulator_throughput/teacher_adapter/verify_evidence.py
       - name: Verify ranked audit transformations
         run: python -m unittest discover -s research/meta_ranked -p test_study.py
       - name: Verify public trajectory parser and pinned prior audit

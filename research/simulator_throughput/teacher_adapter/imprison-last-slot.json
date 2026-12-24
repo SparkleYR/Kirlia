@@ -1,0 +1,123 @@
+{
+  "rows": [
+    {
+      "case": "sealed-move-unrevealed",
+      "initially_listed": true,
+      "result": {
+        "final": [
+          "move 4, move 2",
+          "move 3, move 3"
+        ],
+        "attempts": [
+          {
+            "seat": 0,
+            "cmd": "move 4, move 4",
+            "kind": "unavailable",
+            "update": {
+              "old_menu": 88,
+              "new_menu": 79,
+              "removed": 9,
+              "view_sha": "9378a6843731a61334a2bc3392986cb8ea3c4b2f8f889e5403df03fca5bd2999"
+            }
+          },
+          {
+            "seat": 0,
+            "cmd": "move 4, move 2",
+            "kind": "accepted"
+          },
+          {
+            "seat": 1,
+            "cmd": "move 3, move 3",
+            "kind": "accepted"
+          }
+        ],
+        "calls": 3
+      },
+      "public_equal": true,
+      "updated_menu_equal": true,
+      "cap_control": {
+        "discarded": true,
+        "used": 1,
+        "attempts": [
+          [
+            {
+              "seat": 0,
+              "cmd": "move 4, move 4",
+              "kind": "unavailable",
+              "update": {
+                "old_menu": 88,
+                "new_menu": 79,
+                "removed": 9,
+                "view_sha": "9378a6843731a61334a2bc3392986cb8ea3c4b2f8f889e5403df03fca5bd2999"
+              }
+            }
+          ]
+        ],
+        "poisoned": true
+      },
+      "root_unchanged_on_discard": true,
+      "budgeta_used": 7,
+      "budgetb_used": 7
+    },
+    {
+      "case": "sealed-move-previously-revealed",
+      "initially_listed": true,
+      "result": {
+        "final": [
+          "move 4, move 2",
+          "move 3, move 3"
+        ],
+        "attempts": [
+          {
+            "seat": 0,
+            "cmd": "move 4, move 4",
+            "kind": "unavailable",
+            "update": {
+              "old_menu": 88,
+              "new_menu": 79,
+              "removed": 9,
+              "view_sha": "397f5b26dc0ad93a01ccf0c02d132cc71bcbf0267d794107a9825b216df17bf3"
+            }
+          },
+          {
+            "seat": 0,
+            "cmd": "move 4, move 2",
+            "kind": "accepted"
+          },
+          {
+            "seat": 1,
+            "cmd": "move 3, move 3",
+            "kind": "accepted"
+          }
+        ],
+        "calls": 3
+      },
+      "public_equal": true,
+      "updated_menu_equal": true,
+      "cap_control": {
+        "discarded": true,
+        "used": 1,
+        "attempts": [
+          [
+            {
+              "seat": 0,
+              "cmd": "move 4, move 4",
+              "kind": "unavailable",
+              "update": {
+                "old_menu": 88,
+                "new_menu": 79,
+                "removed": 9,
+                "view_sha": "397f5b26dc0ad93a01ccf0c02d132cc71bcbf0267d794107a9825b216df17bf3"
+              }
+            }
+          ]
+        ],
+        "poisoned": true
+      },
+      "root_unchanged_on_discard": true,
+      "budgeta_used": 9,
+      "budgetb_used": 9
+    }
+  ],
+  "passed": 2
+}

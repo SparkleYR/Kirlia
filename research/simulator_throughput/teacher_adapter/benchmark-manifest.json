@@ -1,0 +1,380 @@
+{
+  "version": "teacher-md-matched-7aa-raw-bridge-v1",
+  "policy": "public-teacher-frozen-rule-v1",
+  "approved_exact_team_keys": [
+    "04187184ebd62132ad90f6d4fcbff46521629d16429a54fbb5d5aaf84faffe26",
+    "2d233be529e432981367741e0131711ed4d38187c68983417078d26160b03bca",
+    "53cb7a5b2c25d49aa6c7c481798b8e54dfb357557470b9bc1f0e651a722c7eec",
+    "608b20f86090075df8eb1856c4838420940e5d21efaf4b77fee4fac0a6c5e9bb",
+    "6113d1e4c349af6cba3f32ad46d9449d28ebe291c275b141e1b9f4919df8f69a",
+    "69c7bf913cd78bad590509f1ac1d971636713c256102b5e3247e34224782559b",
+    "7f90dff098dfa568ea4c2d749624cbf9e686750d4a0d379f82a20ab953b1d1b9",
+    "83ec45cfd1f0f9279be3fc5d10ce5e0e16148e24a39d794f78eebd7fd2976740",
+    "a9a9321cd8726133e2401f1c7000c2dadaa1e5fca7073794fac075cb51f18eb1",
+    "e0fb0a230a3d69fef256e366d9283fd360da3a4952ecd535865bfcf7215f89d3",
+    "f0677069b150f896daa9fab076ee14f882162e880d592d0e51119f02c697d5fe",
+    "fca0b7236161d5ca84a86493a7e3298c6274c889fd01fb841884f5eb09eb448a"
+  ],
+  "cases": [
+    {
+      "group": 0,
+      "seat": 0,
+      "seed": [
+        923,
+        37139,
+        127,
+        63365
+      ],
+      "salt": 37266,
+      "teams": [
+        "Whimsicott (M) @ Focus Sash  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nTimid Nature  \n- Encore  \n- Moonblast  \n- Protect  \n- Tailwind  \n\nRegidrago @ Life Orb  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Earth Power  \n- Protect  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\n",
+        "Tyranitar (M) @ Tyranitarite  \nAbility: Sand Stream  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Dragon Dance  \n- Knock Off  \n- Protect  \n- Rock Slide  \n\nExcadrill (M) @ Focus Sash  \nAbility: Sand Rush  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- High Horsepower  \n- Iron Head  \n- Protect  \n- Rock Slide  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\nFarigiraf (M) @ Colbur Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Expanding Force  \n- Imprison  \n- Protect  \n- Trick Room  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\n"
+      ]
+    },
+    {
+      "group": 0,
+      "seat": 0,
+      "seed": [
+        923,
+        59377,
+        127,
+        22423
+      ],
+      "salt": 59504,
+      "teams": [
+        "Whimsicott (M) @ Focus Sash  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nTimid Nature  \n- Encore  \n- Moonblast  \n- Protect  \n- Tailwind  \n\nRegidrago @ Life Orb  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Earth Power  \n- Protect  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\n",
+        "Tyranitar (M) @ Tyranitarite  \nAbility: Sand Stream  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Dragon Dance  \n- Knock Off  \n- Protect  \n- Rock Slide  \n\nExcadrill (M) @ Focus Sash  \nAbility: Sand Rush  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- High Horsepower  \n- Iron Head  \n- Protect  \n- Rock Slide  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\nFarigiraf (M) @ Colbur Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Expanding Force  \n- Imprison  \n- Protect  \n- Trick Room  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\n"
+      ]
+    },
+    {
+      "group": 0,
+      "seat": 1,
+      "seed": [
+        923,
+        37139,
+        127,
+        63365
+      ],
+      "salt": 37266,
+      "teams": [
+        "Tyranitar (M) @ Tyranitarite  \nAbility: Sand Stream  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Dragon Dance  \n- Knock Off  \n- Protect  \n- Rock Slide  \n\nExcadrill (M) @ Focus Sash  \nAbility: Sand Rush  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- High Horsepower  \n- Iron Head  \n- Protect  \n- Rock Slide  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\nFarigiraf (M) @ Colbur Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Expanding Force  \n- Imprison  \n- Protect  \n- Trick Room  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\n",
+        "Whimsicott (M) @ Focus Sash  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nTimid Nature  \n- Encore  \n- Moonblast  \n- Protect  \n- Tailwind  \n\nRegidrago @ Life Orb  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Earth Power  \n- Protect  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\n"
+      ]
+    },
+    {
+      "group": 0,
+      "seat": 1,
+      "seed": [
+        923,
+        59377,
+        127,
+        22423
+      ],
+      "salt": 59504,
+      "teams": [
+        "Tyranitar (M) @ Tyranitarite  \nAbility: Sand Stream  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Dragon Dance  \n- Knock Off  \n- Protect  \n- Rock Slide  \n\nExcadrill (M) @ Focus Sash  \nAbility: Sand Rush  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- High Horsepower  \n- Iron Head  \n- Protect  \n- Rock Slide  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\nFarigiraf (M) @ Colbur Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Expanding Force  \n- Imprison  \n- Protect  \n- Trick Room  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\n",
+        "Whimsicott (M) @ Focus Sash  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nTimid Nature  \n- Encore  \n- Moonblast  \n- Protect  \n- Tailwind  \n\nRegidrago @ Life Orb  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Earth Power  \n- Protect  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\n"
+      ]
+    },
+    {
+      "group": 2,
+      "seat": 0,
+      "seed": [
+        923,
+        37139,
+        127,
+        63391
+      ],
+      "salt": 38972,
+      "teams": [
+        "Pelipper (M) @ Sitrus Berry  \nAbility: Drizzle  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Hurricane  \n- Tailwind  \n- Weather Ball  \n- Wide Guard  \n\nArchaludon (M) @ Assault Vest  \nAbility: Stamina  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Dragon Pulse  \n- Electro Shot  \n- Flash Cannon  \n- Snarl  \n\nIncineroar (M) @ Chople Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nSassy Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Protect  \n\nRillaboom (M) @ Miracle Seed  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\n",
+        "Grimmsnarl (M) @ Light Clay  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCareful Nature  \n- Light Screen  \n- Parting Shot  \n- Reflect  \n- Spirit Break  \n\nKingambit (M) @ Life Orb  \nAbility: Defiant  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Kowtow Cleave  \n- Protect  \n- Sucker Punch  \n- Swords Dance  \n\nFarigiraf (M) @ Sitrus Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Helping Hand  \n- Protect  \n- Psychic  \n- Trick Room  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Strength Sap  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\n"
+      ]
+    },
+    {
+      "group": 2,
+      "seat": 0,
+      "seed": [
+        923,
+        59377,
+        127,
+        22449
+      ],
+      "salt": 61210,
+      "teams": [
+        "Pelipper (M) @ Sitrus Berry  \nAbility: Drizzle  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Hurricane  \n- Tailwind  \n- Weather Ball  \n- Wide Guard  \n\nArchaludon (M) @ Assault Vest  \nAbility: Stamina  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Dragon Pulse  \n- Electro Shot  \n- Flash Cannon  \n- Snarl  \n\nIncineroar (M) @ Chople Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nSassy Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Protect  \n\nRillaboom (M) @ Miracle Seed  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\n",
+        "Grimmsnarl (M) @ Light Clay  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCareful Nature  \n- Light Screen  \n- Parting Shot  \n- Reflect  \n- Spirit Break  \n\nKingambit (M) @ Life Orb  \nAbility: Defiant  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Kowtow Cleave  \n- Protect  \n- Sucker Punch  \n- Swords Dance  \n\nFarigiraf (M) @ Sitrus Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Helping Hand  \n- Protect  \n- Psychic  \n- Trick Room  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Strength Sap  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\n"
+      ]
+    },
+    {
+      "group": 2,
+      "seat": 1,
+      "seed": [
+        923,
+        37139,
+        127,
+        63391
+      ],
+      "salt": 38972,
+      "teams": [
+        "Grimmsnarl (M) @ Light Clay  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCareful Nature  \n- Light Screen  \n- Parting Shot  \n- Reflect  \n- Spirit Break  \n\nKingambit (M) @ Life Orb  \nAbility: Defiant  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Kowtow Cleave  \n- Protect  \n- Sucker Punch  \n- Swords Dance  \n\nFarigiraf (M) @ Sitrus Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Helping Hand  \n- Protect  \n- Psychic  \n- Trick Room  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Strength Sap  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\n",
+        "Pelipper (M) @ Sitrus Berry  \nAbility: Drizzle  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Hurricane  \n- Tailwind  \n- Weather Ball  \n- Wide Guard  \n\nArchaludon (M) @ Assault Vest  \nAbility: Stamina  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Dragon Pulse  \n- Electro Shot  \n- Flash Cannon  \n- Snarl  \n\nIncineroar (M) @ Chople Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nSassy Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Protect  \n\nRillaboom (M) @ Miracle Seed  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\n"
+      ]
+    },
+    {
+      "group": 2,
+      "seat": 1,
+      "seed": [
+        923,
+        59377,
+        127,
+        22449
+      ],
+      "salt": 61210,
+      "teams": [
+        "Grimmsnarl (M) @ Light Clay  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCareful Nature  \n- Light Screen  \n- Parting Shot  \n- Reflect  \n- Spirit Break  \n\nKingambit (M) @ Life Orb  \nAbility: Defiant  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Kowtow Cleave  \n- Protect  \n- Sucker Punch  \n- Swords Dance  \n\nFarigiraf (M) @ Sitrus Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Helping Hand  \n- Protect  \n- Psychic  \n- Trick Room  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Strength Sap  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\n",
+        "Pelipper (M) @ Sitrus Berry  \nAbility: Drizzle  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Hurricane  \n- Tailwind  \n- Weather Ball  \n- Wide Guard  \n\nArchaludon (M) @ Assault Vest  \nAbility: Stamina  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Dragon Pulse  \n- Electro Shot  \n- Flash Cannon  \n- Snarl  \n\nIncineroar (M) @ Chople Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nSassy Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Protect  \n\nRillaboom (M) @ Miracle Seed  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\n"
+      ]
+    },
+    {
+      "group": 4,
+      "seat": 0,
+      "seed": [
+        923,
+        37139,
+        127,
+        63417
+      ],
+      "salt": 40678,
+      "teams": [
+        "Froslass (F) @ Froslassite  \nAbility: Cursed Body  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Aurora Veil  \n- Blizzard  \n- Protect  \n- Shadow Ball  \n\nRegice @ Assault Vest  \nAbility: Ice Body  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nBold Nature  \n- Blizzard  \n- Focus Blast  \n- Ice Beam  \n- Icy Wind  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\nFarigiraf (M) @ Colbur Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Expanding Force  \n- Imprison  \n- Protect  \n- Trick Room  \n\n",
+        "Indeedee-F (F) @ Rocky Helmet  \nAbility: Psychic Surge  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Follow Me  \n- Helping Hand  \n- Psychic  \n- Trick Room  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSinistcha @ Occa Berry  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Life Dew  \n- Matcha Gotcha  \n- Rage Powder  \n- Trick Room  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\n"
+      ]
+    },
+    {
+      "group": 4,
+      "seat": 0,
+      "seed": [
+        923,
+        59377,
+        127,
+        22475
+      ],
+      "salt": 62916,
+      "teams": [
+        "Froslass (F) @ Froslassite  \nAbility: Cursed Body  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Aurora Veil  \n- Blizzard  \n- Protect  \n- Shadow Ball  \n\nRegice @ Assault Vest  \nAbility: Ice Body  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nBold Nature  \n- Blizzard  \n- Focus Blast  \n- Ice Beam  \n- Icy Wind  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\nFarigiraf (M) @ Colbur Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Expanding Force  \n- Imprison  \n- Protect  \n- Trick Room  \n\n",
+        "Indeedee-F (F) @ Rocky Helmet  \nAbility: Psychic Surge  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Follow Me  \n- Helping Hand  \n- Psychic  \n- Trick Room  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSinistcha @ Occa Berry  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Life Dew  \n- Matcha Gotcha  \n- Rage Powder  \n- Trick Room  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\n"
+      ]
+    },
+    {
+      "group": 4,
+      "seat": 1,
+      "seed": [
+        923,
+        37139,
+        127,
+        63417
+      ],
+      "salt": 40678,
+      "teams": [
+        "Indeedee-F (F) @ Rocky Helmet  \nAbility: Psychic Surge  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Follow Me  \n- Helping Hand  \n- Psychic  \n- Trick Room  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSinistcha @ Occa Berry  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Life Dew  \n- Matcha Gotcha  \n- Rage Powder  \n- Trick Room  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\n",
+        "Froslass (F) @ Froslassite  \nAbility: Cursed Body  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Aurora Veil  \n- Blizzard  \n- Protect  \n- Shadow Ball  \n\nRegice @ Assault Vest  \nAbility: Ice Body  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nBold Nature  \n- Blizzard  \n- Focus Blast  \n- Ice Beam  \n- Icy Wind  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\nFarigiraf (M) @ Colbur Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Expanding Force  \n- Imprison  \n- Protect  \n- Trick Room  \n\n"
+      ]
+    },
+    {
+      "group": 4,
+      "seat": 1,
+      "seed": [
+        923,
+        59377,
+        127,
+        22475
+      ],
+      "salt": 62916,
+      "teams": [
+        "Indeedee-F (F) @ Rocky Helmet  \nAbility: Psychic Surge  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Follow Me  \n- Helping Hand  \n- Psychic  \n- Trick Room  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSinistcha @ Occa Berry  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Life Dew  \n- Matcha Gotcha  \n- Rage Powder  \n- Trick Room  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\n",
+        "Froslass (F) @ Froslassite  \nAbility: Cursed Body  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Aurora Veil  \n- Blizzard  \n- Protect  \n- Shadow Ball  \n\nRegice @ Assault Vest  \nAbility: Ice Body  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nBold Nature  \n- Blizzard  \n- Focus Blast  \n- Ice Beam  \n- Icy Wind  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\nFarigiraf (M) @ Colbur Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Expanding Force  \n- Imprison  \n- Protect  \n- Trick Room  \n\n"
+      ]
+    },
+    {
+      "group": 6,
+      "seat": 0,
+      "seed": [
+        923,
+        37139,
+        127,
+        63443
+      ],
+      "salt": 42384,
+      "teams": [
+        "Dondozo (M) @ Leftovers  \nAbility: Unaware  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Earthquake  \n- Order Up  \n- Protect  \n- Wave Crash  \n\nTatsugiri (M) @ Tatsugirinite  \nAbility: Commander  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Icy Wind  \n- Muddy Water  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\nFarigiraf (M) @ Colbur Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Expanding Force  \n- Imprison  \n- Protect  \n- Trick Room  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Strength Sap  \n\n",
+        "Pawmot (M) @ Focus Sash  \nAbility: Iron Fist  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Close Combat  \n- Double Shock  \n- Fake Out  \n- Revival Blessing  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\n"
+      ]
+    },
+    {
+      "group": 6,
+      "seat": 0,
+      "seed": [
+        923,
+        59377,
+        127,
+        22501
+      ],
+      "salt": 64622,
+      "teams": [
+        "Dondozo (M) @ Leftovers  \nAbility: Unaware  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Earthquake  \n- Order Up  \n- Protect  \n- Wave Crash  \n\nTatsugiri (M) @ Tatsugirinite  \nAbility: Commander  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Icy Wind  \n- Muddy Water  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\nFarigiraf (M) @ Colbur Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Expanding Force  \n- Imprison  \n- Protect  \n- Trick Room  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Strength Sap  \n\n",
+        "Pawmot (M) @ Focus Sash  \nAbility: Iron Fist  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Close Combat  \n- Double Shock  \n- Fake Out  \n- Revival Blessing  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\n"
+      ]
+    },
+    {
+      "group": 6,
+      "seat": 1,
+      "seed": [
+        923,
+        37139,
+        127,
+        63443
+      ],
+      "salt": 42384,
+      "teams": [
+        "Pawmot (M) @ Focus Sash  \nAbility: Iron Fist  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Close Combat  \n- Double Shock  \n- Fake Out  \n- Revival Blessing  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\n",
+        "Dondozo (M) @ Leftovers  \nAbility: Unaware  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Earthquake  \n- Order Up  \n- Protect  \n- Wave Crash  \n\nTatsugiri (M) @ Tatsugirinite  \nAbility: Commander  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Icy Wind  \n- Muddy Water  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\nFarigiraf (M) @ Colbur Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Expanding Force  \n- Imprison  \n- Protect  \n- Trick Room  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Strength Sap  \n\n"
+      ]
+    },
+    {
+      "group": 6,
+      "seat": 1,
+      "seed": [
+        923,
+        59377,
+        127,
+        22501
+      ],
+      "salt": 64622,
+      "teams": [
+        "Pawmot (M) @ Focus Sash  \nAbility: Iron Fist  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Close Combat  \n- Double Shock  \n- Fake Out  \n- Revival Blessing  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\n",
+        "Dondozo (M) @ Leftovers  \nAbility: Unaware  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Earthquake  \n- Order Up  \n- Protect  \n- Wave Crash  \n\nTatsugiri (M) @ Tatsugirinite  \nAbility: Commander  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Icy Wind  \n- Muddy Water  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\nFarigiraf (M) @ Colbur Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Expanding Force  \n- Imprison  \n- Protect  \n- Trick Room  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Strength Sap  \n\n"
+      ]
+    },
+    {
+      "group": 8,
+      "seat": 0,
+      "seed": [
+        923,
+        37139,
+        127,
+        63469
+      ],
+      "salt": 44090,
+      "teams": [
+        "Rillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Strength Sap  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\n",
+        "Farigiraf (M) @ Sitrus Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Helping Hand  \n- Protect  \n- Psychic  \n- Trick Room  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Chople Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nSassy Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Protect  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\n"
+      ]
+    },
+    {
+      "group": 8,
+      "seat": 0,
+      "seed": [
+        923,
+        59377,
+        127,
+        22527
+      ],
+      "salt": 66328,
+      "teams": [
+        "Rillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Strength Sap  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\n",
+        "Farigiraf (M) @ Sitrus Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Helping Hand  \n- Protect  \n- Psychic  \n- Trick Room  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Chople Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nSassy Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Protect  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\n"
+      ]
+    },
+    {
+      "group": 8,
+      "seat": 1,
+      "seed": [
+        923,
+        37139,
+        127,
+        63469
+      ],
+      "salt": 44090,
+      "teams": [
+        "Farigiraf (M) @ Sitrus Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Helping Hand  \n- Protect  \n- Psychic  \n- Trick Room  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Chople Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nSassy Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Protect  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\n",
+        "Rillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Strength Sap  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\n"
+      ]
+    },
+    {
+      "group": 8,
+      "seat": 1,
+      "seed": [
+        923,
+        59377,
+        127,
+        22527
+      ],
+      "salt": 66328,
+      "teams": [
+        "Farigiraf (M) @ Sitrus Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Helping Hand  \n- Protect  \n- Psychic  \n- Trick Room  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Chople Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nSassy Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Protect  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\n",
+        "Rillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Strength Sap  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\n"
+      ]
+    },
+    {
+      "group": 10,
+      "seat": 0,
+      "seed": [
+        923,
+        37139,
+        127,
+        63495
+      ],
+      "salt": 45796,
+      "teams": [
+        "Garchomp (M) @ Garchompite Z  \nAbility: Rough Skin  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Draco Meteor  \n- Earth Power  \n- Power Gem  \n- Protect  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\n",
+        "Charizard (M) @ Charizardite Y  \nAbility: Blaze  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Heat Wave  \n- Protect  \n- Scorching Sands  \n- Weather Ball  \n\nVenusaur (M) @ Focus Sash  \nAbility: Chlorophyll  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Leaf Storm  \n- Protect  \n- Sleep Powder  \n- Sludge Bomb  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\n"
+      ]
+    },
+    {
+      "group": 10,
+      "seat": 0,
+      "seed": [
+        923,
+        59377,
+        127,
+        22553
+      ],
+      "salt": 68034,
+      "teams": [
+        "Garchomp (M) @ Garchompite Z  \nAbility: Rough Skin  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Draco Meteor  \n- Earth Power  \n- Power Gem  \n- Protect  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\n",
+        "Charizard (M) @ Charizardite Y  \nAbility: Blaze  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Heat Wave  \n- Protect  \n- Scorching Sands  \n- Weather Ball  \n\nVenusaur (M) @ Focus Sash  \nAbility: Chlorophyll  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Leaf Storm  \n- Protect  \n- Sleep Powder  \n- Sludge Bomb  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\n"
+      ]
+    },
+    {
+      "group": 10,
+      "seat": 1,
+      "seed": [
+        923,
+        37139,
+        127,
+        63495
+      ],
+      "salt": 45796,
+      "teams": [
+        "Charizard (M) @ Charizardite Y  \nAbility: Blaze  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Heat Wave  \n- Protect  \n- Scorching Sands  \n- Weather Ball  \n\nVenusaur (M) @ Focus Sash  \nAbility: Chlorophyll  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Leaf Storm  \n- Protect  \n- Sleep Powder  \n- Sludge Bomb  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\n",
+        "Garchomp (M) @ Garchompite Z  \nAbility: Rough Skin  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Draco Meteor  \n- Earth Power  \n- Power Gem  \n- Protect  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\n"
+      ]
+    },
+    {
+      "group": 10,
+      "seat": 1,
+      "seed": [
+        923,
+        59377,
+        127,
+        22553
+      ],
+      "salt": 68034,
+      "teams": [
+        "Charizard (M) @ Charizardite Y  \nAbility: Blaze  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Heat Wave  \n- Protect  \n- Scorching Sands  \n- Weather Ball  \n\nVenusaur (M) @ Focus Sash  \nAbility: Chlorophyll  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Leaf Storm  \n- Protect  \n- Sleep Powder  \n- Sludge Bomb  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nGholdengo @ Life Orb  \nAbility: Good as Gold  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Make It Rain  \n- Nasty Plot  \n- Protect  \n- Shadow Ball  \n\nSneasler (M) @ White Herb  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Fake Out  \n- Protect  \n\nMilotic (M) @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 2 Def / 32 SpD  \nCalm Nature  \n- Ice Beam  \n- Icy Wind  \n- Protect  \n- Scald  \n\n",
+        "Garchomp (M) @ Garchompite Z  \nAbility: Rough Skin  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Draco Meteor  \n- Earth Power  \n- Power Gem  \n- Protect  \n\nSalamence (M) @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nHeatran (M) @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nPrimarina (M) @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nIncineroar (M) @ Sitrus Berry  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nCareful Nature  \n- Fake Out  \n- Flare Blitz  \n- Parting Shot  \n- Throat Chop  \n\nRillaboom (M) @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\n"
+      ]
+    }
+  ]
+}

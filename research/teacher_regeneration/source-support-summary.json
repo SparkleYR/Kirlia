@@ -1,0 +1,62 @@
+{
+  "nativePin": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "total44": 44,
+  "audited": 34,
+  "diverged": 10,
+  "trainingRegistrations": 1112,
+  "calibrationRegistrations": 312,
+  "fullCatalogRegistrations": 1824,
+  "legalIdentityCombinations": 159,
+  "distinctIdentitiesRepresentedByBaseFreshPairs": 43,
+  "meanPerContextPairedIdentityCoverage": 0.3872549019607843,
+  "identityCounts": {
+    "6": 23,
+    "1": 6,
+    "3": 5
+  },
+  "allActualPairIdentitiesCovered": true,
+  "train": {
+    "fullSourceSixSupportedContexts": 23,
+    "fullSourceIdentityWorlds": 109,
+    "additionalFourOnlyIdentityWorlds": 14,
+    "memberSourceMissing": 13
+  },
+  "fullCatalog": {
+    "fullSourceSixSupportedContexts": 23,
+    "fullSourceIdentityWorlds": 109,
+    "additionalFourOnlyIdentityWorlds": 17,
+    "memberSourceMissing": 11
+  },
+  "base": {
+    "earlier": {
+      "contexts": 34,
+      "linkedBroughtMemberMatches": 98,
+      "broughtMemberCount": 136,
+      "allFourLinkedSets": 6,
+      "allSixLinkedSets": 1
+    },
+    "all": {
+      "contexts": 34,
+      "linkedBroughtMemberMatches": 106,
+      "broughtMemberCount": 136,
+      "allFourLinkedSets": 12,
+      "allSixLinkedSets": 3
+    }
+  },
+  "alternate": {
+    "earlier": {
+      "contexts": 33,
+      "linkedBroughtMemberMatches": 92,
+      "broughtMemberCount": 132,
+      "allFourLinkedSets": 5,
+      "allSixLinkedSets": 1
+    },
+    "all": {
+      "contexts": 33,
+      "linkedBroughtMemberMatches": 103,
+      "broughtMemberCount": 132,
+      "allFourLinkedSets": 13,
+      "allSixLinkedSets": 3
+    }
+  }
+}

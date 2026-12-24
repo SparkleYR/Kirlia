@@ -1,0 +1,87 @@
+{
+  "schema": "kirlia.meta.freshness-report.v1",
+  "version": "md-m9-2026-12-23-r1",
+  "evaluatedAtUtc": "2026-12-24T04:24:00+00:00",
+  "integrity": {
+    "status": "verified",
+    "filesChecked": 14,
+    "expectedFiles": 14,
+    "errors": [],
+    "rawLimitlessSources": {
+      "status": "verified",
+      "verified": 50,
+      "expected": 50,
+      "errors": []
+    }
+  },
+  "officialRegulation": {
+    "status": "active",
+    "id": "M-D",
+    "notice": "https://champions-news.pokemon-home.com/en/page/878.html"
+  },
+  "officialRankedSeason": {
+    "status": "active",
+    "id": "M-9",
+    "notice": "https://champions-news.pokemon-home.com/en/page/884.html"
+  },
+  "ranked": {
+    "asOfUtcDate": "2026-12-23",
+    "ageUtcDays": 1,
+    "status": "recent by daily review policy",
+    "availability": {
+      "status": "checked: no newer dated observation",
+      "latestDate": "2026-12-23",
+      "indexGeneratedAtUtc": "2026-12-23T21:55:59.023Z",
+      "checkedAtUtc": "2026-12-24T04:23:35Z",
+      "newerDateKnown": false,
+      "scope": "One documented latest-day Garchomp probe, not proof all species synchronized."
+    }
+  },
+  "registrations": {
+    "asOfUtcDate": "2026-12-23",
+    "ageUtcDays": 1,
+    "status": "recent registration frame; later events not checked"
+  },
+  "sourceGroups": [
+    {
+      "id": "pokemon-champions-in-game-ranked-doubles-M9",
+      "kind": "ranked_item_move_stat_marginals",
+      "presentations": [
+        "ChampionsBattleData",
+        "MunchStats",
+        "Pokéginer"
+      ],
+      "asOf": "2026-12-23",
+      "populationN": null,
+      "countAsIndependent": false,
+      "meaning": "One underlying in-game ranked population, multiple/transcribed presentations; Pokéginer mirrors provider fallback."
+    },
+    {
+      "id": "limitless-md-registrations-dec2-23",
+      "kind": "joint_public_registration_sample",
+      "presentations": [
+        "Limitless event sheets",
+        "Victory Road external item check"
+      ],
+      "asOf": "2026-12-23",
+      "countAsIndependent": false,
+      "meaning": "25 accepted source events, 1824 teams; VR not directly ingested but exact whole builds overlap, not independent validation or pooled frequencies."
+    },
+    {
+      "id": "showdown-public-upload-sample",
+      "kind": "rated_public_simulation_trajectories",
+      "presentations": [
+        "Pokémon Showdown replay API"
+      ],
+      "asOf": "2026-12-23",
+      "countAsIndependent": false,
+      "meaning": "Separate simulator platform, seven public observations, no joint ranked counts pool."
+    }
+  ],
+  "rankedPresentationsCountedAsIndependent": false,
+  "historicalOfflineCorpusIntegrityOK": true,
+  "rankedSnapshotPassesRecencyAndSampledMetadataGate": true,
+  "canClaimAllSpeciesAndSourcesAreLatest": false,
+  "nextCheck": "Manual metadata preparation only after provider publishes a later dated observation or official season/regulation boundary; version any changed corpus and rerun legality/coverage/held-out checks. Never overwrite the frozen corpus.",
+  "label": "M-D / M-9 Doubles; source as of 2026-12-23 (UTC date)"
+}
