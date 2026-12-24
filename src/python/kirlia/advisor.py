@@ -115,6 +115,40 @@ class LiveAdvisor:
             return [scores[0][1]]
         return []
 
+    def opponent_nameplate(self, label):
+        roster = self.opponent_team + list(self.ledger.forms['opponent'].values())
+        value = identifier(label)
+        species = self.data['species']
+        exact = species.get(value)
+        complete = len(self.opponent_team) == 6
+        if exact and value in roster:
+            return [exact]
+        if exact and identifier(exact['baseSpecies']) == value:
+            known = [species[mon] for mon in self.opponent_team if species[mon]['baseSpecies'] == exact['baseSpecies']]
+            if len(known) == 1:
+                return known
+        if complete or exact:
+            matches = self.nameplate(label, roster or None)
+            if matches and (not exact or matches[0]['id'] in roster):
+                return matches
+            if exact and not complete and identifier(exact['baseSpecies']) != value:
+                return [exact]
+        if len(value) >= 5:
+            # A common HUD name may omit a form. Resolve a cluster of close
+            # readings only when they all refer to the same registered family.
+            scores = [(SequenceMatcher(None, value, row['id']).ratio(), row)
+                      for row in species.values() if row.get('format_legal')]
+            best = max((score for score, _ in scores), default=0)
+            if best >= .86:
+                contenders = [row for score, row in scores if score > best - .10]
+                families = {row['baseSpecies'] for row in contenders}
+                known = [species[mon] for mon in self.opponent_team if species[mon]['baseSpecies'] in families]
+                if len(families) == len(known) == 1:
+                    return known
+                if len(contenders) == 1 and not complete:
+                    return contenders
+        return self.nameplate(label, roster or None) if complete or not exact else [exact]
+
     def note(self, species, side='own', **values):
         remember=values.pop('_remember',True)
         species = self.ledger.forms[side].get(species, species)
@@ -361,7 +395,8 @@ class LiveAdvisor:
                     'suggestions':[],'warnings':[],'events':[],'inventory_scan':scan,
                     'limits':['Reading account setup. Saved facts and proposed team changes remain separate.']}
         if self.profile and not preview and not self.profile.data.get('scan_inventory',False) and any(
-                marker in normalized for marker in ('frontiershop','obtaininbulk','selectanitem','boxmenu','dateacquired')):
+                marker in normalized for marker in ('frontiershop','obtaininbulk','selectanitem','boxmenu','dateacquired',
+                                                    'quickcoupons','nocostlineup','statalignment')):
             self.phase='outside_match'
             return {'phase':self.phase,'active':{'own':[],'opponent':[]},'selecting':None,'visible_moves':[],
                 'own_team':[self.describe(mon) for mon in self.own_team],'opponent_team':[],
@@ -480,10 +515,11 @@ class LiveAdvisor:
                 roster = (self.own_team if side == 'own' else self.opponent_team)+list(self.ledger.forms[side].values())
                 if side == 'opponent' and line['slot'] in icons:
                     continue
-                if side == 'opponent' and len(self.opponent_team) < 6:
-                    roster = None
                 alias = manual_state.resolve(self,line['text']) if manual and side=='opponent' else None
-                for mon in ([self.data['species'][alias]] if alias else self.nameplate(line['text'], roster)):
+                matches = ([self.data['species'][alias]] if alias else
+                           self.opponent_nameplate(line['text']) if side == 'opponent' else
+                           self.nameplate(line['text'], roster))
+                for mon in matches:
                     form = self.ledger.forms[side].get(mon['id'])
                     if form:
                         mon = self.data['species'][form]
@@ -846,12 +882,21 @@ class LiveAdvisor:
         else:
             result['warnings'].insert(0, {'level': 'warning', 'text': 'Champions simulator analysis is unavailable; move recommendations are withheld.'})
 
+    def current_species(self, side, mon):
+        species = self.data['species'][mon]
+        change = self.ledger.mons[side].get(mon,{}).get('volatiles',{}).get('typechange')
+        return {**species,'types':[change['type']]} if change else species
+
     def threats(self, result, own, opponents):
+        for side, rows in result.get('active',{}).items():
+            for row in rows:
+                if row.get('species'):
+                    row['types'] = self.current_species(side,row['species'])['types']
         for mon in own:
-            defender = self.data['species'][mon]
+            defender = self.current_species('own',mon)
             risks = []
             for enemy in opponents:
-                attacker = self.data['species'][enemy]
+                attacker = self.current_species('opponent',enemy)
                 for attack in attacker['types']:
                     factor = self.effectiveness(attack, defender)
                     if factor >= 2:
@@ -895,7 +940,7 @@ class LiveAdvisor:
                 move = self.data['moves'][move_id]
                 if move['category'] != 'Status':
                     for mon in own:
-                        defender = self.data['species'][mon]
+                        defender = self.current_species('own',mon)
                         factor = self.effectiveness(move['type'], defender)
                         if factor >= 2:
                             result['warnings'].append({'level': 'danger', 'text': f'Revealed {attacker["name"]} {move["name"]}: {factor:g}× into {defender["name"]} by typing.'})

@@ -1,23 +1,42 @@
-# Kirlia
+# Kirlia Live
 
-Kirlia lets you play a complete **offline Pokémon Champions M-D doubles battle**, watch two local policies play, or study a finished replay. The native simulator resolves each move, target, Mega, switch, replacement and result. This edition is for practice and postgame review, not advice or automation during an external ranked or tournament battle. M-D is the current practice format; M-C data below are historical.
+Kirlia reads the English landscape screen of an Android phone running Champions. The Windows launcher starts the Regulation M-D doubles advisor. It ranks leads, reserves and legal actions, shows likely opposing sets and plans, and learns from completed manual ranked doubles matches.
 
-## Start practicing
+## Play with live advice
 
-On Windows with the pinned M-D simulator already installed, update the checkout first (`git pull --ff-only origin main`). Then **double-click `Watch and save offline practice.cmd`** in the repository folder. A local frozen actor plays the Trainer seat against a rule opponent using one of six identified high-placing tournament registrations. No repetitive typing, phone, private model folder or internet connection is needed to watch. **`Replay last offline practice.cmd`** verifies and shows the last saved watch match; it does not rerun timed inference.
+1. Open **Start Kirlia Live.cmd** in this checkout. The [local dashboard](http://127.0.0.1:8765/) runs on this PC.
+2. Connect the phone by USB, enable USB debugging, authorize this PC and open Champions. Click **Connect phone** if capture is idle.
+3. Verify **Your six** before team preview. Use **Correct readings / supply your team** and **Apply corrections** to supply your actual sets. Load the Salamence and Sneasler preset only if it matches your in-game team.
+4. Play manually. Check the opponent preview and the likely sets under **Suggestions & warnings**. Correct a missed portrait or move before trusting the next recommendation. The launcher leaves autoplay off.
 
-Prefer to play yourself? Run `npm.cmd run practice` (macOS/Linux: `npm run practice`). For a new checkout, follow the [first-time setup and play guide](docs/MD_OFFLINE_ARENA.md). The guide also explains using your own team and testing optional actor-first search. Replay files contain your **entire registered six**; they stay on your computer.
+### First installation
 
-## What has been tested?
+From the checkout root on Windows, use Git, GitHub CLI, Python 3.10+, Node.js 22.18+ with npm, Windows English OCR and Android Platform Tools. Put adb on PATH or at `C:/platform-tools/adb.exe`.
 
-- [Release evidence and reproduction](docs/MD_RECOVERY_RELEASE.md): complete native battles under decision deadlines, cold CLI behavior and remaining limits. These are simulations, not victories over the human registrants.
-- [M-D public-roster panel](tests/fixtures/competitive/md-recovery-panel-v1.json): 18 tournament registrations; shared moves/items and imputed stat spreads are distinguished. The field is not a random ladder sample.
-- [Preview and priority](docs/MD_RECOVERY_STRATEGY.md), [endgame, Speed and item checks](docs/MD_RECOVERY_ENDGAME.md), [public-state reconstruction](docs/MD_RECOVERY_PROJECTION.md). A changed heuristic or a passing test is not evidence of a higher game win rate.
-- [Completed-recording review](docs/MD_COMPLETED_REPLAY_REVIEW.md): analyze historical observations with explicit uncertainty. No connected-device inference, matchmaking or control is used by the offline arena, the launchers or these benchmarks.
+```powershell
+npm.cmd ci --ignore-scripts
+python -m pip install -e ".[live]"
+python tools/setup_live.py
+python tools/setup_simulator.py --regulation M-D-live
+```
 
-The repository also retains earlier simulator, research, capture and dashboard components. They are not required to practice. This release does not enable a phone mode, change the capture pipeline or validate recommendations on a current phone. The [archived setup and capture notes at ac260b1](https://github.com/SparkleYR/Kirlia/blob/ac260b1d2b3c2d7e64881d3c38c36bb9b447a83e/README.md) remain available for maintenance and completed recordings. Historical M-C statistics below do not describe M-D performance.
+The launcher builds the pinned live simulator if missing. The CLI equivalent is `python -m kirlia serve --connect` from this directory. It uses the checked-in `models/md-live` bundle and checks compatibility with the live simulator and catalog. The historical M-C service is available with `--legacy-mc`. Live play needs no practice match, replay viewer or research checkout.
 
-## Research and audited data
+## How Kirlia reads a team
+
+The [M-D registration snapshot](src/python/kirlia/resources/md-live-teams.json.gz) indexes the [v2 tournament data](https://github.com/SparkleYR/Kirlia/tree/7c1f9b2/research/meta_only) through 2026-12-23. It contains 1,824 registrations from 25 events, including 196 top-eight finishes and 1,134 distinct lineups. Registrations can repeat. Tournament results are a proxy for high-level play. They do not measure ranked-ladder usage directly.
+
+Kirlia compares all visible teammates and prioritizes compatible full team sheets. For each species it looks for the closest group sharing at least two partners with four registrations across two events. Each extra matching partner triples the weight, as does a top-eight finish. Strong agreement narrows the item and ability used in simulation. Kirlia keeps alternatives where the evidence is split. Revealed facts override predictions.
+
+For example, Garchomp with Basculegion, Floette-Eternal, Incineroar, Rillaboom and Sneasler points to Garchompite Z. A different six with Heatran, Regieleki and Froslass points to Choice Scarf. Tyranitar teams can combine sand with Trick Room or lean on Sand Rush. Kirlia checks the supporting moves, including Trick Room on Farigiraf alongside Mega Froslass, before showing a plan.
+
+In an exploratory check, each top-eight entry was predicted with its event excluded. Among species seen in other events, first-choice item accuracy was 955/1,174 (81.3%) versus 818/1,174 (69.7%) using the most frequent item by species. Abilities scored 1,140/1,170 (97.4%) versus 1,130/1,170 (96.6%). These are individual predictions before team-wide item reconciliation. The same snapshot informed tuning, and the check does not measure battle wins.
+
+Kirlia stores confirmed opposing move observations from up to 200 completed manual Ranked Doubles games in `out/live/md-dashboard/md-observations.json`. Each species and move pair counts once per match. The history adjusts future move weights locally. Guessed items, abilities and unplayed suggestions never become learned observations. The neural weights remain frozen.
+
+## Archived research and M-C notes
+
+The following materials document earlier experiments and formats. Their simulator pins and performance estimates apply only to those versions.
 
 [Tournament-roster practice results: speed, preview and endgames](docs/MD_TOURNAMENT_PRACTICE.md).
 

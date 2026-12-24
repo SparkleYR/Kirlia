@@ -51,6 +51,46 @@ def close_label(label, candidates):
         return scores[0][1]
 
 
+def mega_evolution_message(a, text):
+    # OCR often drops letters in "Evolved". Require the transformation
+    # grammar and agreement between the source and the named destination.
+    hit = re.fullmatch(r'(.+?)\s+has\s+mega\s*[- ]?\s*(.+?)\s+mega\s+(.+?)[!.]?', text, re.I)
+    if not hit or SequenceMatcher(None, key(hit[2]), 'evolvedinto').ratio() < .65:
+        return text
+    subject, _, destination = hit.groups()
+    opposing = subject.lower().startswith('the opposing ')
+    side = 'opponent' if opposing else 'own'
+    label = re.sub(r'^the opposing ', '', subject, flags=re.I)
+    roster = set(a.opponent_team if opposing else a.own_team)
+    roster.update(registered_source(a, mon) for mon in a.ledger.slots[side].values())
+    family = [mon for mon in roster if key(a.data['species'][mon]['baseSpecies']) == key(label)]
+    inferred = (resolve(a, label) if opposing else None) or (
+        key(label) if key(label) in roster else family[0] if len(family) == 1 else close_label(label, roster))
+    possible = [row for mon, row in a.data['species'].items()
+                if row.get('isMega') and registered_source(a, mon) == inferred]
+    forms = {}
+    for row in possible:
+        suffix = key(row.get('forme', '').replace('Mega', ''))
+        value = key(destination)
+        name = key(row['baseSpecies'])
+        # X, Y and Z are distinct forms even when all other letters agree.
+        if suffix and value.endswith(suffix):
+            value = value.removesuffix(suffix)
+        elif suffix:
+            if suffix in {'x','y','z'} or len(possible) != 1:
+                continue
+        elif re.search(r'\s[xyz]\s*$', destination, re.I):
+            continue
+        if SequenceMatcher(None, value, name).ratio() >= .80:
+            forms[row['id']] = row
+    if len(forms) != 1:
+        return text
+    row = next(iter(forms.values()))
+    actor = a.data['species'][inferred]['name']
+    name = row['baseSpecies'] + row.get('forme', '').replace('Mega', '').replace('-', ' ')
+    return ('The opposing ' if opposing else '') + f'{actor} has Mega Evolved into Mega {name}!'
+
+
 def battle_message(a, text):
     # Preserve raw OCR separately. Correct only structured messages with
     # unambiguous subjects, using the HUD and the actor's legal moves.
@@ -177,7 +217,7 @@ def messages(a, lines, full):
             return 'the opposing '+a.data['species'][mon]['name'] if mon else hit[0]
         text = re.sub(r"\bthe\s*opposing\s+(.+?)(?=['’]s\b|\s+(?:used|fainted|protected|put in|lost|was)\b|[!.]|$)",
                       canonical,text,flags=re.I)
-        row['text'] = battle_message(a,text)
+        row['text'] = battle_message(a,mega_evolution_message(a,text))
     if full:
         # Two separate hits can activate Stamina twice in one turn. Repeated
         # OCR frames of the same banner count only once.
@@ -316,6 +356,12 @@ def matchup(a,mon,opponents):
     for foe in opponents:
         enemy=a.known['opponent'].get(foe,{})
         attacks=[a.data['moves'][m] for m in enemy.get('moves',[]) if a.data['moves'][m]['category']!='Status']
+        defender = a.current_species('opponent',foe)
+        ability = enemy.get('ability')
+        if getattr(a,'live_md',False) and not ability:
+            builds=a.planner.tournaments.candidates(foe,enemy,a.opponent_team)
+            if builds:
+                ability=builds[0]['focus'].get('ability')
         def pressure(t):
             if (t,sheet.get('ability')) in {('Fire','flashfire'),('Water','waterabsorb'),('Ground','levitate'),
                                              ('Electric','voltabsorb'),('Water','stormdrain')}:
@@ -326,14 +372,17 @@ def matchup(a,mon,opponents):
             risk,move=max(hits)
             score-=.65*risk
             evidence.append(f'{move} into {species[mon]["name"]} ×{risk:g}')
-        score-=.25*max(pressure(t) for t in species[foe]['types'])
+        score-=.25*max(pressure(t) for t in defender['types'])
         offense=[]
         for mid in sheet.get('moves',[]):
             m=a.data['moves'][mid]
             if m['category']=='Status' or mid=='fakeout' or sheet.get('move_pp',{}).get(mid)==0:
                 continue
             t='Water' if mid=='hypervoice' and sheet.get('ability')=='liquidvoice' else m['type']
-            coverage=a.effectiveness(t,species[foe])
+            coverage=a.effectiveness(t,defender)
+            if (t,ability) in {('Ground','levitate'),('Fire','flashfire'),('Water','waterabsorb'),
+                               ('Electric','voltabsorb'),('Water','stormdrain')}:
+                coverage=0
             if m['category']=='Physical' and a.ledger.mon('opponent',foe)['boosts'].get('def',0)>0:
                 coverage*=.5
             offense.append((coverage,m['name']))

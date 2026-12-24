@@ -12,6 +12,7 @@ from threading import Lock, Thread
 REVISION = "1242c1e2d9763ba5b85d33f13aecb89bae19ae3d"
 FORMAT = "gen9championsvgc2026regmc"
 MD_FORMAT = "gen9championsvgc2026regmd"
+LIVE_MD_REVISION = "7aa073fb2e466ad984fa24619312f87e42543a46"
 REVISIONS = {FORMAT: REVISION, MD_FORMAT: "362d3972f02ecc7a1cf69de7d4415e37754202df"}
 PROJECT_ROOT = Path(__file__).resolve().parents[4]
 
@@ -21,22 +22,30 @@ class SimulatorError(RuntimeError):
 
 
 class SimulatorClient:
-    def __init__(self, path=None, *, timeout=60, format=FORMAT):
+    def __init__(self, path=None, *, timeout=60, format=FORMAT, live_md=False):
         if format not in REVISIONS:
             raise SimulatorError(f"Unsupported simulator format: {format}")
         location = "out/engine/md/upstream" if format == MD_FORMAT else "out/showdown/simulator"
-        self.path = Path(path or os.environ.get("KIRLIA_SHOWDOWN_PATH", PROJECT_ROOT / location)).resolve()
+        if live_md and format != MD_FORMAT:
+            raise SimulatorError("Live M-D requires the M-D format")
+        self.live_md = live_md
+        if live_md:
+            location = "out/engine/md-live/upstream"
+        variable = "KIRLIA_LIVE_MD_PATH" if live_md else "KIRLIA_SHOWDOWN_PATH"
+        self.path = Path(path or os.environ.get(variable, PROJECT_ROOT / location)).resolve()
         self.format = format
         node = shutil.which("node")
         if not node or not (self.path / "dist/sim/index.js").is_file():
-            raise SimulatorError("Simulator unavailable. Install Node.js >=22.18, run npm ci, then python tools/setup_simulator.py.")
+            setup = " --regulation M-D-live" if live_md else " --regulation M-D" if format == MD_FORMAT else ""
+            raise SimulatorError("Simulator unavailable. Install Node.js >=22.18, run npm ci, then python tools/setup_simulator.py" + setup)
         self.timeout = timeout
         self._responses = Queue()
         self._errors = deque(maxlen=30)
         self._lock = Lock()
         self._serial = 0
         self._process = subprocess.Popen(
-            [node, str(Path(__file__).with_name("bridge.cjs")), str(self.path), self.format],
+            [node, str(Path(__file__).with_name("bridge.cjs")), str(self.path), self.format,
+             "live-md" if live_md else "baseline"],
             stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
             text=True, encoding="utf-8", bufsize=1,
             creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0,
@@ -45,7 +54,8 @@ class SimulatorClient:
         Thread(target=self._read_errors, daemon=True).start()
         try:
             self.metadata = self.request("ping")
-            if self.metadata != {"revision": REVISIONS[self.format], "format": self.format}:
+            revision = LIVE_MD_REVISION if live_md else REVISIONS[self.format]
+            if self.metadata != {"revision": revision, "format": self.format}:
                 raise SimulatorError("Unexpected simulator source revision")
         except Exception:
             self.close()

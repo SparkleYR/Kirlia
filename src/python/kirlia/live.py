@@ -388,6 +388,9 @@ class LiveMonitor:
     def finish_manual(self, state):
         journal = self.manual_journal
         mode = (self.manual_match or {}).get('mode','Manual')
+        learning = getattr(self.observer, 'learning', None)
+        learn = (learning and journal and state == 'completed_manual' and mode == 'Ranked Doubles'
+                 and self.manual_in_battle and self.archive is journal)
         self.manual_match = None
         self.manual_in_battle = False
         self.latest.pop('manual_match',None)
@@ -400,6 +403,9 @@ class LiveMonitor:
             trace = journal.close()
             journal.write('session.json',{'session':journal.directory.name,'state':state,'mode':'manual',
                           'format':mode,'trace':trace.name,'outcome':journal.outcome})
+            if learn:
+                learning.complete(journal.directory.name, self.observer.match_reveals)
+                self.latest['learning'] = learning.status()
         finally:
             journal.close()
 
@@ -420,6 +426,8 @@ class LiveMonitor:
             self.match_number += 1
             mode = observation.get('preview_mode') or ('Ranked Doubles' if screen.get('ranked_doubles') else 'Manual')
             self.manual_match = {'id':self.match_number,'mode':mode,'started_at':packet['captured_at']}
+            if getattr(self.observer,'learning',None):
+                self.observer.match_reveals.clear()
             self.latest['manual_match'] = self.manual_match
             self.latest.pop('manual_session',None)
             if self.manual_archive_root:
@@ -429,6 +437,7 @@ class LiveMonitor:
                     self.latest.update(manual_session=journal.directory.name,manual_recording=True)
                     self.latest.pop('archive_error',None)
                     journal.add('match_start',format=mode,regulation='M-D' if mode=='Ranked Doubles' else 'unverified',source='manual',
+                                simulator=getattr(getattr(getattr(self.observer,'planner',None),'client',None),'metadata',None),
                                 model_id=getattr(self.observer,'model',{}).get('model_id'),
                                 manual_policies=getattr(self.observer,'policy_status',None),
                                 label_policy='Recommendations and observed executions are distinct. Manual inputs are unobserved.')

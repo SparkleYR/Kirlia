@@ -41,7 +41,10 @@ def main(argv=None):
     serve = commands.add_parser("serve", help="Run the local JSON API")
     serve.add_argument("--port", type=int, default=8765)
     serve.add_argument("--connect", action="store_true", help="Start read-only capture from the connected Android USB phone")
-    serve.add_argument("--md-models", type=Path, help="Use the pinned M-D simulator and frozen models directory")
+    profile = serve.add_mutually_exclusive_group()
+    profile.add_argument("--md-models", type=Path, default=Path("models/md-live"),
+                         help="M-D model bundle for the live advisor")
+    profile.add_argument("--legacy-mc", action="store_true", help="Use the historical M-C service")
     overlay = commands.add_parser('overlay', help='Open the always-on-top live suggestions window')
     overlay.add_argument('--port', type=int, default=8765)
     args = parser.parse_args(argv)
@@ -51,7 +54,7 @@ def main(argv=None):
         return 0
     if args.command == "serve":
         from .server import serve
-        serve(port=args.port, connect=args.connect, md_models=args.md_models)
+        serve(port=args.port, connect=args.connect, md_models=None if args.legacy_mc else args.md_models)
         return 0
     try:
         format_id = MD_FORMAT if getattr(args,'regulation',None)=='M-D' else FORMAT

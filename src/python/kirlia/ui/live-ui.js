@@ -75,6 +75,9 @@ render=function(state){
   const telemetry=state.telemetry;
   captureRoot.textContent=telemetry?.captured ? 'USB '+Number(telemetry.capture_hz).toFixed(1)+' fps · analyzed '+Number(telemetry.analysis_hz||0).toFixed(1)+' fps · queued '+telemetry.backlog+' · dropped '+telemetry.dropped_frames+' · OCR retries '+telemetry.recognition_errors : 'Sampling rates appear after the phone connects.';
   if(state.archive_error)captureRoot.textContent+=' · Log write failed: '+state.archive_error;
+  const learning=state.learning||view?.analysis?.learning||modelReadiness?.learning;
+  if(learning)captureRoot.textContent+=learning.error ? ' · Local learning paused · '+learning.error :
+    ' · Learned from '+learning.games+' ranked games · '+learning.reveals+' move reveals';
   effectRoot.replaceChildren();forecastRoot.replaceChildren();assumptionText.textContent='';
   if(!view){
     $('limits').textContent='Recommendations compare conditional Champions simulations. Unknown sets and missed effects can change the outcome.';
@@ -137,6 +140,23 @@ render=function(state){
       effectRoot.append(element('p','Your four · '+labels.join(' / '),'status'));
     }
   }
+  const reads=view.team_reads||view.analysis?.team_reads||[];
+  if(view.team_modes?.length)effectRoot.append(element('p','Likely plans · '+view.team_modes.join(' / '),'notice'));
+  if(reads.length){
+    forecastRoot.append(element('h3','Likely builds'));
+    for(const read of reads){
+      const e=read.evidence;
+      const parts=['item','ability'].filter(k=>read[k]).map(k=>read[k]+' ('+e[k+'_matches']+'/'+e.matches+')');
+      const box=element('div',undefined,'notice');
+      box.append(element('strong',[read.name,...parts].join(' · ')));
+      if(read.mega)box.append(element('div','If '+read.mega+' · '+read.mega_ability+' · base Speed '+read.base_speed));
+      if(read.signals?.length)box.append(element('div','Watch for '+read.signals.join(' · ')));
+      const peers=e.partners===5?'Same six':e.partners?'At least '+e.partners+' matching teammates':'All compatible sets';
+      box.append(element('div',peers+' · '+e.events+' events · '+e.top_eight+' top-eight finishes','limits'));
+      forecastRoot.append(box);
+    }
+    forecastRoot.append(element('p','Inferred from M-D registrations. Multiple stones can be held. Only one Mega Evolution is available.','limits'));
+  }
   if(view.opponent_options?.length){
     forecastRoot.append(element('h3','Opposing options'));
     forecastRoot.append(element('p','Percentages describe moves on source sets, not the chance of the next action.','limits'));
@@ -151,6 +171,8 @@ render=function(state){
       const items=(foe.items||[]).map(row=>row.name+' '+Math.round(row.set_frequency*100)+'%').join(', ');
       const abilities=(foe.abilities||[]).map(row=>row.name+' '+Math.round(row.set_frequency*100)+'%').join(', ');
       if(items)box.append(element('p','Unconfirmed items: '+items,'limits'));
+      if(foe.item_hypotheses?.length)box.append(element('p','Possible items by set weight · '+
+        foe.item_hypotheses.map(r=>r.name+' '+Math.round(r.weight*100)+'%').join(', '),'limits'));
       if(abilities)box.append(element('p','Unconfirmed abilities: '+abilities,'limits'));
       forecastRoot.append(box);
     }
@@ -166,7 +188,8 @@ render=function(state){
     model.search?.requested_turns ? 'Search compared '+model.search.second_turn_positions+' second-turn positions and '+
       model.search.continuation_nodes+' follow-up pairs. Endgame rollouts played '+(model.search.endgame_nodes||0)+' additional turns across branches.' : '',
     ...(model.assumptions||[]),...(model.limits||[]),
-    ...((view.speed_estimates||[]).map(row=>row.actor+': assumed Speed '+row.min+'–'+row.max)),
+    ...((view.speed_estimates||[]).map(row=>(row.conditional_mega?'If '+row.conditional_mega+' · '+row.ability:row.actor)+
+      ' · sampled Speed '+row.min+(row.max===row.min?'':'–'+row.max))),
     ...(model.coverage||[]).map(row=>'Joint actions sampled: '+row.screened.join(' × ')+' of '+row.legal.join(' × ')),
     ledger?.turn_source||''].join('\n');
   const learned=view.opponent_model;

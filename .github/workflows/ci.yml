@@ -29,6 +29,7 @@ jobs:
       - run: python tools/setup_simulator.py --regulation M-D
         env:
           GH_TOKEN: ${{ github.token }}
+      - run: python tools/setup_simulator.py --regulation M-D-live
       - name: Build pinned M-C catalog
         run: python -m kirlia build-data --regulation M-C --output out/champions.db
       - name: Build pinned M-D catalog

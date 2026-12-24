@@ -56,7 +56,7 @@ class LiveService:
         if md_models is not None:
             from .md_live import MDAdvisor
             from .simulator.client import MD_FORMAT
-            client = SimulatorClient(timeout=15, format=MD_FORMAT)
+            client = SimulatorClient(timeout=15, format=MD_FORMAT, live_md=True)
             try:
                 build_database(database, client=client)
                 self.advisor = MDAdvisor(database, client, md_models, profile_path=profile)
@@ -336,6 +336,8 @@ def handler_for(service):
                     self.respond(200, {'backend':'Pokemon Showdown Champions' if service.planner else 'unavailable',
                         'meta':service.advisor.meta.metadata(), 'opponent_model':service.advisor.meta.replay_report,
                         'execution_model_id':getattr(service.advisor, 'model', {}).get('model_id'),
+                        'simulator':service.planner.client.metadata if service.planner else None,
+                        'learning':service.advisor.learning.status() if getattr(service.advisor,'learning',None) else None,
                         'manual_policies':getattr(service.advisor,'policy_status',None),
                         'loaded_replay_model':bool(service.planner and service.planner.replay.model),
                         'tournament_model':service.planner.tournaments.metadata() if service.planner else {},
@@ -507,7 +509,7 @@ def create_server(port=8765, service=None):
 
 
 def serve(port=8765, connect=False, md_models=None):
-    md_service = LiveService('out/champions-md.db', 'out/live/md-dashboard', md_models=md_models) if md_models else None
+    md_service = LiveService('out/champions-md-live.db', 'out/live/md-dashboard', md_models=md_models) if md_models else None
     server, service = create_server(port, md_service)
     print(f"Kirlia live match assistant: http://127.0.0.1:{server.server_address[1]}", flush=True)
     if connect:

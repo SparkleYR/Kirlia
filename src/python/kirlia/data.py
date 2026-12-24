@@ -9,7 +9,7 @@ import sqlite3
 import tempfile
 
 from .simulator import FORMAT, SimulatorClient
-from .simulator.client import MD_FORMAT, REVISIONS
+from .simulator.client import LIVE_MD_REVISION, MD_FORMAT, REVISIONS
 
 SCHEMA_VERSION = 1
 SCHEMA = """
@@ -42,12 +42,17 @@ CREATE INDEX learnsets_move ON learnsets(move_id);
 """
 
 
+def supported_source(format_id, revision):
+    allowed = {REVISIONS.get(format_id)}
+    if format_id == MD_FORMAT:
+        allowed.add(LIVE_MD_REVISION)
+    return format_id in REVISIONS and revision in allowed
+
+
 def validate_export(data):
     format_id = data.get("format", {}).get("id")
-    if data.get("schema_version") != SCHEMA_VERSION or data.get("revision") != REVISIONS.get(format_id):
+    if data.get("schema_version") != SCHEMA_VERSION or not supported_source(format_id, data.get("revision")):
         raise ValueError("Resolved export has an unsupported schema or source revision")
-    if format_id not in REVISIONS:
-        raise ValueError("Resolved export has an unsupported format")
     for table in ("species", "moves", "items", "abilities", "natures", "type_chart"):
         rows = data.get(table)
         if not isinstance(rows, list) or not rows:
@@ -128,7 +133,7 @@ class Catalog:
         self.connection = sqlite3.connect(Path(path).resolve().as_uri() + "?mode=ro", uri=True)
         self.metadata = {key: json.loads(value) for key, value in self.connection.execute("SELECT key,value FROM metadata")}
         format_id = self.metadata.get("format_id", FORMAT)
-        if format_id not in REVISIONS or self.metadata.get("schema_version") != SCHEMA_VERSION or self.metadata.get("source_revision") != REVISIONS[format_id]:
+        if self.metadata.get("schema_version") != SCHEMA_VERSION or not supported_source(format_id, self.metadata.get("source_revision")):
             self.close()
             raise ValueError("Catalog schema/source revision mismatch; rebuild the catalog")
 

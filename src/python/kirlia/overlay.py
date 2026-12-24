@@ -20,6 +20,9 @@ def display_model(state, now=None):
             ('Capture stale — advice paused' if state.get('status') == 'live' else state.get('message', 'Waiting for connection')),
             'phase': ('Match locked · ' if state.get('manual_match') else '')+view.get('phase', 'waiting').replace('_', ' '),
             'suggestions': view.get('suggestions') or view.get('decision_reference', []),
+            'modes': view.get('team_modes',[]),
+            'reads': view.get('team_reads') or view.get('analysis',{}).get('team_reads') or
+                     view.get('reference_context',{}).get('analysis',{}).get('team_reads',[]),
             'reference':bool(not view.get('suggestions') and view.get('decision_reference')), 'warnings': view.get('warnings', []),
             'active': view.get('active', {}), 'opponent_options':view.get('opponent_options') or view.get('reference_context',{}).get('opponent_options', [])}
 
@@ -98,6 +101,13 @@ def show_overlay(port=8765):
                     label(box, suggestion['why'], '#c6ccdd', size=9)
                 if not model['suggestions']:
                     label(contents, 'Waiting for a recognizable decision screen.', '#a6afc4')
+                if model['modes']:
+                    label(contents,'Likely plans · '+' / '.join(model['modes']),'#dfd5ff',True,9)
+                if model['reads']:
+                    label(contents,'LIKELY BUILDS','#b6a4ff',True,9)
+                    for read in model['reads']:
+                        parts = [read['name'],read.get('item'),read.get('ability'),*read['signals']]
+                        label(contents,' · '.join(filter(None,parts)),size=9)
                 if model['opponent_options']:
                     label(contents, 'POSSIBLE OPPOSING MOVES', '#a6afc4', True, 9)
                     for foe in model['opponent_options'][:2]:

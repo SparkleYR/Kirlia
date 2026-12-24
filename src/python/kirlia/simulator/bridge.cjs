@@ -9,6 +9,7 @@ const readline = require('node:readline');
 
 const REVISION = '1242c1e2d9763ba5b85d33f13aecb89bae19ae3d';
 const FORMAT = 'gen9championsvgc2026regmc';
+const LIVE_MD = '7aa073fb2e466ad984fa24619312f87e42543a46';
 const RUNTIMES = {
   [FORMAT]: {revision: REVISION, patch: '1.2.2', regulation: 'M-C'},
   gen9championsvgc2026regmd: {revision: '362d3972f02ecc7a1cf69de7d4415e37754202df', patch: '1.3.0', regulation: 'M-D'},
@@ -33,9 +34,12 @@ function permutations(values, count) {
 }
 
 class Simulator {
-  constructor(directory, format = FORMAT) {
+  constructor(directory, format = FORMAT, profile = 'baseline') {
     this.runtime = RUNTIMES[format];
     if (!this.runtime) throw new Error(`Unsupported format: ${format}`);
+    if (profile === 'live-md' && this.runtime.regulation === 'M-D') {
+      this.runtime = {...this.runtime, revision: LIVE_MD, live: true};
+    } else if (profile !== 'baseline') throw Error('Unsupported simulator profile');
     this.formatId = format;
     this.sim = loadSimulator(directory, format, this.runtime.revision);
     this.sessions = new Map();
@@ -99,6 +103,9 @@ class Simulator {
     if (request.teamPreview) {
       const count = request.maxChosenTeamSize || side.pickedTeamSize();
       candidates = permutations(request.side.pokemon.map((_, i) => i + 1), count).map(order => `team ${order.join('')}`);
+    } else if (this.runtime.live) {
+      if (request.side.id !== original.id) throw Error('Wrong seat in move request');
+      candidates = require('./live-menu.cjs').menu(request);
     } else {
       const pokemon = request.side.pokemon;
       const bench = pokemon.map((mon, i) => (!mon.active && !mon.condition.endsWith(' fnt') ? `switch ${i + 1}` : null)).filter(Boolean);
@@ -301,13 +308,17 @@ class Simulator {
 }
 
 if (require.main === module) {
-  const simulator = new Simulator(process.argv[2] || process.env.KIRLIA_SHOWDOWN_PATH || path.resolve(__dirname, '../../../../out/showdown/simulator'), process.argv[3]);
+  const simulator = new Simulator(process.argv[2] || process.env.KIRLIA_SHOWDOWN_PATH || path.resolve(__dirname, '../../../../out/showdown/simulator'), process.argv[3], process.argv[4]);
+  const worker = simulator.runtime.live ? new (require('./live-worker.cjs').LiveWorker)(process.argv[2],simulator.formatId) : null;
   const input = readline.createInterface({input: process.stdin, crlfDelay: Infinity});
-  input.on('line', line => {
+  input.on('close', () => worker?.close());
+  input.on('line', async line => {
     let id = null;
     try {
       const message = JSON.parse(line); id = message.id;
-      process.stdout.write(JSON.stringify({id, ok: true, result: simulator.dispatch(message)}) + '\n');
+      const result = worker && message.op==='live-model' && message.joint !== false ?
+        await worker.run(message) : simulator.dispatch(message);
+      process.stdout.write(JSON.stringify({id, ok: true, result}) + '\n');
     } catch (error) { process.stdout.write(JSON.stringify({id, ok: false, error: error.message}) + '\n'); }
   });
 }

@@ -2,9 +2,13 @@ param([int]$Port = 8765, [switch]$NoCapture, [switch]$LegacyMC, [switch]$IfNotRu
 $ErrorActionPreference = 'Stop'
 $kirliaRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $kirliaDirectory = Join-Path $kirliaRoot 'out/live'
-$kirliaModels = 'out/engine/md/audit-v2/validated/models'
+$kirliaModels = 'models/md-live'
 if (-not $LegacyMC -and -not (Test-Path -LiteralPath (Join-Path $kirliaRoot "$kirliaModels/manifest.json"))) {
-    throw 'The frozen M-D model bundle is missing. Build it or pass -LegacyMC for the previous format.'
+    throw 'The bundled M-D models are missing. Restore models/md-live from the main checkout.'
+}
+if (-not $LegacyMC -and -not (Test-Path -LiteralPath (Join-Path $kirliaRoot 'out/engine/md-live/upstream/dist/sim/index.js'))) {
+    & python (Join-Path $kirliaRoot 'tools/setup_simulator.py') --regulation M-D-live
+    if ($LASTEXITCODE -ne 0) { throw 'M-D live simulator setup failed.' }
 }
 $kirliaPidFile = Join-Path $kirliaDirectory 'server.pid'
 New-Item -ItemType Directory -Force -Path $kirliaDirectory | Out-Null
@@ -42,7 +46,7 @@ $kirliaPython = (Get-Command python).Source
 $kirliaWindowed = Join-Path (Split-Path $kirliaPython) 'pythonw.exe'
 if (!(Test-Path -LiteralPath $kirliaWindowed)) { $kirliaWindowed = $kirliaPython }
 $kirliaArgs = @('-u','-m','kirlia','serve','--port',"$Port")
-if (-not $LegacyMC) { $kirliaArgs += @('--md-models',$kirliaModels) }
+if ($LegacyMC) { $kirliaArgs += '--legacy-mc' } else { $kirliaArgs += @('--md-models',$kirliaModels) }
 if (-not $NoCapture) { $kirliaArgs += '--connect' }
 $kirliaProcess = Start-Process -FilePath $kirliaWindowed -ArgumentList $kirliaArgs `
     -WorkingDirectory $kirliaRoot -WindowStyle Hidden -PassThru `
@@ -54,8 +58,8 @@ for ($kirliaAttempt=0; $kirliaAttempt -lt 15; $kirliaAttempt++) {
         $kirliaModel = Invoke-RestMethod "http://127.0.0.1:$Port/api/live/model" -TimeoutSec 2
         $kirliaLive = Invoke-RestMethod "http://127.0.0.1:$Port/api/live" -TimeoutSec 2
         [ordered]@{pid=$kirliaProcess.Id;backend=$kirliaModel.backend;replay_loaded=$kirliaModel.loaded_replay_model;
-            tournament_loaded=$kirliaModel.loaded_tournament_model;train_events=$kirliaModel.tournament_model.train_events;
-            test_events=$kirliaModel.tournament_model.test_events;execution_model=$kirliaModel.execution_model_id;
+            simulator=$kirliaModel.simulator.revision;teams=$kirliaModel.tournament_model.teams;
+            learning=$kirliaModel.learning;execution_model=$kirliaModel.execution_model_id;
             autoplay_available=$null -ne $kirliaLive.autoplay;status=$kirliaLive.status;message=$kirliaLive.message} | ConvertTo-Json
         exit 0
     } catch { if ($kirliaProcess.HasExited) { throw 'Kirlia exited; inspect out/live/server-errors.log' } }

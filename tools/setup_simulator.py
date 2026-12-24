@@ -13,6 +13,7 @@ DEFAULT_PATH = ROOT / "out/showdown/simulator"
 RUNTIMES = {
     "M-C": (REVISION, DEFAULT_PATH, "gen9championsvgc2026regmc"),
     "M-D": ("362d3972f02ecc7a1cf69de7d4415e37754202df", ROOT / "out/engine/md/upstream", "gen9championsvgc2026regmd"),
+    "M-D-live": ("7aa073fb2e466ad984fa24619312f87e42543a46", ROOT / "out/engine/md-live/upstream", "gen9championsvgc2026regmd"),
 }
 
 
@@ -25,7 +26,7 @@ def setup(path=None, regulation="M-C"):
     path = Path(path or default_path).resolve()
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
-        run(["gh", "repo", "clone", "smogon/pokemon-showdown", str(path), "--", "--depth", "1"])
+        run(["git", "clone", "--depth", "1", "https://github.com/smogon/pokemon-showdown.git", str(path)])
     revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=path, text=True).strip()
     if revision != expected:
         dirty = subprocess.check_output(["git", "status", "--porcelain"], cwd=path, text=True)

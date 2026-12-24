@@ -43,6 +43,8 @@ def validate_preview(advisor, foe, plan):
             x['item']==''.join(c.lower() for c in f['requiredItem'] if c.isalnum()) for x in rows[:6])]
         types=set(species['types'])
         abilities={a.lower().replace(' ','') for h in [species,*forms] for a in h['abilities'].values()}
+        if rows and rows[0].get('focus',{}).get('ability'):
+            abilities={rows[0]['focus']['ability']} | {a.lower().replace(' ','') for h in forms for a in h['abilities'].values()}
         moves=set(m for x in rows[:5] for m in x['moves'])
         profiles[mon]=(species,types,abilities,moves)
     modes=set()

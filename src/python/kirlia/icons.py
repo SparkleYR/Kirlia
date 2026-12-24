@@ -27,6 +27,19 @@ class IconRecognizer:
         if not manifest.is_file() or json.loads(manifest.read_text()).get('revision') != SPRITE_REVISION:
             raise ValueError('Run python tools/setup_live.py to install pinned preview icons')
         sources = [(sprite_id(path.name), path) for path in sorted(root.glob('*.png'))]
+        # The simulator may use one registration ID for a family of visually
+        # different costumes. Compare every matching artwork under that ID.
+        def registration_id(mon):
+            row = species[mon]
+            if registration is None or mon in registration or not row.get('format_legal') or row.get('isMega'):
+                return mon
+            family = row.get('baseSpecies')
+            fields = ('types', 'baseStats', 'abilities', 'learnset', 'weightkg')
+            equivalents = [candidate for candidate in registration
+                           if species[candidate].get('baseSpecies') == family
+                           and all(species[candidate].get(key) == row.get(key) for key in fields)]
+            return equivalents[0] if len(equivalents) == 1 else mon
+
         for mon, path in sources:
             if mon not in species:
                 continue
@@ -45,7 +58,7 @@ class IconRecognizer:
                 reduced = cv2.resize(box, size, interpolation=cv2.INTER_AREA)
                 mask = (reduced[:, :, 3] > 220).astype('uint8')*255
                 variants.append((reduced[:, :, :3], mask))
-            self.templates.append((mon, variants))
+            self.templates.append((registration_id(mon), variants))
         if not self.templates:
             raise ValueError('No preview templates available')
         self.missing = sorted((registration or set()) - {mon for mon,_ in self.templates})

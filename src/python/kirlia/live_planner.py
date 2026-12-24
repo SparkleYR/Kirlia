@@ -55,17 +55,23 @@ class LivePlanner:
         self.client.close()
 
     def evaluate_position(self, scenarios, state, joint, depth=2):
+        budget = {}
+        if getattr(self.client,'live_md',False) and joint:
+            budget['budget_ms'] = getattr(self,'budget_ms',8000)
         try:
             return self.client.request('live-model', scenarios=scenarios, ledger=state, joint=joint,
-                                       depth=depth)
+                                       depth=depth, **budget)
         except SimulatorError:
             if self.client.running:
                 raise
             # Live position requests are stateless. Replacing a timed-out worker
             # does not replay any phone input or training event.
             old = self.client
-            self.client = SimulatorClient(path=old.path, format=old.format, timeout=old.timeout)
+            self.client = SimulatorClient(path=old.path, format=old.format, timeout=old.timeout,
+                                          live_md=getattr(old,'live_md',False))
             old.close()
+            if getattr(old,'live_md',False):
+                raise
             return self.client.request('live-model', scenarios=scenarios, ledger=state, joint=joint, depth=1)
 
     def confirmed_bench(self, advisor, active, side):
@@ -115,7 +121,21 @@ class LivePlanner:
                            mon.startswith('tatsugiri') and 'dondozo' in on_board)
                     return cover(mon)+(3 if combo else 0)
                 potential=sorted((m for m in advisor.opponent_team if m not in seen),key=reserve_risk,reverse=True)
-        worlds=max(3,len(((result or {}).get('unknown_slot') or {}).get('possible',[])))
+        traps = [v['volatiles']['partiallytrapped'] for records in advisor.ledger.mons.values()
+                 for v in records.values() if v.get('volatiles',{}).get('partiallytrapped')]
+        worlds=max(4 if traps else 3,len(((result or {}).get('unknown_slot') or {}).get('possible',[])))
+        if traps:
+            assumptions.add('Fire Spin duration and residual damage are sampled from the remaining possibilities.')
+        live = getattr(advisor,'live_md',False)
+        matching = self.matching_teams(advisor) if live else []
+        inferred_items = {}
+        if live:
+            for read in self.team_reads(advisor,advisor.opponent_team):
+                if read.get('item'):
+                    from .advisor import identifier
+                    inferred_items[read['species']] = identifier(read['item'])
+        if matching:
+            assumptions.add(f'{len(matching)} compatible registrations match this six. Top-eight finishes are sampled first.')
         for index in range(worlds):
             scenario = {'allow_mega': {side:not bool(advisor.ledger.forms[side]) for side in ('own','opponent')},
                         'bench':{'own':[],'opponent':[]}}
@@ -135,11 +155,34 @@ class LivePlanner:
                             ''.join(c.lower() for c in species.get('baseSpecies', '') if c.isalnum()))
                     record = advisor.known[side].get(mon, advisor.known[side].get(base, {}))
                     profile = self.meta.profile(mon)
+                    reserved_items={value.get('item') for key,value in advisor.known[side].items() if key not in (mon,base) and value.get('item')}
+                    if live and side=='opponent':
+                        if index>=len(matching):
+                            reserved_items.update(value for key,value in inferred_items.items() if key!=mon)
+                        record = dict(record,excluded_items=reserved_items | assigned_items)
                     candidates = self.tournaments.candidates(base if species.get('isMega') else mon, record,
                         advisor.opponent_team, form=mon if species.get('isMega') else None) if side == 'opponent' else []
-                    reserved_items={value.get('item') for key,value in advisor.known[side].items() if key not in (mon,base) and value.get('item')}
                     candidates=[value for value in candidates if not value.get('item') or value['item'] not in assigned_items|reserved_items or value['item']==record.get('item')]
                     submitted = candidates[min(index,len(candidates)-1)] if candidates else {}
+                    registration = base if species.get('isMega') else mon
+                    if index<len(matching) and side=='opponent' and registration in matching[index]:
+                        signature = matching[index][registration]
+                        submitted = dict(ability=signature[0],item=signature[1],nature=signature[2],
+                                         moves=signature[3:],md=True)
+                    elif live and candidates:
+                        # Stratified sampling keeps the most supported build
+                        # first. A rare tail item no longer gets a whole world.
+                        threshold = sum(c['weight'] for c in candidates)*index/worlds
+                        for candidate in candidates:
+                            threshold -= candidate['weight']
+                            if threshold < 0:
+                                submitted = candidate
+                                break
+                    if live and side == 'opponent' and not benched and index == worlds - 1:
+                        submitted, tactic = self.tactical_build(advisor, mon, record, active, submitted)
+                        if tactic:
+                            name = advisor.data['moves'][tactic]['name']
+                            assumptions.add(f'{species["name"]}: checking {name} from a compatible registration.')
                     # Reserve one existing uncertainty world for a plausible
                     # first-entry-exclusive response that prevalence ranking
                     # otherwise drops. Use an actual compatible set, not a
@@ -161,12 +204,14 @@ class LivePlanner:
                             assumptions.add(f'{species["name"]}: first-entry {label} coverage hypothesis from a compatible registration.')
                     if submitted.get('md'):
                         assumptions.add(f'{species["name"]} uses a compatible M-D registration hypothesis. Stat points are sampled.')
+                        if getattr(advisor,'live_md',False) and not record.get('item') and submitted.get('item') and advisor.ledger.mon(side,mon).get('item_active') is not False:
+                            assumptions.add(f'{species["name"]} may hold {advisor.data["items"][submitted["item"]]["name"]}.')
                     elif submitted:
                         assumptions.add(f'{species["name"]}: correlated tournament set hypothesis from {len(submitted["events"])} training event(s); revealed moves/items take precedence.')
                     if row.get('hp') is None:
                         assumptions.add(f'{species["name"]}: current HP unread; any calculation is conditional on the last known or full-HP baseline.')
                     profile_id, mega_item = mon, None
-                    if side == 'opponent' and index and not submitted and not advisor.ledger.forms['opponent'] and not species.get('isMega') and not record.get('item') and advisor.ledger.mon(side, mon).get('item_active') is not False:
+                    if side == 'opponent' and index and not submitted and not live and not advisor.ledger.forms['opponent'] and not species.get('isMega') and not record.get('item') and advisor.ledger.mon(side, mon).get('item_active') is not False:
                         forms = [row for row in advisor.data['species'].values() if row.get('isMega') and
                                  registered_source(advisor,row['id']) == mon and row.get('requiredItem')]
                         forms.sort(key=lambda row:-self.meta.profile(row['id']).get('usage',0))
@@ -216,6 +261,9 @@ class LivePlanner:
                         # Bracket plausible speed and bulk where the closed-sheet
                         # format supplies no measured spread. Never store as a reveal.
                         special = species['baseStats']['spa']>species['baseStats']['atk']
+                        if getattr(advisor,'live_md',False) and submitted:
+                            categories = [advisor.data['moves'][m]['category'] for m in moves]
+                            special = categories.count('Special') > categories.count('Physical')
                         offense = 'spa' if special else 'atk'
                         if index==1:
                             sample={'nature':'Timid' if special else 'Jolly','evs':{'spe':32,offense:32,'hp':2}}
@@ -265,7 +313,7 @@ class LivePlanner:
                         values[field] = value
                     if mega_item:
                         values['item'] = mega_item
-                    if (side=='opponent' and index==1 and not submitted and not record.get('item')
+                    if (side=='opponent' and index==1 and not live and not submitted and not record.get('item')
                             and 'tailwind' in moves and species['baseStats']['spe']>=100
                             and 'focussash' not in assigned_items|reserved_items
                             and advisor.ledger.mon(side,mon)['item_active'] is not False):
@@ -282,7 +330,7 @@ class LivePlanner:
                     destination.append({'species': mon, 'moves': moves, 'evs': evs, 'nature': nature,
                                            'move_pp': record.get('move_pp', {}),
                                            'move_weights': predictions if side == 'opponent' else {}, **values})
-            if scenario not in scenarios:
+            if traps or scenario not in scenarios:
                 scenarios.append(scenario)
         for scenario in scenarios:
             known_four = {}
@@ -325,7 +373,7 @@ class LivePlanner:
             interaction=state.get('interactions',{}).get(side,{})
             return len(active[side])==2 or len(lost)>=3 or any(m['species']==interaction.get('host') for m in active[side])
         own_alive,foe_alive = accounted('own'),accounted('opponent')
-        hp_complete = all(row.get('hp') is not None for row in active['own'])
+        hp_complete = all(row.get('hp') is not None or row.get('commanding') for row in active['own'])
         joint = complete and enemy_complete and own_alive and foe_alive and hp_complete and result['phase'] != 'target_selection'
         manual = getattr(advisor,'manual_policy',False)
         if manual and joint:
@@ -341,6 +389,8 @@ class LivePlanner:
         seconds=result.get('controls',{}).get('seconds_remaining')
         short_clock=manual and isinstance(seconds,int) and 0<seconds<=18
         depth=1 if len(scenarios)>3 or short_clock else 2
+        if getattr(self.client,'live_md',False):
+            self.budget_ms = min(2500,max(500,(seconds-2)*1000)) if short_clock else 8000
         key = json.dumps({'scenarios': scenarios, 'state': state, 'joint': joint, 'depth':depth}, sort_keys=True)
         try:
             if key != self.cache_key:
@@ -381,7 +431,10 @@ class LivePlanner:
             if not policy:
                 policy = {'active':False,'kind':'move','reason':'Confirm all four moves for each active Pokémon'}
             result['analysis']['policy'] = policy
-            if policy['active']:
+            if model.get('search',{}).get('fallback'):
+                basis = 'Legal shortlist fallback'
+                result['warnings'].append({'level':'info','text':policy['reason']+'. Showing a legal option without rollout scores.'})
+            elif policy['active']:
                 basis = 'Self-play moves + simulation'
             else:
                 basis = 'Simulation fallback'
@@ -426,7 +479,8 @@ class LivePlanner:
             actions = recommendation['actions']
             if not all(action.get('kind')=='switch' or action['move'] in advisor.legal_moves(action['actor'], [action['move']]) for action in actions):
                 continue
-            title = ' + '.join(self.action_title(advisor, action, len(active['opponent'])) for action in actions)
+            targets = len(active['opponent']) - int(bool(state.get('interactions',{}).get('opponent')) and len(active['opponent'])==2)
+            title = ' + '.join(self.action_title(advisor, action, targets) for action in actions)
             if unknown:
                 target = advisor.data['species'][unknown['possible'][0]]['name']
                 slot = ('left','right')[unknown['slot']]
@@ -451,6 +505,11 @@ class LivePlanner:
                 if blockers:
                     reasons.insert(0,'Wide Guard from '+', '.join(advisor.data['species'][m]['name'] for m in sorted(blockers))+
                                    ' can block the spread attack. A single-target attack bypasses it.')
+            if manual and any(a.get('priority', 0) > 0 and a.get('target_side') == 'foe' for a in actions):
+                blockers = {m['species'] for s in scenarios for m in s['opponent'] if 'quickguard' in m['moves']}
+                if blockers:
+                    names = ', '.join(advisor.data['species'][m]['name'] for m in sorted(blockers))
+                    reasons.insert(0, f'Quick Guard from {names} can block the priority attack.')
             threats = recommendation.get('incoming',[])
             if any(action.get('move')=='haze' for action in actions):
                 reasons.append('Haze clears stat stages on both sides, including opposing Attack drops from Intimidate.')
@@ -477,8 +536,9 @@ class LivePlanner:
             if reply:
                 labels = ' + '.join(self.action_title(advisor, action, len(active['own'])) for action in reply)
                 reasons.append('Watch for '+labels+' (adverse simulated reply).')
+            detail = '' if model.get('search',{}).get('fallback') else f' · {model.get("search",{}).get("requested_turns",1)}-turn search'
             result['suggestions'].append({'title': title, 'why': ' '.join(reasons), 'adverse_reply': reply,
-                'basis': f'{basis} · {len(model["scenarios"])} assumed sets · {model.get("search",{}).get("requested_turns",1)}-turn search',
+                'basis': f'{basis} · {len(model["scenarios"])} assumed sets{detail}',
                 **({k:recommendation[k] for k in ('search_score','actor_weight')} if policy.get('active') else {}),
                 **({'preservation_bonus':save['bonus']} if save else {}),
                 **({'rollout_bonus':1.5*recommendation['continuation_value']} if 'continuation_value' in recommendation else {}),
@@ -516,7 +576,7 @@ class LivePlanner:
         records = {}
         for scenario in model['scenarios']:
             for row in scenario['speeds']:
-                key = (row['side'], row['actor'])
+                key = (row['side'], row['actor'],row.get('conditional_mega'))
                 record = records.setdefault(key, {**row, 'min': row['speed'], 'max': row['speed']})
                 record['min'], record['max'] = min(record['min'], row['speed']), max(record['max'], row['speed'])
         return list(records.values())

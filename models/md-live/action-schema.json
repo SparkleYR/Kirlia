@@ -1,0 +1,1 @@
+{"identity":["side","roster","slot","occupancy"],"kinds":["move","switch","replace","pass","wait"],"known_unknown_contract":"null denotes an unknown submitted field; an empty item denotes no held item; lifecycle states use explicit values.","pair_slots":[0,1],"schema":1,"target":["actor_reference","automatic_relation"]}

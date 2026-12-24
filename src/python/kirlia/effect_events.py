@@ -226,11 +226,47 @@ class EffectReducer:
         held=advisor.known[side].get(mon,{}).get('item')
         return [8,8] if held==item else [5,5] if held else [5,8]
 
+    def read_live_effect(self, ledger, advisor, text, last):
+        # A move use alone proves neither successful trapping nor a type change.
+        change = re.fullmatch(r"(?:the (opposing) )?(.+?)(?:'s (?:protean|libero))? (?:changed (?:its )?type to|became (?:the )?)(?: )?([a-z]+)(?:[ -]type)?[!.]?", text)
+        bind = re.fullmatch(r"(?:the (opposing) )?(.+?) (was (?:trapped in|caught in|surrounded by)|was freed from|was released from) (?:the |a )?(?:fiery vortex|fire spin)[!.]?", text)
+        event = change or bind
+        if not event:
+            return False
+        side = 'opponent' if event[1] else 'own'
+        mon = roster_actor(ledger, advisor, event[2], side)
+        if not mon or mon not in ledger.slots[side].values():
+            return True
+        volatile = ledger.mon(side,mon)['volatiles']
+        if change:
+            kind = advisor.data['type_chart'].get(change[3])
+            options = {key(x) for x in advisor.data['species'][mon]['abilities'].values()} & {'protean','libero'}
+            known = advisor.known[side].get(mon,{}).get('ability')
+            if (kind and last and last[1:3] == (side,mon) and len(options)==1 and
+                    (not known or known in options) and 'typechange' not in volatile and
+                    advisor.data['moves'][last[3]]['type'] == kind['name']):
+                ability = options.pop()
+                advisor.note(mon,side=side,ability=ability,source='observed type change')
+                volatile['typechange'] = dict(type=kind['name'],ability=ability,turn=ledger.turn,consumed=True)
+                self.log(ledger,'typechange','observed type change',side=side,actor=mon,type=kind['name'])
+        elif 'from' in bind[3]:
+            volatile.pop('partiallytrapped',None)
+        elif last and last[3]=='firespin' and 'partiallytrapped' not in volatile:
+            source, actor = last[1:3]
+            if actor in ledger.slots[source].values() and (source,actor)!=(side,mon):
+                item = advisor.known[source].get(actor,{}).get('item')
+                volatile['partiallytrapped'] = dict(side=source,actor=actor,move='firespin',
+                    turn=ledger.turn,remaining=[5,6],divisors=[8] if item and item!='bindingband' else [6,8])
+                self.log(ledger,'partiallytrapped','observed Fire Spin activation',side=side,actor=mon)
+        return True
+
     def read(self, ledger, advisor, text):
         """Return true when a structured effect consumed this line."""
         compact=key(text)
         side=side_from(text)
         last=self.last if self.last and self.last[0]==ledger.turn else None
+        if getattr(advisor,'live_md',False) and self.read_live_effect(ledger,advisor,text,last):
+            return True
         # A successful Rest has an explicit sleep-and-heal banner. A move
         # name alone can fail (e.g. terrain, full HP); only the success banner
         # establishes status. Resolve the named side/subject exactly, never

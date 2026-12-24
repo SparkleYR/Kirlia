@@ -103,7 +103,9 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0) {
         }
         for (let name of Object.keys(observed.volatiles || {})) {
           if (name==='itemlost' && slot<2 && !mon.item && mon.hasAbility('unburden')) mon.addVolatile('unburden',mon);
-          if (name==='flashfire' && mon.hasAbility('flashfire')) mon.addVolatile('flashfire',mon);
+          if (name==='flashfire' && (owner.runtime?.live ?
+              ['observed activation banner','observed fire power banner'].includes(observed.volatiles[name]?.source) :
+              mon.hasAbility('flashfire'))) mon.addVolatile('flashfire',mon);
           if (name==='recharge') name='mustrecharge';
           if (['taunt','encore','disable','substitute','confusion','leechseed','yawn','protect','mustrecharge'].includes(name)) {
             mon.addVolatile(name,mon);
@@ -157,6 +159,7 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0) {
       }
     }
     battle.turn = Math.max(1,ledger.turn || 1);
+    if (owner.runtime?.live) restoreLiveEffects(battle, ledger, scenarioIndex);
     for (const mon of battle.getAllActive()) {
       for (const move of mon.moveSlots) { move.disabled=false; move.disabledSource=''; }
       battle.runEvent('DisableMove',mon);
@@ -165,6 +168,33 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0) {
     battle.makeRequest('move');
     return battle;
   } catch(error) { battle.destroy(); throw error; }
+}
+
+function restoreLiveEffects(battle, ledger, index) {
+  for (const mon of battle.getAllActive()) {
+    const seen = ledger.pokemon?.[SIDES[mon.side.n]]?.[mon.species.id]?.volatiles;
+    const change = seen?.typechange, trap = seen?.partiallytrapped;
+    if (change?.consumed) {
+      if (!['protean','libero'].includes(change.ability) || change.ability!==mon.ability ||
+          !battle.dex.types.get(change.type).exists || !mon.setType(change.type)) throw Error('Incompatible type change');
+      mon.abilityState[mon.ability] = true;
+    }
+    if (trap?.move==='firespin') {
+      const source = battle.sides[SIDES.indexOf(trap.side)]?.active.find(m=>m?.species.id===trap.actor && !m.fainted);
+      const duration = trap.remaining[index%trap.remaining.length];
+      const divisor = trap.divisors[Math.floor(index/2)%trap.divisors.length];
+      if (source && source!==mon && duration>0 && [6,8].includes(divisor)) {
+        mon.volatiles.partiallytrapped = battle.initEffectState({id:'partiallytrapped',target:mon,
+          source,sourceSlot:source.getSlot(),sourceEffect:battle.dex.moves.get(trap.move),duration,boundDivisor:divisor});
+      }
+    }
+  }
+  // Run native trapping after both sides have their actual types and sources.
+  for (const mon of battle.getAllActive()) {
+    mon.trapped = mon.maybeTrapped = false;
+    battle.runEvent('TrapPokemon',mon);
+    if (!mon.knownType || mon.runTrappingImmunity()) battle.runEvent('MaybeTrapPokemon',mon);
+  }
 }
 
 function damage(owner, baseline, side, slot, targetSlot, id, roll) {
@@ -179,10 +209,18 @@ function damage(owner, baseline, side, slot, targetSlot, id, roll) {
     move = work.runEvent('ModifyMove',source,target,move,move);
     if (!move) return 0;
     if (move.category === 'Status') return null;
+    if (owner.runtime?.live) {
+      const targets = source.getMoveTargets(move,target).targets;
+      if (!targets.includes(target)) return null;
+      move.spreadHit = targets.length>1 && !move.smartTarget;
+      if (source.hasAbility(['protean','libero'])) {
+        work.singleEvent('PrepareHit',source.getAbility(),source.abilityState,source,target,move);
+      }
+    }
     const canHit = work.runEvent('TryHit',target,source,move);
     if (canHit === false || canHit === null) return {amount:0,percent:0,type:move.type,accuracy:move.accuracy,priority:move.priority || 0,category:move.category};
     move.willCrit = move.willCrit === true; // ordinary random criticals excluded
-    move.spreadHit = move.target==='allAdjacentFoes' ? work.sides[1-side].active.filter(mon=>mon && !mon.fainted).length>1 :
+    if (!owner.runtime?.live) move.spreadHit = move.target==='allAdjacentFoes' ? work.sides[1-side].active.filter(mon=>mon && !mon.fainted).length>1 :
       move.target==='allAdjacent' && work.getAllActive().length>2;
     work.randomizer = base => Math.floor(base*(100-roll)/100);
     const amount = work.actions.getDamage(source,target,move,true);
@@ -672,6 +710,33 @@ function replyWeight(battle,scenario,action,table) {
   return weight;
 }
 
+// Reserve one valid joint reply per observed team tactic and available Mega.
+// A damage-only ranking can miss Trick Room or Snow Warning + Aurora Veil.
+function compositionReplies(battle, legal, table) {
+  const tactics = new Set(['trickroom','tailwind','auroraveil','reflect','lightscreen','followme','ragepowder',
+    'wideguard','quickguard','fakeout','firstimpression']);
+  const guards = new Set(['quickguard','wideguard']);
+  const entry = new Set(['fakeout','firstimpression']);
+  const best = new Map();
+  for (const cmd of legal) {
+    const actions = choiceDetails(battle,1,cmd);
+    if (!actions.some(a=>a.mega || tactics.has(a.move))) continue;
+    if (actions.some(a=>a.target_side==='ally' && battle.dex.moves.get(a.move).category!=='Status')) continue;
+    const score = actions.reduce((sum,a)=>sum+(a.mega ? .1 : 0)+
+      (tactics.has(a.move) ? .3 : 0)+(a.move ? impact(battle,1,a,table) : 0),0);
+    const guard = actions.find(a=>guards.has(a.move));
+    const attack = actions.find(a=>entry.has(a.move));
+    const keys = [];
+    if (guard && attack) keys.push(guard.slot+guard.move+attack.move+':'+attack.target);
+    for (const a of actions) {
+      if (a.mega) keys.push('mega'+a.slot);
+      if (tactics.has(a.move)) keys.push(a.slot+a.move);
+    }
+    for (const key of keys) if (!best.has(key) || best.get(key).score<score) best.set(key,{cmd,score});
+  }
+  return new Set([...best.values()].map(row=>row.cmd));
+}
+
 // An observed move preference is not a separate prior for each legal target.
 // Split a joint intent's evidence among its screened target/bench alternatives.
 // Keep the strongest contextual support for the intent, so adding a weak or
@@ -710,7 +775,7 @@ function guardAlternatives(battle,commands,table) {
   return guards;
 }
 
-function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=null}) {
+function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=null}, publishFallback) {
   if (!Array.isArray(scenarios) || scenarios.length<1 || scenarios.length>5) throw new Error('Require one to five live set scenarios');
   if (![1,2].includes(depth)) throw new Error('Live search depth must be one or two turns');
   const all = [], screens = [], combined = new Map();
@@ -747,6 +812,15 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
         battle.sides[side].active.forEach((source,slot)=>{
           if (!source || source.fainted || source.volatiles.commanding || !scenario[SIDES[side]][slot]) return;
           speeds.push({side,actor:source.species.id,speed:source.getStat('spe'),action_speed:source.getActionSpeed()});
+          if (owner.runtime?.live && source.canMegaEvo && scenario.allow_mega?.[SIDES[side]]) {
+            const copy = owner.clone(battle);
+            try {
+              const projected = copy.sides[side].active[slot];
+              if (copy.actions.runMegaEvo(projected)) speeds.push({side,actor:source.species.id,
+                conditional_mega:projected.species.name,ability:projected.ability,
+                speed:projected.getStat('spe'),action_speed:projected.getActionSpeed()});
+            } finally { copy.destroy(); }
+          }
           for (const id of scenario[SIDES[side]][slot].moves) {
             const move=battle.dex.moves.get(id);
             if (move.category==='Status' || (['fakeout','firstimpression'].includes(id) && source.activeMoveActions>0)) continue;
@@ -769,37 +843,67 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
       }
       const legal = [0,1].map(side=>liveChoices(owner,battle,side,scenario));
       const rows = screen(battle,0,legal[0],table,12), columns = screen(battle,1,legal[1],table,8);
+      const guardBypasses = [];
+      if (owner.runtime?.live && joint) {
+        for (const cmd of compositionReplies(battle,legal[1],table)) {
+          if (!columns.includes(cmd)) columns.push(cmd);
+        }
+        const foeMoves = new Set(columns.flatMap(cmd=>choiceDetails(battle,1,cmd).map(a=>a.move)));
+        for (const [guard,blocked] of [
+          ['quickguard', a=>a.priority>0 && a.target_side==='foe'],
+          ['wideguard', a=>a.spread],
+        ]) {
+          if (!foeMoves.has(guard)) continue;
+          const bypass = legal[0].filter(cmd=>!choiceDetails(battle,0,cmd).some(blocked));
+          const [candidate] = screen(battle,0,bypass,table,1);
+          if (candidate) guardBypasses.push(ownChoiceKey(battle,candidate));
+        }
+      }
       if (manual) for (const reply of [...windReplies(battle,scenario,legal[1]),...tacticalPairs(battle,1,legal[1],table)]) {
         if (!columns.includes(reply)) columns.push(reply);
       }
       const responses = columns.map(choice=>({choice,actions:choiceDetails(battle,1,choice)}));
       const commands=new Map(legal[0].map(cmd=>[ownChoiceKey(battle,cmd),cmd]));
-      if (policy?.active) {
-        try {
-          for (const [cmd,plan] of manual.preserveOptions(battle,ledger,legal[0],table,choiceDetails)){
-            const key=ownChoiceKey(battle,cmd);
-            const total=preservation.get(key)||{...plan,order:0,bonus:0,cover:0};
-            total.cover+=plan.cover/scenarios.length;
-            total.order+=plan.order/scenarios.length;
-            total.bonus+=plan.bonus/scenarios.length;
-            preservation.set(key,total);
-          }
-          for (const [cmd,weight] of manual.actionWeights(owner,battle,legal[0],ledger)) {
-            const key=ownChoiceKey(battle,cmd);
-            priors.set(key,(priors.get(key)||0)+weight/scenarios.length);
-          }
-        } catch (error) {
-          policy={kind:'move',active:false,reason:error.message};
-        }
-      }
       const guards=manual ? guardAlternatives(battle,commands,table) : new Map();
       const tactics=manual ? tacticalPairs(battle,0,legal[0],table).map(cmd=>ownChoiceKey(battle,cmd)) : [];
       const details=new Map(legal[0].map(cmd=>[ownChoiceKey(battle,cmd),choiceDetails(battle,0,cmd)]));
-      screens.push({commands,proposed:rows.map(cmd=>ownChoiceKey(battle,cmd)),columns,guards,tactics,details});
+      screens.push({commands,proposed:rows.map(cmd=>ownChoiceKey(battle,cmd)),columns,guards,tactics,details,guardBypasses});
       all.push({index:scenarioIndex,damage:table,speeds,responses,legal_joint:legal.map(rows=>rows.length),screened_joint:[0,columns.length]});
     } finally { battle.destroy(); }
   }
   let common=sharedRootChoices(screens);
+  if (publishFallback && joint && common.length) {
+    // Publish a complete, common legal choice before running the actor or
+    // rollouts. Do not attach a fabricated search score to this shortlist.
+    const key = common[0], first = screens[0];
+    publishFallback({backend:'Pokemon Showdown Champions', scenarios:all,
+      recommendations:[{choice:first.commands.get(key),actions:first.details.get(key),score:0}],
+      policy:{kind:'move',active:false,reason:'Search deadline reached'},
+      search:{requested_turns:0,fallback:true}, limitations:['Legal shortlist only. Rollouts did not finish.']});
+  }
+  if (policy?.active) {
+    for (const [scenarioIndex,screen] of screens.entries()) {
+      const battle=createPosition(owner,scenarios[scenarioIndex],ledger,scenarioIndex);
+      const legal=[Array.from(screen.commands.values())], table=all[scenarioIndex].damage;
+      try {
+        for (const [cmd,plan] of manual.preserveOptions(battle,ledger,legal[0],table,choiceDetails)){
+          const key=ownChoiceKey(battle,cmd);
+          const total=preservation.get(key)||{...plan,order:0,bonus:0,cover:0};
+          total.cover+=plan.cover/scenarios.length;
+          total.order+=plan.order/scenarios.length;
+          total.bonus+=plan.bonus/scenarios.length;
+          preservation.set(key,total);
+        }
+        for (const [cmd,weight] of manual.actionWeights(owner,battle,legal[0],ledger)) {
+          const key=ownChoiceKey(battle,cmd);
+          priors.set(key,(priors.get(key)||0)+weight/scenarios.length);
+        }
+      } catch (error) {
+        policy={kind:'move',active:false,reason:error.message};
+        break;
+      } finally { battle.destroy(); }
+    }
+  }
   if (policy?.active) {
     const ranked=[...priors.keys()].filter(k=>screens.every(s=>s.commands.has(k)))
       .sort((a,b)=>priors.get(b)-priors.get(a));
@@ -813,6 +917,9 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
       policy.candidates=ranked.length;
       policy.peak=priors.get(ranked[0]);
     } else policy={kind:'move',active:false,reason:'No shared legal actor choice'};
+  }
+  for (const key of new Set(screens.flatMap(screen=>screen.guardBypasses))) {
+    if (!common.includes(key) && screens.every(screen=>screen.commands.has(key))) common.push(key);
   }
   const guarded=new Map();
   if (manual) {
@@ -985,7 +1092,7 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
     }
   }
   // Use the learned actor to propose lines and break close ties. Its
-  // preference alone should never buy a Pokémon's worth of position value.
+  // preference alone should never buy a PokÃ©mon's worth of position value.
   const bonus=row=>policy?.active ? .10*Math.sqrt(row.actor_weight/policy.peak)+
     (row.preservation?.bonus||0)+1.5*(row.continuation_value||0) : 0;
   const risk=row=>(row.exposure||0)+(row.finishing_cost||0)+(row.immune_spread_cost||0);
@@ -1112,7 +1219,7 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
       'Assumed sets and stat points are counterfactuals, not hidden game information.',
       (manual ? 'Your reserves require confirmation. Opposing switches may include preview hypotheses. ' :
         'Only previously observed battle members are switch candidates. ')+
-      'Continuations include one forced replacement. Follow-ups are shared across matching views. No calibrated win probabilities. Mega availability can be unobserved. Damage intervals precede this turn’s Mega changes and exclude ordinary critical hits.']};
+      'Continuations include one forced replacement. Follow-ups are shared across matching views. No calibrated win probabilities. Mega availability can be unobserved. Damage intervals precede this turnâ€™s Mega changes and exclude ordinary critical hits.']};
 }
 
 // Offline preview starts from a real team-preview request. Entry abilities,

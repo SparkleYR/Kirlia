@@ -9,7 +9,7 @@ import gzip
 from pathlib import Path
 import time
 
-from .advisor import LiveAdvisor
+from .advisor import LiveAdvisor, identifier
 from .form_identity import registered_source
 from .battle_state import GUARDS
 from .data import Catalog
@@ -22,30 +22,44 @@ from .live_planner import LivePlanner, rank_options
 from .metagame import Metagame
 from .ranked_layout import project
 from .simulator import SimulatorError
+from .simulator.client import MD_FORMAT, LIVE_MD_REVISION, REVISIONS
+from .live_learning import MatchHistory, collect_reveals, plan_signals, team_modes
 from . import manual_state
 from .preview_validation import validate_preview
 
 
 class MDAdvisor(LiveAdvisor):
     manual_policy = False
+    learning = None
+    live_md = False
     preview_cache = None
 
     def __init__(self, database, client, models, icons=None, profile_path=None, *,
                  experimental_first_entry_coverage=False):
         with closing(Catalog(database)) as data:
             expected = (client.metadata["format"], client.metadata["revision"])
+            export_sha = data.metadata["export_sha256"]
             if (data.metadata["format_id"], data.metadata["source_revision"]) != expected:
                 raise ValueError("Live catalog and simulator use different formats or source revisions")
         super().__init__(database, icons=icons, profile_path=profile_path)
         self.catalog, self.model, _ = load_bundle(models)
         if self.catalog.rules.regulation != "M-D" or self.catalog.rules.sheet_mode != "closed":
             raise ValueError("Expected a closed-sheet M-D bundle")
-        if self.catalog.revision != client.metadata["revision"]:
+        self.live_md = expected == (MD_FORMAT, LIVE_MD_REVISION)
+        # The sorted static exports match between these two pins. Preserve the
+        # historical bundle identity and require the audited live export.
+        if self.live_md:
+            if (self.catalog.revision != REVISIONS[MD_FORMAT] or
+                    self.catalog.checksum != '53c44fdb452eb477e16ee832c21b708c4fd57da7ad0efdf41f66321dba077af3' or
+                    export_sha != '55d07552e503ed22a190f6d567a721e24bde64770b79c73845227f7fca8d2085'):
+                raise ValueError("Unsupported M-D live catalog and model combination")
+        elif self.catalog.revision != client.metadata["revision"]:
             raise ValueError("M-D model and live simulator use different source revisions")
         # The previous season's usage and correlated sets have a distinct scope.
         self.meta = Metagame(format_id=client.format)
         self.planner = MDPlanner(client, self.meta, self.catalog, self.model,
                                  experimental_first_entry_coverage=experimental_first_entry_coverage)
+        self.learning = MatchHistory(Path(profile_path).with_name('md-observations.json')) if self.live_md and profile_path else None
         self.meta.replay_report = {**self.planner.tournaments.metadata(), 'model_id':self.model['model_id'],
             'weights':'Relative reply weights from execution, registrations, revealed moves and board pressure'}
         self.policy_status = client.request("policy-status")
@@ -55,6 +69,7 @@ class MDAdvisor(LiveAdvisor):
 
     def reset(self):
         super().reset()
+        self.match_reveals = set()
         self.match_generation = getattr(self,'match_generation',0)+1
 
     def enable_background_search(self):
@@ -76,8 +91,13 @@ class MDAdvisor(LiveAdvisor):
         # decision. Board changes, a fresh clock or a new match invalidate it.
         exhausted=sorted((mon,move) for mon,entry in self.known['own'].items()
                          for move,pp in entry.get('move_pp',{}).items() if pp==0)
+        facts = [self.ledger.slots,self.decision_state(self.ledger.snapshot()),self.unresolved,exhausted]
+        if self.live_md:
+            facts.extend([self.opponent_team,self.brought,
+                          [(side,mon,r.get('item'),r.get('ability'),r.get('moves'))
+                           for side,records in self.known.items() for mon,r in sorted(records.items())]])
         return (self.manual_policy,self.match_generation,self.decision_epoch,self.ledger.turn,
-                json.dumps([self.ledger.slots,self.decision_state(self.ledger.snapshot()),self.unresolved,exhausted],sort_keys=True))
+                json.dumps(facts,sort_keys=True))
 
     def remember_plan(self, view, key):
         rows = view.get('suggestions',[])
@@ -88,6 +108,10 @@ class MDAdvisor(LiveAdvisor):
                  'speed_estimates','analysis','opponent_model') if field in view})
 
     def menu_reference(self, view):
+        if self.live_md and view.get('controls',{}).get('seconds_remaining') == 0:
+            self.decision_plan = None
+            view['suggestions'] = []
+            return
         phase = view.get('phase')
         if phase not in ('battle','move_selection','target_selection','battle_animation'):
             return
@@ -181,13 +205,18 @@ class MDAdvisor(LiveAdvisor):
         result['analysis'] = {'status':'searching','backend':'Pokémon Showdown Champions'}
 
     def observe_manual_events(self,ocr):
-        return self.observe_events(ocr,manual=True)
+        with self.lock:
+            changed = self.observe_events(ocr,manual=True)
+            collect_reveals(self,ocr)
+            return changed
 
     def observe_manual(self, ocr, image=None):
         with self.lock:
             self.manual_policy = True
             try:
-                return self.observe_stream(ocr, image)
+                view = self.observe_stream(ocr, image)
+                collect_reveals(self,ocr)
+                return view
             finally:
                 self.manual_policy = False
 
@@ -213,6 +242,11 @@ class MDAdvisor(LiveAdvisor):
             elif self.manual_policy and screen['kind']=='preview' and screen.get('count') in (0,1,2,3):
                 self.brought = []
             self.menu_reference(observation)
+            if self.live_md and not self.singles and observation['phase'] in ('battle','move_selection','switch_selection'):
+                mons = [row['species'] for row in observation['active']['opponent'] if row.get('species')]
+                if mons:
+                    observation['team_reads'] = self.planner.team_reads(self,mons)
+                    observation['team_modes'] = team_modes(observation['team_reads'])
             if self.manual_policy:
                 observation['brought']=list(self.brought)
                 # Keep alternatives for post-game review only.
@@ -259,6 +293,9 @@ class MDAdvisor(LiveAdvisor):
     def preview_advice(self, result):
         own = self.own_team
         foe = self.opponent_team
+        if self.live_md and len(set(foe))==6:
+            result['team_reads'] = self.planner.team_reads(self,foe)
+            result['team_modes'] = team_modes(result['team_reads'])
         if self.manual_policy and not set(self.preview_own_slots.values()).issubset(own):
             result['warnings'].append({'level':'info','text':'Reading your six. A visible Pokémon differs from the loaded roster.'})
             return
@@ -301,15 +338,22 @@ class MDAdvisor(LiveAdvisor):
 
 class MDField:
     """Only observations constrain a closed sheet. Preview partners change its prior."""
-    def __init__(self, catalog):
+    def __init__(self, catalog, *, live=False):
         self.model = read_field(catalog)
+        self.catalog = catalog
+        self.live = live
         path=Path(__file__).with_name('resources')/'md-opponent-evidence.json.gz'
         self.public=json.loads(gzip.decompress(path.read_bytes())) if path.is_file() else {}
         if self.public and (self.public['regulation'],self.public['patch'],self.public['catalog'])!=('M-D',catalog.rules.patch,catalog.checksum):
             raise ValueError('Incompatible public opponent evidence')
-        self.top=Counter(row for team in self.public.get('top_sheets',[]) for row in map(tuple,team))
+        top_sheets = self.public.get('top_sheets',[])
+        if live:
+            from .live_learning import load_registrations
+            self.model, self.registrations = load_registrations(self.model)
+            top_sheets = []
+        self.top=Counter(row for team in top_sheets for row in map(tuple,team))
         self.top_rows={}
-        for team in self.public.get('top_sheets',[]):
+        for team in top_sheets:
             for row in team:
                 self.top_rows.setdefault(row[0],[]).append((row[1:],[x[0] for x in team if x[0]!=row[0]],1))
         self.counts, self.moves = {}, {}
@@ -322,9 +366,9 @@ class MDField:
 
     def metadata(self):
         return dict(regulation='M-D', **{k:self.model[k] for k in ('teams','cutoff','patch')},
-                    top_tournament_teams=self.public.get('unique_top_teams',0),
+                    top_tournament_teams=self.model.get('top_eight',self.public.get('unique_top_teams',0)),
                     public_replay_games=self.public.get('games',0),public_move_executions=self.public.get('actions',0),
-                    current_event_ids=self.public.get('event_ids',[]))
+                    current_event_ids=self.model.get('event_ids',self.public.get('event_ids',[])))
 
     def frequency(self, mon, move):
         if mon in self.counts:
@@ -332,10 +376,15 @@ class MDField:
 
     def candidates(self, mon, record, partners, form=None):
         return self._compatible(mon, frozenset(record.get('moves',())), record.get('item'),
-                                None if form else record.get('ability'), frozenset(partners))
+                                None if form else record.get('ability'), frozenset(partners), form,
+                                frozenset(record.get('excluded_items',())))
 
     @lru_cache(maxsize=512)
-    def _compatible(self, mon, revealed, item, ability, partners):
+    def _compatible(self, mon, revealed, item, ability, partners, form, excluded):
+        if self.live:
+            from .live_learning import infer_build
+            stones = self.catalog.species[form]['required_items'] if form else None
+            return infer_build(self.registrations.get(mon,()),partners,revealed,item,ability,stones,excluded)
         # Very sparse sheets inform the weights but don't lock all worlds to a set.
         if self.counts.get(mon,0)+len(self.top_rows.get(mon,()))<12:
             return ()
@@ -353,8 +402,111 @@ class MDPlanner(LivePlanner):
     def __init__(self, client, meta, catalog, model, *, experimental_first_entry_coverage=False):
         super().__init__(client, meta, experimental_first_entry_coverage=experimental_first_entry_coverage)
         self.catalog, self.model = catalog, model
-        self.tournaments = MDField(catalog)
+        self.tournaments = MDField(catalog, live=getattr(client,'live_md',False))
         self.replay.model = {}
+
+    @staticmethod
+    def observed_record(advisor, mon, base):
+        records = advisor.known['opponent']
+        record = records.get(mon, records.get(base,{}))
+        excluded = {v['item'] for k,v in records.items() if k not in (mon,base) and v.get('item')}
+        return dict(record,excluded_items=excluded)
+
+    def team_reads(self, advisor, roster):
+        reads = []
+        for mon in dict.fromkeys([*roster,*advisor.opponent_team]):
+            base = registered_source(advisor,mon)
+            if mon in advisor.ledger.forms['opponent']:
+                continue
+            record = self.observed_record(advisor,mon,base)
+            builds = self.tournaments.candidates(base,record,advisor.opponent_team,form=mon if base!=mon else None)
+            if not builds or base!=mon:
+                continue
+            focus, evidence = builds[0]['focus'],builds[0]['evidence']
+            read = dict(species=mon,name=advisor.data['species'][mon]['name'],evidence=evidence)
+            active_item = advisor.ledger.mons['opponent'].get(mon,{}).get('item_active') is not False
+            if 'item' in focus and not record.get('item') and active_item:
+                item = advisor.data['items'][focus['item']]
+                read['item'] = item['name']
+            if (record.get('item') or 'item' in focus) and active_item:
+                item = advisor.data['items'][record.get('item') or focus['item']]
+                form = item.get('megaStone',{}).get(read['name'])
+                if form and not advisor.ledger.forms['opponent']:
+                    mega = advisor.data['species'][identifier(form)]
+                    read.update(mega=form, mega_ability=mega['abilities']['0'], base_speed=mega['baseStats']['spe'])
+            if 'ability' in focus and not record.get('ability'):
+                read['ability'] = advisor.data['abilities'][focus['ability']]['name']
+            read['signals'] = [s for s in plan_signals(builds,advisor.data['moves'],advisor.data['abilities'])
+                               if s not in (read.get('ability'),read.get('mega_ability'))]
+            if read['signals'] or 'mega' in read or 'item' in read or 'ability' in read:
+                reads.append(read)
+        # Two partial cores can favor the same item. Reserve it for the
+        # better-supported holder before showing or sampling either build.
+        holders = {}
+        for read in reads:
+            if 'item' not in read:
+                continue
+            key = read['item']
+            score = read['evidence']['item_matches']
+            prior = holders.get(key)
+            if not prior or score > prior['evidence']['item_matches']:
+                holders[key] = read
+        for read in reads:
+            if 'item' in read and holders[read['item']] is not read:
+                for key in ('item','mega','mega_ability','base_speed'):
+                    read.pop(key,None)
+        return [r for r in reads if r['species'] in roster and
+                (r['signals'] or 'item' in r or 'ability' in r or 'mega' in r)]
+
+    def matching_teams(self, advisor):
+        # A recognizable six often has multiple Mega stones. Keep the sets
+        # together and let the simulator enforce one evolution per side.
+        teams = self.tournaments.model['exact'].get(frozenset(advisor.opponent_team),())
+        if not teams:
+            return []
+        compatible = {}
+        for base in advisor.opponent_team:
+            mon = advisor.ledger.forms['opponent'].get(base,base)
+            record = self.observed_record(advisor,mon,base)
+            builds = self.tournaments.candidates(base,record,advisor.opponent_team,mon if mon!=base else None)
+            compatible[base] = {(r['ability'],r['item'],r['nature'],*r['moves']) for r in builds}
+        return [team for placed,team in sorted(teams,key=lambda x:not x[0])
+                if all(sig in compatible[mon] for mon,sig in team.items())]
+
+    def tactical_build(self, advisor, mon, record, active, submitted):
+        """Sample one plausible counter to the moves available on this board."""
+        own_moves = [advisor.data['moves'][move]
+                     for row in active['own']
+                     for move in advisor.known['own'].get(row['species'], {}).get('moves', ())
+                     if move in advisor.data['moves']]
+        threats = []
+        if any(move.get('priority', 0) > 0 and move['category'] != 'Status' for move in own_moves):
+            threats.append('quickguard')
+        if any(move.get('target') in ('allAdjacent', 'allAdjacentFoes') and move['category'] != 'Status'
+               for move in own_moves):
+            threats.append('wideguard')
+        state = advisor.ledger.mon('opponent', mon)
+        if state.get('active_turns') == 0 or state.get('awaiting_first_action'):
+            threats.extend(('firstimpression', 'fakeout'))
+        base = registered_source(advisor, mon)
+        required_stones = self.catalog.species[mon]['required_items'] if base != mon else None
+        revealed = frozenset(record.get('moves', ()))
+        kept = revealed | (set(threats) & set(submitted.get('moves', ())))
+        from .live_learning import infer_build
+
+        for move in advisor.legal_moves(mon, threats):
+            if move in kept or len(kept) >= 4:
+                continue
+            # Strong item and ability reads still constrain this set. For an
+            # evolved foe the evidence supplies its base ability instead.
+            candidates = infer_build(self.tournaments.registrations.get(base, ()),
+                set(advisor.opponent_team), kept | {move},
+                record.get('item') or submitted.get('item'),
+                (record.get('ability') or submitted.get('ability')) if base == mon else None,
+                required_stones, record.get('excluded_items', ()))
+            if candidates:
+                return candidates[0], move
+        return submitted, None
 
     def predictions(self, advisor, mon, active):
         form = self.catalog.species.get(mon)
@@ -369,9 +521,9 @@ class MDPlanner(LivePlanner):
         status = ledger.get("status")
         hp = next((member.get("hp") for member in active["opponent"] if member["species"] == mon), None)
         faced = [member["species"] for member in active["own"]]
-        species = advisor.data['species'][mon]
+        species = advisor.current_species('opponent',mon)
         base = registered_source(advisor,mon)
-        record = advisor.known['opponent'].get(mon, advisor.known['opponent'].get(base,{}))
+        record = self.observed_record(advisor,mon,base)
         revealed = record.get("moves", ())
         if len(revealed)>=4:
             candidates = [m for m in candidates if m in revealed]
@@ -399,6 +551,8 @@ class MDPlanner(LivePlanner):
             context.update(field.public.get('type_context',{}).get(mon+':'+type_,{}))
         public_count,context_count=sum(public.values()),sum(context.values())
         stats = species['baseStats']
+        history = getattr(advisor,'learning',None)
+        counts = history.moves.get(mon,{}) if history else {}
         weights = {}
         for move,p in zip(candidates, softmax(scores,self.model['temperature'])):
             info = advisor.data['moves'][move]
@@ -410,6 +564,8 @@ class MDPlanner(LivePlanner):
             prior = .75*support[move]+.25*rate if sets else rate*min(1,field.counts.get(base,0)/12)
             w = .002 + (.45 if sets else 1)*p + .24*prior
             w += .16*public.get(move,0)/(public_count+16) + .12*context[move]/(context_count+20)
+            # Small, bounded support for moves witnessed in completed games.
+            w += .10*counts.get(move,0)/(sum(counts.values())+12)
             if move in revealed:
                 w = max(.30,w)
             if info['category']=='Status':
@@ -428,7 +584,7 @@ class MDPlanner(LivePlanner):
                 power *= (stats[stat]/max(stats['atk'],stats['spa']))**2
                 if kind in species['types']:
                     power *= 1.5
-                pressure = max((power * advisor.effectiveness(kind,advisor.data['species'][t['species']]) /
+                pressure = max((power * advisor.effectiveness(kind,advisor.current_species('own',t['species'])) /
                                 max(.25,t.get('hp') or 1) for t in active['own']),default=100)
                 w *= min(3.5,.12+pressure/130)
                 if move=='fakeout':
@@ -443,12 +599,23 @@ class MDPlanner(LivePlanner):
         analysis.update(model_id=self.model["model_id"], regulation="M-D",
                         opponent_model="M-D sets and observed moves weighted for the current targets. Reply weights are uncalibrated.")
         result['opponent_model'] = dict(self.meta.replay_report)
+        if getattr(advisor,'learning',None):
+            analysis['learning'] = advisor.learning.status()
         for row in result.get("opponent_options", []):
             mon = row['species']
             base = registered_source(advisor,mon)
             row['registrations'] = n = self.tournaments.counts.get(base,0)
             row['basis'] = row['set_model'] = f'M-D registrations for {base} ({n} sets). Frequencies include all builds.'
             row['action_model'] = analysis["opponent_model"]
+            if self.tournaments.live:
+                record = self.observed_record(advisor,mon,base)
+                builds = self.tournaments.candidates(base,record,advisor.opponent_team,form=mon if base!=mon else None)
+                if builds and 'item' not in builds[0]['focus'] and not record.get('item') and base==mon and advisor.ledger.mon('opponent',mon).get('item_active') is not False:
+                    items = Counter()
+                    for build in builds:
+                        items[build['item']] += build['weight']
+                    row['item_hypotheses'] = [dict(name=advisor.data['items'][item]['name'],weight=weight/sum(items.values()))
+                                              for item,weight in items.most_common(3)]
             weights = self.predictions(advisor,mon,result['active'])
             row['moves'] = sorted((m for m in row['moves'] if m['id'] in weights),
                                   key=lambda m:-weights[m['id']])

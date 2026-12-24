@@ -84,6 +84,12 @@ class BattleLedger:
         self.mons[side].pop(prior)
         self.forms[side][base] = form
         record['mega_turn'] = self.turn
+        record['volatiles'].pop('typechange',None)
+        for records in self.mons.values():
+            for target in records.values():
+                trap = target['volatiles'].get('partiallytrapped')
+                if trap and trap['side'] == side and trap['actor'] == prior:
+                    trap['actor'] = form
         record.pop('pending_mega',None)
         self.mons[side][form] = record
         for slot, species in self.slots[side].items():
@@ -130,6 +136,11 @@ class BattleLedger:
                         pending['reason']='Previous execution unresolved. No stat-stage change was assumed.'
                 for volatile in ('protect', 'flinch', 'followme', 'ragepowder', 'wideguard', 'quickguard'):
                     record['volatiles'].pop(volatile, None)
+                trap = record['volatiles'].get('partiallytrapped')
+                if trap:
+                    trap['remaining'] = [max(0,n-delta) for n in trap['remaining']]
+                    if not trap['remaining'][-1]:
+                        del record['volatiles']['partiallytrapped']
                 if record.get('protected_turn',turn) < turn-1:
                     record.pop('protect_chain',None)
                     record.pop('protected_turn',None)
@@ -208,6 +219,16 @@ class BattleLedger:
                         self.faint(record)
                 row['battle'] = deepcopy(record)
 
+        self.clear_departed_traps()
+
+    def clear_departed_traps(self):
+        for records in self.mons.values():
+            for record in records.values():
+                trap = record['volatiles'].get('partiallytrapped')
+                if trap and (trap['actor'] not in self.slots[trap['side']].values() or
+                             self.mons[trap['side']].get(trap['actor'],{}).get('fainted')):
+                    del record['volatiles']['partiallytrapped']
+
     def ingest(self, lines, normalized, advisor, decision=None):
         # A turn number is accepted only from the most recent visible log page.
         explicit = [int(n) for n in re.findall(r'\bTurn\s+(\d{1,3})\b', ' '.join(line['text'] for line in lines), re.I)]
@@ -238,7 +259,7 @@ class BattleLedger:
                 continue
             # Match the subject alone. Joining "Basculegion fainted" would
             # produce the valid but different species ID basculegionf.
-            subject = re.split(r"\s+(?:fainted|used|hung on|protected|flinched)\b|['’]s\b", text, maxsplit=1, flags=re.I)[0]
+            subject = re.split(r"\s+(?:fainted|used|hung on|protected|flinched|has mega[ -]evolved|mega[ -]evolved)\b|['’]s\b", text, maxsplit=1, flags=re.I)[0]
             mons = advisor.match('species', subject)
             ended_confusion = re.fullmatch(r"(?:the opposing )?(.+?)\s+sn[a-z ]{2,9} out of (?:its )?confusion[!.]?",lower)
             if ended_confusion:
@@ -272,11 +293,17 @@ class BattleLedger:
                             if side == 'opponent':
                                 advisor.mega_pending.add(actor)
                 if 'mega evolved' in lower or 'mega-evolved' in lower:
-                    base = advisor_id(advisor.data['species'][actor].get('baseSpecies', actor))
+                    from .form_identity import registered_source
+                    base = registered_source(advisor, actor)
                     forms = [row['id'] for row in advisor.data['species'].values() if row.get('isMega') and
-                        advisor_id(row.get('baseSpecies', '')) == base and
+                        registered_source(advisor,row['id']) == base and
                         advisor_id('Mega '+row.get('baseSpecies', '')+' '+row.get('forme', '').replace('Mega','').replace('-',' ')) in advisor_id(text)]
-                    form = record.pop('pending_mega',None) or (forms[0] if len(forms)==1 else None)
+                    # Mega Garchomp is a prefix of Mega Garchomp Z.
+                    forms.sort(key=len, reverse=True)
+                    pending = record.pop('pending_mega',None)
+                    form = pending or (forms[0] if forms else None)
+                    if pending and forms and pending not in forms:
+                        form = None
                     if form and base not in self.forms[side]:
                         self.set_form(side, base, form)
                         abilities = set(advisor.data['species'][form]['abilities'].values())
@@ -350,6 +377,8 @@ class BattleLedger:
                     if previous!=self.turn:
                         record['protect_chain'] = record.get('protect_chain', 0)+1 if previous == self.turn-1 else 1
                         record['protected_turn'] = self.turn
+
+        self.clear_departed_traps()
 
     def snapshot(self):
         return deepcopy({'turn': self.turn, 'turn_source': self.turn_source, 'field': self.field,
