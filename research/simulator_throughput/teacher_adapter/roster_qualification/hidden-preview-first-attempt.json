@@ -1,0 +1,3013 @@
+{
+  "manifest": "23ab7cfcae127bd878b9112c2cc02695ba66c8a8ba6f1ca10425d21d6100bdeb",
+  "rows": [
+    {
+      "group": "3f0c28-1",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "adb37f1ec0e2d2a2041461b9ddd39dd55f60172e1af539234e3168012e0cafdd",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Glimmora, L50, F|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Kingambit, L50, F|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Sneasler, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "adb37f1ec0e2d2a2041461b9ddd39dd55f60172e1af539234e3168012e0cafdd",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Glimmora, L50, F|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Kingambit, L50, F|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Sneasler, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-1",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "7ad5907f41f01f135733f19befc62cc7bd36e159ac4dc5d4bcf38d4ee64635d9",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Kingambit, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Sneasler, L50, F|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Glimmora, L50, M|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "7ad5907f41f01f135733f19befc62cc7bd36e159ac4dc5d4bcf38d4ee64635d9",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Kingambit, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Sneasler, L50, F|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Glimmora, L50, M|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-1",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "b28dc590d44fa9d540eefac8b8dba5f9d2489b8b46ae89db33f1995f8c856bd6",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Glimmora, L50, F|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Kingambit, L50, M|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Sneasler, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "b28dc590d44fa9d540eefac8b8dba5f9d2489b8b46ae89db33f1995f8c856bd6",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Glimmora, L50, F|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Kingambit, L50, M|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Sneasler, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-1",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "5349785a8ef76e31eda1a09d0dac0c8035645b27beace279943d18af41af8527",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Kingambit, L50, F|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Sneasler, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Glimmora, L50, F|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "5349785a8ef76e31eda1a09d0dac0c8035645b27beace279943d18af41af8527",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Kingambit, L50, F|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Sneasler, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Glimmora, L50, F|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-1",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "91c4674286eb605f9d95ef4121fd0986332904bf0ef2475893c5975ceb501748",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Glimmora, L50, F|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Kingambit, L50, F|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Sneasler, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "91c4674286eb605f9d95ef4121fd0986332904bf0ef2475893c5975ceb501748",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Glimmora, L50, F|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Kingambit, L50, F|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Sneasler, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-1",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "569e5f0e7c063e3f72314c7ed87159e23886b35d0a4575291ff311f48e5e4436",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Kingambit, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Sneasler, L50, F|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Glimmora, L50, M|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "569e5f0e7c063e3f72314c7ed87159e23886b35d0a4575291ff311f48e5e4436",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Kingambit, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Sneasler, L50, F|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Glimmora, L50, M|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-1",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "7abfd0cf46740eb4d85e854a7dc086b921294e40c7b4e50afb178b06e1dd0027",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Glimmora, L50, F|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Kingambit, L50, M|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Sneasler, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "7abfd0cf46740eb4d85e854a7dc086b921294e40c7b4e50afb178b06e1dd0027",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Glimmora, L50, F|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Kingambit, L50, M|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Sneasler, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-1",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "c069a52a6ccd7c1886bcac99ff1cc63e6d0ae42836ac96fa1ba408a70d959e56",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Kingambit, L50, F|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Sneasler, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Glimmora, L50, F|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "c069a52a6ccd7c1886bcac99ff1cc63e6d0ae42836ac96fa1ba408a70d959e56",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Kingambit, L50, F|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Sneasler, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Glimmora, L50, F|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-2",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "62c5714471ddf5145eadce9ff809c0ca6cf71148440c4ee2f47ccfcb9680a144",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Sneasler, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Armarouge, L50, M|",
+            "|poke|p1|Dragonite, L50, F|",
+            "|poke|p1|Heliolisk, L50, F|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Registeel, L50|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Terrakion, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "62c5714471ddf5145eadce9ff809c0ca6cf71148440c4ee2f47ccfcb9680a144",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Sneasler, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Armarouge, L50, M|",
+            "|poke|p1|Dragonite, L50, F|",
+            "|poke|p1|Heliolisk, L50, F|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Registeel, L50|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Terrakion, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-2",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "b8f275c04040ba354ebfdb88a759ccc09e28130c0e2dc580807234e58c9bbeb5",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Registeel, L50|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Terrakion, L50|",
+            "|poke|p2|Sneasler, L50, F|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Armarouge, L50, F|",
+            "|poke|p2|Dragonite, L50, M|",
+            "|poke|p2|Heliolisk, L50, F|",
+            "|poke|p2|Indeedee-F, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "b8f275c04040ba354ebfdb88a759ccc09e28130c0e2dc580807234e58c9bbeb5",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Registeel, L50|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Terrakion, L50|",
+            "|poke|p2|Sneasler, L50, F|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Armarouge, L50, F|",
+            "|poke|p2|Dragonite, L50, M|",
+            "|poke|p2|Heliolisk, L50, F|",
+            "|poke|p2|Indeedee-F, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-2",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "0ff2226fb0db54273220dcfbfde37d7a4d32ae6984b1c6409acb0d2105dd98be",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Sneasler, L50, F|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p1|Armarouge, L50, F|",
+            "|poke|p1|Dragonite, L50, F|",
+            "|poke|p1|Heliolisk, L50, M|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Registeel, L50|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Terrakion, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "0ff2226fb0db54273220dcfbfde37d7a4d32ae6984b1c6409acb0d2105dd98be",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Sneasler, L50, F|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p1|Armarouge, L50, F|",
+            "|poke|p1|Dragonite, L50, F|",
+            "|poke|p1|Heliolisk, L50, M|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Registeel, L50|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Terrakion, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-2",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "ff3e5b0e5597e6604fbd312326309dde02b0bc8c406d8c066d9510788e5aab73",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Registeel, L50|",
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Terrakion, L50|",
+            "|poke|p2|Sneasler, L50, F|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Armarouge, L50, M|",
+            "|poke|p2|Dragonite, L50, F|",
+            "|poke|p2|Heliolisk, L50, M|",
+            "|poke|p2|Indeedee-F, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "ff3e5b0e5597e6604fbd312326309dde02b0bc8c406d8c066d9510788e5aab73",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Registeel, L50|",
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Terrakion, L50|",
+            "|poke|p2|Sneasler, L50, F|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Armarouge, L50, M|",
+            "|poke|p2|Dragonite, L50, F|",
+            "|poke|p2|Heliolisk, L50, M|",
+            "|poke|p2|Indeedee-F, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-2",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "58f2e90d0e206479055902491e61bbef6d335fb721dab8304a327b9e556c558f",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Sneasler, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Armarouge, L50, M|",
+            "|poke|p1|Dragonite, L50, F|",
+            "|poke|p1|Heliolisk, L50, F|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Registeel, L50|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Terrakion, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "58f2e90d0e206479055902491e61bbef6d335fb721dab8304a327b9e556c558f",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Sneasler, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Armarouge, L50, M|",
+            "|poke|p1|Dragonite, L50, F|",
+            "|poke|p1|Heliolisk, L50, F|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Registeel, L50|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Terrakion, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-2",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "0ab007a64f9a73e7f3cf8889436288a4991639e355e34f46c93d0c07583f9947",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Registeel, L50|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Terrakion, L50|",
+            "|poke|p2|Sneasler, L50, F|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Armarouge, L50, F|",
+            "|poke|p2|Dragonite, L50, M|",
+            "|poke|p2|Heliolisk, L50, F|",
+            "|poke|p2|Indeedee-F, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "0ab007a64f9a73e7f3cf8889436288a4991639e355e34f46c93d0c07583f9947",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Registeel, L50|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Terrakion, L50|",
+            "|poke|p2|Sneasler, L50, F|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Armarouge, L50, F|",
+            "|poke|p2|Dragonite, L50, M|",
+            "|poke|p2|Heliolisk, L50, F|",
+            "|poke|p2|Indeedee-F, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-2",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "ac8017036c7d86ddad984abb37330a9cd0cbac452a51492033f0fd4869848912",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Sneasler, L50, F|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p1|Armarouge, L50, F|",
+            "|poke|p1|Dragonite, L50, F|",
+            "|poke|p1|Heliolisk, L50, M|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Registeel, L50|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Terrakion, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "ac8017036c7d86ddad984abb37330a9cd0cbac452a51492033f0fd4869848912",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Sneasler, L50, F|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p1|Armarouge, L50, F|",
+            "|poke|p1|Dragonite, L50, F|",
+            "|poke|p1|Heliolisk, L50, M|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Registeel, L50|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Terrakion, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3f0c28-2",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "be3e92e2171b0bcee783402acc23a3b2c69f6689ae9940029cc7f6b3bf13e3c9",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Registeel, L50|",
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Terrakion, L50|",
+            "|poke|p2|Sneasler, L50, F|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Armarouge, L50, M|",
+            "|poke|p2|Dragonite, L50, F|",
+            "|poke|p2|Heliolisk, L50, M|",
+            "|poke|p2|Indeedee-F, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "be3e92e2171b0bcee783402acc23a3b2c69f6689ae9940029cc7f6b3bf13e3c9",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Registeel, L50|",
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Terrakion, L50|",
+            "|poke|p2|Sneasler, L50, F|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Armarouge, L50, M|",
+            "|poke|p2|Dragonite, L50, F|",
+            "|poke|p2|Heliolisk, L50, M|",
+            "|poke|p2|Indeedee-F, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-1",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "460be05752da9c5fed82659229f30746a55a6cedbeae2df7f400749fb503a85a",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Tyranitar, L50, M|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p1|Excadrill, L50, F|",
+            "|poke|p1|Salamence, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p2|Archaludon, L50, F|",
+            "|poke|p2|Pelipper, L50, M|",
+            "|poke|p2|Grimmsnarl, L50, M|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Sinistcha, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "460be05752da9c5fed82659229f30746a55a6cedbeae2df7f400749fb503a85a",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Tyranitar, L50, M|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p1|Excadrill, L50, F|",
+            "|poke|p1|Salamence, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p2|Archaludon, L50, F|",
+            "|poke|p2|Pelipper, L50, M|",
+            "|poke|p2|Grimmsnarl, L50, M|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Sinistcha, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-1",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "7e5886e3461c8c53f3acda757ac4d686a3b1857c4fa25a1ee292884963c5c4be",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Archaludon, L50, F|",
+            "|poke|p1|Pelipper, L50, M|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Tyranitar, L50, F|",
+            "|poke|p2|Sinistcha, L50|",
+            "|poke|p2|Excadrill, L50, F|",
+            "|poke|p2|Salamence, L50, M|",
+            "|poke|p2|Primarina, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "7e5886e3461c8c53f3acda757ac4d686a3b1857c4fa25a1ee292884963c5c4be",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Archaludon, L50, F|",
+            "|poke|p1|Pelipper, L50, M|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Tyranitar, L50, F|",
+            "|poke|p2|Sinistcha, L50|",
+            "|poke|p2|Excadrill, L50, F|",
+            "|poke|p2|Salamence, L50, M|",
+            "|poke|p2|Primarina, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-1",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "fb5f103e00eaed57b88aee7da6b7a9a99435b9973383d695cb9fc8e7ea1cb430",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Tyranitar, L50, F|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p1|Excadrill, L50, M|",
+            "|poke|p1|Salamence, L50, F|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p2|Archaludon, L50, M|",
+            "|poke|p2|Pelipper, L50, F|",
+            "|poke|p2|Grimmsnarl, L50, M|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Sinistcha, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "fb5f103e00eaed57b88aee7da6b7a9a99435b9973383d695cb9fc8e7ea1cb430",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Tyranitar, L50, F|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p1|Excadrill, L50, M|",
+            "|poke|p1|Salamence, L50, F|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p2|Archaludon, L50, M|",
+            "|poke|p2|Pelipper, L50, F|",
+            "|poke|p2|Grimmsnarl, L50, M|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Sinistcha, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-1",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "509ce0aee8f895f81422918f69850f3ee3683a7c125416131f49b2a8317d0ebf",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Archaludon, L50, M|",
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Tyranitar, L50, M|",
+            "|poke|p2|Sinistcha, L50|",
+            "|poke|p2|Excadrill, L50, M|",
+            "|poke|p2|Salamence, L50, F|",
+            "|poke|p2|Primarina, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "509ce0aee8f895f81422918f69850f3ee3683a7c125416131f49b2a8317d0ebf",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Archaludon, L50, M|",
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Tyranitar, L50, M|",
+            "|poke|p2|Sinistcha, L50|",
+            "|poke|p2|Excadrill, L50, M|",
+            "|poke|p2|Salamence, L50, F|",
+            "|poke|p2|Primarina, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-1",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "a3f02c50283cc675593acca61044bcdad4a24945304c13cffc86a04ff02ab0f9",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Tyranitar, L50, M|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p1|Excadrill, L50, F|",
+            "|poke|p1|Salamence, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p2|Archaludon, L50, F|",
+            "|poke|p2|Pelipper, L50, M|",
+            "|poke|p2|Grimmsnarl, L50, M|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Sinistcha, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "a3f02c50283cc675593acca61044bcdad4a24945304c13cffc86a04ff02ab0f9",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Tyranitar, L50, M|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p1|Excadrill, L50, F|",
+            "|poke|p1|Salamence, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p2|Archaludon, L50, F|",
+            "|poke|p2|Pelipper, L50, M|",
+            "|poke|p2|Grimmsnarl, L50, M|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Sinistcha, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-1",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "b48d4582759328de2861ce711af0318109e52ebd77d466279934a995ff813223",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Archaludon, L50, F|",
+            "|poke|p1|Pelipper, L50, M|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Tyranitar, L50, F|",
+            "|poke|p2|Sinistcha, L50|",
+            "|poke|p2|Excadrill, L50, F|",
+            "|poke|p2|Salamence, L50, M|",
+            "|poke|p2|Primarina, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "b48d4582759328de2861ce711af0318109e52ebd77d466279934a995ff813223",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Archaludon, L50, F|",
+            "|poke|p1|Pelipper, L50, M|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Tyranitar, L50, F|",
+            "|poke|p2|Sinistcha, L50|",
+            "|poke|p2|Excadrill, L50, F|",
+            "|poke|p2|Salamence, L50, M|",
+            "|poke|p2|Primarina, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-1",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "5d61719168ba4759e99d1d2453a193209e56003817ddf1bd6ad16a7c8147441f",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Tyranitar, L50, F|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p1|Excadrill, L50, M|",
+            "|poke|p1|Salamence, L50, F|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p2|Archaludon, L50, M|",
+            "|poke|p2|Pelipper, L50, F|",
+            "|poke|p2|Grimmsnarl, L50, M|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Sinistcha, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "5d61719168ba4759e99d1d2453a193209e56003817ddf1bd6ad16a7c8147441f",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Tyranitar, L50, F|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p1|Excadrill, L50, M|",
+            "|poke|p1|Salamence, L50, F|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p2|Archaludon, L50, M|",
+            "|poke|p2|Pelipper, L50, F|",
+            "|poke|p2|Grimmsnarl, L50, M|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Sinistcha, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-1",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "b85aaae8d16a53f3904efdddc4dceb7163141190250e207beca8cf5d9f9de7df",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Archaludon, L50, M|",
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Tyranitar, L50, M|",
+            "|poke|p2|Sinistcha, L50|",
+            "|poke|p2|Excadrill, L50, M|",
+            "|poke|p2|Salamence, L50, F|",
+            "|poke|p2|Primarina, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "b85aaae8d16a53f3904efdddc4dceb7163141190250e207beca8cf5d9f9de7df",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Archaludon, L50, M|",
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Sinistcha, L50|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Tyranitar, L50, M|",
+            "|poke|p2|Sinistcha, L50|",
+            "|poke|p2|Excadrill, L50, M|",
+            "|poke|p2|Salamence, L50, F|",
+            "|poke|p2|Primarina, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-2",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "99add0e036264544cd8942ac2a4c9f7a009e4f19e805de013a431194fdaba793",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Dondozo, L50, F|",
+            "|poke|p1|Glimmora, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Scovillain, L50, F|",
+            "|poke|p2|Flamigo, L50, M|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Farigiraf, L50, M|",
+            "|poke|p2|Sylveon, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "99add0e036264544cd8942ac2a4c9f7a009e4f19e805de013a431194fdaba793",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Dondozo, L50, F|",
+            "|poke|p1|Glimmora, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Scovillain, L50, F|",
+            "|poke|p2|Flamigo, L50, M|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Farigiraf, L50, M|",
+            "|poke|p2|Sylveon, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-2",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "f8ab24d2f58ee8ba6d345c0e0df0f726e91297a4e0cbbe9744ad7ab56d7e864c",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Scovillain, L50, M|",
+            "|poke|p1|Flamigo, L50, F|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Farigiraf, L50, F|",
+            "|poke|p1|Sylveon, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Dondozo, L50, M|",
+            "|poke|p2|Glimmora, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "f8ab24d2f58ee8ba6d345c0e0df0f726e91297a4e0cbbe9744ad7ab56d7e864c",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Scovillain, L50, M|",
+            "|poke|p1|Flamigo, L50, F|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Farigiraf, L50, F|",
+            "|poke|p1|Sylveon, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Dondozo, L50, M|",
+            "|poke|p2|Glimmora, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-2",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "5cdb4bcc28bd78bca94f388ba5ba669867fd7ad3788c7bd26f12fb9e10611759",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Dondozo, L50, F|",
+            "|poke|p1|Glimmora, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Scovillain, L50, M|",
+            "|poke|p2|Flamigo, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Farigiraf, L50, M|",
+            "|poke|p2|Sylveon, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "5cdb4bcc28bd78bca94f388ba5ba669867fd7ad3788c7bd26f12fb9e10611759",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Dondozo, L50, F|",
+            "|poke|p1|Glimmora, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Scovillain, L50, M|",
+            "|poke|p2|Flamigo, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Farigiraf, L50, M|",
+            "|poke|p2|Sylveon, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-2",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "033974a6a732877435d17436d9519b8624c820ea7fc1a18da9d8c6201bad6104",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Scovillain, L50, F|",
+            "|poke|p1|Flamigo, L50, M|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Farigiraf, L50, F|",
+            "|poke|p1|Sylveon, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Dondozo, L50, M|",
+            "|poke|p2|Glimmora, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "033974a6a732877435d17436d9519b8624c820ea7fc1a18da9d8c6201bad6104",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Scovillain, L50, F|",
+            "|poke|p1|Flamigo, L50, M|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Farigiraf, L50, F|",
+            "|poke|p1|Sylveon, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Dondozo, L50, M|",
+            "|poke|p2|Glimmora, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-2",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "6c8b73bd74e0711b88ea6bd9c6e8ca737b5cb369cebc0bf1ad99b52c0cfb1223",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Dondozo, L50, F|",
+            "|poke|p1|Glimmora, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Scovillain, L50, F|",
+            "|poke|p2|Flamigo, L50, M|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Farigiraf, L50, M|",
+            "|poke|p2|Sylveon, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "6c8b73bd74e0711b88ea6bd9c6e8ca737b5cb369cebc0bf1ad99b52c0cfb1223",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Dondozo, L50, F|",
+            "|poke|p1|Glimmora, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Scovillain, L50, F|",
+            "|poke|p2|Flamigo, L50, M|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Farigiraf, L50, M|",
+            "|poke|p2|Sylveon, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-2",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "e3e0d14aa7475bb0853d50310d7b9a7475a518fac97a18f31212bcc8f7e769a6",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Scovillain, L50, M|",
+            "|poke|p1|Flamigo, L50, F|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Farigiraf, L50, F|",
+            "|poke|p1|Sylveon, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Dondozo, L50, M|",
+            "|poke|p2|Glimmora, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "e3e0d14aa7475bb0853d50310d7b9a7475a518fac97a18f31212bcc8f7e769a6",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Scovillain, L50, M|",
+            "|poke|p1|Flamigo, L50, F|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Farigiraf, L50, F|",
+            "|poke|p1|Sylveon, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Dondozo, L50, M|",
+            "|poke|p2|Glimmora, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-2",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "0322239df5ff9150dc7dfbe65b2bf3a80c4b7d0b61c781eb39a0068d5582c602",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Dondozo, L50, F|",
+            "|poke|p1|Glimmora, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Scovillain, L50, M|",
+            "|poke|p2|Flamigo, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Farigiraf, L50, M|",
+            "|poke|p2|Sylveon, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "0322239df5ff9150dc7dfbe65b2bf3a80c4b7d0b61c781eb39a0068d5582c602",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Dondozo, L50, F|",
+            "|poke|p1|Glimmora, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Scovillain, L50, M|",
+            "|poke|p2|Flamigo, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Farigiraf, L50, M|",
+            "|poke|p2|Sylveon, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5c33-2",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "25b78edb1b11897e7e665477beb11433f9d80a847435d75ebc26aafa5c3aaa6d",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Scovillain, L50, F|",
+            "|poke|p1|Flamigo, L50, M|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Farigiraf, L50, F|",
+            "|poke|p1|Sylveon, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Dondozo, L50, M|",
+            "|poke|p2|Glimmora, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "25b78edb1b11897e7e665477beb11433f9d80a847435d75ebc26aafa5c3aaa6d",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Scovillain, L50, F|",
+            "|poke|p1|Flamigo, L50, M|",
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Farigiraf, L50, F|",
+            "|poke|p1|Sylveon, L50, M|",
+            "|poke|p1|Tatsugiri-Droopy, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Dondozo, L50, M|",
+            "|poke|p2|Glimmora, L50, F|",
+            "|poke|p2|Tatsugiri-Droopy, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-1",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "76039bbc993f65c245efc57ab5432d1c8c444bd16357532c07181b005b4ec6ab",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Pelipper, L50, M|",
+            "|poke|p2|Venusaur, L50, F|",
+            "|poke|p2|Archaludon, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Swampert, L50, M|",
+            "|poke|p2|Grimmsnarl, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "76039bbc993f65c245efc57ab5432d1c8c444bd16357532c07181b005b4ec6ab",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Pelipper, L50, M|",
+            "|poke|p2|Venusaur, L50, F|",
+            "|poke|p2|Archaludon, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Swampert, L50, M|",
+            "|poke|p2|Grimmsnarl, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-1",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "8bbf33f10927b1c1451cb9e9e7a9fbbc184523a190f37a9ec72269334d1ac9b3",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p1|Venusaur, L50, M|",
+            "|poke|p1|Archaludon, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Swampert, L50, M|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Raichu, L50, M|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "8bbf33f10927b1c1451cb9e9e7a9fbbc184523a190f37a9ec72269334d1ac9b3",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p1|Venusaur, L50, M|",
+            "|poke|p1|Archaludon, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Swampert, L50, M|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Raichu, L50, M|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-1",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "a01cd78ff44fc6feffe173c40cf474ff1dcbdc89cb59fbf35df27e0c35c1c50d",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Pelipper, L50, F|",
+            "|poke|p2|Venusaur, L50, M|",
+            "|poke|p2|Archaludon, L50, F|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Swampert, L50, M|",
+            "|poke|p2|Grimmsnarl, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "a01cd78ff44fc6feffe173c40cf474ff1dcbdc89cb59fbf35df27e0c35c1c50d",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Pelipper, L50, F|",
+            "|poke|p2|Venusaur, L50, M|",
+            "|poke|p2|Archaludon, L50, F|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Swampert, L50, M|",
+            "|poke|p2|Grimmsnarl, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-1",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "d1233c579a0d5fe446df8df290c4f3c4b3ead99986398970d606cb445727fe25",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Pelipper, L50, M|",
+            "|poke|p1|Venusaur, L50, F|",
+            "|poke|p1|Archaludon, L50, M|",
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Swampert, L50, F|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Raichu, L50, F|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "d1233c579a0d5fe446df8df290c4f3c4b3ead99986398970d606cb445727fe25",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Pelipper, L50, M|",
+            "|poke|p1|Venusaur, L50, F|",
+            "|poke|p1|Archaludon, L50, M|",
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Swampert, L50, F|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Raichu, L50, F|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-1",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "a90f2b4703c70307c033dc464622aa9ac70125f067f91cf13fe5bcd4a62a00f7",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Pelipper, L50, M|",
+            "|poke|p2|Venusaur, L50, F|",
+            "|poke|p2|Archaludon, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Swampert, L50, M|",
+            "|poke|p2|Grimmsnarl, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "a90f2b4703c70307c033dc464622aa9ac70125f067f91cf13fe5bcd4a62a00f7",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Pelipper, L50, M|",
+            "|poke|p2|Venusaur, L50, F|",
+            "|poke|p2|Archaludon, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Swampert, L50, M|",
+            "|poke|p2|Grimmsnarl, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-1",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "c9776666fad33141b640645820a3909d73901f625babeabffe523e55f677764c",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p1|Venusaur, L50, M|",
+            "|poke|p1|Archaludon, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Swampert, L50, M|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Raichu, L50, M|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "c9776666fad33141b640645820a3909d73901f625babeabffe523e55f677764c",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p1|Venusaur, L50, M|",
+            "|poke|p1|Archaludon, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Swampert, L50, M|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Raichu, L50, M|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-1",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "4ed6315682f2d687b30c8d71d95cbcbf784765e5dde9f565cd757d911a38278c",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Pelipper, L50, F|",
+            "|poke|p2|Venusaur, L50, M|",
+            "|poke|p2|Archaludon, L50, F|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Swampert, L50, M|",
+            "|poke|p2|Grimmsnarl, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "4ed6315682f2d687b30c8d71d95cbcbf784765e5dde9f565cd757d911a38278c",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p2|Pelipper, L50, F|",
+            "|poke|p2|Venusaur, L50, M|",
+            "|poke|p2|Archaludon, L50, F|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Swampert, L50, M|",
+            "|poke|p2|Grimmsnarl, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-1",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "15befe376fdf93a909a82f321c74ca4136d03482feecb52c92eae5a162c70e85",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Pelipper, L50, M|",
+            "|poke|p1|Venusaur, L50, F|",
+            "|poke|p1|Archaludon, L50, M|",
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Swampert, L50, F|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Raichu, L50, F|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "15befe376fdf93a909a82f321c74ca4136d03482feecb52c92eae5a162c70e85",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Pelipper, L50, M|",
+            "|poke|p1|Venusaur, L50, F|",
+            "|poke|p1|Archaludon, L50, M|",
+            "|poke|p1|Charizard, L50, M|",
+            "|poke|p1|Swampert, L50, F|",
+            "|poke|p1|Grimmsnarl, L50, M|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Raichu, L50, F|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Regidrago, L50|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-2",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "4d4a2dde0ab542e7b9338ee840523d427293567ebb9b7b5b17cda20f99d08aa2",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Garchomp, L50, F|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Kingambit, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "4d4a2dde0ab542e7b9338ee840523d427293567ebb9b7b5b17cda20f99d08aa2",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Garchomp, L50, F|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Kingambit, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-2",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "699c368efbd1592d6f909491edf0bca97c2be21f6b0be584630fb930e859fc98",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Kingambit, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Garchomp, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "699c368efbd1592d6f909491edf0bca97c2be21f6b0be584630fb930e859fc98",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Kingambit, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Garchomp, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-2",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "d0539d2467c379dc6d7a59d166c75c70a271fe2c4a673145b0ea5d1cdb55e69c",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Garchomp, L50, F|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Kingambit, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "d0539d2467c379dc6d7a59d166c75c70a271fe2c4a673145b0ea5d1cdb55e69c",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Garchomp, L50, F|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Kingambit, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-2",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "70f4b0224f67101fd4fc8423a6fd62eb5f907a0452aad1a7a00f6decfedab733",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Kingambit, L50, M|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Garchomp, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "70f4b0224f67101fd4fc8423a6fd62eb5f907a0452aad1a7a00f6decfedab733",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Kingambit, L50, M|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Garchomp, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-2",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "026669e1519d5940ea2e933108ebe0afa90473e8862e00514e64b533d110256f",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Garchomp, L50, F|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Kingambit, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "026669e1519d5940ea2e933108ebe0afa90473e8862e00514e64b533d110256f",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Garchomp, L50, F|",
+            "|poke|p2|Whimsicott, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, F|",
+            "|poke|p2|Kingambit, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-2",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "03a579c2251caf705d1febe7cb0c4e97842a80f853a84e3c263ba7262a6173da",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Kingambit, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Garchomp, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "03a579c2251caf705d1febe7cb0c4e97842a80f853a84e3c263ba7262a6173da",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, M|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Kingambit, L50, F|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Primarina, L50, M|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Garchomp, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-2",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "da9d013bcfbe9679d3e075cf697652f40074c216c0e239827ac2615cd5ebf0dc",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Garchomp, L50, F|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Kingambit, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "da9d013bcfbe9679d3e075cf697652f40074c216c0e239827ac2615cd5ebf0dc",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Regieleki, L50|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Froslass, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p1|Garchomp, L50, F|",
+            "|poke|p2|Whimsicott, L50, F|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Floette-Eternal, L50, F|",
+            "|poke|p2|Basculegion, L50, M|",
+            "|poke|p2|Charizard, L50, M|",
+            "|poke|p2|Kingambit, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d5d7f-2",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "d3ff7d0eaea94abad5d8f61597cbda698f83013329289fd8a313778b4378f741",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Kingambit, L50, M|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Garchomp, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "d3ff7d0eaea94abad5d8f61597cbda698f83013329289fd8a313778b4378f741",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Whimsicott, L50, F|",
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Floette-Eternal, L50, F|",
+            "|poke|p1|Basculegion, L50, M|",
+            "|poke|p1|Charizard, L50, F|",
+            "|poke|p1|Kingambit, L50, M|",
+            "|poke|p2|Regieleki, L50|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Froslass, L50, F|",
+            "|poke|p2|Heatran, L50, M|",
+            "|poke|p2|Garchomp, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-1",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "c340da3c7b337980fd86aee3727df59ca5622347a4f29abf3838007f139433bb",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Staraptor, L50, F|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p1|Farigiraf, L50, M|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Hatterene, L50, F|",
+            "|poke|p2|Swampert, L50, F|",
+            "|poke|p2|Golisopod, L50, F|",
+            "|poke|p2|Pelipper, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "c340da3c7b337980fd86aee3727df59ca5622347a4f29abf3838007f139433bb",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Staraptor, L50, F|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p1|Farigiraf, L50, M|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Hatterene, L50, F|",
+            "|poke|p2|Swampert, L50, F|",
+            "|poke|p2|Golisopod, L50, F|",
+            "|poke|p2|Pelipper, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-1",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "197e0218bda9f87cc374a8faf19a04cf4a11c7bc02e111264fe0c099b08d9ff0",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Hatterene, L50, F|",
+            "|poke|p1|Swampert, L50, M|",
+            "|poke|p1|Golisopod, L50, F|",
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p2|Raichu, L50, M|",
+            "|poke|p2|Staraptor, L50, M|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Farigiraf, L50, F|",
+            "|poke|p2|Heatran, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "197e0218bda9f87cc374a8faf19a04cf4a11c7bc02e111264fe0c099b08d9ff0",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Hatterene, L50, F|",
+            "|poke|p1|Swampert, L50, M|",
+            "|poke|p1|Golisopod, L50, F|",
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p2|Raichu, L50, M|",
+            "|poke|p2|Staraptor, L50, M|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Farigiraf, L50, F|",
+            "|poke|p2|Heatran, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-1",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "53528a5aa1866fdbcd0ca09c6f340005e86e2c66a04e3f0c28bec32175318d71",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Staraptor, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Farigiraf, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Hatterene, L50, F|",
+            "|poke|p2|Swampert, L50, F|",
+            "|poke|p2|Golisopod, L50, M|",
+            "|poke|p2|Pelipper, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "53528a5aa1866fdbcd0ca09c6f340005e86e2c66a04e3f0c28bec32175318d71",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Staraptor, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Farigiraf, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Hatterene, L50, F|",
+            "|poke|p2|Swampert, L50, F|",
+            "|poke|p2|Golisopod, L50, M|",
+            "|poke|p2|Pelipper, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-1",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "12a644682edbc11b7e1f4da4b2728e7fbf827f2cf7903542c34effd947c49eb6",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Hatterene, L50, F|",
+            "|poke|p1|Swampert, L50, M|",
+            "|poke|p1|Golisopod, L50, M|",
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p2|Raichu, L50, F|",
+            "|poke|p2|Staraptor, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Farigiraf, L50, M|",
+            "|poke|p2|Heatran, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "12a644682edbc11b7e1f4da4b2728e7fbf827f2cf7903542c34effd947c49eb6",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Hatterene, L50, F|",
+            "|poke|p1|Swampert, L50, M|",
+            "|poke|p1|Golisopod, L50, M|",
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p2|Raichu, L50, F|",
+            "|poke|p2|Staraptor, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Farigiraf, L50, M|",
+            "|poke|p2|Heatran, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-1",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "9da53e339578f45e2d6e773c64e79ced1b375481ca937aa91d7e686302fcb5c4",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Staraptor, L50, F|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p1|Farigiraf, L50, M|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Hatterene, L50, F|",
+            "|poke|p2|Swampert, L50, F|",
+            "|poke|p2|Golisopod, L50, F|",
+            "|poke|p2|Pelipper, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "9da53e339578f45e2d6e773c64e79ced1b375481ca937aa91d7e686302fcb5c4",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Staraptor, L50, F|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Primarina, L50, M|",
+            "|poke|p1|Farigiraf, L50, M|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Hatterene, L50, F|",
+            "|poke|p2|Swampert, L50, F|",
+            "|poke|p2|Golisopod, L50, F|",
+            "|poke|p2|Pelipper, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-1",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "6301091ff3ab0d05646878b28c382986f250bb31dbd688fc5c89878cc2354feb",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Hatterene, L50, F|",
+            "|poke|p1|Swampert, L50, M|",
+            "|poke|p1|Golisopod, L50, F|",
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p2|Raichu, L50, M|",
+            "|poke|p2|Staraptor, L50, M|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Farigiraf, L50, F|",
+            "|poke|p2|Heatran, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "6301091ff3ab0d05646878b28c382986f250bb31dbd688fc5c89878cc2354feb",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Hatterene, L50, F|",
+            "|poke|p1|Swampert, L50, M|",
+            "|poke|p1|Golisopod, L50, F|",
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p2|Raichu, L50, M|",
+            "|poke|p2|Staraptor, L50, M|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Farigiraf, L50, F|",
+            "|poke|p2|Heatran, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-1",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "44d9a02af89c666e6becfe43897c489d937932de9a3306667cb75966cf397bb4",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Staraptor, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Farigiraf, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Hatterene, L50, F|",
+            "|poke|p2|Swampert, L50, F|",
+            "|poke|p2|Golisopod, L50, M|",
+            "|poke|p2|Pelipper, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "44d9a02af89c666e6becfe43897c489d937932de9a3306667cb75966cf397bb4",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Raichu, L50, M|",
+            "|poke|p1|Staraptor, L50, M|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Primarina, L50, F|",
+            "|poke|p1|Farigiraf, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Regidrago, L50|",
+            "|poke|p2|Indeedee-F, L50, F|",
+            "|poke|p2|Hatterene, L50, F|",
+            "|poke|p2|Swampert, L50, F|",
+            "|poke|p2|Golisopod, L50, M|",
+            "|poke|p2|Pelipper, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-1",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "3d3678f69a7446ec6f4951b7007f7b34a2b38d420b75bc27992a63de31d9d7e3",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Hatterene, L50, F|",
+            "|poke|p1|Swampert, L50, M|",
+            "|poke|p1|Golisopod, L50, M|",
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p2|Raichu, L50, F|",
+            "|poke|p2|Staraptor, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Farigiraf, L50, M|",
+            "|poke|p2|Heatran, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "3d3678f69a7446ec6f4951b7007f7b34a2b38d420b75bc27992a63de31d9d7e3",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Regidrago, L50|",
+            "|poke|p1|Indeedee-F, L50, F|",
+            "|poke|p1|Hatterene, L50, F|",
+            "|poke|p1|Swampert, L50, M|",
+            "|poke|p1|Golisopod, L50, M|",
+            "|poke|p1|Pelipper, L50, F|",
+            "|poke|p2|Raichu, L50, F|",
+            "|poke|p2|Staraptor, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Primarina, L50, F|",
+            "|poke|p2|Farigiraf, L50, M|",
+            "|poke|p2|Heatran, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-2",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "d7b0f66e7c33476207ada0eb45372d16bc1cdd82d0d03cfa4686fa92e4a9fed6",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Excadrill, L50, F|",
+            "|poke|p1|Tyranitar, L50, M|",
+            "|poke|p1|Salamence, L50, M|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Milotic, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Greninja, L50, M|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Scovillain, L50, F|",
+            "|poke|p2|Dragonite, L50, M|",
+            "|poke|p2|Ninetales-Alola, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "d7b0f66e7c33476207ada0eb45372d16bc1cdd82d0d03cfa4686fa92e4a9fed6",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Excadrill, L50, F|",
+            "|poke|p1|Tyranitar, L50, M|",
+            "|poke|p1|Salamence, L50, M|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Milotic, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Greninja, L50, M|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Scovillain, L50, F|",
+            "|poke|p2|Dragonite, L50, M|",
+            "|poke|p2|Ninetales-Alola, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-2",
+      "own_registration": 0,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "3b5a3ff8d51736ccb5a348bb9dc630ba4d3bf76f546a1d1e8e45503565ca6995",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Greninja, L50, M|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Scovillain, L50, M|",
+            "|poke|p1|Dragonite, L50, M|",
+            "|poke|p1|Ninetales-Alola, L50, F|",
+            "|poke|p2|Excadrill, L50, M|",
+            "|poke|p2|Tyranitar, L50, F|",
+            "|poke|p2|Salamence, L50, F|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Milotic, L50, M|",
+            "|poke|p2|Heatran, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "3b5a3ff8d51736ccb5a348bb9dc630ba4d3bf76f546a1d1e8e45503565ca6995",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Greninja, L50, M|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Scovillain, L50, M|",
+            "|poke|p1|Dragonite, L50, M|",
+            "|poke|p1|Ninetales-Alola, L50, F|",
+            "|poke|p2|Excadrill, L50, M|",
+            "|poke|p2|Tyranitar, L50, F|",
+            "|poke|p2|Salamence, L50, F|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Milotic, L50, M|",
+            "|poke|p2|Heatran, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-2",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "0b6af9a49e7fe28edfc2b3aec777d568fd3d0336275ab66f6dd41a14d673b4d1",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Excadrill, L50, F|",
+            "|poke|p1|Tyranitar, L50, F|",
+            "|poke|p1|Salamence, L50, M|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Milotic, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Greninja, L50, M|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Scovillain, L50, F|",
+            "|poke|p2|Dragonite, L50, M|",
+            "|poke|p2|Ninetales-Alola, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "0b6af9a49e7fe28edfc2b3aec777d568fd3d0336275ab66f6dd41a14d673b4d1",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Excadrill, L50, F|",
+            "|poke|p1|Tyranitar, L50, F|",
+            "|poke|p1|Salamence, L50, M|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Milotic, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Greninja, L50, M|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Scovillain, L50, F|",
+            "|poke|p2|Dragonite, L50, M|",
+            "|poke|p2|Ninetales-Alola, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-2",
+      "own_registration": 0,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "44172c61a22b4f51fc1f0ab2889c93335b6e4df5ddcbea6797f4d549bd109931",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Greninja, L50, M|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Scovillain, L50, M|",
+            "|poke|p1|Dragonite, L50, M|",
+            "|poke|p1|Ninetales-Alola, L50, F|",
+            "|poke|p2|Excadrill, L50, M|",
+            "|poke|p2|Tyranitar, L50, F|",
+            "|poke|p2|Salamence, L50, M|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Milotic, L50, M|",
+            "|poke|p2|Heatran, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "44172c61a22b4f51fc1f0ab2889c93335b6e4df5ddcbea6797f4d549bd109931",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Greninja, L50, M|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Scovillain, L50, M|",
+            "|poke|p1|Dragonite, L50, M|",
+            "|poke|p1|Ninetales-Alola, L50, F|",
+            "|poke|p2|Excadrill, L50, M|",
+            "|poke|p2|Tyranitar, L50, F|",
+            "|poke|p2|Salamence, L50, M|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Milotic, L50, M|",
+            "|poke|p2|Heatran, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-2",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "531a8b0e2921063dbb3a2c5708bc5f1ae8abf3c29a5538b78bd505e2b78d117a",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Excadrill, L50, F|",
+            "|poke|p1|Tyranitar, L50, M|",
+            "|poke|p1|Salamence, L50, M|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Milotic, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Greninja, L50, M|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Scovillain, L50, F|",
+            "|poke|p2|Dragonite, L50, M|",
+            "|poke|p2|Ninetales-Alola, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "531a8b0e2921063dbb3a2c5708bc5f1ae8abf3c29a5538b78bd505e2b78d117a",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Excadrill, L50, F|",
+            "|poke|p1|Tyranitar, L50, M|",
+            "|poke|p1|Salamence, L50, M|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Milotic, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Greninja, L50, M|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Scovillain, L50, F|",
+            "|poke|p2|Dragonite, L50, M|",
+            "|poke|p2|Ninetales-Alola, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-2",
+      "own_registration": 1,
+      "own_variant": 0,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "849cdfd5380456d9c853042067e7f6eadbea94cd9c288458eba0071f6a0f4490",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Greninja, L50, M|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Scovillain, L50, M|",
+            "|poke|p1|Dragonite, L50, M|",
+            "|poke|p1|Ninetales-Alola, L50, F|",
+            "|poke|p2|Excadrill, L50, M|",
+            "|poke|p2|Tyranitar, L50, F|",
+            "|poke|p2|Salamence, L50, F|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Milotic, L50, M|",
+            "|poke|p2|Heatran, L50, F|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "849cdfd5380456d9c853042067e7f6eadbea94cd9c288458eba0071f6a0f4490",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Greninja, L50, M|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Scovillain, L50, M|",
+            "|poke|p1|Dragonite, L50, M|",
+            "|poke|p1|Ninetales-Alola, L50, F|",
+            "|poke|p2|Excadrill, L50, M|",
+            "|poke|p2|Tyranitar, L50, F|",
+            "|poke|p2|Salamence, L50, F|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Milotic, L50, M|",
+            "|poke|p2|Heatran, L50, F|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-2",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 1,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "0ee05025362bda75c5ce076b4383e94707ea1da7c0cec78e72a5352804446476",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Excadrill, L50, F|",
+            "|poke|p1|Tyranitar, L50, F|",
+            "|poke|p1|Salamence, L50, M|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Milotic, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Greninja, L50, M|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Scovillain, L50, F|",
+            "|poke|p2|Dragonite, L50, M|",
+            "|poke|p2|Ninetales-Alola, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "0ee05025362bda75c5ce076b4383e94707ea1da7c0cec78e72a5352804446476",
+          "own_choice": "team 1256",
+          "public_species_gender": [
+            "|poke|p1|Excadrill, L50, F|",
+            "|poke|p1|Tyranitar, L50, F|",
+            "|poke|p1|Salamence, L50, M|",
+            "|poke|p1|Rillaboom, L50, M|",
+            "|poke|p1|Milotic, L50, F|",
+            "|poke|p1|Heatran, L50, M|",
+            "|poke|p2|Greninja, L50, M|",
+            "|poke|p2|Heatran, L50, F|",
+            "|poke|p2|Rillaboom, L50, M|",
+            "|poke|p2|Scovillain, L50, F|",
+            "|poke|p2|Dragonite, L50, M|",
+            "|poke|p2|Ninetales-Alola, L50, M|"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-2",
+      "own_registration": 1,
+      "own_variant": 1,
+      "own_seat": 0,
+      "status": "complete",
+      "views": [
+        {
+          "variant": 0,
+          "own_view": "c404e9d8b02c365c2a128b0d8cf6cfb7bb6568361529c2c25262f397b1825f91",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Greninja, L50, M|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Scovillain, L50, M|",
+            "|poke|p1|Dragonite, L50, M|",
+            "|poke|p1|Ninetales-Alola, L50, F|",
+            "|poke|p2|Excadrill, L50, M|",
+            "|poke|p2|Tyranitar, L50, F|",
+            "|poke|p2|Salamence, L50, M|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Milotic, L50, M|",
+            "|poke|p2|Heatran, L50, M|"
+          ]
+        },
+        {
+          "variant": 1,
+          "own_view": "c404e9d8b02c365c2a128b0d8cf6cfb7bb6568361529c2c25262f397b1825f91",
+          "own_choice": "team 1243",
+          "public_species_gender": [
+            "|poke|p1|Greninja, L50, M|",
+            "|poke|p1|Heatran, L50, F|",
+            "|poke|p1|Rillaboom, L50, F|",
+            "|poke|p1|Scovillain, L50, M|",
+            "|poke|p1|Dragonite, L50, M|",
+            "|poke|p1|Ninetales-Alola, L50, F|",
+            "|poke|p2|Excadrill, L50, M|",
+            "|poke|p2|Tyranitar, L50, F|",
+            "|poke|p2|Salamence, L50, M|",
+            "|poke|p2|Rillaboom, L50, F|",
+            "|poke|p2|Milotic, L50, M|",
+            "|poke|p2|Heatran, L50, M|"
+          ]
+        }
+      ]
+    }
+  ]
+}

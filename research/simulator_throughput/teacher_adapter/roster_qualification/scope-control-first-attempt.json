@@ -1,0 +1,13 @@
+{
+  "summary_sha256": "f2f00e30219ef5836de263b5177e9b644fb3d861ac5e7072d3ce1c79c31e4ce5",
+  "checks": {
+    "default_native": true,
+    "eligible_exact_ordered_pair_rust": true,
+    "wrong_group": true,
+    "cross_group_individual_qualified_teams": true,
+    "modified_exact_bytes_same_normalized_key": true,
+    "bad_evidence_sha_rejected": true
+  },
+  "passed": 6,
+  "total": 6
+}

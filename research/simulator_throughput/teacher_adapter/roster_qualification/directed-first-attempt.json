@@ -1,0 +1,1389 @@
+{
+  "manifest": "23ab7cfcae127bd878b9112c2cc02695ba66c8a8ba6f1ca10425d21d6100bdeb",
+  "rows": [
+    {
+      "order": 0,
+      "sealed_protect_revealed": false,
+      "status": "complete accepted update parity",
+      "opening": [
+        {
+          "turn": 0,
+          "view_hash": [
+            "aee63df80216ab1a9e60fdbbcee015638812000fb38b7a2e9934e2d1fd0b1d9a",
+            "f5a19b62ef6dff3f732917462ce724370f0164620da3b3b4b11f0ac3b63d3e40"
+          ],
+          "menu_sizes": [
+            360,
+            360
+          ],
+          "phase": [
+            "preview",
+            "preview"
+          ],
+          "authority_only": [
+            [],
+            []
+          ],
+          "own_offer_only": [
+            [],
+            []
+          ],
+          "initial": [
+            "team 2314",
+            "team 4312"
+          ],
+          "results": [
+            {
+              "final": [
+                "team 2314",
+                "team 4312"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "team 2314",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "team 4312",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            },
+            {
+              "final": [
+                "team 2314",
+                "team 4312"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "team 2314",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "team 4312",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            }
+          ],
+          "errors": [
+            null,
+            null
+          ],
+          "rerate": [
+            [],
+            []
+          ],
+          "calls": [
+            2,
+            2
+          ]
+        },
+        {
+          "turn": 1,
+          "view_hash": [
+            "94a2f0e5a6a5dcdff66cd3ed0c92c95b0bb5e3c7c512932e3f619393f55bbbf2",
+            "5d0161a796d934caebbf499803b2439a8eb6b340212ed710c461d8b0acf1c4c9"
+          ],
+          "menu_sizes": [
+            178,
+            78
+          ],
+          "phase": [
+            "move",
+            "move"
+          ],
+          "authority_only": [
+            [],
+            []
+          ],
+          "own_offer_only": [
+            [],
+            []
+          ],
+          "initial": [
+            "move 4, move 4",
+            "move 1, move 3"
+          ],
+          "results": [
+            {
+              "final": [
+                "move 4, move 4",
+                "move 1, move 3"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "move 4, move 4",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 1, move 3",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            },
+            {
+              "final": [
+                "move 4, move 4",
+                "move 1, move 3"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "move 4, move 4",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 1, move 3",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            }
+          ],
+          "errors": [
+            null,
+            null
+          ],
+          "rerate": [
+            [],
+            []
+          ],
+          "calls": [
+            4,
+            4
+          ]
+        }
+      ],
+      "pending_privacy": [
+        {
+          "other_raw_choice": "move 1, move 3",
+          "own_view_hash": "94a2f0e5a6a5dcdff66cd3ed0c92c95b0bb5e3c7c512932e3f619393f55bbbf2",
+          "own_choice_unchanged": true
+        },
+        {
+          "other_raw_choice": "move 2, move 3",
+          "own_view_hash": "94a2f0e5a6a5dcdff66cd3ed0c92c95b0bb5e3c7c512932e3f619393f55bbbf2",
+          "own_choice_unchanged": true
+        }
+      ],
+      "attempted_initially_visible": true,
+      "cap_control": {
+        "calls": 1,
+        "attempts": [
+          [
+            {
+              "seat": 0,
+              "cmd": "move 4, move 4",
+              "kind": "unavailable",
+              "update": {
+                "old_menu": 160,
+                "new_menu": 142,
+                "removed": 18,
+                "view_sha": "4992a466b49618b8eb195190d7e9fc38a867b5d6c788770b6221abff095647be"
+              }
+            }
+          ]
+        ],
+        "rejections": [
+          {
+            "seat": 0,
+            "cmd": "move 4, move 4",
+            "kind": "unavailable",
+            "update": {
+              "old_menu": 160,
+              "new_menu": 142,
+              "removed": 18,
+              "view_sha": "4992a466b49618b8eb195190d7e9fc38a867b5d6c788770b6221abff095647be"
+            }
+          }
+        ]
+      },
+      "update": {
+        "initial": [
+          "move 4, move 4",
+          "move 3, move 3"
+        ],
+        "results": [
+          {
+            "final": [
+              "move 4, move 1",
+              "move 3, move 3"
+            ],
+            "attempts": [
+              {
+                "seat": 0,
+                "cmd": "move 4, move 4",
+                "kind": "unavailable",
+                "update": {
+                  "old_menu": 160,
+                  "new_menu": 142,
+                  "removed": 18,
+                  "view_sha": "4992a466b49618b8eb195190d7e9fc38a867b5d6c788770b6221abff095647be"
+                }
+              },
+              {
+                "seat": 0,
+                "cmd": "move 4, move 1",
+                "kind": "accepted"
+              },
+              {
+                "seat": 1,
+                "cmd": "move 3, move 3",
+                "kind": "accepted"
+              }
+            ],
+            "calls": 3
+          },
+          {
+            "final": [
+              "move 4, move 1",
+              "move 3, move 3"
+            ],
+            "attempts": [
+              {
+                "seat": 0,
+                "cmd": "move 4, move 4",
+                "kind": "unavailable",
+                "update": {
+                  "old_menu": 160,
+                  "new_menu": 142,
+                  "removed": 18,
+                  "view_sha": "4992a466b49618b8eb195190d7e9fc38a867b5d6c788770b6221abff095647be"
+                }
+              },
+              {
+                "seat": 0,
+                "cmd": "move 4, move 1",
+                "kind": "accepted"
+              },
+              {
+                "seat": 1,
+                "cmd": "move 3, move 3",
+                "kind": "accepted"
+              }
+            ],
+            "calls": 3
+          }
+        ],
+        "errors": [
+          null,
+          null
+        ],
+        "rerate": [
+          [
+            {
+              "seat": 0,
+              "view": "4992a466b49618b8eb195190d7e9fc38a867b5d6c788770b6221abff095647be",
+              "menu": 142,
+              "choice": "move 4, move 1"
+            }
+          ],
+          [
+            {
+              "seat": 0,
+              "view": "4992a466b49618b8eb195190d7e9fc38a867b5d6c788770b6221abff095647be",
+              "menu": 142,
+              "choice": "move 4, move 1"
+            }
+          ]
+        ],
+        "calls": [
+          7,
+          7
+        ]
+      },
+      "parent_unchanged_on_cap": true
+    },
+    {
+      "order": 0,
+      "sealed_protect_revealed": true,
+      "status": "complete accepted update parity",
+      "opening": [
+        {
+          "turn": 0,
+          "view_hash": [
+            "aee63df80216ab1a9e60fdbbcee015638812000fb38b7a2e9934e2d1fd0b1d9a",
+            "f5a19b62ef6dff3f732917462ce724370f0164620da3b3b4b11f0ac3b63d3e40"
+          ],
+          "menu_sizes": [
+            360,
+            360
+          ],
+          "phase": [
+            "preview",
+            "preview"
+          ],
+          "authority_only": [
+            [],
+            []
+          ],
+          "own_offer_only": [
+            [],
+            []
+          ],
+          "initial": [
+            "team 2314",
+            "team 4312"
+          ],
+          "results": [
+            {
+              "final": [
+                "team 2314",
+                "team 4312"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "team 2314",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "team 4312",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            },
+            {
+              "final": [
+                "team 2314",
+                "team 4312"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "team 2314",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "team 4312",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            }
+          ],
+          "errors": [
+            null,
+            null
+          ],
+          "rerate": [
+            [],
+            []
+          ],
+          "calls": [
+            2,
+            2
+          ]
+        },
+        {
+          "turn": 1,
+          "view_hash": [
+            "94a2f0e5a6a5dcdff66cd3ed0c92c95b0bb5e3c7c512932e3f619393f55bbbf2",
+            "5d0161a796d934caebbf499803b2439a8eb6b340212ed710c461d8b0acf1c4c9"
+          ],
+          "menu_sizes": [
+            178,
+            78
+          ],
+          "phase": [
+            "move",
+            "move"
+          ],
+          "authority_only": [
+            [],
+            []
+          ],
+          "own_offer_only": [
+            [],
+            []
+          ],
+          "initial": [
+            "move 3, move 4",
+            "move 2, move 3"
+          ],
+          "results": [
+            {
+              "final": [
+                "move 3, move 4",
+                "move 2, move 3"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "move 3, move 4",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 2, move 3",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            },
+            {
+              "final": [
+                "move 3, move 4",
+                "move 2, move 3"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "move 3, move 4",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 2, move 3",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            }
+          ],
+          "errors": [
+            null,
+            null
+          ],
+          "rerate": [
+            [],
+            []
+          ],
+          "calls": [
+            4,
+            4
+          ]
+        },
+        {
+          "turn": 2,
+          "view_hash": [
+            "b04aa42698f52c80f127434ae3dd24ddc7a1a7ce9c10ef4b9c3cabbb01497132",
+            "0987838e3139f25ee0d8b421ad683b02ceedb223c9054373cf0d34c4dcf6f167"
+          ],
+          "menu_sizes": [
+            178,
+            78
+          ],
+          "phase": [
+            "move",
+            "move"
+          ],
+          "authority_only": [
+            [],
+            []
+          ],
+          "own_offer_only": [
+            [],
+            []
+          ],
+          "initial": [
+            "move 4, move 4",
+            "move 1, move 3"
+          ],
+          "results": [
+            {
+              "final": [
+                "move 4, move 4",
+                "move 1, move 3"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "move 4, move 4",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 1, move 3",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            },
+            {
+              "final": [
+                "move 4, move 4",
+                "move 1, move 3"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "move 4, move 4",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 1, move 3",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            }
+          ],
+          "errors": [
+            null,
+            null
+          ],
+          "rerate": [
+            [],
+            []
+          ],
+          "calls": [
+            6,
+            6
+          ]
+        }
+      ],
+      "pending_privacy": [
+        {
+          "other_raw_choice": "move 1, move 3",
+          "own_view_hash": "94a2f0e5a6a5dcdff66cd3ed0c92c95b0bb5e3c7c512932e3f619393f55bbbf2",
+          "own_choice_unchanged": true
+        },
+        {
+          "other_raw_choice": "move 2, move 3",
+          "own_view_hash": "94a2f0e5a6a5dcdff66cd3ed0c92c95b0bb5e3c7c512932e3f619393f55bbbf2",
+          "own_choice_unchanged": true
+        }
+      ],
+      "attempted_initially_visible": true,
+      "cap_control": {
+        "calls": 1,
+        "attempts": [
+          [
+            {
+              "seat": 0,
+              "cmd": "move 4, move 4",
+              "kind": "unavailable",
+              "update": {
+                "old_menu": 160,
+                "new_menu": 142,
+                "removed": 18,
+                "view_sha": "b2b9a7deda98cd1b0980255793459568577e40f0f184abdabb5630892c399d3f"
+              }
+            }
+          ]
+        ],
+        "rejections": [
+          {
+            "seat": 0,
+            "cmd": "move 4, move 4",
+            "kind": "unavailable",
+            "update": {
+              "old_menu": 160,
+              "new_menu": 142,
+              "removed": 18,
+              "view_sha": "b2b9a7deda98cd1b0980255793459568577e40f0f184abdabb5630892c399d3f"
+            }
+          }
+        ]
+      },
+      "update": {
+        "initial": [
+          "move 4, move 4",
+          "move 3, move 3"
+        ],
+        "results": [
+          {
+            "final": [
+              "move 4, move 1",
+              "move 3, move 3"
+            ],
+            "attempts": [
+              {
+                "seat": 0,
+                "cmd": "move 4, move 4",
+                "kind": "unavailable",
+                "update": {
+                  "old_menu": 160,
+                  "new_menu": 142,
+                  "removed": 18,
+                  "view_sha": "b2b9a7deda98cd1b0980255793459568577e40f0f184abdabb5630892c399d3f"
+                }
+              },
+              {
+                "seat": 0,
+                "cmd": "move 4, move 1",
+                "kind": "accepted"
+              },
+              {
+                "seat": 1,
+                "cmd": "move 3, move 3",
+                "kind": "accepted"
+              }
+            ],
+            "calls": 3
+          },
+          {
+            "final": [
+              "move 4, move 1",
+              "move 3, move 3"
+            ],
+            "attempts": [
+              {
+                "seat": 0,
+                "cmd": "move 4, move 4",
+                "kind": "unavailable",
+                "update": {
+                  "old_menu": 160,
+                  "new_menu": 142,
+                  "removed": 18,
+                  "view_sha": "b2b9a7deda98cd1b0980255793459568577e40f0f184abdabb5630892c399d3f"
+                }
+              },
+              {
+                "seat": 0,
+                "cmd": "move 4, move 1",
+                "kind": "accepted"
+              },
+              {
+                "seat": 1,
+                "cmd": "move 3, move 3",
+                "kind": "accepted"
+              }
+            ],
+            "calls": 3
+          }
+        ],
+        "errors": [
+          null,
+          null
+        ],
+        "rerate": [
+          [
+            {
+              "seat": 0,
+              "view": "b2b9a7deda98cd1b0980255793459568577e40f0f184abdabb5630892c399d3f",
+              "menu": 142,
+              "choice": "move 4, move 1"
+            }
+          ],
+          [
+            {
+              "seat": 0,
+              "view": "b2b9a7deda98cd1b0980255793459568577e40f0f184abdabb5630892c399d3f",
+              "menu": 142,
+              "choice": "move 4, move 1"
+            }
+          ]
+        ],
+        "calls": [
+          9,
+          9
+        ]
+      },
+      "parent_unchanged_on_cap": true
+    },
+    {
+      "order": 1,
+      "sealed_protect_revealed": false,
+      "status": "complete accepted update parity",
+      "opening": [
+        {
+          "turn": 0,
+          "view_hash": [
+            "34d3ccf84e34bfb12b8ae8ab01963a78ab2a156183d6bc092941a8b4d086de69",
+            "6d2cb5dfb0ff93d18de6465be7be360938fc8ecbc93fc74259bf055e66f8eeff"
+          ],
+          "menu_sizes": [
+            360,
+            360
+          ],
+          "phase": [
+            "preview",
+            "preview"
+          ],
+          "authority_only": [
+            [],
+            []
+          ],
+          "own_offer_only": [
+            [],
+            []
+          ],
+          "initial": [
+            "team 4312",
+            "team 2314"
+          ],
+          "results": [
+            {
+              "final": [
+                "team 4312",
+                "team 2314"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "team 4312",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "team 2314",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            },
+            {
+              "final": [
+                "team 4312",
+                "team 2314"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "team 4312",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "team 2314",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            }
+          ],
+          "errors": [
+            null,
+            null
+          ],
+          "rerate": [
+            [],
+            []
+          ],
+          "calls": [
+            2,
+            2
+          ]
+        },
+        {
+          "turn": 1,
+          "view_hash": [
+            "93f2d0c9581ef0167a524b1a8fc0596a53bb2420b02790fa205fc13827721786",
+            "b1675e42d2f8edbcf09b9c98a2e6080f470c4158ef281a9a83c3e36ddd6ffdbb"
+          ],
+          "menu_sizes": [
+            78,
+            178
+          ],
+          "phase": [
+            "move",
+            "move"
+          ],
+          "authority_only": [
+            [],
+            []
+          ],
+          "own_offer_only": [
+            [],
+            []
+          ],
+          "initial": [
+            "move 1, move 3",
+            "move 4, move 4"
+          ],
+          "results": [
+            {
+              "final": [
+                "move 1, move 3",
+                "move 4, move 4"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "move 1, move 3",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 4, move 4",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            },
+            {
+              "final": [
+                "move 1, move 3",
+                "move 4, move 4"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "move 1, move 3",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 4, move 4",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            }
+          ],
+          "errors": [
+            null,
+            null
+          ],
+          "rerate": [
+            [],
+            []
+          ],
+          "calls": [
+            4,
+            4
+          ]
+        }
+      ],
+      "pending_privacy": [
+        {
+          "other_raw_choice": "move 1, move 3",
+          "own_view_hash": "b1675e42d2f8edbcf09b9c98a2e6080f470c4158ef281a9a83c3e36ddd6ffdbb",
+          "own_choice_unchanged": true
+        },
+        {
+          "other_raw_choice": "move 2, move 3",
+          "own_view_hash": "b1675e42d2f8edbcf09b9c98a2e6080f470c4158ef281a9a83c3e36ddd6ffdbb",
+          "own_choice_unchanged": true
+        }
+      ],
+      "attempted_initially_visible": true,
+      "cap_control": {
+        "calls": 2,
+        "attempts": [
+          [
+            {
+              "seat": 0,
+              "cmd": "move 3, move 3",
+              "kind": "accepted"
+            },
+            {
+              "seat": 1,
+              "cmd": "move 4, move 4",
+              "kind": "unavailable",
+              "update": {
+                "old_menu": 160,
+                "new_menu": 142,
+                "removed": 18,
+                "view_sha": "1d85ba2a73aa460738fa1f8c7d27ab2e7a642560acb20f64108bbe95be4a4871"
+              }
+            }
+          ]
+        ],
+        "rejections": [
+          {
+            "seat": 1,
+            "cmd": "move 4, move 4",
+            "kind": "unavailable",
+            "update": {
+              "old_menu": 160,
+              "new_menu": 142,
+              "removed": 18,
+              "view_sha": "1d85ba2a73aa460738fa1f8c7d27ab2e7a642560acb20f64108bbe95be4a4871"
+            }
+          }
+        ]
+      },
+      "update": {
+        "initial": [
+          "move 3, move 3",
+          "move 4, move 4"
+        ],
+        "results": [
+          {
+            "final": [
+              "move 3, move 3",
+              "move 4, move 1"
+            ],
+            "attempts": [
+              {
+                "seat": 0,
+                "cmd": "move 3, move 3",
+                "kind": "accepted"
+              },
+              {
+                "seat": 1,
+                "cmd": "move 4, move 4",
+                "kind": "unavailable",
+                "update": {
+                  "old_menu": 160,
+                  "new_menu": 142,
+                  "removed": 18,
+                  "view_sha": "1d85ba2a73aa460738fa1f8c7d27ab2e7a642560acb20f64108bbe95be4a4871"
+                }
+              },
+              {
+                "seat": 1,
+                "cmd": "move 4, move 1",
+                "kind": "accepted"
+              }
+            ],
+            "calls": 3
+          },
+          {
+            "final": [
+              "move 3, move 3",
+              "move 4, move 1"
+            ],
+            "attempts": [
+              {
+                "seat": 0,
+                "cmd": "move 3, move 3",
+                "kind": "accepted"
+              },
+              {
+                "seat": 1,
+                "cmd": "move 4, move 4",
+                "kind": "unavailable",
+                "update": {
+                  "old_menu": 160,
+                  "new_menu": 142,
+                  "removed": 18,
+                  "view_sha": "1d85ba2a73aa460738fa1f8c7d27ab2e7a642560acb20f64108bbe95be4a4871"
+                }
+              },
+              {
+                "seat": 1,
+                "cmd": "move 4, move 1",
+                "kind": "accepted"
+              }
+            ],
+            "calls": 3
+          }
+        ],
+        "errors": [
+          null,
+          null
+        ],
+        "rerate": [
+          [
+            {
+              "seat": 1,
+              "view": "1d85ba2a73aa460738fa1f8c7d27ab2e7a642560acb20f64108bbe95be4a4871",
+              "menu": 142,
+              "choice": "move 4, move 1"
+            }
+          ],
+          [
+            {
+              "seat": 1,
+              "view": "1d85ba2a73aa460738fa1f8c7d27ab2e7a642560acb20f64108bbe95be4a4871",
+              "menu": 142,
+              "choice": "move 4, move 1"
+            }
+          ]
+        ],
+        "calls": [
+          7,
+          7
+        ]
+      },
+      "parent_unchanged_on_cap": true
+    },
+    {
+      "order": 1,
+      "sealed_protect_revealed": true,
+      "status": "complete accepted update parity",
+      "opening": [
+        {
+          "turn": 0,
+          "view_hash": [
+            "34d3ccf84e34bfb12b8ae8ab01963a78ab2a156183d6bc092941a8b4d086de69",
+            "6d2cb5dfb0ff93d18de6465be7be360938fc8ecbc93fc74259bf055e66f8eeff"
+          ],
+          "menu_sizes": [
+            360,
+            360
+          ],
+          "phase": [
+            "preview",
+            "preview"
+          ],
+          "authority_only": [
+            [],
+            []
+          ],
+          "own_offer_only": [
+            [],
+            []
+          ],
+          "initial": [
+            "team 4312",
+            "team 2314"
+          ],
+          "results": [
+            {
+              "final": [
+                "team 4312",
+                "team 2314"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "team 4312",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "team 2314",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            },
+            {
+              "final": [
+                "team 4312",
+                "team 2314"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "team 4312",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "team 2314",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            }
+          ],
+          "errors": [
+            null,
+            null
+          ],
+          "rerate": [
+            [],
+            []
+          ],
+          "calls": [
+            2,
+            2
+          ]
+        },
+        {
+          "turn": 1,
+          "view_hash": [
+            "93f2d0c9581ef0167a524b1a8fc0596a53bb2420b02790fa205fc13827721786",
+            "b1675e42d2f8edbcf09b9c98a2e6080f470c4158ef281a9a83c3e36ddd6ffdbb"
+          ],
+          "menu_sizes": [
+            78,
+            178
+          ],
+          "phase": [
+            "move",
+            "move"
+          ],
+          "authority_only": [
+            [],
+            []
+          ],
+          "own_offer_only": [
+            [],
+            []
+          ],
+          "initial": [
+            "move 2, move 3",
+            "move 3, move 4"
+          ],
+          "results": [
+            {
+              "final": [
+                "move 2, move 3",
+                "move 3, move 4"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "move 2, move 3",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 3, move 4",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            },
+            {
+              "final": [
+                "move 2, move 3",
+                "move 3, move 4"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "move 2, move 3",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 3, move 4",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            }
+          ],
+          "errors": [
+            null,
+            null
+          ],
+          "rerate": [
+            [],
+            []
+          ],
+          "calls": [
+            4,
+            4
+          ]
+        },
+        {
+          "turn": 2,
+          "view_hash": [
+            "6a6a8207a7073bad4be643d440c6151848382095aecc3a45cd8c6272d2625292",
+            "7825fa28a0d2fd551b23bde9c22f761dfddedff34c71e68793da25837673f02a"
+          ],
+          "menu_sizes": [
+            78,
+            178
+          ],
+          "phase": [
+            "move",
+            "move"
+          ],
+          "authority_only": [
+            [],
+            []
+          ],
+          "own_offer_only": [
+            [],
+            []
+          ],
+          "initial": [
+            "move 1, move 3",
+            "move 4, move 4"
+          ],
+          "results": [
+            {
+              "final": [
+                "move 1, move 3",
+                "move 4, move 4"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "move 1, move 3",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 4, move 4",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            },
+            {
+              "final": [
+                "move 1, move 3",
+                "move 4, move 4"
+              ],
+              "attempts": [
+                {
+                  "seat": 0,
+                  "cmd": "move 1, move 3",
+                  "kind": "accepted"
+                },
+                {
+                  "seat": 1,
+                  "cmd": "move 4, move 4",
+                  "kind": "accepted"
+                }
+              ],
+              "calls": 2
+            }
+          ],
+          "errors": [
+            null,
+            null
+          ],
+          "rerate": [
+            [],
+            []
+          ],
+          "calls": [
+            6,
+            6
+          ]
+        }
+      ],
+      "pending_privacy": [
+        {
+          "other_raw_choice": "move 1, move 3",
+          "own_view_hash": "b1675e42d2f8edbcf09b9c98a2e6080f470c4158ef281a9a83c3e36ddd6ffdbb",
+          "own_choice_unchanged": true
+        },
+        {
+          "other_raw_choice": "move 2, move 3",
+          "own_view_hash": "b1675e42d2f8edbcf09b9c98a2e6080f470c4158ef281a9a83c3e36ddd6ffdbb",
+          "own_choice_unchanged": true
+        }
+      ],
+      "attempted_initially_visible": true,
+      "cap_control": {
+        "calls": 2,
+        "attempts": [
+          [
+            {
+              "seat": 0,
+              "cmd": "move 3, move 3",
+              "kind": "accepted"
+            },
+            {
+              "seat": 1,
+              "cmd": "move 4, move 4",
+              "kind": "unavailable",
+              "update": {
+                "old_menu": 160,
+                "new_menu": 142,
+                "removed": 18,
+                "view_sha": "9d37456499647522a9cbdc8de80e56f3ea59e0fdb832fd65cc0d4ecf27edda72"
+              }
+            }
+          ]
+        ],
+        "rejections": [
+          {
+            "seat": 1,
+            "cmd": "move 4, move 4",
+            "kind": "unavailable",
+            "update": {
+              "old_menu": 160,
+              "new_menu": 142,
+              "removed": 18,
+              "view_sha": "9d37456499647522a9cbdc8de80e56f3ea59e0fdb832fd65cc0d4ecf27edda72"
+            }
+          }
+        ]
+      },
+      "update": {
+        "initial": [
+          "move 3, move 3",
+          "move 4, move 4"
+        ],
+        "results": [
+          {
+            "final": [
+              "move 3, move 3",
+              "move 4, move 1"
+            ],
+            "attempts": [
+              {
+                "seat": 0,
+                "cmd": "move 3, move 3",
+                "kind": "accepted"
+              },
+              {
+                "seat": 1,
+                "cmd": "move 4, move 4",
+                "kind": "unavailable",
+                "update": {
+                  "old_menu": 160,
+                  "new_menu": 142,
+                  "removed": 18,
+                  "view_sha": "9d37456499647522a9cbdc8de80e56f3ea59e0fdb832fd65cc0d4ecf27edda72"
+                }
+              },
+              {
+                "seat": 1,
+                "cmd": "move 4, move 1",
+                "kind": "accepted"
+              }
+            ],
+            "calls": 3
+          },
+          {
+            "final": [
+              "move 3, move 3",
+              "move 4, move 1"
+            ],
+            "attempts": [
+              {
+                "seat": 0,
+                "cmd": "move 3, move 3",
+                "kind": "accepted"
+              },
+              {
+                "seat": 1,
+                "cmd": "move 4, move 4",
+                "kind": "unavailable",
+                "update": {
+                  "old_menu": 160,
+                  "new_menu": 142,
+                  "removed": 18,
+                  "view_sha": "9d37456499647522a9cbdc8de80e56f3ea59e0fdb832fd65cc0d4ecf27edda72"
+                }
+              },
+              {
+                "seat": 1,
+                "cmd": "move 4, move 1",
+                "kind": "accepted"
+              }
+            ],
+            "calls": 3
+          }
+        ],
+        "errors": [
+          null,
+          null
+        ],
+        "rerate": [
+          [
+            {
+              "seat": 1,
+              "view": "9d37456499647522a9cbdc8de80e56f3ea59e0fdb832fd65cc0d4ecf27edda72",
+              "menu": 142,
+              "choice": "move 4, move 1"
+            }
+          ],
+          [
+            {
+              "seat": 1,
+              "view": "9d37456499647522a9cbdc8de80e56f3ea59e0fdb832fd65cc0d4ecf27edda72",
+              "menu": 142,
+              "choice": "move 4, move 1"
+            }
+          ]
+        ],
+        "calls": [
+          9,
+          9
+        ]
+      },
+      "parent_unchanged_on_cap": true
+    }
+  ]
+}

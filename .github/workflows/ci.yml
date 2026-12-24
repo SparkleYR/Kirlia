@@ -75,6 +75,10 @@ jobs:
           python -m unittest discover -s research/meta_public_bo3 -p test_collect.py
       - name: Verify admissible preview pruning bounds
         run: node --test research/preview_breadth/admissible.test.cjs
+      - name: Verify expanded offline teacher parity archive
+        run: python research/simulator_throughput/teacher_adapter/roster_qualification/verify_archive.py
+      - name: Verify complete offline information-state teacher gate
+        run: node --test research/comparative_architecture/offline_teacher_gate.test.cjs
       - name: Verify nonanticipative policy toy controls
         run: node --test research/comparative_architecture/belief_contingency.test.cjs
       - name: Verify public trajectory parser and pinned prior audit

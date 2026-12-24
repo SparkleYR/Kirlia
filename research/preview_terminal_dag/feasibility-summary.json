@@ -1,0 +1,57 @@
+{
+  "3000": {
+    "n": 8,
+    "complete": 4,
+    "changes": 0,
+    "sentinelCells": 44,
+    "expansionCells": 4,
+    "visitedIdentities": 26,
+    "allSupportedIdentities": 120,
+    "full15": 0,
+    "runs": 206,
+    "native": 3486,
+    "maxNative": 480,
+    "dagVisits": 3071,
+    "dagRepeated": 87,
+    "dagConflicts": 0,
+    "firstMedianMs": 9.241518499999984,
+    "firstP95Ms": 59.948639000000185,
+    "finalMedianMs": 1853.8429899999992,
+    "finalP95Ms": 2863.457912,
+    "overDeadline": 0,
+    "parentTimeout": 0,
+    "reasons": {
+      "soft clock": 1,
+      "all sentinel alternatives impossible": 3,
+      "native cap": 3,
+      "expansion identity harm": 1
+    }
+  },
+  "18000": {
+    "n": 8,
+    "complete": 8,
+    "changes": 1,
+    "sentinelCells": 48,
+    "expansionCells": 28,
+    "visitedIdentities": 52,
+    "allSupportedIdentities": 120,
+    "full15": 1,
+    "runs": 265,
+    "native": 4490,
+    "maxNative": 826,
+    "dagVisits": 3960,
+    "dagRepeated": 87,
+    "dagConflicts": 0,
+    "firstMedianMs": 6.166556000000128,
+    "firstP95Ms": 9.583708000000115,
+    "finalMedianMs": 2059.246107,
+    "finalP95Ms": 3205.5274910000007,
+    "overDeadline": 0,
+    "parentTimeout": 0,
+    "reasons": {
+      "expansion identity harm": 3,
+      "all sentinel alternatives impossible": 4,
+      "conditional complete terminal identity gate": 1
+    }
+  }
+}

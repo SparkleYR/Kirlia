@@ -1,0 +1,2878 @@
+{
+  "schema": "directed-info-reveal-exact-key-occupancy-v1",
+  "protocolSha": "903a5cf6e3b996ca85b6e32e9ff6e5c0b2a4d48b53c31c52a8b031f0223d7865",
+  "locked": {
+    "actor": "3bf59e6bbdc9ceb03c730b85e5a6b1afb0e25d63d38278876f28f65ab069d4e9",
+    "grammar": "04cc3ac20adfb2c86ac203902383d01916b4ca5370641e1a2ae0b1d73b8f9bb3",
+    "independent": "b1ab1339d3934e83c21964fb9d244667f357e16005a46337d0fdef6aef1121ae"
+  },
+  "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "gateOnly": false,
+  "blocks": [
+    {
+      "seed": 41077,
+      "seat": 0,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "dbb7d60ec3593ee4d557f5c3ec96e5d07e0bf6c2a19572c2fc68161280c70dbf",
+        "dbb7d60ec3593ee4d557f5c3ec96e5d07e0bf6c2a19572c2fc68161280c70dbf",
+        "dbb7d60ec3593ee4d557f5c3ec96e5d07e0bf6c2a19572c2fc68161280c70dbf"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 41077,
+        "seat": 0,
+        "rootHash": "dbb7d60ec3593ee4d557f5c3ec96e5d07e0bf6c2a19572c2fc68161280c70dbf",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|35da096eaa37c0bbdffaf76b845f4fd9f0b7e695adeeef747e67c1bc0c29c9cb",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 763.7934560000003,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|58ac9bed1deeeeebf21d653b9b0533557f13ffe20ef5cbbdcda05b493408644c",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 446.6022780000003,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|b48fee3965f6114b3aded752952dc72fe3a4cf28b2b704295fc4b4d267d72f3e",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 372.50214600000027,
+            "nativeCalls": 42
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "61372632276dead886d06a8c905ffb8234b8f219c95af0cab59675284527e98a",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "7b0b393f6b4d73dd2e821b69443a30c365a3d66861e63b33e035e008352df89d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "fe7b1711fba97c2f7cc2f8d2a632da914ace52ff2ce442275c64a0edada65a27",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "fa5acb067e018d4ec6a4c5f5752bdc70a91393ccddf25d0bfe7855d29d39ecbb",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "ee8f388732709cc3f7bad5af8947a4a4e46944d494a32efedf8f08128b8118d6",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "027f8cbe97ba8592820b02ac9c58feb58d90539f29ed035bd631cdf6d63b4b52",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "2f8796db20c6dc8547c885b70c158d17796851e14fcf2a338a09e504b305299b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "a61d1d55c90d3788c0e7980fb31f2448dbbd6427c8cd9a046a73f7fac1bd99c1",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "87b6b9e424bea2c609f3b6b377e68df4773002ce1190ed1e95c88617427a17d9",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "b65752ca9314f5f0e04055c4f00e1968b1b10076f5f57eb41ee1fa75843a45a2",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "4344d6a1811d071079ee3bc1a58b3f570c116f59527da1cf9a0bfec2af4673a6",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "0176bfabe946a7d842beaa9684c95e78c65802a4bacb14c3a8a343f74fcf890a",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "67313e5753fa237c743f628972aff50244d70688dd35146e9a7d76752b6f4f17",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "875601655f9670c241bd4f84ac19ac0cc92096cf55ff8a13f74acd7ff8d2df9b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "a4d407cfa54edb807616a0ee5e01998ade20ffb8b8db246887d3180bfbcfa7e4",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "7f3e1a0587dd1e089c3219ca59dd7129577da7b360b7acb7da8add007576989e",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "3115d797111e108da8c2a5a5a4cad3d5331e1e80eed3aa9303e423a4368f3797",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reuseDiagnostic": {
+          "mode": "T1-only identical first-attempt input reproduction; not T2 scoring",
+          "totalIndependentRequestsIfEveryT2CellReranked": 18,
+          "uniqueIndependentPublicOwnKeys": 18,
+          "exactDuplicateRequestSavings": 0,
+          "alreadyComputedAtRoot": 0,
+          "rootExactKeys": [
+            "independent|35da096eaa37c0bbdffaf76b845f4fd9f0b7e695adeeef747e67c1bc0c29c9cb",
+            "independent|58ac9bed1deeeeebf21d653b9b0533557f13ffe20ef5cbbdcda05b493408644c",
+            "independent|b48fee3965f6114b3aded752952dc72fe3a4cf28b2b704295fc4b4d267d72f3e"
+          ],
+          "groups": [
+            {
+              "publicKey": "61372632276dead886d06a8c905ffb8234b8f219c95af0cab59675284527e98a",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|c71ba00585f42eda4114c0ea136118364743e3bd4e7c578ce18cb0d8da8a03ed"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "7b0b393f6b4d73dd2e821b69443a30c365a3d66861e63b33e035e008352df89d",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|cf1210e25619c8d89d30bfa0b66a6d19a6c8f95af9804494358f60114c306a3c"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "fe7b1711fba97c2f7cc2f8d2a632da914ace52ff2ce442275c64a0edada65a27",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|9bd7d44d2fd8611c51b007cc9c491bd4d38724a1fe3bee1791dc77ff02a2f9e0"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "fa5acb067e018d4ec6a4c5f5752bdc70a91393ccddf25d0bfe7855d29d39ecbb",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|e84e4619638653d664fa5b30a34e228e293ad58a330fe62ff1a709ad8375729c"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "ee8f388732709cc3f7bad5af8947a4a4e46944d494a32efedf8f08128b8118d6",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|1cf44cea085711143d186434470c566a08781fd4a7f5be787eb54f4319835ad1"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "027f8cbe97ba8592820b02ac9c58feb58d90539f29ed035bd631cdf6d63b4b52",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|fc9229596336581b10f9cc76e55df25721ee38cf37f0a4c7f8d1cedca1451abd"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "2f8796db20c6dc8547c885b70c158d17796851e14fcf2a338a09e504b305299b",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|e52a4685f5dec5854d65657d2620b75a8fb1038b653d5f9df5a5582514de6a69"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "a61d1d55c90d3788c0e7980fb31f2448dbbd6427c8cd9a046a73f7fac1bd99c1",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|38c7f103451afe2f70092cbb029bb4c49ae1a0d59f21d7d39fb3e5a3fda9d29f"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "87b6b9e424bea2c609f3b6b377e68df4773002ce1190ed1e95c88617427a17d9",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|21c2570e51bd47f586dfe2cd0548d5fe0902ead90bca48e4d4c9cec6337419fa"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "b65752ca9314f5f0e04055c4f00e1968b1b10076f5f57eb41ee1fa75843a45a2",
+              "knownWorldReplyCells": 2,
+              "independentKeys": [
+                "independent|006d3f72bbb732a3c4ae17e5621bbc45723401f3b8231ac7d156eb67dba3d189",
+                "independent|2ec3bdddbe630b0966f780b92a0be2fd81c9bb4ee02be9deeb57064f2df0dbc3"
+              ],
+              "uniqueIndependentKeys": 2
+            },
+            {
+              "publicKey": "4344d6a1811d071079ee3bc1a58b3f570c116f59527da1cf9a0bfec2af4673a6",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|93a2dbb00d03eb440acb931a7b369ab69f2763771da840e2ca5623f9719be69c"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "0176bfabe946a7d842beaa9684c95e78c65802a4bacb14c3a8a343f74fcf890a",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|0f8a9ac1d81da52d36ead7d733a02c353cbdb5b08bd762c585a1ec298590ad6a"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "67313e5753fa237c743f628972aff50244d70688dd35146e9a7d76752b6f4f17",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|555e306d34eab269510bf4e4832fe0b3e259d3c822516e269b696e62b4cef456"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "875601655f9670c241bd4f84ac19ac0cc92096cf55ff8a13f74acd7ff8d2df9b",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|07c20f02d0b456283af834eced0cf086ea21fc43cb374597ee77bb9363df359c"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "a4d407cfa54edb807616a0ee5e01998ade20ffb8b8db246887d3180bfbcfa7e4",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|9469d14df30ddd2f327188fa83891f0e4602cfb5daf41ad99bf2ba282c99a459"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "7f3e1a0587dd1e089c3219ca59dd7129577da7b360b7acb7da8add007576989e",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|df291cc3b20d51c33c1798428345acf9b70e24231864cd78710f4e7f77876eaa"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "3115d797111e108da8c2a5a5a4cad3d5331e1e80eed3aa9303e423a4368f3797",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|65521129ecf5e76e6db2f8a40a3503e8aa99b2fdae571d604d52a87680117837"
+              ],
+              "uniqueIndependentKeys": 1
+            }
+          ],
+          "lazyNodeMaxUnique": 2,
+          "t2NativeEdgesIfFullyEnumerated": 144
+        },
+        "reason": "T1-only structural replay/key occupancy; T2 deliberately not attempted",
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 0,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 187,
+          "cpuMs": 2168.245,
+          "wallMs": 2228.8328109999998,
+          "firstMs": 203.09038500000042,
+          "lastStage": "T1-only exact opponent-key reuse audit"
+        }
+      }
+    },
+    {
+      "seed": 41077,
+      "seat": 1,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "92e8fe62ffa85fe9b3cca24b0301c6a7f0dae4e20f6ee9bab5c434ffce097e8b",
+        "92e8fe62ffa85fe9b3cca24b0301c6a7f0dae4e20f6ee9bab5c434ffce097e8b",
+        "92e8fe62ffa85fe9b3cca24b0301c6a7f0dae4e20f6ee9bab5c434ffce097e8b"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 41077,
+        "seat": 1,
+        "rootHash": "92e8fe62ffa85fe9b3cca24b0301c6a7f0dae4e20f6ee9bab5c434ffce097e8b",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|9d0888e22c08241be803f9c4e1e7e7308aff3bedba1cdd5a0e2c2e61ab81f0c9",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 432.9411379999992,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|fb4b3a5612fcc5115a60741d22078a86bfe8580f3e80eeb668af33bf76fe32ca",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 700.0805529999998,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|41c170abaa4b4fafef4116306895de3bbf105aff694d9ccc89fb03c593419e1c",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 448.95066399999996,
+            "nativeCalls": 42
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "93b3278444eff6e5e8b02a8ee6a4daf29b65c59d40a0193c402c9ba5a7732850",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "8fd0dca81616ab84b0b581fd84830af8694326fa9e754e19746ce741bbea81cf",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "a3d8625db0b0de0be9dadd72cdd9cdaafc4ceabdb9b2de2d22a93f5c1988240f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "0860324fbf312986413619b99f55a2ae213dfafbafa59521af351318c2e4a9bc",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "1a4f04c6593300ce6153efddc24fa7fc38b12a6494d03fe940bcae0f47d4e803",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "c344f083eec9746153de3a257604d53d5f831d0fc7ffbdd18146d7b877a07862",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "538c6f561c19305382d6e6cf02aa59abe8f6f0e908fa40e63b71f092f85a6a21",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "4deff714f26148bd169eb732054c6ac72314b52c73d96a089665da8dd25b8d84",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "37e177fe1893783f6a2de0a4653cb5c9607c967bc3f0d0c4601a84f1903d6c07",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "e5cca36a98bdcd9c910b6e0fea3f7ee902bd5d6eb4965f0b849831c6cc22b3b6",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "368aa665aa589bdb7e4ff5db6c2829d3562f37657a5a8df2e30650e60b0035fd",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "43eee6119a5aaf1c82e21c1a11778eea9043a29c11e1790f4bbbccd16cd77970",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "aab78ba88bd3c7a2fda4b31a37fb9dffb655ded6270d2699f308d433017fdf9d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "68874c3f34525a8221d33c0975be9d21e3b05dc44e225638e4a102cf360af5de",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "76a3eed5ea3f5f91364f87a47e3c7046cb7782acb959c1490fd3c0b6a6f2a094",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "f8678548bcb712470e5ae1b425c9406a97e82ac9f7a225786b76e34788dd26ae",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "0ecb9ae8ee7bdaa2e39fc0c5ee1ab83d6d56021e1950f3e3ab9eafb1dd0689f0",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reuseDiagnostic": {
+          "mode": "T1-only identical first-attempt input reproduction; not T2 scoring",
+          "totalIndependentRequestsIfEveryT2CellReranked": 18,
+          "uniqueIndependentPublicOwnKeys": 18,
+          "exactDuplicateRequestSavings": 0,
+          "alreadyComputedAtRoot": 0,
+          "rootExactKeys": [
+            "independent|9d0888e22c08241be803f9c4e1e7e7308aff3bedba1cdd5a0e2c2e61ab81f0c9",
+            "independent|fb4b3a5612fcc5115a60741d22078a86bfe8580f3e80eeb668af33bf76fe32ca",
+            "independent|41c170abaa4b4fafef4116306895de3bbf105aff694d9ccc89fb03c593419e1c"
+          ],
+          "groups": [
+            {
+              "publicKey": "93b3278444eff6e5e8b02a8ee6a4daf29b65c59d40a0193c402c9ba5a7732850",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|d34649053b61cf765174ea20aaae17981bc3d50e0759d26d55ccd727624e4156"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "8fd0dca81616ab84b0b581fd84830af8694326fa9e754e19746ce741bbea81cf",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|83a3f5a0508d54ec8f98d68d76480bc6695e8e9ed47b55f7d3b572046191602b"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "a3d8625db0b0de0be9dadd72cdd9cdaafc4ceabdb9b2de2d22a93f5c1988240f",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|7d4ae1f6d3df129b0d157bfd48d1c5a77072d7943845f20f41b815c2c21a2608"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "0860324fbf312986413619b99f55a2ae213dfafbafa59521af351318c2e4a9bc",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|fe498c754bb7c1f2dcdf4601f7670425084869391826a0f39250e950e92fcacc"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "1a4f04c6593300ce6153efddc24fa7fc38b12a6494d03fe940bcae0f47d4e803",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|8ab757319300e1ce8dc65d57ba56235b935752c378de408477be603422c478de"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "c344f083eec9746153de3a257604d53d5f831d0fc7ffbdd18146d7b877a07862",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|507ffbcd0048e4c1b6387be32690ceec30764aabb47a810561576d281a72b8e4"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "538c6f561c19305382d6e6cf02aa59abe8f6f0e908fa40e63b71f092f85a6a21",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|f7af87aa0ba85bade140a7b3a08ea2f9ab9bea3fd4b096bd50ba0bd177d14140"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "4deff714f26148bd169eb732054c6ac72314b52c73d96a089665da8dd25b8d84",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|a8c3605b5ac0b442cb892bee34c42b6365cfe93e9f6f73bf0f099e91a47e5f5a"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "37e177fe1893783f6a2de0a4653cb5c9607c967bc3f0d0c4601a84f1903d6c07",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|fbbe3e4aa9bd4f766f7185688e50445acda14dc2b051f5523c21da869b1ff88e"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "e5cca36a98bdcd9c910b6e0fea3f7ee902bd5d6eb4965f0b849831c6cc22b3b6",
+              "knownWorldReplyCells": 2,
+              "independentKeys": [
+                "independent|3e1a9e0fa00101fb2c3ad3c9e5a3295868b293cb03f0d600b6d8823bb65ad58d",
+                "independent|c1b2eeb6554fd5dc7d55da76979abeec24ceb222be4b4d425dae42a2ec753438"
+              ],
+              "uniqueIndependentKeys": 2
+            },
+            {
+              "publicKey": "368aa665aa589bdb7e4ff5db6c2829d3562f37657a5a8df2e30650e60b0035fd",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|553eb76e839a5e1f421a0e4e4f540305a46f2685c82cc2a030bea8cfecb04ebc"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "43eee6119a5aaf1c82e21c1a11778eea9043a29c11e1790f4bbbccd16cd77970",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|64833bce92a93de58f94d4d65a0ba0188c4a40610e0e159c05b918b2113f8de2"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "aab78ba88bd3c7a2fda4b31a37fb9dffb655ded6270d2699f308d433017fdf9d",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|81645650ca4002fafac1bfd09ee1f421b4f326d85901b2b87351e005ba4ae338"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "68874c3f34525a8221d33c0975be9d21e3b05dc44e225638e4a102cf360af5de",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|2a5a94436affcce485bf59e467add4d15b6e4d69b152537505fa229fe80bf6fa"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "76a3eed5ea3f5f91364f87a47e3c7046cb7782acb959c1490fd3c0b6a6f2a094",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|6a62488136775e02f699ed8f27f9fe63cc3b71cf8b1ed8e269842946d9196139"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "f8678548bcb712470e5ae1b425c9406a97e82ac9f7a225786b76e34788dd26ae",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|e0034df3545f70f124eb57b164619b65d9d930fa0da88b9a5e5ee0fef91099fb"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "0ecb9ae8ee7bdaa2e39fc0c5ee1ab83d6d56021e1950f3e3ab9eafb1dd0689f0",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|5f8b3ee785e9938bd2765f0940b576cd801680ec786e1b3cbcff29a5e9f8bf81"
+              ],
+              "uniqueIndependentKeys": 1
+            }
+          ],
+          "lazyNodeMaxUnique": 2,
+          "t2NativeEdgesIfFullyEnumerated": 144
+        },
+        "reason": "T1-only structural replay/key occupancy; T2 deliberately not attempted",
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 0,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 187,
+          "cpuMs": 1939.811,
+          "wallMs": 2019.6209690000005,
+          "firstMs": 46.22284899999977,
+          "lastStage": "T1-only exact opponent-key reuse audit"
+        }
+      }
+    },
+    {
+      "seed": 45833,
+      "seat": 0,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "88b64fd716d1f1623a8e284a59883b67b0b7f22a1cec96a0278926bc3fdb8765",
+        "88b64fd716d1f1623a8e284a59883b67b0b7f22a1cec96a0278926bc3fdb8765",
+        "88b64fd716d1f1623a8e284a59883b67b0b7f22a1cec96a0278926bc3fdb8765"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 45833,
+        "seat": 0,
+        "rootHash": "88b64fd716d1f1623a8e284a59883b67b0b7f22a1cec96a0278926bc3fdb8765",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|2e000909931fa90dce22033a2b4c9efbea47fee3c587f40c3448bfa9b8a49a54",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 270.30703800000083,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|06ed60eaa65f005351453d3576cd3ccb5badfac2758907b70c588ea1071e08ed",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 256.94309599999997,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|37f3ae75f6f157d31fc369e4bf7a8a87cd3a22af3b2abc05125029d38bc3b98d",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 552.9781470000007,
+            "nativeCalls": 42
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "0902a2313eb01d48063f49af9708350c8957efebb2fe2601671f8c095cf5e795",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "829cbaa93f1c2d3803669dec1f212c8321d21147df546e89563c25b59450c84f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "e4b1083255f2d0be1005f6f98394f2bd5dba54318f2c8769e2dd05141276ba27",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "2b3acb7f6438477968b86875d042e2da7f6bc0aabbac850a6edc5472f8a6a29b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "e0fa596565deb8952465ca9d0fb767d563ef6641e37cd0c557973863599d7786",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "4123bd21543978d35d6404bb80e1365a7bd5a79f6e2a84d22e7c2578cec78545",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "375d1a289ecef44beb8682fcecb850fc95ca94808d6c5eb5601c9e61238aee89",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "f262dc7f9a43f3f6f51c4db0ba82a347d5cd27e7d685e896ee94c04aac1e5eb3",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "6a22376c3fd7da25a8769a456440ddda0f7f8d21e7aec164ccd9a690a5fae812",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "368cdf03a7c6d451e4971fd928377b369d700927977a6457accd4c81dbb1747f",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "ebe77e4a41801abf70aeedc0e34823ce764ba01864635d930a86aa6bf1d87791",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "7adec1588c65f4fc644c399fcc53c3cc700e2f5d0a451b21554de6afa02ac59d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "5e0eebd243fbb1a911ab9d25d1d0c1402ac1519adff82d0521e153c55c924716",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "f41b53477dfb064cb4ba5637b2d99d37a4141e7b79fcfb1885e0ff84af621242",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "d7c48b3fd9b3ff349f39ae4e876756b77dadca04085ca15346c813177a19248c",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "4b873ef734b0b85d170df8cf8bec0d713722b8a6c67304cd8aeb973616c726bc",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "d24cdfbb43a36f099ffe8601fd2d2a9a9c359bc1f13a495718422e40090b67d0",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reuseDiagnostic": {
+          "mode": "T1-only identical first-attempt input reproduction; not T2 scoring",
+          "totalIndependentRequestsIfEveryT2CellReranked": 18,
+          "uniqueIndependentPublicOwnKeys": 18,
+          "exactDuplicateRequestSavings": 0,
+          "alreadyComputedAtRoot": 0,
+          "rootExactKeys": [
+            "independent|2e000909931fa90dce22033a2b4c9efbea47fee3c587f40c3448bfa9b8a49a54",
+            "independent|06ed60eaa65f005351453d3576cd3ccb5badfac2758907b70c588ea1071e08ed",
+            "independent|37f3ae75f6f157d31fc369e4bf7a8a87cd3a22af3b2abc05125029d38bc3b98d"
+          ],
+          "groups": [
+            {
+              "publicKey": "0902a2313eb01d48063f49af9708350c8957efebb2fe2601671f8c095cf5e795",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|645263a1585571321f6c7ce6af9ae9423c44e7ae31cb86cf6058e854ec3850bf"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "829cbaa93f1c2d3803669dec1f212c8321d21147df546e89563c25b59450c84f",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|20edb7991799cdc15da2da9e251a0459d5d993335fd3165f0b4fa93cb8f77406"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "e4b1083255f2d0be1005f6f98394f2bd5dba54318f2c8769e2dd05141276ba27",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|cc06fbd6ae865ca6f088277327f244a0fe64cd91eea4f16ed439ef53e52e8a12"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "2b3acb7f6438477968b86875d042e2da7f6bc0aabbac850a6edc5472f8a6a29b",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|0388c2ef51ca04c86b6963c0a4050014d078ec7394a78fa4f568ad8596863183"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "e0fa596565deb8952465ca9d0fb767d563ef6641e37cd0c557973863599d7786",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|2367f0e5efc2652ae3e4b4b8c79e3d1307b234a077a93cbb69f9cc93fa449851"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "4123bd21543978d35d6404bb80e1365a7bd5a79f6e2a84d22e7c2578cec78545",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|06596e1567a4c5d1cbc02c6782e30eccaff3d462e5d7aa1c0b5e5e24dd457905"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "375d1a289ecef44beb8682fcecb850fc95ca94808d6c5eb5601c9e61238aee89",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|49fbbe6a35d419b575c51748bc8830eb8da8b60c1225cc097018ed6278dde671"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "f262dc7f9a43f3f6f51c4db0ba82a347d5cd27e7d685e896ee94c04aac1e5eb3",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|a18ea56a32e657cd8b8adab1c505577dc5f8042bd738b2f7e982f9779f51bbe4"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "6a22376c3fd7da25a8769a456440ddda0f7f8d21e7aec164ccd9a690a5fae812",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|506b5c79ef91aadca4624a604822d831ddb0f080f69af170fdd079c45282de23"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "368cdf03a7c6d451e4971fd928377b369d700927977a6457accd4c81dbb1747f",
+              "knownWorldReplyCells": 2,
+              "independentKeys": [
+                "independent|b8f5309244452829375d9e1c79e46e0dcb393a32962f9989fdda4710c2b0978e",
+                "independent|4637b7cac92b93fa43f277291eba98ae5ae6c7b47cf40e8e5bf4a49255a36514"
+              ],
+              "uniqueIndependentKeys": 2
+            },
+            {
+              "publicKey": "ebe77e4a41801abf70aeedc0e34823ce764ba01864635d930a86aa6bf1d87791",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|5a570a6d9c54d85727b3353df39a462960380e2e365bdbc01c7982be645d843c"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "7adec1588c65f4fc644c399fcc53c3cc700e2f5d0a451b21554de6afa02ac59d",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|1aca8e7578a2404034cf1dcebb2d0792c79d966efa72df2a4d77495e0da3d5b4"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "5e0eebd243fbb1a911ab9d25d1d0c1402ac1519adff82d0521e153c55c924716",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|6a3fda0abab1ef47235acb6a39a68e99caa7f554e588820b4517a4850d431839"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "f41b53477dfb064cb4ba5637b2d99d37a4141e7b79fcfb1885e0ff84af621242",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|a5b7a7d53a9d8a3b8c44f0924e3e3abf843b470c8f9f1fe308746f5113b7fed9"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "d7c48b3fd9b3ff349f39ae4e876756b77dadca04085ca15346c813177a19248c",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|5e6fa8738f3ed454b50841b86d9c35607a4f11c2b0fca2de87791f93e2cfb01b"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "4b873ef734b0b85d170df8cf8bec0d713722b8a6c67304cd8aeb973616c726bc",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|d98dadb992aad79b8ae3d0055ede5d13373d2494b49d3cb9f26c1d65f01ac718"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "d24cdfbb43a36f099ffe8601fd2d2a9a9c359bc1f13a495718422e40090b67d0",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|b36b1e2c93e69596485464fda624ff667b94b7e6841686360cd0e40d588baa28"
+              ],
+              "uniqueIndependentKeys": 1
+            }
+          ],
+          "lazyNodeMaxUnique": 2,
+          "t2NativeEdgesIfFullyEnumerated": 144
+        },
+        "reason": "T1-only structural replay/key occupancy; T2 deliberately not attempted",
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 0,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 187,
+          "cpuMs": 1460.33,
+          "wallMs": 1525.8840249999994,
+          "firstMs": 50.891358999999284,
+          "lastStage": "T1-only exact opponent-key reuse audit"
+        }
+      }
+    },
+    {
+      "seed": 45833,
+      "seat": 1,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "84a7d84f3227ca5e74140f53b6603599ca825b7444c30a80a7fe0d99b7d20cb7",
+        "84a7d84f3227ca5e74140f53b6603599ca825b7444c30a80a7fe0d99b7d20cb7",
+        "84a7d84f3227ca5e74140f53b6603599ca825b7444c30a80a7fe0d99b7d20cb7"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 45833,
+        "seat": 1,
+        "rootHash": "84a7d84f3227ca5e74140f53b6603599ca825b7444c30a80a7fe0d99b7d20cb7",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|17780c77bc58cd778848e8233589a8eee1af345525e0bb894f06683aaa580e59",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 289.52948300000025,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|66b45e1eccf72891a24dc1d3298b39ddfdcc76a65b8ea30ef1f0e0604a1eb10a",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 387.557374,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|311b2e4d80f1c3e87c9c324f0b0a5eaa602e59fe2c8f7c799fea93f35edd5784",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 251.80190799999946,
+            "nativeCalls": 42
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "04ecd410529241cb3bdf8ce9f07d531b91516d79e0f3a40bd5254d25fb39efd1",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "bdab3f2294d00ee89b35f04e596e529f9b2be569950c149516e4c3f95cfe720d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "3dfe8366ebe494c8b6a643d3ce0566352ab9dd7ef9a5b5a712a65bad70e54e7a",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "7cacabac1964b584cfc84452ffabfa56e3b020dacd4fd4991b64ef0cd532c022",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "b3d11791b96fd81cb63ea9ba04e0b9128480dafa8f4e1bd0fc17dac82f29faca",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "f6b4ea520a3e3e7e7e69aaf83ee97a27f6c6a1813d3ce6171d2e2a1490afbf17",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "20291eebef3977beab5820643c9e88cb1e8a8f0e4cec0bdbe29d5b1de23a4892",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "644a400abca98d8329d736767224c65b28a2d56380fbefaa5ef9fe28c2a3614f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "aca7d52e36125c650c7c36755deb4c4f2be177e994b87c3fbdf080edf0489593",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "3133e89db5271a15e8773e8625aa7419f2c4ea115066518ce01d755426451ca4",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "89d5a4e99d7dab42613ef4f2929880e61a1f5826d03b70da3e080c0cecc3bd90",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "80a0c7aac3c677753351019f21bdcdf2afd643c4ae86a608d762d31d3bbeb675",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "dffc054ac316f6963181a269f4e7e2d0db19f6a51a00aaf9f1c43f3b244401f5",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "585bb6e4c4ac3d725d760cef91ae81c0e43e3f0ac3227ece9ab405c23381b9cc",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "b0d50405c7894ced42e8712d28c55f430b20252463d2723ad469bf074518a0a7",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "5951c6dee2e6ad8b490029cc70c880ea647e44f4468526aac8c71d209b519db6",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "998a384b2c6c218dd382c3cd12becce181598afe5a78fc5b17c2abb5702bc44d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reuseDiagnostic": {
+          "mode": "T1-only identical first-attempt input reproduction; not T2 scoring",
+          "totalIndependentRequestsIfEveryT2CellReranked": 18,
+          "uniqueIndependentPublicOwnKeys": 18,
+          "exactDuplicateRequestSavings": 0,
+          "alreadyComputedAtRoot": 0,
+          "rootExactKeys": [
+            "independent|17780c77bc58cd778848e8233589a8eee1af345525e0bb894f06683aaa580e59",
+            "independent|66b45e1eccf72891a24dc1d3298b39ddfdcc76a65b8ea30ef1f0e0604a1eb10a",
+            "independent|311b2e4d80f1c3e87c9c324f0b0a5eaa602e59fe2c8f7c799fea93f35edd5784"
+          ],
+          "groups": [
+            {
+              "publicKey": "04ecd410529241cb3bdf8ce9f07d531b91516d79e0f3a40bd5254d25fb39efd1",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|ebb6f7b6f5a679411343bb1cf6b9f05407595abf96e7f8b4085a40b0f8db2bdb"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "bdab3f2294d00ee89b35f04e596e529f9b2be569950c149516e4c3f95cfe720d",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|1497fa9458ded09da254d56d0c2f996d45f0c242f39362da0387f7b206baf289"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "3dfe8366ebe494c8b6a643d3ce0566352ab9dd7ef9a5b5a712a65bad70e54e7a",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|2eee9f347a5a7ed7cc4a11df036cbfa9430447a8b707848fd54978d2ead6baf2"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "7cacabac1964b584cfc84452ffabfa56e3b020dacd4fd4991b64ef0cd532c022",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|5a54a1b2e218f776d78c322fb39e855ac658271e960d279141593ba2e916cd56"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "b3d11791b96fd81cb63ea9ba04e0b9128480dafa8f4e1bd0fc17dac82f29faca",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|390409d3c63fcffda1cbf37cb93841cff4089e433d31c71d28e47cef83119894"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "f6b4ea520a3e3e7e7e69aaf83ee97a27f6c6a1813d3ce6171d2e2a1490afbf17",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|f716c438fc351be3526c833b601ffecf52e80230d61984af3ab8a1a8507f69f5"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "20291eebef3977beab5820643c9e88cb1e8a8f0e4cec0bdbe29d5b1de23a4892",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|41abfba4e98b37128c7cba73042489051bf4f372c5eb28eb84a865869d9dc9ed"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "644a400abca98d8329d736767224c65b28a2d56380fbefaa5ef9fe28c2a3614f",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|3010925c28b6bcea5a37caa8839db90873bdcb0415ab88bb7a5787cf602abab9"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "aca7d52e36125c650c7c36755deb4c4f2be177e994b87c3fbdf080edf0489593",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|19b60eb96fe6529f873adaae67acca38e75f3b14ab5351909bcf3db9749b8054"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "3133e89db5271a15e8773e8625aa7419f2c4ea115066518ce01d755426451ca4",
+              "knownWorldReplyCells": 2,
+              "independentKeys": [
+                "independent|f042403eca67f2c0f484800e7b8fb0be162078273ba9e29fd58276800aed5ec7",
+                "independent|2a72fa095d4e2df194d51ce3196ff72d326a5770739a1a3554cf1d7930c23b8f"
+              ],
+              "uniqueIndependentKeys": 2
+            },
+            {
+              "publicKey": "89d5a4e99d7dab42613ef4f2929880e61a1f5826d03b70da3e080c0cecc3bd90",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|f710f164270f5cfaf5dac061f4c90557c3d860cd883f0f31c9f0b24e8f27cd12"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "80a0c7aac3c677753351019f21bdcdf2afd643c4ae86a608d762d31d3bbeb675",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|4b34512bc0b7b6630166c62c5790ce641025f6c8332a7b92b40f08f42330e9cf"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "dffc054ac316f6963181a269f4e7e2d0db19f6a51a00aaf9f1c43f3b244401f5",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|518f7994df5a15a3d3d346ab7473398e46218588588a6bc3fdcb82a65830c4dd"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "585bb6e4c4ac3d725d760cef91ae81c0e43e3f0ac3227ece9ab405c23381b9cc",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|d30c0a7491299853eec02d4dd78e232b12c0c17df6646d326d1f96cebdc671aa"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "b0d50405c7894ced42e8712d28c55f430b20252463d2723ad469bf074518a0a7",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|c387037115d6c9ff08be0140757af383e22c93ef41f2e8e956384c9c206842ca"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "5951c6dee2e6ad8b490029cc70c880ea647e44f4468526aac8c71d209b519db6",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|eb7c44cf688376ecc29597bb91f616a92e1389d7632972f1d771ba5be8a902d7"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "998a384b2c6c218dd382c3cd12becce181598afe5a78fc5b17c2abb5702bc44d",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|f10d410ff626bb6ed596abf897d3c46b10e16212e08c7f2ca4eb199f2e2378d8"
+              ],
+              "uniqueIndependentKeys": 1
+            }
+          ],
+          "lazyNodeMaxUnique": 2,
+          "t2NativeEdgesIfFullyEnumerated": 144
+        },
+        "reason": "T1-only structural replay/key occupancy; T2 deliberately not attempted",
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 0,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 187,
+          "cpuMs": 1232.964,
+          "wallMs": 1233.3284730000005,
+          "firstMs": 32.146420000000035,
+          "lastStage": "T1-only exact opponent-key reuse audit"
+        }
+      }
+    },
+    {
+      "seed": 51229,
+      "seat": 0,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "79cd7bb36ed4d354f452cc71d8673ef1900afae77019629f4c2492eae3f74665",
+        "79cd7bb36ed4d354f452cc71d8673ef1900afae77019629f4c2492eae3f74665",
+        "79cd7bb36ed4d354f452cc71d8673ef1900afae77019629f4c2492eae3f74665"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 51229,
+        "seat": 0,
+        "rootHash": "79cd7bb36ed4d354f452cc71d8673ef1900afae77019629f4c2492eae3f74665",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|f5c2e21a80af6e154f19eefa6e5abbb88543706ea4a4009e1612fed08135ea17",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 240.38456100000076,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|5f7e2f05a7b54db8b2da74f685ac2a82867a1a712fa29bad071ef58efe51f9d8",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 268.45508599999994,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|eda4b0a05c742647d92dda6d1d3ba0fc6b34d6d71fd08ed2a4a39dced6b9b9dd",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 450.7713440000007,
+            "nativeCalls": 42
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "981cf6cdb3db14c86b22104592fc96836363e6caa204c94e3abbb106e98e4995",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "54147859c34bb258d8e99d6c1c00c478b349fd616a7c6c9396b56fb49238f888",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "f188b2ff0584fc6c57bd0d9d7a0987b2a275230ff2d9479adcb541297fc013f6",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "ec25e51c30dd7c06e5b3aabc8f6f1fbee0287dd7a8978c85e550450e3702f814",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "d0bce8138fb6283207bab320adfb698ff4bb1c6c30b60ef5e24766a0601c2b5c",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "0cfe4c4299c865fe064457e70ebd1de6ce0a342abcac0d10a57c4c785f8b8c1f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "3758c27d99cd601092abcadce2954a9e683e80a9059750b3bf8c3ae02d99d028",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "5f63d510320a4e46295d20c64d55035e07f48a15c9c675386f99dcd3dd81d5c4",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "d8bae2f736af1403d3189f25cf337b9881053776640179a8bbb6307d4e0a103b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "927f6c187740e9f90a2597338883dcfc4012426371e5226d26af1a042ab617e9",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "63adb7238b1afd8475be4fdc4d15a05f61600cb190b369c72c2b8f23c714bd2d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "bd9b87751d0ce44335d6dc058df831e7d7b7e6e9c7d6040796fc21ce561eec24",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "85685be74c515262fe6ce07c6004f8236411c06584a58211e281dce002690d35",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "55d0f67b5c2233179d9ea135f2d67d48772819e12ad36e5e6a225b681e12a00d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "4cf8662a918edbd69bc7dbc947c09477945006bbfcbb95a5a3a62bcf2e128e1f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "cd02fe5574cd1cea7832ac6bbe870a5fc467d8e5c6411b4c76fff493c9c5ad86",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "3c3eb62e2afc756d2933855963d8cf5c773f43c6164d4fb02eee37c35329f495",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reuseDiagnostic": {
+          "mode": "T1-only identical first-attempt input reproduction; not T2 scoring",
+          "totalIndependentRequestsIfEveryT2CellReranked": 18,
+          "uniqueIndependentPublicOwnKeys": 18,
+          "exactDuplicateRequestSavings": 0,
+          "alreadyComputedAtRoot": 0,
+          "rootExactKeys": [
+            "independent|f5c2e21a80af6e154f19eefa6e5abbb88543706ea4a4009e1612fed08135ea17",
+            "independent|5f7e2f05a7b54db8b2da74f685ac2a82867a1a712fa29bad071ef58efe51f9d8",
+            "independent|eda4b0a05c742647d92dda6d1d3ba0fc6b34d6d71fd08ed2a4a39dced6b9b9dd"
+          ],
+          "groups": [
+            {
+              "publicKey": "981cf6cdb3db14c86b22104592fc96836363e6caa204c94e3abbb106e98e4995",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|2973d413cc153a2c33754e24f9c491863df18e43a7435046cc72d1a0162d970e"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "54147859c34bb258d8e99d6c1c00c478b349fd616a7c6c9396b56fb49238f888",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|e76dcac9d1515e9419a6614f98901d72a7a2eca37a1c902887a4dfa8b0195be2"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "f188b2ff0584fc6c57bd0d9d7a0987b2a275230ff2d9479adcb541297fc013f6",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|9e9a8a570bce7ac6604d767e69ea8daa64735719990bafb08a921cf1e1d630af"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "ec25e51c30dd7c06e5b3aabc8f6f1fbee0287dd7a8978c85e550450e3702f814",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|30fb2529d2fc0e327425fbb314b1e4faaa254b4e3226f27359d49af71899de89"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "d0bce8138fb6283207bab320adfb698ff4bb1c6c30b60ef5e24766a0601c2b5c",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|9895342d6f44acaa4adfd9b07f735d3191e7e57cef6723a92aeabf10d46f4919"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "0cfe4c4299c865fe064457e70ebd1de6ce0a342abcac0d10a57c4c785f8b8c1f",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|d015958b9910b532ceacb8d74b8869bf215ef910190c4d6ae0cab69d3689893f"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "3758c27d99cd601092abcadce2954a9e683e80a9059750b3bf8c3ae02d99d028",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|00d451ca021b4db6f8268fa2129b25afb5f2a02e5b66f83c9cd0e43a7ec87ddd"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "5f63d510320a4e46295d20c64d55035e07f48a15c9c675386f99dcd3dd81d5c4",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|89009d5b73a9fb462f1fcfbb68491b4d674e21cd8329082848285251d5d8026a"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "d8bae2f736af1403d3189f25cf337b9881053776640179a8bbb6307d4e0a103b",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|23a6bcb40bfe3550c1beba883dd39536a6a6f0c468d90b61806d262d4be854f9"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "927f6c187740e9f90a2597338883dcfc4012426371e5226d26af1a042ab617e9",
+              "knownWorldReplyCells": 2,
+              "independentKeys": [
+                "independent|6dbaf40e53a612a3441f42c5134bf7b75aa33355ba0c61d194d1c51f5e8100a0",
+                "independent|189bba2d80d8337ee0d4cfd1a97af8d3d6d9fb9f8fec1abae88c4c245daf6e5d"
+              ],
+              "uniqueIndependentKeys": 2
+            },
+            {
+              "publicKey": "63adb7238b1afd8475be4fdc4d15a05f61600cb190b369c72c2b8f23c714bd2d",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|f2e888ae2ac54c52f6bb7425010fe8de41860a0df990ae0e071574ada688b0e5"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "bd9b87751d0ce44335d6dc058df831e7d7b7e6e9c7d6040796fc21ce561eec24",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|091e24c6df00d3c9e744317fbb4e7559c69d3fc24950b85be897a88940dd2be6"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "85685be74c515262fe6ce07c6004f8236411c06584a58211e281dce002690d35",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|a712efc9695cab28bb4fea29229514eab14def0073cd1591c2439e489e49b55e"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "55d0f67b5c2233179d9ea135f2d67d48772819e12ad36e5e6a225b681e12a00d",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|988efd4e49405ca611b0064be1071488171d64edf2033f154496e42ee60f3bf9"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "4cf8662a918edbd69bc7dbc947c09477945006bbfcbb95a5a3a62bcf2e128e1f",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|47a511a67243e7d8734e235d591adf360324bb129cf78bdba070c95ffb64a38b"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "cd02fe5574cd1cea7832ac6bbe870a5fc467d8e5c6411b4c76fff493c9c5ad86",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|4160ed5fb12ed369963a9bdd684a0deeb4bd55e0346d0c09367eb4299ec7244e"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "3c3eb62e2afc756d2933855963d8cf5c773f43c6164d4fb02eee37c35329f495",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|98ade9047e3b0bc79f25cc7c510be08c84a256e5cc7a28de07bb1520bceb5db7"
+              ],
+              "uniqueIndependentKeys": 1
+            }
+          ],
+          "lazyNodeMaxUnique": 2,
+          "t2NativeEdgesIfFullyEnumerated": 144
+        },
+        "reason": "T1-only structural replay/key occupancy; T2 deliberately not attempted",
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 0,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 187,
+          "cpuMs": 1513.31,
+          "wallMs": 1536.922892999999,
+          "firstMs": 180.34191099999953,
+          "lastStage": "T1-only exact opponent-key reuse audit"
+        }
+      }
+    },
+    {
+      "seed": 51229,
+      "seat": 1,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "43620c862e5e784bbdffd7ea1883045cad68e388d702ebba23c184909fb63b75",
+        "43620c862e5e784bbdffd7ea1883045cad68e388d702ebba23c184909fb63b75",
+        "43620c862e5e784bbdffd7ea1883045cad68e388d702ebba23c184909fb63b75"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 51229,
+        "seat": 1,
+        "rootHash": "43620c862e5e784bbdffd7ea1883045cad68e388d702ebba23c184909fb63b75",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|dc208009b5f4daeb32cd5b636030b2efbb0c1e9f21f0cbf5c63b1e83f6d7ea1f",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 290.25481899999977,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|24a3a5b678ebe8e26137ffbce36b03ee4221407070cdadc42a30fc50dac2a40e",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 546.0876399999997,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|7c0a7c7c9dca2f69717ab8b69255fc55fb0b0b667a8cc37f980cc31d9844388c",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 347.8554039999999,
+            "nativeCalls": 42
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "1beecd2d0928ba557aa28259ddab60c7d0fea7d430213bdd57ba78ef8d1b5ef5",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "2c591d7cf87a401b34bc9561b3282964ff200e63ccd93e9c314c9a627ab49484",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "88f41973784860b8c7a4a821c2b15f6a026e6b65b51daa2c871ee0663113b78c",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "0009898d7057083f6b4e8965b03b4288aff124ee536ccbf3c433fb35217bf69c",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "a2a6d53e3e21a233a8a1a0aaf2f0e92d914827ce6060e31c184ebe687e2d8f2e",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "d932f9d429d4aaa5135862ca716830d1139a3b3a34a5082e1b986317868f2c34",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "a3cf4b3009d7fb58e8222a98fda8d5b72874293fb43f65618e5e45234859e924",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "ab0e85634014523e995ec6f819f55a001c29112aab1d065fae6cb4ded231e26b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "65fb4abfa3379aa58ebb8bfb9a8ac082f76a605db8c2c0e352a2224e2b0a046b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "bb802577a6d8afea256a9dd9f55b6fbb24847e13543876482a910b1a5c387276",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "dd35c43c5cd0bef8c42448f70917019ea1b1df38510b8ac7e07b14568c202e1d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "9afbde7b3c97aacb50472384ab0b5ec215f64aede72f8554f9adbf536c6f8b83",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "06e51a3ade5e573044a2e0073ce685219fb17856cd67816fc1fb9b33b061a3ea",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "dca5e12cc3c7ff9e2145868326f8f34b915adab15a986e24cae797ea5fdc5421",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "7662e302e099625ac9669fa5f0609c55d0b88b802b25d2adde96e8ff89700a98",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "329a47292265c5b55216c0f3b3ef863d9c2eec4da262ac1bc3c11c7991bdc21b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "578630853496592b8cc19fbdb95f603a3b4fa9832ca014257a72dc14cbb7bbe5",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reuseDiagnostic": {
+          "mode": "T1-only identical first-attempt input reproduction; not T2 scoring",
+          "totalIndependentRequestsIfEveryT2CellReranked": 18,
+          "uniqueIndependentPublicOwnKeys": 18,
+          "exactDuplicateRequestSavings": 0,
+          "alreadyComputedAtRoot": 0,
+          "rootExactKeys": [
+            "independent|dc208009b5f4daeb32cd5b636030b2efbb0c1e9f21f0cbf5c63b1e83f6d7ea1f",
+            "independent|24a3a5b678ebe8e26137ffbce36b03ee4221407070cdadc42a30fc50dac2a40e",
+            "independent|7c0a7c7c9dca2f69717ab8b69255fc55fb0b0b667a8cc37f980cc31d9844388c"
+          ],
+          "groups": [
+            {
+              "publicKey": "1beecd2d0928ba557aa28259ddab60c7d0fea7d430213bdd57ba78ef8d1b5ef5",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|8c250a87c972a42cd2d4166771502c87838907ffc4f8b3e9d77ff6e57b153137"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "2c591d7cf87a401b34bc9561b3282964ff200e63ccd93e9c314c9a627ab49484",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|bb4fa39fd243f42f9fe742a9c5752000e21f3e0ed2d7b3f3ca06974430a1f753"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "88f41973784860b8c7a4a821c2b15f6a026e6b65b51daa2c871ee0663113b78c",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|f170767653c2bdf3bd0e7b37b3aa71089150e2cc52608c8e1ce8570e7d394912"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "0009898d7057083f6b4e8965b03b4288aff124ee536ccbf3c433fb35217bf69c",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|3cc5f7af7c4c77e3220abb34bd2f609f595403b821f9cf6f7f289c108cdae6d6"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "a2a6d53e3e21a233a8a1a0aaf2f0e92d914827ce6060e31c184ebe687e2d8f2e",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|a53c2992a37c78e9dcc370610010f5b5ff1583b17777e18581d8bdf91d110a2a"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "d932f9d429d4aaa5135862ca716830d1139a3b3a34a5082e1b986317868f2c34",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|6cb73675b567e385c69f3a2d55bf5bdc2a43062df59890c3d77fc729f7ed0895"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "a3cf4b3009d7fb58e8222a98fda8d5b72874293fb43f65618e5e45234859e924",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|7da8f1caf7b7632b1e5b82f984f6b69c8003948435aba367f6174d6debbf15c9"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "ab0e85634014523e995ec6f819f55a001c29112aab1d065fae6cb4ded231e26b",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|0c7069182aa12cda7f2c8fe65f4c512ce858a69191787861324f528f9b0d1d7d"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "65fb4abfa3379aa58ebb8bfb9a8ac082f76a605db8c2c0e352a2224e2b0a046b",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|9a9940c87c785388c02cb6465ea6d63a84cec66855b0f3d510a165d3bc4e19e9"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "bb802577a6d8afea256a9dd9f55b6fbb24847e13543876482a910b1a5c387276",
+              "knownWorldReplyCells": 2,
+              "independentKeys": [
+                "independent|8a69497fb1bec24681f4f99cd4cef07fcb0b149eff3e2b0e377ad21311cdabd0",
+                "independent|da09438c041af8d0f4feeab56d69372229c8dfe349f36495ab18bf9d5dc5ffae"
+              ],
+              "uniqueIndependentKeys": 2
+            },
+            {
+              "publicKey": "dd35c43c5cd0bef8c42448f70917019ea1b1df38510b8ac7e07b14568c202e1d",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|ba3970099b2769bd35be6a284ce14ec62b75254dc58c9d8d93b1048cb89080e2"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "9afbde7b3c97aacb50472384ab0b5ec215f64aede72f8554f9adbf536c6f8b83",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|e3de49cfea8db446eaff56bcf0fba364ff4ae622d3bbd1a75dd7f0eb7d1f9add"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "06e51a3ade5e573044a2e0073ce685219fb17856cd67816fc1fb9b33b061a3ea",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|100e9935fcbde91fc2022e0f1eeac861e28d1cd795f30d6b2e6d9e35cbfff0fa"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "dca5e12cc3c7ff9e2145868326f8f34b915adab15a986e24cae797ea5fdc5421",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|acede81512f2dc0e5a3d54041378e6991adc381072583b5977febf99404cadbe"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "7662e302e099625ac9669fa5f0609c55d0b88b802b25d2adde96e8ff89700a98",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|e28ae3fae4a6996bd8aacd57ad926fd6c06a2ab92dba51f5efa8fec0f6bd1522"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "329a47292265c5b55216c0f3b3ef863d9c2eec4da262ac1bc3c11c7991bdc21b",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|4973ed241f9b5ccdcd7106d627fb38a201a87b6c3f29805e27ab1817b40ac6c7"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "578630853496592b8cc19fbdb95f603a3b4fa9832ca014257a72dc14cbb7bbe5",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|14e0d4a6c03748f47d8544c4899b9873877975fbef2f4d63787e7a3ae549791e"
+              ],
+              "uniqueIndependentKeys": 1
+            }
+          ],
+          "lazyNodeMaxUnique": 2,
+          "t2NativeEdgesIfFullyEnumerated": 144
+        },
+        "reason": "T1-only structural replay/key occupancy; T2 deliberately not attempted",
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 0,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 187,
+          "cpuMs": 1537.816,
+          "wallMs": 1577.3627799999995,
+          "firstMs": 51.713682999999946,
+          "lastStage": "T1-only exact opponent-key reuse audit"
+        }
+      }
+    },
+    {
+      "seed": 59417,
+      "seat": 0,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "c1ee1dbc9435d9e8c166e4742bb353de3e4fc4ac5a6f5fd95eb03ca8c1ebece0",
+        "c1ee1dbc9435d9e8c166e4742bb353de3e4fc4ac5a6f5fd95eb03ca8c1ebece0",
+        "c1ee1dbc9435d9e8c166e4742bb353de3e4fc4ac5a6f5fd95eb03ca8c1ebece0"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 59417,
+        "seat": 0,
+        "rootHash": "c1ee1dbc9435d9e8c166e4742bb353de3e4fc4ac5a6f5fd95eb03ca8c1ebece0",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|871cf68abe9c9bb8516280c44d31b4612aeebc05749409d88052ec308eec72a6",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 270.77050600000075,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|a1c66cbc8e784ebaa2434034ceb31af8926ebfa23de7691b2c98c558c60e2a07",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 258.48902200000157,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|0cd90e7369af284cd63ce4416b02502926f0cb0f18f0953004eb8030f6308434",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 212.84512299999915,
+            "nativeCalls": 42
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "7584b728e8830cf0eaab581d9c44a095bb480e5d4075477a9c43948b586c9e91",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "cb3cacb399f715f3a3556449c046a495474a7df7b1f5e5d1b67fdf675f136582",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "9157c57843788d0651e1e3f66281413e5ceb4efaadbeab91b38f5449d825cf92",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "048206483563f4d88a0745b60c085af53a4a653f7b15cef23b9dfbd6b5485abe",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "b48664446ffc549eba964e2cfb04ce57e3bc31d5961ca430099360de0c659ab7",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "697bf2f3d6a2b5e289c8268f3632e856fcb85ca35f4501a365eeacf5a3bd0834",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "3cb9e102948f13ab31bbf7338379c71e94c2348dd4f22de13d0ef1c692d7defb",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "4ee872aa0c24feae040f0672620a8f1c874651c712d96600bbe7fc7eb75ec7c7",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "1d8a12452356bb5e3309d05522842e4d2cc4799a0866bd9e5c81ded204b47a0f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "328acf67dd66fd9eeda8e602afe3c61ac9241fece6e297d1df1b173fbbf7fae0",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "91e0c2f1bdfc924058ced08699f5affd6e630ece27ad74b06dcb1cb0d4b41fd6",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "bf46913eba14440569c94efa68d3916bbb149e99e82d009b47e84303b2becc13",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "c94d5e291d2816a09cf575a28d66ecef02bb71644bc24ffbf6b50ce7ec32b503",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "7af78216cc4390fa60659e41bc1d8c76817ebb43ba632bd58093e3c992d85894",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "9eb6dbf16cc645128ce2cce139e5ba2264683d14818dee2aa822d2077e2a7969",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "f26d7d77fa71e7953907a78781b644783d93bf243ea217000a49fd846e6a22e4",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "40106ba1b435096c8d8d0cd75604dc00fe7d357523bf7caf0d66f76122e1eda0",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reuseDiagnostic": {
+          "mode": "T1-only identical first-attempt input reproduction; not T2 scoring",
+          "totalIndependentRequestsIfEveryT2CellReranked": 18,
+          "uniqueIndependentPublicOwnKeys": 18,
+          "exactDuplicateRequestSavings": 0,
+          "alreadyComputedAtRoot": 0,
+          "rootExactKeys": [
+            "independent|871cf68abe9c9bb8516280c44d31b4612aeebc05749409d88052ec308eec72a6",
+            "independent|a1c66cbc8e784ebaa2434034ceb31af8926ebfa23de7691b2c98c558c60e2a07",
+            "independent|0cd90e7369af284cd63ce4416b02502926f0cb0f18f0953004eb8030f6308434"
+          ],
+          "groups": [
+            {
+              "publicKey": "7584b728e8830cf0eaab581d9c44a095bb480e5d4075477a9c43948b586c9e91",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|16dbe82cce5350c3d0833de6789e8eb748327368daa13b83ca28f04e10c7d58a"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "cb3cacb399f715f3a3556449c046a495474a7df7b1f5e5d1b67fdf675f136582",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|1e01e69d5a17a100a482274990b43c2178354e8171d24f027362d8722a3de1f4"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "9157c57843788d0651e1e3f66281413e5ceb4efaadbeab91b38f5449d825cf92",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|42121f8b692b9ec1d0a26dca0731f03f86325fadfd1e3f17d038d4fcab9c4233"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "048206483563f4d88a0745b60c085af53a4a653f7b15cef23b9dfbd6b5485abe",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|1ee67e051af3a7e16c44865745bf60d533ab27bf78d1e568aae1b8649f17fb57"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "b48664446ffc549eba964e2cfb04ce57e3bc31d5961ca430099360de0c659ab7",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|abe27476ed10614b47c99fb2a803dbad155b2add83d1e2bef572906530eae4b0"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "697bf2f3d6a2b5e289c8268f3632e856fcb85ca35f4501a365eeacf5a3bd0834",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|1b2e3b76533ad705edab381dbfcb7c5d0e7aee6597921982aab99fb4aa195f2e"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "3cb9e102948f13ab31bbf7338379c71e94c2348dd4f22de13d0ef1c692d7defb",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|e2d0f7c2da1b9bd62030ae399498ca27930bd24b561ea47f2b01cf707cee6279"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "4ee872aa0c24feae040f0672620a8f1c874651c712d96600bbe7fc7eb75ec7c7",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|c52f046ff1926e8be16582f3d298f1fc9d4dd14ada81a15e251924060e930275"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "1d8a12452356bb5e3309d05522842e4d2cc4799a0866bd9e5c81ded204b47a0f",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|1f1c1e7b957146b6f901d413d3a3f93495d40df9db8e821b78dacbf1f9207783"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "328acf67dd66fd9eeda8e602afe3c61ac9241fece6e297d1df1b173fbbf7fae0",
+              "knownWorldReplyCells": 2,
+              "independentKeys": [
+                "independent|aeebb27b0deda1aa9f43b324e403e25065cdb14be35707612685ce60073f63ea",
+                "independent|746f6aafdeabc7a25dfb7e332623f87f6e90fdf9c2e8d722c46867e7659b3616"
+              ],
+              "uniqueIndependentKeys": 2
+            },
+            {
+              "publicKey": "91e0c2f1bdfc924058ced08699f5affd6e630ece27ad74b06dcb1cb0d4b41fd6",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|d350967995cce3dd7fbb0d1a007de5cb41aeac2762e2a62ae13547a5550903d9"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "bf46913eba14440569c94efa68d3916bbb149e99e82d009b47e84303b2becc13",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|a7049017961f1c1840557f523b10e4624bfa7c4f9aee5e9782df8c61c70b67d8"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "c94d5e291d2816a09cf575a28d66ecef02bb71644bc24ffbf6b50ce7ec32b503",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|2fdad1cd5bca31aa5c188b836bb4ebe95fe18f9f2936702edcb5f676c4e3581e"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "7af78216cc4390fa60659e41bc1d8c76817ebb43ba632bd58093e3c992d85894",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|f30a676a619507c1b43d2560f7c61b39ba19a744cc8beeb3f81f9c133200637d"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "9eb6dbf16cc645128ce2cce139e5ba2264683d14818dee2aa822d2077e2a7969",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|89e75fedf27cb0a8f0b4dda3687e68954c4a543943c0097b172fcf9feb90b4a5"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "f26d7d77fa71e7953907a78781b644783d93bf243ea217000a49fd846e6a22e4",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|b58ef7b4c983a508cfd3f63b4c85eae92eb5c7cd78a39cacb91a3221681fb6dc"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "40106ba1b435096c8d8d0cd75604dc00fe7d357523bf7caf0d66f76122e1eda0",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|ca0043d1b90e9b29b83dc0c643d1c7b4c48f3881e96a0bb2f8ddb0ff125b0389"
+              ],
+              "uniqueIndependentKeys": 1
+            }
+          ],
+          "lazyNodeMaxUnique": 2,
+          "t2NativeEdgesIfFullyEnumerated": 144
+        },
+        "reason": "T1-only structural replay/key occupancy; T2 deliberately not attempted",
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 0,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 187,
+          "cpuMs": 1236.036,
+          "wallMs": 1335.3680100000001,
+          "firstMs": 23.92087100000026,
+          "lastStage": "T1-only exact opponent-key reuse audit"
+        }
+      }
+    },
+    {
+      "seed": 59417,
+      "seat": 1,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "486c0bd1c6ef3be6fdf9ce4721ffa9373dc223149dd45bdb178fa497756aa07e",
+        "486c0bd1c6ef3be6fdf9ce4721ffa9373dc223149dd45bdb178fa497756aa07e",
+        "486c0bd1c6ef3be6fdf9ce4721ffa9373dc223149dd45bdb178fa497756aa07e"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 59417,
+        "seat": 1,
+        "rootHash": "486c0bd1c6ef3be6fdf9ce4721ffa9373dc223149dd45bdb178fa497756aa07e",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|90f82c4cd9ea060072bb4c2207449ba2445114b37a3473477668ebae64b46603",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 263.2231260000008,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|bf643eea512c660f645d3cdbcebb0913288f881833ef06390873b46a2b5bf3b5",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 226.19254999999976,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|fcb9fdf75725753994c94246b0ebf667c91938b277c5b53744e20bdb2f163bec",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 219.6716550000001,
+            "nativeCalls": 42
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "9e13292a3391072b281929ee6ec448d274a844ac128e509e9d8aace00cc1f5ce",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "8e022ee0569fed4430f74b3c467742b3fa9dbba7f0e0fb755fe6aae7d116af7a",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "eaef153c7f030aff598f00ab5e7b883d0350f442bbea8b07154df55560c25bef",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "2a7ff46aa478dac41dfbbb7d686c04da026b2d521de55865f301ac114e08148f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "8727a9f0dbf5b213712d64c89dfc7c095ddf08f348494faacb85599997a7d3d4",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "c1400fe506b753d169a29b6145334dd25d09c26fe4397b11f9a626623aa1ba01",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "80812d76ce482e847f63442d894ccb760c4fb4481441a1c47109b7fe22d6935c",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "bb6ea942d0640083b122930d45395819f13d66be64e099b216c909c375ab4756",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "0fe7a439830db35ec3583a3f413a87adc51940b3942182c0cbf6b52b2a1d8502",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "ed1f4714c6d8251ba9107476e126154903f1c29230e2f3a5aeca8786461fead1",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "07ded1e6f257d3e3f338e59741e2e01c988435d998d4934a000ee20414899e0d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "36686be5c5deb5bb01790333c27b9e8f66b9fdda2cce10ddce908f3d6b98aa1d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "d2cc983e49205a4d481b963456f079ac71bb4e8c6d253d9bd2a46d81606d74c7",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "116ee136044d8605d4e85e1b2c314aa363c95f24a99d4d4eb84079eb8c86982e",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "30d4c1e8fa196e4b0e942920fcca5b352fcc9616ce3fd96c178d8a1f3676671e",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "5032a7ad5824e323bbbbd469e626d691d40ae062e1d2239c1a168b18a935d1fa",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "1f70ac948c42b53b225a31c2ab8bee2c3b19c33ade91e71ed2b2f2e8dcb9c741",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reuseDiagnostic": {
+          "mode": "T1-only identical first-attempt input reproduction; not T2 scoring",
+          "totalIndependentRequestsIfEveryT2CellReranked": 18,
+          "uniqueIndependentPublicOwnKeys": 18,
+          "exactDuplicateRequestSavings": 0,
+          "alreadyComputedAtRoot": 0,
+          "rootExactKeys": [
+            "independent|90f82c4cd9ea060072bb4c2207449ba2445114b37a3473477668ebae64b46603",
+            "independent|bf643eea512c660f645d3cdbcebb0913288f881833ef06390873b46a2b5bf3b5",
+            "independent|fcb9fdf75725753994c94246b0ebf667c91938b277c5b53744e20bdb2f163bec"
+          ],
+          "groups": [
+            {
+              "publicKey": "9e13292a3391072b281929ee6ec448d274a844ac128e509e9d8aace00cc1f5ce",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|d1b0db89b63e323be6e130330efc5d7a3b5f6b1c07c86057fe9c43e58f870e51"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "8e022ee0569fed4430f74b3c467742b3fa9dbba7f0e0fb755fe6aae7d116af7a",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|584119377b18a223ae30f227d11d931a1782c2683d7680ce1d9aac896adf22fd"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "eaef153c7f030aff598f00ab5e7b883d0350f442bbea8b07154df55560c25bef",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|2090097157440cae17a57e74c1cf5f4909a02a435315ebe6c9ae9a463fa5de5b"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "2a7ff46aa478dac41dfbbb7d686c04da026b2d521de55865f301ac114e08148f",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|ff1d9752610548fb823fa46f8a6bccd9010eb8eb99216bdeb2624169bd16bc38"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "8727a9f0dbf5b213712d64c89dfc7c095ddf08f348494faacb85599997a7d3d4",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|960363a2ba1ccc7aafa7baef1786ff3ec025d3ee188e830cf932298a2cb19b2b"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "c1400fe506b753d169a29b6145334dd25d09c26fe4397b11f9a626623aa1ba01",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|d53cd60c4c9cc55113177bbad19c1c278fdd83ef471d1f6752e15b892e0d558a"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "80812d76ce482e847f63442d894ccb760c4fb4481441a1c47109b7fe22d6935c",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|880c65dd5cb0a530bfa1aaa718638c8070cbfb1e794bac31dbd2deec748b8a04"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "bb6ea942d0640083b122930d45395819f13d66be64e099b216c909c375ab4756",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|83442a29b77f3267da0032c10fd1887b4f124690320caecd402a5480d9c36b2e"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "0fe7a439830db35ec3583a3f413a87adc51940b3942182c0cbf6b52b2a1d8502",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|955d7f08227a9774e68a4a3e6baeabf8f5494aaf5a46bb8f29753394ea876729"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "ed1f4714c6d8251ba9107476e126154903f1c29230e2f3a5aeca8786461fead1",
+              "knownWorldReplyCells": 2,
+              "independentKeys": [
+                "independent|4d979365aa9812a2a3262bd72aa917a3e7d4be199c1ffa8dfab4a05b9162d9da",
+                "independent|1a976f415f69f001c244e9803284276144e81f6ff015b00a39ba160d5e29f710"
+              ],
+              "uniqueIndependentKeys": 2
+            },
+            {
+              "publicKey": "07ded1e6f257d3e3f338e59741e2e01c988435d998d4934a000ee20414899e0d",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|6bbf37fad831edf52439fc9ecfcb14b5d4ec4c0fc0a01bdaf7d509f6ea3c19df"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "36686be5c5deb5bb01790333c27b9e8f66b9fdda2cce10ddce908f3d6b98aa1d",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|92236dc8204d2084bbb122867259c9ada12855affc1029e5b9e357b6b6a1b03a"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "d2cc983e49205a4d481b963456f079ac71bb4e8c6d253d9bd2a46d81606d74c7",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|49cf4d834ef19a099aa32ac3a9b705cd5bc87435138adca362d90b22fbf21c48"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "116ee136044d8605d4e85e1b2c314aa363c95f24a99d4d4eb84079eb8c86982e",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|cb365628146b5fec3751503e4135af1d8430093e41476032b5005c09de0f70ca"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "30d4c1e8fa196e4b0e942920fcca5b352fcc9616ce3fd96c178d8a1f3676671e",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|a4fd1b7395b00f653b50f47fd15b5b79cb7a4703bd6b5b7f2406b4f51690afaa"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "5032a7ad5824e323bbbbd469e626d691d40ae062e1d2239c1a168b18a935d1fa",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|649fd4314c92eef91c902b071099fdbedff678f4cd3ff6de7d6d8e31b0bd2622"
+              ],
+              "uniqueIndependentKeys": 1
+            },
+            {
+              "publicKey": "1f70ac948c42b53b225a31c2ab8bee2c3b19c33ade91e71ed2b2f2e8dcb9c741",
+              "knownWorldReplyCells": 1,
+              "independentKeys": [
+                "independent|c9fc2f48bde015c34037dc5e9d19fd12877fd468feb7402ccb7b4267510e0149"
+              ],
+              "uniqueIndependentKeys": 1
+            }
+          ],
+          "lazyNodeMaxUnique": 2,
+          "t2NativeEdgesIfFullyEnumerated": 144
+        },
+        "reason": "T1-only structural replay/key occupancy; T2 deliberately not attempted",
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 0,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 187,
+          "cpuMs": 953.722,
+          "wallMs": 953.8194939999994,
+          "firstMs": 30.23084000000017,
+          "lastStage": "T1-only exact opponent-key reuse audit"
+        }
+      }
+    }
+  ],
+  "gatePassed": true
+}

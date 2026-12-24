@@ -1,0 +1,474 @@
+{
+  "plannedContexts": 384,
+  "uniqueGames": 384,
+  "completeGames": 384,
+  "failedGames": {},
+  "nativeRestrictiveRetries": 0,
+  "actualDagConflict": 0,
+  "summary": {
+    "stock": {
+      "planned": 384,
+      "completed": 384,
+      "wins": 223,
+      "losses": 161,
+      "draws": 0,
+      "changedRawPreview": 0,
+      "paired": 384,
+      "pairedGain": 0,
+      "pairedBetter": 0,
+      "pairedWorse": 0
+    },
+    "3s": {
+      "planned": 384,
+      "completed": 384,
+      "wins": 223,
+      "losses": 161,
+      "draws": 0,
+      "changedRawPreview": 0,
+      "paired": 384,
+      "pairedGain": 0,
+      "pairedBetter": 0,
+      "pairedWorse": 0
+    },
+    "18s": {
+      "planned": 384,
+      "completed": 384,
+      "wins": 223,
+      "losses": 161,
+      "draws": 0,
+      "changedRawPreview": 0,
+      "paired": 384,
+      "pairedGain": 0,
+      "pairedBetter": 0,
+      "pairedWorse": 0
+    }
+  },
+  "byBring": {
+    "0": {
+      "stock": {
+        "planned": 128,
+        "completed": 128,
+        "wins": 74,
+        "losses": 54,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 128,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "3s": {
+        "planned": 128,
+        "completed": 128,
+        "wins": 74,
+        "losses": 54,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 128,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "18s": {
+        "planned": 128,
+        "completed": 128,
+        "wins": 74,
+        "losses": 54,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 128,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      }
+    },
+    "1": {
+      "stock": {
+        "planned": 128,
+        "completed": 128,
+        "wins": 69,
+        "losses": 59,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 128,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "3s": {
+        "planned": 128,
+        "completed": 128,
+        "wins": 69,
+        "losses": 59,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 128,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "18s": {
+        "planned": 128,
+        "completed": 128,
+        "wins": 69,
+        "losses": 59,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 128,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      }
+    },
+    "2": {
+      "stock": {
+        "planned": 128,
+        "completed": 128,
+        "wins": 80,
+        "losses": 48,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 128,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "3s": {
+        "planned": 128,
+        "completed": 128,
+        "wins": 80,
+        "losses": 48,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 128,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "18s": {
+        "planned": 128,
+        "completed": 128,
+        "wins": 80,
+        "losses": 48,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 128,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      }
+    }
+  },
+  "bySeedStyle": {
+    "0": {
+      "stock": {
+        "planned": 192,
+        "completed": 192,
+        "wins": 114,
+        "losses": 78,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 192,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "3s": {
+        "planned": 192,
+        "completed": 192,
+        "wins": 114,
+        "losses": 78,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 192,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "18s": {
+        "planned": 192,
+        "completed": 192,
+        "wins": 114,
+        "losses": 78,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 192,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      }
+    },
+    "1": {
+      "stock": {
+        "planned": 192,
+        "completed": 192,
+        "wins": 109,
+        "losses": 83,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 192,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "3s": {
+        "planned": 192,
+        "completed": 192,
+        "wins": 109,
+        "losses": 83,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 192,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "18s": {
+        "planned": 192,
+        "completed": 192,
+        "wins": 109,
+        "losses": 83,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 192,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      }
+    }
+  },
+  "byGroup": {
+    "0": {
+      "stock": {
+        "planned": 96,
+        "completed": 96,
+        "wins": 46,
+        "losses": 50,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 96,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "3s": {
+        "planned": 96,
+        "completed": 96,
+        "wins": 46,
+        "losses": 50,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 96,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "18s": {
+        "planned": 96,
+        "completed": 96,
+        "wins": 46,
+        "losses": 50,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 96,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      }
+    },
+    "1": {
+      "stock": {
+        "planned": 96,
+        "completed": 96,
+        "wins": 56,
+        "losses": 40,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 96,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "3s": {
+        "planned": 96,
+        "completed": 96,
+        "wins": 56,
+        "losses": 40,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 96,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "18s": {
+        "planned": 96,
+        "completed": 96,
+        "wins": 56,
+        "losses": 40,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 96,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      }
+    },
+    "2": {
+      "stock": {
+        "planned": 96,
+        "completed": 96,
+        "wins": 84,
+        "losses": 12,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 96,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "3s": {
+        "planned": 96,
+        "completed": 96,
+        "wins": 84,
+        "losses": 12,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 96,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "18s": {
+        "planned": 96,
+        "completed": 96,
+        "wins": 84,
+        "losses": 12,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 96,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      }
+    },
+    "3": {
+      "stock": {
+        "planned": 96,
+        "completed": 96,
+        "wins": 37,
+        "losses": 59,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 96,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "3s": {
+        "planned": 96,
+        "completed": 96,
+        "wins": 37,
+        "losses": 59,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 96,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      },
+      "18s": {
+        "planned": 96,
+        "completed": 96,
+        "wins": 37,
+        "losses": 59,
+        "draws": 0,
+        "changedRawPreview": 0,
+        "paired": 96,
+        "pairedGain": 0,
+        "pairedBetter": 0,
+        "pairedWorse": 0
+      }
+    }
+  },
+  "groupUncertainty": {
+    "3s": {
+      "macroPairedGain": 0.0,
+      "descriptiveGroupBootstrap95": [
+        0.0,
+        0.0
+      ],
+      "groups": 4,
+      "range": [
+        0.0,
+        0.0
+      ]
+    },
+    "18s": {
+      "macroPairedGain": 0.0,
+      "descriptiveGroupBootstrap95": [
+        0.0,
+        0.0
+      ],
+      "groups": 4,
+      "range": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "timing": {
+    "3000": {
+      "publicRoots": 16,
+      "complete": 13,
+      "changed": 0,
+      "allSupportedIdentities": 240,
+      "visitedIdentities": 55,
+      "native": 5884,
+      "maxNative": 480,
+      "timeout": 0,
+      "overBudget": 0,
+      "firstMs": {
+        "p50": 7.942144000000553,
+        "p95": 23.39677500000107
+      },
+      "finalMs": {
+        "p50": 1690.7751444999985,
+        "p95": 2479.617563
+      },
+      "reasons": {
+        "all sentinel alternatives impossible": 12,
+        "expansion identity harm": 1,
+        "native cap": 3
+      },
+      "dagRepeats": 145,
+      "dagConflicts": 0
+    },
+    "18000": {
+      "publicRoots": 16,
+      "complete": 16,
+      "changed": 0,
+      "allSupportedIdentities": 240,
+      "visitedIdentities": 76,
+      "native": 6462,
+      "maxNative": 789,
+      "timeout": 0,
+      "overBudget": 0,
+      "firstMs": {
+        "p50": 6.165262500000608,
+        "p95": 61.97489399999904
+      },
+      "finalMs": {
+        "p50": 1443.636781000001,
+        "p95": 2884.047406000005
+      },
+      "reasons": {
+        "all sentinel alternatives impossible": 12,
+        "expansion identity harm": 3,
+        "terminal identity gain impossible": 1
+      },
+      "dagRepeats": 147,
+      "dagConflicts": 0
+    }
+  }
+}

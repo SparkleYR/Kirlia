@@ -1,0 +1,6480 @@
+{
+  "warm": {
+    "cold": true,
+    "warm_wait_ms": 944.2236929999999,
+    "worker_generation": 1,
+    "worker_start_ms": 132.34435699999995,
+    "worker_ready_ms": 943.9486279999999,
+    "worker_init_ms": 809.1668689999997,
+    "worker_restarts": 0
+  },
+  "rows": [
+    {
+      "i": 0,
+      "v": 0,
+      "budget": 3000,
+      "record": {
+        "anchor": "1245",
+        "order": "1245",
+        "firstMs": 59.948639000000185,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "1234",
+                "world": 0,
+                "order": "2413",
+                "style": "pressure",
+                "swap": false,
+                "seed": 56776,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1245": 0,
+                "1256": 0,
+                "1524": 0,
+                "2154": 0,
+                "5612": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 1,
+                "order": "2134",
+                "style": "reserve",
+                "swap": true,
+                "seed": 44927,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1245": 0,
+                "1256": 0,
+                "1524": 0,
+                "2154": 0,
+                "5612": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1456",
+                "world": 1,
+                "order": "6154",
+                "style": "reserve",
+                "swap": false,
+                "seed": 58999,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1245": 0,
+                "1256": 0,
+                "1524": 0,
+                "2154": 0,
+                "5612": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1456",
+                "world": 0,
+                "order": "4561",
+                "style": "pressure",
+                "swap": true,
+                "seed": 63949,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1245": 0,
+                "1256": 0,
+                "1524": 0,
+                "2154": 0,
+                "5612": 0
+              }
+            }
+          ],
+          "expansion": [],
+          "eliminated": [],
+          "candidates": [
+            "1245",
+            "1256",
+            "1524",
+            "5612",
+            "2154"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 22,
+          "identityVisited": [
+            "1234",
+            "1456"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 368,
+            "edges": 327,
+            "visits": 383,
+            "repeated": 15,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            2,
+            2
+          ],
+          "allIdentities": [
+            "1234",
+            "1345",
+            "1245",
+            "2345",
+            "1246",
+            "1346",
+            "2346",
+            "1236",
+            "1235",
+            "1456",
+            "3456",
+            "2456",
+            "1256",
+            "1356",
+            "2356"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "1234",
+              "world": 0,
+              "order": "2413",
+              "style": "pressure",
+              "swap": false,
+              "seed": 56776,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "2134",
+              "style": "reserve",
+              "swap": true,
+              "seed": 44927,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "6154",
+              "style": "reserve",
+              "swap": false,
+              "seed": 58999,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1456",
+              "world": 0,
+              "order": "4561",
+              "style": "pressure",
+              "swap": true,
+              "seed": 63949,
+              "band": "sentinelB"
+            },
+            {
+              "four": "2356",
+              "world": 0,
+              "order": "5623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 48292,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2356",
+              "world": 1,
+              "order": "6235",
+              "style": "reserve",
+              "swap": true,
+              "seed": 2683,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "1345",
+              "world": 0,
+              "order": "4513",
+              "style": "pressure",
+              "swap": false,
+              "seed": 7533,
+              "band": "expansion"
+            },
+            {
+              "four": "2345",
+              "world": 1,
+              "order": "3254",
+              "style": "reserve",
+              "swap": false,
+              "seed": 1093,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 0,
+              "order": "4512",
+              "style": "pressure",
+              "swap": false,
+              "seed": 19291,
+              "band": "expansion"
+            },
+            {
+              "four": "1246",
+              "world": 1,
+              "order": "6142",
+              "style": "reserve",
+              "swap": false,
+              "seed": 29114,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "2436",
+              "style": "pressure",
+              "swap": false,
+              "seed": 17703,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 1,
+              "order": "6143",
+              "style": "reserve",
+              "swap": false,
+              "seed": 29320,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 0,
+              "order": "1623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 15809,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 1,
+              "order": "2153",
+              "style": "reserve",
+              "swap": false,
+              "seed": 59818,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 0,
+              "order": "4536",
+              "style": "pressure",
+              "swap": false,
+              "seed": 4063,
+              "band": "expansion"
+            },
+            {
+              "four": "2456",
+              "world": 1,
+              "order": "6254",
+              "style": "reserve",
+              "swap": false,
+              "seed": 29784,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 0,
+              "order": "5612",
+              "style": "pressure",
+              "swap": false,
+              "seed": 42528,
+              "band": "expansion"
+            },
+            {
+              "four": "1356",
+              "world": 1,
+              "order": "6153",
+              "style": "reserve",
+              "swap": false,
+              "seed": 4260,
+              "band": "expansion"
+            }
+          ]
+        },
+        "complete": false,
+        "reason": "soft clock",
+        "nodes": 429,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 2863.457912,
+        "changed": false
+      }
+    },
+    {
+      "i": 0,
+      "v": 0,
+      "budget": 18000,
+      "record": {
+        "anchor": "1245",
+        "order": "1245",
+        "firstMs": 9.583708000000115,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "1234",
+                "world": 0,
+                "order": "2413",
+                "style": "pressure",
+                "swap": false,
+                "seed": 56776,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1245": 0,
+                "1256": 0,
+                "1524": 0,
+                "2154": 0,
+                "5612": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 1,
+                "order": "2134",
+                "style": "reserve",
+                "swap": true,
+                "seed": 44927,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1245": 0,
+                "1256": 0,
+                "1524": 0,
+                "2154": 0,
+                "5612": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1456",
+                "world": 1,
+                "order": "6154",
+                "style": "reserve",
+                "swap": false,
+                "seed": 58999,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1245": 0,
+                "1256": 0,
+                "1524": 0,
+                "2154": 0,
+                "5612": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1456",
+                "world": 0,
+                "order": "4561",
+                "style": "pressure",
+                "swap": true,
+                "seed": 63949,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1245": 0,
+                "1256": 0,
+                "1524": 0,
+                "2154": 0,
+                "5612": 0
+              }
+            },
+            {
+              "c": {
+                "four": "2356",
+                "world": 0,
+                "order": "5623",
+                "style": "pressure",
+                "swap": false,
+                "seed": 48292,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1245": 1,
+                "1256": 0,
+                "1524": 0,
+                "2154": 1,
+                "5612": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2356",
+                "world": 1,
+                "order": "6235",
+                "style": "reserve",
+                "swap": true,
+                "seed": 2683,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1245": 0,
+                "5612": 0
+              }
+            }
+          ],
+          "expansion": [
+            {
+              "c": {
+                "four": "1345",
+                "world": 0,
+                "order": "4513",
+                "style": "pressure",
+                "swap": false,
+                "seed": 7533,
+                "band": "expansion"
+              },
+              "vals": {
+                "1245": 0,
+                "5612": 0
+              }
+            },
+            {
+              "c": {
+                "four": "2345",
+                "world": 1,
+                "order": "3254",
+                "style": "reserve",
+                "swap": false,
+                "seed": 1093,
+                "band": "expansion"
+              },
+              "vals": {
+                "1245": 0,
+                "5612": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1245",
+                "world": 0,
+                "order": "4512",
+                "style": "pressure",
+                "swap": false,
+                "seed": 19291,
+                "band": "expansion"
+              },
+              "vals": {
+                "1245": 0,
+                "5612": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1246",
+                "world": 1,
+                "order": "6142",
+                "style": "reserve",
+                "swap": false,
+                "seed": 29114,
+                "band": "expansion"
+              },
+              "vals": {
+                "1245": 0,
+                "5612": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2346",
+                "world": 0,
+                "order": "2436",
+                "style": "pressure",
+                "swap": false,
+                "seed": 17703,
+                "band": "expansion"
+              },
+              "vals": {
+                "1245": 0,
+                "5612": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1346",
+                "world": 1,
+                "order": "6143",
+                "style": "reserve",
+                "swap": false,
+                "seed": 29320,
+                "band": "expansion"
+              },
+              "vals": {
+                "1245": 0,
+                "5612": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1236",
+                "world": 0,
+                "order": "1623",
+                "style": "pressure",
+                "swap": false,
+                "seed": 15809,
+                "band": "expansion"
+              },
+              "vals": {
+                "1245": 0,
+                "5612": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1235",
+                "world": 1,
+                "order": "2153",
+                "style": "reserve",
+                "swap": false,
+                "seed": 59818,
+                "band": "expansion"
+              },
+              "vals": {
+                "1245": 1,
+                "5612": 0
+              }
+            }
+          ],
+          "eliminated": [
+            {
+              "p": "1256",
+              "stage": "sentinel",
+              "after": 5,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "1524",
+              "stage": "sentinel",
+              "after": 5,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "2154",
+              "stage": "sentinel",
+              "after": 5,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "5612",
+              "stage": "expansion",
+              "after": 8,
+              "proof": {
+                "criterion": "negative final cell for this identity",
+                "identity": "1235",
+                "delta": -1
+              }
+            }
+          ],
+          "candidates": [
+            "1245",
+            "1256",
+            "1524",
+            "5612",
+            "2154"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 43,
+          "identityVisited": [
+            "1234",
+            "1456",
+            "2356",
+            "1345",
+            "2345",
+            "1245",
+            "1246",
+            "2346",
+            "1346",
+            "1236",
+            "1235"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 725,
+            "edges": 644,
+            "visits": 740,
+            "repeated": 15,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            2,
+            2
+          ],
+          "allIdentities": [
+            "1234",
+            "1345",
+            "1245",
+            "2345",
+            "1246",
+            "1346",
+            "2346",
+            "1236",
+            "1235",
+            "1456",
+            "3456",
+            "2456",
+            "1256",
+            "1356",
+            "2356"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "1234",
+              "world": 0,
+              "order": "2413",
+              "style": "pressure",
+              "swap": false,
+              "seed": 56776,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "2134",
+              "style": "reserve",
+              "swap": true,
+              "seed": 44927,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "6154",
+              "style": "reserve",
+              "swap": false,
+              "seed": 58999,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1456",
+              "world": 0,
+              "order": "4561",
+              "style": "pressure",
+              "swap": true,
+              "seed": 63949,
+              "band": "sentinelB"
+            },
+            {
+              "four": "2356",
+              "world": 0,
+              "order": "5623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 48292,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2356",
+              "world": 1,
+              "order": "6235",
+              "style": "reserve",
+              "swap": true,
+              "seed": 2683,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "1345",
+              "world": 0,
+              "order": "4513",
+              "style": "pressure",
+              "swap": false,
+              "seed": 7533,
+              "band": "expansion"
+            },
+            {
+              "four": "2345",
+              "world": 1,
+              "order": "3254",
+              "style": "reserve",
+              "swap": false,
+              "seed": 1093,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 0,
+              "order": "4512",
+              "style": "pressure",
+              "swap": false,
+              "seed": 19291,
+              "band": "expansion"
+            },
+            {
+              "four": "1246",
+              "world": 1,
+              "order": "6142",
+              "style": "reserve",
+              "swap": false,
+              "seed": 29114,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "2436",
+              "style": "pressure",
+              "swap": false,
+              "seed": 17703,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 1,
+              "order": "6143",
+              "style": "reserve",
+              "swap": false,
+              "seed": 29320,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 0,
+              "order": "1623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 15809,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 1,
+              "order": "2153",
+              "style": "reserve",
+              "swap": false,
+              "seed": 59818,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 0,
+              "order": "4536",
+              "style": "pressure",
+              "swap": false,
+              "seed": 4063,
+              "band": "expansion"
+            },
+            {
+              "four": "2456",
+              "world": 1,
+              "order": "6254",
+              "style": "reserve",
+              "swap": false,
+              "seed": 29784,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 0,
+              "order": "5612",
+              "style": "pressure",
+              "swap": false,
+              "seed": 42528,
+              "band": "expansion"
+            },
+            {
+              "four": "1356",
+              "world": 1,
+              "order": "6153",
+              "style": "reserve",
+              "swap": false,
+              "seed": 4260,
+              "band": "expansion"
+            }
+          ],
+          "challenger": "5612",
+          "selectedBy": [
+            "1234",
+            "1456",
+            "2356"
+          ]
+        },
+        "complete": true,
+        "reason": "expansion identity harm",
+        "nodes": 826,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 3205.5274910000007,
+        "changed": false
+      }
+    },
+    {
+      "i": 0,
+      "v": 2,
+      "budget": 3000,
+      "record": {
+        "anchor": "1245",
+        "order": "1245",
+        "firstMs": 50.81004099999882,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "1234",
+                "world": 0,
+                "order": "2413",
+                "style": "pressure",
+                "swap": false,
+                "seed": 51684,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 0,
+                "1245": 0,
+                "2154": 1,
+                "2514": 0,
+                "3524": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 1,
+                "order": "3124",
+                "style": "reserve",
+                "swap": true,
+                "seed": 42283,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 0,
+                "1245": 0,
+                "2154": 0,
+                "2514": 1,
+                "3524": 0
+              }
+            },
+            {
+              "c": {
+                "four": "2456",
+                "world": 1,
+                "order": "6254",
+                "style": "reserve",
+                "swap": false,
+                "seed": 19667,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1245": 0,
+                "2154": 0,
+                "2514": 1,
+                "3524": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2456",
+                "world": 0,
+                "order": "2465",
+                "style": "pressure",
+                "swap": true,
+                "seed": 20905,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 0,
+                "1245": 0,
+                "2154": 0,
+                "2514": 1,
+                "3524": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 0,
+                "order": "1536",
+                "style": "pressure",
+                "swap": false,
+                "seed": 10340,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1245": 1,
+                "2154": 1,
+                "2514": 0,
+                "3524": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 1,
+                "order": "6135",
+                "style": "reserve",
+                "swap": true,
+                "seed": 7718,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 0,
+                "1245": 1,
+                "2154": 1,
+                "2514": 1,
+                "3524": 0
+              }
+            }
+          ],
+          "expansion": [],
+          "eliminated": [
+            {
+              "p": "1234",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "2514",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "1356",
+                "upper": -0.5,
+                "limit": 0
+              }
+            },
+            {
+              "p": "3524",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "2154",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            }
+          ],
+          "candidates": [
+            "1245",
+            "1234",
+            "2514",
+            "3524",
+            "2154"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 30,
+          "identityVisited": [
+            "1234",
+            "2456",
+            "1356"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 393,
+            "edges": 339,
+            "visits": 409,
+            "repeated": 16,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            2,
+            2
+          ],
+          "allIdentities": [
+            "1234",
+            "1246",
+            "2345",
+            "2346",
+            "1346",
+            "1245",
+            "1345",
+            "1235",
+            "1236",
+            "2456",
+            "3456",
+            "1456",
+            "1256",
+            "2356",
+            "1356"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "1234",
+              "world": 0,
+              "order": "2413",
+              "style": "pressure",
+              "swap": false,
+              "seed": 51684,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "3124",
+              "style": "reserve",
+              "swap": true,
+              "seed": 42283,
+              "band": "sentinelB"
+            },
+            {
+              "four": "2456",
+              "world": 1,
+              "order": "6254",
+              "style": "reserve",
+              "swap": false,
+              "seed": 19667,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2456",
+              "world": 0,
+              "order": "2465",
+              "style": "pressure",
+              "swap": true,
+              "seed": 20905,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1356",
+              "world": 0,
+              "order": "1536",
+              "style": "pressure",
+              "swap": false,
+              "seed": 10340,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1356",
+              "world": 1,
+              "order": "6135",
+              "style": "reserve",
+              "swap": true,
+              "seed": 7718,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "1246",
+              "world": 0,
+              "order": "2416",
+              "style": "pressure",
+              "swap": false,
+              "seed": 10604,
+              "band": "expansion"
+            },
+            {
+              "four": "1345",
+              "world": 1,
+              "order": "3154",
+              "style": "reserve",
+              "swap": false,
+              "seed": 10580,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 0,
+              "order": "1236",
+              "style": "pressure",
+              "swap": false,
+              "seed": 57619,
+              "band": "expansion"
+            },
+            {
+              "four": "2345",
+              "world": 1,
+              "order": "3254",
+              "style": "reserve",
+              "swap": false,
+              "seed": 2509,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "2436",
+              "style": "pressure",
+              "swap": false,
+              "seed": 34950,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 1,
+              "order": "4163",
+              "style": "reserve",
+              "swap": false,
+              "seed": 40833,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 0,
+              "order": "2415",
+              "style": "pressure",
+              "swap": false,
+              "seed": 3487,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 1,
+              "order": "2153",
+              "style": "reserve",
+              "swap": false,
+              "seed": 552,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 0,
+              "order": "4536",
+              "style": "pressure",
+              "swap": false,
+              "seed": 43949,
+              "band": "expansion"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "6154",
+              "style": "reserve",
+              "swap": false,
+              "seed": 16686,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 0,
+              "order": "1526",
+              "style": "pressure",
+              "swap": false,
+              "seed": 21390,
+              "band": "expansion"
+            },
+            {
+              "four": "2356",
+              "world": 1,
+              "order": "6253",
+              "style": "reserve",
+              "swap": false,
+              "seed": 577,
+              "band": "expansion"
+            }
+          ]
+        },
+        "complete": true,
+        "reason": "all sentinel alternatives impossible",
+        "nodes": 469,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 2478.0704640000004,
+        "changed": false
+      }
+    },
+    {
+      "i": 0,
+      "v": 2,
+      "budget": 18000,
+      "record": {
+        "anchor": "1245",
+        "order": "1245",
+        "firstMs": 5.362617000000682,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "1234",
+                "world": 0,
+                "order": "2413",
+                "style": "pressure",
+                "swap": false,
+                "seed": 51684,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 0,
+                "1245": 0,
+                "2154": 1,
+                "2514": 0,
+                "3524": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 1,
+                "order": "3124",
+                "style": "reserve",
+                "swap": true,
+                "seed": 42283,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 0,
+                "1245": 0,
+                "2154": 0,
+                "2514": 1,
+                "3524": 0
+              }
+            },
+            {
+              "c": {
+                "four": "2456",
+                "world": 1,
+                "order": "6254",
+                "style": "reserve",
+                "swap": false,
+                "seed": 19667,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1245": 0,
+                "2154": 0,
+                "2514": 1,
+                "3524": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2456",
+                "world": 0,
+                "order": "2465",
+                "style": "pressure",
+                "swap": true,
+                "seed": 20905,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 0,
+                "1245": 0,
+                "2154": 0,
+                "2514": 1,
+                "3524": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 0,
+                "order": "1536",
+                "style": "pressure",
+                "swap": false,
+                "seed": 10340,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1245": 1,
+                "2154": 1,
+                "2514": 0,
+                "3524": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 1,
+                "order": "6135",
+                "style": "reserve",
+                "swap": true,
+                "seed": 7718,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 0,
+                "1245": 1,
+                "2154": 1,
+                "2514": 1,
+                "3524": 0
+              }
+            }
+          ],
+          "expansion": [],
+          "eliminated": [
+            {
+              "p": "1234",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "2514",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "1356",
+                "upper": -0.5,
+                "limit": 0
+              }
+            },
+            {
+              "p": "3524",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "2154",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            }
+          ],
+          "candidates": [
+            "1245",
+            "1234",
+            "2514",
+            "3524",
+            "2154"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 30,
+          "identityVisited": [
+            "1234",
+            "2456",
+            "1356"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 393,
+            "edges": 339,
+            "visits": 409,
+            "repeated": 16,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            2,
+            2
+          ],
+          "allIdentities": [
+            "1234",
+            "1246",
+            "2345",
+            "2346",
+            "1346",
+            "1245",
+            "1345",
+            "1235",
+            "1236",
+            "2456",
+            "3456",
+            "1456",
+            "1256",
+            "2356",
+            "1356"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "1234",
+              "world": 0,
+              "order": "2413",
+              "style": "pressure",
+              "swap": false,
+              "seed": 51684,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "3124",
+              "style": "reserve",
+              "swap": true,
+              "seed": 42283,
+              "band": "sentinelB"
+            },
+            {
+              "four": "2456",
+              "world": 1,
+              "order": "6254",
+              "style": "reserve",
+              "swap": false,
+              "seed": 19667,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2456",
+              "world": 0,
+              "order": "2465",
+              "style": "pressure",
+              "swap": true,
+              "seed": 20905,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1356",
+              "world": 0,
+              "order": "1536",
+              "style": "pressure",
+              "swap": false,
+              "seed": 10340,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1356",
+              "world": 1,
+              "order": "6135",
+              "style": "reserve",
+              "swap": true,
+              "seed": 7718,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "1246",
+              "world": 0,
+              "order": "2416",
+              "style": "pressure",
+              "swap": false,
+              "seed": 10604,
+              "band": "expansion"
+            },
+            {
+              "four": "1345",
+              "world": 1,
+              "order": "3154",
+              "style": "reserve",
+              "swap": false,
+              "seed": 10580,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 0,
+              "order": "1236",
+              "style": "pressure",
+              "swap": false,
+              "seed": 57619,
+              "band": "expansion"
+            },
+            {
+              "four": "2345",
+              "world": 1,
+              "order": "3254",
+              "style": "reserve",
+              "swap": false,
+              "seed": 2509,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "2436",
+              "style": "pressure",
+              "swap": false,
+              "seed": 34950,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 1,
+              "order": "4163",
+              "style": "reserve",
+              "swap": false,
+              "seed": 40833,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 0,
+              "order": "2415",
+              "style": "pressure",
+              "swap": false,
+              "seed": 3487,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 1,
+              "order": "2153",
+              "style": "reserve",
+              "swap": false,
+              "seed": 552,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 0,
+              "order": "4536",
+              "style": "pressure",
+              "swap": false,
+              "seed": 43949,
+              "band": "expansion"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "6154",
+              "style": "reserve",
+              "swap": false,
+              "seed": 16686,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 0,
+              "order": "1526",
+              "style": "pressure",
+              "swap": false,
+              "seed": 21390,
+              "band": "expansion"
+            },
+            {
+              "four": "2356",
+              "world": 1,
+              "order": "6253",
+              "style": "reserve",
+              "swap": false,
+              "seed": 577,
+              "band": "expansion"
+            }
+          ]
+        },
+        "complete": true,
+        "reason": "all sentinel alternatives impossible",
+        "nodes": 469,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 1595.7163280000004,
+        "changed": false
+      }
+    },
+    {
+      "i": 1,
+      "v": 0,
+      "budget": 3000,
+      "record": {
+        "anchor": "2413",
+        "order": "2413",
+        "firstMs": 10.307623999999123,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "2345",
+                "world": 0,
+                "order": "4523",
+                "style": "pressure",
+                "swap": false,
+                "seed": 33375,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 1,
+                "2435": 1,
+                "3412": 1,
+                "3514": 1,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2345",
+                "world": 1,
+                "order": "3245",
+                "style": "reserve",
+                "swap": true,
+                "seed": 5289,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 1,
+                "2435": 0,
+                "3412": 0,
+                "3514": 0,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1246",
+                "world": 1,
+                "order": "6241",
+                "style": "reserve",
+                "swap": false,
+                "seed": 30177,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 1,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1246",
+                "world": 0,
+                "order": "1642",
+                "style": "pressure",
+                "swap": true,
+                "seed": 5757,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 0,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 0,
+                "order": "1536",
+                "style": "pressure",
+                "swap": false,
+                "seed": 44145,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 1,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 1,
+                "order": "3156",
+                "style": "reserve",
+                "swap": true,
+                "seed": 18363,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 0,
+                "4231": 0
+              }
+            }
+          ],
+          "expansion": [],
+          "eliminated": [
+            {
+              "p": "2435",
+              "stage": "sentinel",
+              "after": 2,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "2345",
+                "upper": -0.5,
+                "limit": 0
+              }
+            },
+            {
+              "p": "3412",
+              "stage": "sentinel",
+              "after": 2,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "2345",
+                "upper": -0.5,
+                "limit": 0
+              }
+            },
+            {
+              "p": "3514",
+              "stage": "sentinel",
+              "after": 2,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "2345",
+                "upper": -0.5,
+                "limit": 0
+              }
+            },
+            {
+              "p": "4231",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            }
+          ],
+          "candidates": [
+            "2413",
+            "2435",
+            "3412",
+            "3514",
+            "4231"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 18,
+          "identityVisited": [
+            "2345",
+            "1246",
+            "1356"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 301,
+            "edges": 267,
+            "visits": 308,
+            "repeated": 7,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            3,
+            3
+          ],
+          "allIdentities": [
+            "2345",
+            "1234",
+            "3456",
+            "1245",
+            "2456",
+            "1246",
+            "2346",
+            "1235",
+            "1345",
+            "2356",
+            "1236",
+            "1346",
+            "1456",
+            "1356",
+            "1256"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "2345",
+              "world": 0,
+              "order": "4523",
+              "style": "pressure",
+              "swap": false,
+              "seed": 33375,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2345",
+              "world": 1,
+              "order": "3245",
+              "style": "reserve",
+              "swap": true,
+              "seed": 5289,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1246",
+              "world": 1,
+              "order": "6241",
+              "style": "reserve",
+              "swap": false,
+              "seed": 30177,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1246",
+              "world": 0,
+              "order": "1642",
+              "style": "pressure",
+              "swap": true,
+              "seed": 5757,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1356",
+              "world": 0,
+              "order": "1536",
+              "style": "pressure",
+              "swap": false,
+              "seed": 44145,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1356",
+              "world": 1,
+              "order": "3156",
+              "style": "reserve",
+              "swap": true,
+              "seed": 18363,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "2456",
+              "world": 0,
+              "order": "4526",
+              "style": "pressure",
+              "swap": false,
+              "seed": 52831,
+              "band": "expansion"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "3241",
+              "style": "reserve",
+              "swap": false,
+              "seed": 7207,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 0,
+              "order": "4512",
+              "style": "pressure",
+              "swap": false,
+              "seed": 17204,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 1,
+              "order": "6354",
+              "style": "reserve",
+              "swap": false,
+              "seed": 5882,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "2634",
+              "style": "pressure",
+              "swap": false,
+              "seed": 60788,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 1,
+              "order": "3251",
+              "style": "reserve",
+              "swap": false,
+              "seed": 32886,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 0,
+              "order": "1623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 7735,
+              "band": "expansion"
+            },
+            {
+              "four": "1345",
+              "world": 1,
+              "order": "3154",
+              "style": "reserve",
+              "swap": false,
+              "seed": 29021,
+              "band": "expansion"
+            },
+            {
+              "four": "2356",
+              "world": 0,
+              "order": "5623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 59709,
+              "band": "expansion"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "6154",
+              "style": "reserve",
+              "swap": false,
+              "seed": 51224,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 0,
+              "order": "1634",
+              "style": "pressure",
+              "swap": false,
+              "seed": 53042,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 1,
+              "order": "2165",
+              "style": "reserve",
+              "swap": false,
+              "seed": 61350,
+              "band": "expansion"
+            }
+          ]
+        },
+        "complete": true,
+        "reason": "all sentinel alternatives impossible",
+        "nodes": 344,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 1691.986139999999,
+        "changed": false
+      }
+    },
+    {
+      "i": 1,
+      "v": 0,
+      "budget": 18000,
+      "record": {
+        "anchor": "2413",
+        "order": "2413",
+        "firstMs": 8.741801000000123,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "2345",
+                "world": 0,
+                "order": "4523",
+                "style": "pressure",
+                "swap": false,
+                "seed": 33375,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 1,
+                "2435": 1,
+                "3412": 1,
+                "3514": 1,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2345",
+                "world": 1,
+                "order": "3245",
+                "style": "reserve",
+                "swap": true,
+                "seed": 5289,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 1,
+                "2435": 0,
+                "3412": 0,
+                "3514": 0,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1246",
+                "world": 1,
+                "order": "6241",
+                "style": "reserve",
+                "swap": false,
+                "seed": 30177,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 1,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1246",
+                "world": 0,
+                "order": "1642",
+                "style": "pressure",
+                "swap": true,
+                "seed": 5757,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 0,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 0,
+                "order": "1536",
+                "style": "pressure",
+                "swap": false,
+                "seed": 44145,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 1,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 1,
+                "order": "3156",
+                "style": "reserve",
+                "swap": true,
+                "seed": 18363,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 0,
+                "4231": 0
+              }
+            }
+          ],
+          "expansion": [],
+          "eliminated": [
+            {
+              "p": "2435",
+              "stage": "sentinel",
+              "after": 2,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "2345",
+                "upper": -0.5,
+                "limit": 0
+              }
+            },
+            {
+              "p": "3412",
+              "stage": "sentinel",
+              "after": 2,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "2345",
+                "upper": -0.5,
+                "limit": 0
+              }
+            },
+            {
+              "p": "3514",
+              "stage": "sentinel",
+              "after": 2,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "2345",
+                "upper": -0.5,
+                "limit": 0
+              }
+            },
+            {
+              "p": "4231",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            }
+          ],
+          "candidates": [
+            "2413",
+            "2435",
+            "3412",
+            "3514",
+            "4231"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 18,
+          "identityVisited": [
+            "2345",
+            "1246",
+            "1356"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 301,
+            "edges": 267,
+            "visits": 308,
+            "repeated": 7,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            3,
+            3
+          ],
+          "allIdentities": [
+            "2345",
+            "1234",
+            "3456",
+            "1245",
+            "2456",
+            "1246",
+            "2346",
+            "1235",
+            "1345",
+            "2356",
+            "1236",
+            "1346",
+            "1456",
+            "1356",
+            "1256"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "2345",
+              "world": 0,
+              "order": "4523",
+              "style": "pressure",
+              "swap": false,
+              "seed": 33375,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2345",
+              "world": 1,
+              "order": "3245",
+              "style": "reserve",
+              "swap": true,
+              "seed": 5289,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1246",
+              "world": 1,
+              "order": "6241",
+              "style": "reserve",
+              "swap": false,
+              "seed": 30177,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1246",
+              "world": 0,
+              "order": "1642",
+              "style": "pressure",
+              "swap": true,
+              "seed": 5757,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1356",
+              "world": 0,
+              "order": "1536",
+              "style": "pressure",
+              "swap": false,
+              "seed": 44145,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1356",
+              "world": 1,
+              "order": "3156",
+              "style": "reserve",
+              "swap": true,
+              "seed": 18363,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "2456",
+              "world": 0,
+              "order": "4526",
+              "style": "pressure",
+              "swap": false,
+              "seed": 52831,
+              "band": "expansion"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "3241",
+              "style": "reserve",
+              "swap": false,
+              "seed": 7207,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 0,
+              "order": "4512",
+              "style": "pressure",
+              "swap": false,
+              "seed": 17204,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 1,
+              "order": "6354",
+              "style": "reserve",
+              "swap": false,
+              "seed": 5882,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "2634",
+              "style": "pressure",
+              "swap": false,
+              "seed": 60788,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 1,
+              "order": "3251",
+              "style": "reserve",
+              "swap": false,
+              "seed": 32886,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 0,
+              "order": "1623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 7735,
+              "band": "expansion"
+            },
+            {
+              "four": "1345",
+              "world": 1,
+              "order": "3154",
+              "style": "reserve",
+              "swap": false,
+              "seed": 29021,
+              "band": "expansion"
+            },
+            {
+              "four": "2356",
+              "world": 0,
+              "order": "5623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 59709,
+              "band": "expansion"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "6154",
+              "style": "reserve",
+              "swap": false,
+              "seed": 51224,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 0,
+              "order": "1634",
+              "style": "pressure",
+              "swap": false,
+              "seed": 53042,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 1,
+              "order": "2165",
+              "style": "reserve",
+              "swap": false,
+              "seed": 61350,
+              "band": "expansion"
+            }
+          ]
+        },
+        "complete": true,
+        "reason": "all sentinel alternatives impossible",
+        "nodes": 344,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 1968.3680399999994,
+        "changed": false
+      }
+    },
+    {
+      "i": 1,
+      "v": 2,
+      "budget": 3000,
+      "record": {
+        "anchor": "3412",
+        "order": "3412",
+        "firstMs": 5.265004999999292,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "1345",
+                "world": 0,
+                "order": "4513",
+                "style": "pressure",
+                "swap": false,
+                "seed": 56818,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1534": 1,
+                "2413": 1,
+                "3412": 0,
+                "3415": 0,
+                "4321": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1345",
+                "world": 1,
+                "order": "4315",
+                "style": "reserve",
+                "swap": true,
+                "seed": 51706,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1534": 1,
+                "2413": 1,
+                "3412": 0,
+                "3415": 0,
+                "4321": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 1,
+                "order": "4231",
+                "style": "reserve",
+                "swap": false,
+                "seed": 4753,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1534": 0,
+                "2413": 1,
+                "3412": 0,
+                "3415": 0,
+                "4321": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 0,
+                "order": "1243",
+                "style": "pressure",
+                "swap": true,
+                "seed": 36282,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1534": 0,
+                "2413": 1,
+                "3412": 1,
+                "3415": 1,
+                "4321": 1
+              }
+            }
+          ],
+          "expansion": [],
+          "eliminated": [
+            {
+              "p": "1534",
+              "stage": "sentinel",
+              "after": 4,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "1234",
+                "upper": -0.5,
+                "limit": 0
+              }
+            }
+          ],
+          "candidates": [
+            "3412",
+            "3415",
+            "2413",
+            "1534",
+            "4321"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 21,
+          "identityVisited": [
+            "1345",
+            "1234"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 423,
+            "edges": 384,
+            "visits": 438,
+            "repeated": 15,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            3,
+            3
+          ],
+          "allIdentities": [
+            "1345",
+            "3456",
+            "2345",
+            "1234",
+            "1346",
+            "1356",
+            "1235",
+            "1456",
+            "1245",
+            "1236",
+            "2346",
+            "2356",
+            "2456",
+            "1246",
+            "1256"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "1345",
+              "world": 0,
+              "order": "4513",
+              "style": "pressure",
+              "swap": false,
+              "seed": 56818,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1345",
+              "world": 1,
+              "order": "4315",
+              "style": "reserve",
+              "swap": true,
+              "seed": 51706,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "4231",
+              "style": "reserve",
+              "swap": false,
+              "seed": 4753,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1234",
+              "world": 0,
+              "order": "1243",
+              "style": "pressure",
+              "swap": true,
+              "seed": 36282,
+              "band": "sentinelB"
+            },
+            {
+              "four": "2356",
+              "world": 0,
+              "order": "3526",
+              "style": "pressure",
+              "swap": false,
+              "seed": 3776,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2356",
+              "world": 1,
+              "order": "3256",
+              "style": "reserve",
+              "swap": true,
+              "seed": 26047,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "3456",
+              "world": 0,
+              "order": "4536",
+              "style": "pressure",
+              "swap": false,
+              "seed": 17910,
+              "band": "expansion"
+            },
+            {
+              "four": "2345",
+              "world": 1,
+              "order": "4253",
+              "style": "reserve",
+              "swap": false,
+              "seed": 38605,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "3426",
+              "style": "pressure",
+              "swap": false,
+              "seed": 51974,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 1,
+              "order": "6431",
+              "style": "reserve",
+              "swap": false,
+              "seed": 11285,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 0,
+              "order": "1523",
+              "style": "pressure",
+              "swap": false,
+              "seed": 54413,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 1,
+              "order": "6231",
+              "style": "reserve",
+              "swap": false,
+              "seed": 44063,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 0,
+              "order": "4512",
+              "style": "pressure",
+              "swap": false,
+              "seed": 15031,
+              "band": "expansion"
+            },
+            {
+              "four": "1356",
+              "world": 1,
+              "order": "6351",
+              "style": "reserve",
+              "swap": false,
+              "seed": 56261,
+              "band": "expansion"
+            },
+            {
+              "four": "1246",
+              "world": 0,
+              "order": "1246",
+              "style": "pressure",
+              "swap": false,
+              "seed": 44765,
+              "band": "expansion"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "6451",
+              "style": "reserve",
+              "swap": false,
+              "seed": 41738,
+              "band": "expansion"
+            },
+            {
+              "four": "2456",
+              "world": 0,
+              "order": "4526",
+              "style": "pressure",
+              "swap": false,
+              "seed": 31549,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 1,
+              "order": "6251",
+              "style": "reserve",
+              "swap": false,
+              "seed": 65245,
+              "band": "expansion"
+            }
+          ]
+        },
+        "complete": false,
+        "reason": "native cap",
+        "nodes": 480,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 2494.5650590000005,
+        "changed": false
+      }
+    },
+    {
+      "i": 1,
+      "v": 2,
+      "budget": 18000,
+      "record": {
+        "anchor": "3412",
+        "order": "3412",
+        "firstMs": 5.699737999999343,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "1345",
+                "world": 0,
+                "order": "4513",
+                "style": "pressure",
+                "swap": false,
+                "seed": 56818,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1534": 1,
+                "2413": 1,
+                "3412": 0,
+                "3415": 0,
+                "4321": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1345",
+                "world": 1,
+                "order": "4315",
+                "style": "reserve",
+                "swap": true,
+                "seed": 51706,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1534": 1,
+                "2413": 1,
+                "3412": 0,
+                "3415": 0,
+                "4321": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 1,
+                "order": "4231",
+                "style": "reserve",
+                "swap": false,
+                "seed": 4753,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1534": 0,
+                "2413": 1,
+                "3412": 0,
+                "3415": 0,
+                "4321": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 0,
+                "order": "1243",
+                "style": "pressure",
+                "swap": true,
+                "seed": 36282,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1534": 0,
+                "2413": 1,
+                "3412": 1,
+                "3415": 1,
+                "4321": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2356",
+                "world": 0,
+                "order": "3526",
+                "style": "pressure",
+                "swap": false,
+                "seed": 3776,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 0,
+                "3412": 0,
+                "3415": 0,
+                "4321": 0
+              }
+            },
+            {
+              "c": {
+                "four": "2356",
+                "world": 1,
+                "order": "3256",
+                "style": "reserve",
+                "swap": true,
+                "seed": 26047,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 0,
+                "3412": 1,
+                "4321": 0
+              }
+            }
+          ],
+          "expansion": [],
+          "eliminated": [
+            {
+              "p": "1534",
+              "stage": "sentinel",
+              "after": 4,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "1234",
+                "upper": -0.5,
+                "limit": 0
+              }
+            },
+            {
+              "p": "3415",
+              "stage": "sentinel",
+              "after": 5,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "2413",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "2356",
+                "upper": -0.5,
+                "limit": 0
+              }
+            },
+            {
+              "p": "4321",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0,
+                "limit": 0.25
+              }
+            }
+          ],
+          "candidates": [
+            "3412",
+            "3415",
+            "2413",
+            "1534",
+            "4321"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 27,
+          "identityVisited": [
+            "1345",
+            "1234",
+            "2356"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 515,
+            "edges": 466,
+            "visits": 530,
+            "repeated": 15,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            3,
+            3
+          ],
+          "allIdentities": [
+            "1345",
+            "3456",
+            "2345",
+            "1234",
+            "1346",
+            "1356",
+            "1235",
+            "1456",
+            "1245",
+            "1236",
+            "2346",
+            "2356",
+            "2456",
+            "1246",
+            "1256"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "1345",
+              "world": 0,
+              "order": "4513",
+              "style": "pressure",
+              "swap": false,
+              "seed": 56818,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1345",
+              "world": 1,
+              "order": "4315",
+              "style": "reserve",
+              "swap": true,
+              "seed": 51706,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "4231",
+              "style": "reserve",
+              "swap": false,
+              "seed": 4753,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1234",
+              "world": 0,
+              "order": "1243",
+              "style": "pressure",
+              "swap": true,
+              "seed": 36282,
+              "band": "sentinelB"
+            },
+            {
+              "four": "2356",
+              "world": 0,
+              "order": "3526",
+              "style": "pressure",
+              "swap": false,
+              "seed": 3776,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2356",
+              "world": 1,
+              "order": "3256",
+              "style": "reserve",
+              "swap": true,
+              "seed": 26047,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "3456",
+              "world": 0,
+              "order": "4536",
+              "style": "pressure",
+              "swap": false,
+              "seed": 17910,
+              "band": "expansion"
+            },
+            {
+              "four": "2345",
+              "world": 1,
+              "order": "4253",
+              "style": "reserve",
+              "swap": false,
+              "seed": 38605,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "3426",
+              "style": "pressure",
+              "swap": false,
+              "seed": 51974,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 1,
+              "order": "6431",
+              "style": "reserve",
+              "swap": false,
+              "seed": 11285,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 0,
+              "order": "1523",
+              "style": "pressure",
+              "swap": false,
+              "seed": 54413,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 1,
+              "order": "6231",
+              "style": "reserve",
+              "swap": false,
+              "seed": 44063,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 0,
+              "order": "4512",
+              "style": "pressure",
+              "swap": false,
+              "seed": 15031,
+              "band": "expansion"
+            },
+            {
+              "four": "1356",
+              "world": 1,
+              "order": "6351",
+              "style": "reserve",
+              "swap": false,
+              "seed": 56261,
+              "band": "expansion"
+            },
+            {
+              "four": "1246",
+              "world": 0,
+              "order": "1246",
+              "style": "pressure",
+              "swap": false,
+              "seed": 44765,
+              "band": "expansion"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "6451",
+              "style": "reserve",
+              "swap": false,
+              "seed": 41738,
+              "band": "expansion"
+            },
+            {
+              "four": "2456",
+              "world": 0,
+              "order": "4526",
+              "style": "pressure",
+              "swap": false,
+              "seed": 31549,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 1,
+              "order": "6251",
+              "style": "reserve",
+              "swap": false,
+              "seed": 65245,
+              "band": "expansion"
+            }
+          ]
+        },
+        "complete": true,
+        "reason": "all sentinel alternatives impossible",
+        "nodes": 584,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 2150.1241740000005,
+        "changed": false
+      }
+    },
+    {
+      "i": 2,
+      "v": 0,
+      "budget": 3000,
+      "record": {
+        "anchor": "1234",
+        "order": "1234",
+        "firstMs": 5.643493999999919,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "1234",
+                "world": 0,
+                "order": "1423",
+                "style": "pressure",
+                "swap": false,
+                "seed": 43300,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 0,
+                "1236": 1,
+                "1324": 1,
+                "2143": 1,
+                "5634": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 1,
+                "order": "3214",
+                "style": "reserve",
+                "swap": true,
+                "seed": 48838,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 1,
+                "1236": 0,
+                "1324": 1,
+                "2143": 1,
+                "5634": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2356",
+                "world": 1,
+                "order": "5362",
+                "style": "reserve",
+                "swap": false,
+                "seed": 1622,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1236": 0,
+                "1324": 1,
+                "2143": 0,
+                "5634": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2356",
+                "world": 0,
+                "order": "5632",
+                "style": "pressure",
+                "swap": true,
+                "seed": 12744,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 1,
+                "2143": 0,
+                "5634": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1456",
+                "world": 0,
+                "order": "1645",
+                "style": "pressure",
+                "swap": false,
+                "seed": 47204,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1324": 1,
+                "5634": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1456",
+                "world": 1,
+                "order": "5416",
+                "style": "reserve",
+                "swap": true,
+                "seed": 13801,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 0,
+                "5634": 0
+              }
+            }
+          ],
+          "expansion": [
+            {
+              "c": {
+                "four": "2345",
+                "world": 0,
+                "order": "3425",
+                "style": "pressure",
+                "swap": false,
+                "seed": 13487,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1345",
+                "world": 1,
+                "order": "5341",
+                "style": "reserve",
+                "swap": false,
+                "seed": 65445,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 1
+              }
+            }
+          ],
+          "eliminated": [
+            {
+              "p": "1236",
+              "stage": "sentinel",
+              "after": 3,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "world",
+                "val": 1,
+                "upper": -0.3333333333333333,
+                "limit": 0
+              }
+            },
+            {
+              "p": "2143",
+              "stage": "sentinel",
+              "after": 4,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "2356",
+                "upper": -0.5,
+                "limit": 0
+              }
+            },
+            {
+              "p": "5634",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            }
+          ],
+          "candidates": [
+            "1234",
+            "1236",
+            "1324",
+            "5634",
+            "2143"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 29,
+          "identityVisited": [
+            "1234",
+            "2356",
+            "1456",
+            "2345",
+            "1345"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 412,
+            "edges": 355,
+            "visits": 422,
+            "repeated": 10,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            2,
+            3
+          ],
+          "allIdentities": [
+            "1234",
+            "2345",
+            "1345",
+            "2346",
+            "1235",
+            "3456",
+            "1245",
+            "1346",
+            "1236",
+            "2356",
+            "2456",
+            "1246",
+            "1356",
+            "1456",
+            "1256"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "1234",
+              "world": 0,
+              "order": "1423",
+              "style": "pressure",
+              "swap": false,
+              "seed": 43300,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "3214",
+              "style": "reserve",
+              "swap": true,
+              "seed": 48838,
+              "band": "sentinelB"
+            },
+            {
+              "four": "2356",
+              "world": 1,
+              "order": "5362",
+              "style": "reserve",
+              "swap": false,
+              "seed": 1622,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2356",
+              "world": 0,
+              "order": "5632",
+              "style": "pressure",
+              "swap": true,
+              "seed": 12744,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1456",
+              "world": 0,
+              "order": "1645",
+              "style": "pressure",
+              "swap": false,
+              "seed": 47204,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "5416",
+              "style": "reserve",
+              "swap": true,
+              "seed": 13801,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "2345",
+              "world": 0,
+              "order": "3425",
+              "style": "pressure",
+              "swap": false,
+              "seed": 13487,
+              "band": "expansion"
+            },
+            {
+              "four": "1345",
+              "world": 1,
+              "order": "5341",
+              "style": "reserve",
+              "swap": false,
+              "seed": 65445,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "4623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 8741,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 1,
+              "order": "5321",
+              "style": "reserve",
+              "swap": false,
+              "seed": 7573,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 0,
+              "order": "4635",
+              "style": "pressure",
+              "swap": false,
+              "seed": 39658,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 1,
+              "order": "5241",
+              "style": "reserve",
+              "swap": false,
+              "seed": 55624,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 0,
+              "order": "1634",
+              "style": "pressure",
+              "swap": false,
+              "seed": 13500,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 1,
+              "order": "3261",
+              "style": "reserve",
+              "swap": false,
+              "seed": 55701,
+              "band": "expansion"
+            },
+            {
+              "four": "1356",
+              "world": 0,
+              "order": "1635",
+              "style": "pressure",
+              "swap": false,
+              "seed": 23416,
+              "band": "expansion"
+            },
+            {
+              "four": "2456",
+              "world": 1,
+              "order": "5264",
+              "style": "reserve",
+              "swap": false,
+              "seed": 18545,
+              "band": "expansion"
+            },
+            {
+              "four": "1246",
+              "world": 0,
+              "order": "1624",
+              "style": "pressure",
+              "swap": false,
+              "seed": 57442,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 1,
+              "order": "5261",
+              "style": "reserve",
+              "swap": false,
+              "seed": 28168,
+              "band": "expansion"
+            }
+          ],
+          "challenger": "1324",
+          "selectedBy": [
+            "1234",
+            "2356",
+            "1456"
+          ]
+        },
+        "complete": false,
+        "reason": "native cap",
+        "nodes": 480,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 1842.2931209999988,
+        "changed": false
+      }
+    },
+    {
+      "i": 2,
+      "v": 0,
+      "budget": 18000,
+      "record": {
+        "anchor": "1234",
+        "order": "1324",
+        "firstMs": 6.633374000000913,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "1234",
+                "world": 0,
+                "order": "1423",
+                "style": "pressure",
+                "swap": false,
+                "seed": 43300,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 0,
+                "1236": 1,
+                "1324": 1,
+                "2143": 1,
+                "5634": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 1,
+                "order": "3214",
+                "style": "reserve",
+                "swap": true,
+                "seed": 48838,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 1,
+                "1236": 0,
+                "1324": 1,
+                "2143": 1,
+                "5634": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2356",
+                "world": 1,
+                "order": "5362",
+                "style": "reserve",
+                "swap": false,
+                "seed": 1622,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1236": 0,
+                "1324": 1,
+                "2143": 0,
+                "5634": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2356",
+                "world": 0,
+                "order": "5632",
+                "style": "pressure",
+                "swap": true,
+                "seed": 12744,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 1,
+                "2143": 0,
+                "5634": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1456",
+                "world": 0,
+                "order": "1645",
+                "style": "pressure",
+                "swap": false,
+                "seed": 47204,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1324": 1,
+                "5634": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1456",
+                "world": 1,
+                "order": "5416",
+                "style": "reserve",
+                "swap": true,
+                "seed": 13801,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 0,
+                "5634": 0
+              }
+            }
+          ],
+          "expansion": [
+            {
+              "c": {
+                "four": "2345",
+                "world": 0,
+                "order": "3425",
+                "style": "pressure",
+                "swap": false,
+                "seed": 13487,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1345",
+                "world": 1,
+                "order": "5341",
+                "style": "reserve",
+                "swap": false,
+                "seed": 65445,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2346",
+                "world": 0,
+                "order": "4623",
+                "style": "pressure",
+                "swap": false,
+                "seed": 8741,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 1,
+                "1324": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1235",
+                "world": 1,
+                "order": "5321",
+                "style": "reserve",
+                "swap": false,
+                "seed": 7573,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 0
+              }
+            },
+            {
+              "c": {
+                "four": "3456",
+                "world": 0,
+                "order": "4635",
+                "style": "pressure",
+                "swap": false,
+                "seed": 39658,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1245",
+                "world": 1,
+                "order": "5241",
+                "style": "reserve",
+                "swap": false,
+                "seed": 55624,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1346",
+                "world": 0,
+                "order": "1634",
+                "style": "pressure",
+                "swap": false,
+                "seed": 13500,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 1,
+                "1324": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1236",
+                "world": 1,
+                "order": "3261",
+                "style": "reserve",
+                "swap": false,
+                "seed": 55701,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 0,
+                "order": "1635",
+                "style": "pressure",
+                "swap": false,
+                "seed": 23416,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 0
+              }
+            },
+            {
+              "c": {
+                "four": "2456",
+                "world": 1,
+                "order": "5264",
+                "style": "reserve",
+                "swap": false,
+                "seed": 18545,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1246",
+                "world": 0,
+                "order": "1624",
+                "style": "pressure",
+                "swap": false,
+                "seed": 57442,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 1,
+                "1324": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1256",
+                "world": 1,
+                "order": "5261",
+                "style": "reserve",
+                "swap": false,
+                "seed": 28168,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 0
+              }
+            }
+          ],
+          "eliminated": [
+            {
+              "p": "1236",
+              "stage": "sentinel",
+              "after": 3,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "world",
+                "val": 1,
+                "upper": -0.3333333333333333,
+                "limit": 0
+              }
+            },
+            {
+              "p": "2143",
+              "stage": "sentinel",
+              "after": 4,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "four",
+                "val": "2356",
+                "upper": -0.5,
+                "limit": 0
+              }
+            },
+            {
+              "p": "5634",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            }
+          ],
+          "candidates": [
+            "1234",
+            "1236",
+            "1324",
+            "5634",
+            "2143"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 49,
+          "identityVisited": [
+            "1234",
+            "2356",
+            "1456",
+            "2345",
+            "1345",
+            "2346",
+            "1235",
+            "3456",
+            "1245",
+            "1346",
+            "1236",
+            "1356",
+            "2456",
+            "1246",
+            "1256"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 717,
+            "edges": 622,
+            "visits": 727,
+            "repeated": 10,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            2,
+            3
+          ],
+          "allIdentities": [
+            "1234",
+            "2345",
+            "1345",
+            "2346",
+            "1235",
+            "3456",
+            "1245",
+            "1346",
+            "1236",
+            "2356",
+            "2456",
+            "1246",
+            "1356",
+            "1456",
+            "1256"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "1234",
+              "world": 0,
+              "order": "1423",
+              "style": "pressure",
+              "swap": false,
+              "seed": 43300,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "3214",
+              "style": "reserve",
+              "swap": true,
+              "seed": 48838,
+              "band": "sentinelB"
+            },
+            {
+              "four": "2356",
+              "world": 1,
+              "order": "5362",
+              "style": "reserve",
+              "swap": false,
+              "seed": 1622,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2356",
+              "world": 0,
+              "order": "5632",
+              "style": "pressure",
+              "swap": true,
+              "seed": 12744,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1456",
+              "world": 0,
+              "order": "1645",
+              "style": "pressure",
+              "swap": false,
+              "seed": 47204,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "5416",
+              "style": "reserve",
+              "swap": true,
+              "seed": 13801,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "2345",
+              "world": 0,
+              "order": "3425",
+              "style": "pressure",
+              "swap": false,
+              "seed": 13487,
+              "band": "expansion"
+            },
+            {
+              "four": "1345",
+              "world": 1,
+              "order": "5341",
+              "style": "reserve",
+              "swap": false,
+              "seed": 65445,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "4623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 8741,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 1,
+              "order": "5321",
+              "style": "reserve",
+              "swap": false,
+              "seed": 7573,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 0,
+              "order": "4635",
+              "style": "pressure",
+              "swap": false,
+              "seed": 39658,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 1,
+              "order": "5241",
+              "style": "reserve",
+              "swap": false,
+              "seed": 55624,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 0,
+              "order": "1634",
+              "style": "pressure",
+              "swap": false,
+              "seed": 13500,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 1,
+              "order": "3261",
+              "style": "reserve",
+              "swap": false,
+              "seed": 55701,
+              "band": "expansion"
+            },
+            {
+              "four": "1356",
+              "world": 0,
+              "order": "1635",
+              "style": "pressure",
+              "swap": false,
+              "seed": 23416,
+              "band": "expansion"
+            },
+            {
+              "four": "2456",
+              "world": 1,
+              "order": "5264",
+              "style": "reserve",
+              "swap": false,
+              "seed": 18545,
+              "band": "expansion"
+            },
+            {
+              "four": "1246",
+              "world": 0,
+              "order": "1624",
+              "style": "pressure",
+              "swap": false,
+              "seed": 57442,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 1,
+              "order": "5261",
+              "style": "reserve",
+              "swap": false,
+              "seed": 28168,
+              "band": "expansion"
+            }
+          ],
+          "challenger": "1324",
+          "selectedBy": [
+            "1234",
+            "2356",
+            "1456"
+          ]
+        },
+        "complete": true,
+        "reason": "conditional complete terminal identity gate",
+        "nodes": 825,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 2872.682817000001,
+        "changed": true
+      }
+    },
+    {
+      "i": 2,
+      "v": 2,
+      "budget": 3000,
+      "record": {
+        "anchor": "1324",
+        "order": "1324",
+        "firstMs": 8.175413000000844,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "2346",
+                "world": 0,
+                "order": "4623",
+                "style": "pressure",
+                "swap": false,
+                "seed": 59331,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 0,
+                "1346": 1,
+                "3142": 1,
+                "4623": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2346",
+                "world": 1,
+                "order": "3246",
+                "style": "reserve",
+                "swap": true,
+                "seed": 55941,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 1,
+                "1324": 1,
+                "1346": 0,
+                "3142": 1,
+                "4623": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 1,
+                "order": "3241",
+                "style": "reserve",
+                "swap": false,
+                "seed": 29181,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1324": 1,
+                "1346": 0,
+                "3142": 1,
+                "4623": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 0,
+                "order": "1432",
+                "style": "pressure",
+                "swap": true,
+                "seed": 33747,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 1,
+                "3142": 1,
+                "4623": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 0,
+                "order": "1635",
+                "style": "pressure",
+                "swap": false,
+                "seed": 24037,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1324": 1,
+                "3142": 1,
+                "4623": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 1,
+                "order": "5136",
+                "style": "reserve",
+                "swap": true,
+                "seed": 1021,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1324": 1,
+                "3142": 1,
+                "4623": 0
+              }
+            }
+          ],
+          "expansion": [],
+          "eliminated": [
+            {
+              "p": "1346",
+              "stage": "sentinel",
+              "after": 3,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "world",
+                "val": 1,
+                "upper": -0.3333333333333333,
+                "limit": 0
+              }
+            },
+            {
+              "p": "1234",
+              "stage": "sentinel",
+              "after": 4,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "4623",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "3142",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            }
+          ],
+          "candidates": [
+            "1324",
+            "1346",
+            "1234",
+            "4623",
+            "3142"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 25,
+          "identityVisited": [
+            "2346",
+            "1234",
+            "1356"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 284,
+            "edges": 237,
+            "visits": 290,
+            "repeated": 6,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            2,
+            2
+          ],
+          "allIdentities": [
+            "2346",
+            "2345",
+            "1234",
+            "2356",
+            "3456",
+            "1236",
+            "1346",
+            "1235",
+            "1345",
+            "2456",
+            "1246",
+            "1356",
+            "1245",
+            "1256",
+            "1456"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "4623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 59331,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2346",
+              "world": 1,
+              "order": "3246",
+              "style": "reserve",
+              "swap": true,
+              "seed": 55941,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "3241",
+              "style": "reserve",
+              "swap": false,
+              "seed": 29181,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1234",
+              "world": 0,
+              "order": "1432",
+              "style": "pressure",
+              "swap": true,
+              "seed": 33747,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1356",
+              "world": 0,
+              "order": "1635",
+              "style": "pressure",
+              "swap": false,
+              "seed": 24037,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1356",
+              "world": 1,
+              "order": "5136",
+              "style": "reserve",
+              "swap": true,
+              "seed": 1021,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "2345",
+              "world": 0,
+              "order": "2435",
+              "style": "pressure",
+              "swap": false,
+              "seed": 8724,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 1,
+              "order": "5364",
+              "style": "reserve",
+              "swap": false,
+              "seed": 63198,
+              "band": "expansion"
+            },
+            {
+              "four": "2356",
+              "world": 0,
+              "order": "5623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 19714,
+              "band": "expansion"
+            },
+            {
+              "four": "1345",
+              "world": 1,
+              "order": "5341",
+              "style": "reserve",
+              "swap": false,
+              "seed": 43625,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 0,
+              "order": "1623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 1995,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 1,
+              "order": "3164",
+              "style": "reserve",
+              "swap": false,
+              "seed": 8632,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 0,
+              "order": "1235",
+              "style": "pressure",
+              "swap": false,
+              "seed": 26512,
+              "band": "expansion"
+            },
+            {
+              "four": "2456",
+              "world": 1,
+              "order": "5264",
+              "style": "reserve",
+              "swap": false,
+              "seed": 60629,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 0,
+              "order": "1425",
+              "style": "pressure",
+              "swap": false,
+              "seed": 420,
+              "band": "expansion"
+            },
+            {
+              "four": "1246",
+              "world": 1,
+              "order": "2164",
+              "style": "reserve",
+              "swap": false,
+              "seed": 27171,
+              "band": "expansion"
+            },
+            {
+              "four": "1456",
+              "world": 0,
+              "order": "1645",
+              "style": "pressure",
+              "swap": false,
+              "seed": 34645,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 1,
+              "order": "5162",
+              "style": "reserve",
+              "swap": false,
+              "seed": 48595,
+              "band": "expansion"
+            }
+          ]
+        },
+        "complete": true,
+        "reason": "all sentinel alternatives impossible",
+        "nodes": 340,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 1660.4623729999985,
+        "changed": false
+      }
+    },
+    {
+      "i": 2,
+      "v": 2,
+      "budget": 18000,
+      "record": {
+        "anchor": "1324",
+        "order": "1324",
+        "firstMs": 7.15382099999988,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "2346",
+                "world": 0,
+                "order": "4623",
+                "style": "pressure",
+                "swap": false,
+                "seed": 59331,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 0,
+                "1346": 1,
+                "3142": 1,
+                "4623": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2346",
+                "world": 1,
+                "order": "3246",
+                "style": "reserve",
+                "swap": true,
+                "seed": 55941,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 1,
+                "1324": 1,
+                "1346": 0,
+                "3142": 1,
+                "4623": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 1,
+                "order": "3241",
+                "style": "reserve",
+                "swap": false,
+                "seed": 29181,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1324": 1,
+                "1346": 0,
+                "3142": 1,
+                "4623": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1234",
+                "world": 0,
+                "order": "1432",
+                "style": "pressure",
+                "swap": true,
+                "seed": 33747,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 0,
+                "1324": 1,
+                "3142": 1,
+                "4623": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 0,
+                "order": "1635",
+                "style": "pressure",
+                "swap": false,
+                "seed": 24037,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1324": 1,
+                "3142": 1,
+                "4623": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1356",
+                "world": 1,
+                "order": "5136",
+                "style": "reserve",
+                "swap": true,
+                "seed": 1021,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1324": 1,
+                "3142": 1,
+                "4623": 0
+              }
+            }
+          ],
+          "expansion": [],
+          "eliminated": [
+            {
+              "p": "1346",
+              "stage": "sentinel",
+              "after": 3,
+              "proof": {
+                "criterion": "all remaining max +1 still fail terminal stratum",
+                "key": "world",
+                "val": 1,
+                "upper": -0.3333333333333333,
+                "limit": 0
+              }
+            },
+            {
+              "p": "1234",
+              "stage": "sentinel",
+              "after": 4,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "4623",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "3142",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            }
+          ],
+          "candidates": [
+            "1324",
+            "1346",
+            "1234",
+            "4623",
+            "3142"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 25,
+          "identityVisited": [
+            "2346",
+            "1234",
+            "1356"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 284,
+            "edges": 237,
+            "visits": 290,
+            "repeated": 6,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            2,
+            2
+          ],
+          "allIdentities": [
+            "2346",
+            "2345",
+            "1234",
+            "2356",
+            "3456",
+            "1236",
+            "1346",
+            "1235",
+            "1345",
+            "2456",
+            "1246",
+            "1356",
+            "1245",
+            "1256",
+            "1456"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "4623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 59331,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2346",
+              "world": 1,
+              "order": "3246",
+              "style": "reserve",
+              "swap": true,
+              "seed": 55941,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "3241",
+              "style": "reserve",
+              "swap": false,
+              "seed": 29181,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1234",
+              "world": 0,
+              "order": "1432",
+              "style": "pressure",
+              "swap": true,
+              "seed": 33747,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1356",
+              "world": 0,
+              "order": "1635",
+              "style": "pressure",
+              "swap": false,
+              "seed": 24037,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1356",
+              "world": 1,
+              "order": "5136",
+              "style": "reserve",
+              "swap": true,
+              "seed": 1021,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "2345",
+              "world": 0,
+              "order": "2435",
+              "style": "pressure",
+              "swap": false,
+              "seed": 8724,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 1,
+              "order": "5364",
+              "style": "reserve",
+              "swap": false,
+              "seed": 63198,
+              "band": "expansion"
+            },
+            {
+              "four": "2356",
+              "world": 0,
+              "order": "5623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 19714,
+              "band": "expansion"
+            },
+            {
+              "four": "1345",
+              "world": 1,
+              "order": "5341",
+              "style": "reserve",
+              "swap": false,
+              "seed": 43625,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 0,
+              "order": "1623",
+              "style": "pressure",
+              "swap": false,
+              "seed": 1995,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 1,
+              "order": "3164",
+              "style": "reserve",
+              "swap": false,
+              "seed": 8632,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 0,
+              "order": "1235",
+              "style": "pressure",
+              "swap": false,
+              "seed": 26512,
+              "band": "expansion"
+            },
+            {
+              "four": "2456",
+              "world": 1,
+              "order": "5264",
+              "style": "reserve",
+              "swap": false,
+              "seed": 60629,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 0,
+              "order": "1425",
+              "style": "pressure",
+              "swap": false,
+              "seed": 420,
+              "band": "expansion"
+            },
+            {
+              "four": "1246",
+              "world": 1,
+              "order": "2164",
+              "style": "reserve",
+              "swap": false,
+              "seed": 27171,
+              "band": "expansion"
+            },
+            {
+              "four": "1456",
+              "world": 0,
+              "order": "1645",
+              "style": "pressure",
+              "swap": false,
+              "seed": 34645,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 1,
+              "order": "5162",
+              "style": "reserve",
+              "swap": false,
+              "seed": 48595,
+              "band": "expansion"
+            }
+          ]
+        },
+        "complete": true,
+        "reason": "all sentinel alternatives impossible",
+        "nodes": 340,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 1120.3756429999994,
+        "changed": false
+      }
+    },
+    {
+      "i": 3,
+      "v": 0,
+      "budget": 3000,
+      "record": {
+        "anchor": "2413",
+        "order": "2413",
+        "firstMs": 4.424542000000656,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "1235",
+                "world": 0,
+                "order": "3512",
+                "style": "pressure",
+                "swap": false,
+                "seed": 3463,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 0,
+                "1623": 1,
+                "2413": 0,
+                "2435": 0,
+                "4231": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1235",
+                "world": 1,
+                "order": "2135",
+                "style": "reserve",
+                "swap": true,
+                "seed": 35920,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 1,
+                "1623": 1,
+                "2413": 0,
+                "2435": 1,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2456",
+                "world": 1,
+                "order": "4265",
+                "style": "reserve",
+                "swap": false,
+                "seed": 5849,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1623": 0,
+                "2413": 0,
+                "2435": 0,
+                "4231": 0
+              }
+            },
+            {
+              "c": {
+                "four": "2456",
+                "world": 0,
+                "order": "2564",
+                "style": "pressure",
+                "swap": true,
+                "seed": 43460,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 1,
+                "1623": 1,
+                "2413": 0,
+                "2435": 0,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1346",
+                "world": 0,
+                "order": "3614",
+                "style": "pressure",
+                "swap": false,
+                "seed": 8075,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1623": 1,
+                "2413": 1,
+                "2435": 1,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1346",
+                "world": 1,
+                "order": "4136",
+                "style": "reserve",
+                "swap": true,
+                "seed": 14822,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 1,
+                "1623": 1,
+                "2413": 1,
+                "2435": 0,
+                "4231": 1
+              }
+            }
+          ],
+          "expansion": [],
+          "eliminated": [
+            {
+              "p": "2435",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0,
+                "limit": 0.25
+              }
+            }
+          ],
+          "candidates": [
+            "2413",
+            "2435",
+            "1234",
+            "1623",
+            "4231"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 30,
+          "identityVisited": [
+            "1235",
+            "2456",
+            "1346"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 409,
+            "edges": 353,
+            "visits": 419,
+            "repeated": 10,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            2,
+            2
+          ],
+          "allIdentities": [
+            "1235",
+            "1356",
+            "1256",
+            "1245",
+            "1345",
+            "3456",
+            "2356",
+            "2345",
+            "1456",
+            "1236",
+            "2456",
+            "1246",
+            "1234",
+            "1346",
+            "2346"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "1235",
+              "world": 0,
+              "order": "3512",
+              "style": "pressure",
+              "swap": false,
+              "seed": 3463,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1235",
+              "world": 1,
+              "order": "2135",
+              "style": "reserve",
+              "swap": true,
+              "seed": 35920,
+              "band": "sentinelB"
+            },
+            {
+              "four": "2456",
+              "world": 1,
+              "order": "4265",
+              "style": "reserve",
+              "swap": false,
+              "seed": 5849,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2456",
+              "world": 0,
+              "order": "2564",
+              "style": "pressure",
+              "swap": true,
+              "seed": 43460,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1346",
+              "world": 0,
+              "order": "3614",
+              "style": "pressure",
+              "swap": false,
+              "seed": 8075,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1346",
+              "world": 1,
+              "order": "4136",
+              "style": "reserve",
+              "swap": true,
+              "seed": 14822,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "1356",
+              "world": 0,
+              "order": "3516",
+              "style": "pressure",
+              "swap": false,
+              "seed": 16418,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 1,
+              "order": "2165",
+              "style": "reserve",
+              "swap": false,
+              "seed": 30837,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 0,
+              "order": "3546",
+              "style": "pressure",
+              "swap": false,
+              "seed": 16832,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 1,
+              "order": "4251",
+              "style": "reserve",
+              "swap": false,
+              "seed": 51790,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "2346",
+              "style": "pressure",
+              "swap": false,
+              "seed": 35433,
+              "band": "expansion"
+            },
+            {
+              "four": "1345",
+              "world": 1,
+              "order": "4153",
+              "style": "reserve",
+              "swap": false,
+              "seed": 29077,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 0,
+              "order": "1236",
+              "style": "pressure",
+              "swap": false,
+              "seed": 1265,
+              "band": "expansion"
+            },
+            {
+              "four": "2345",
+              "world": 1,
+              "order": "4253",
+              "style": "reserve",
+              "swap": false,
+              "seed": 30373,
+              "band": "expansion"
+            },
+            {
+              "four": "2356",
+              "world": 0,
+              "order": "3526",
+              "style": "pressure",
+              "swap": false,
+              "seed": 25707,
+              "band": "expansion"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "4165",
+              "style": "reserve",
+              "swap": false,
+              "seed": 59437,
+              "band": "expansion"
+            },
+            {
+              "four": "1246",
+              "world": 0,
+              "order": "1246",
+              "style": "pressure",
+              "swap": false,
+              "seed": 21728,
+              "band": "expansion"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "4132",
+              "style": "reserve",
+              "swap": false,
+              "seed": 13404,
+              "band": "expansion"
+            }
+          ],
+          "challenger": "1234",
+          "selectedBy": [
+            "1235",
+            "2456",
+            "1346"
+          ]
+        },
+        "complete": false,
+        "reason": "native cap",
+        "nodes": 480,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 1550.672214000002,
+        "changed": false
+      }
+    },
+    {
+      "i": 3,
+      "v": 0,
+      "budget": 18000,
+      "record": {
+        "anchor": "2413",
+        "order": "2413",
+        "firstMs": 3.0105750000002445,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "1235",
+                "world": 0,
+                "order": "3512",
+                "style": "pressure",
+                "swap": false,
+                "seed": 3463,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 0,
+                "1623": 1,
+                "2413": 0,
+                "2435": 0,
+                "4231": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1235",
+                "world": 1,
+                "order": "2135",
+                "style": "reserve",
+                "swap": true,
+                "seed": 35920,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 1,
+                "1623": 1,
+                "2413": 0,
+                "2435": 1,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "2456",
+                "world": 1,
+                "order": "4265",
+                "style": "reserve",
+                "swap": false,
+                "seed": 5849,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1623": 0,
+                "2413": 0,
+                "2435": 0,
+                "4231": 0
+              }
+            },
+            {
+              "c": {
+                "four": "2456",
+                "world": 0,
+                "order": "2564",
+                "style": "pressure",
+                "swap": true,
+                "seed": 43460,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 1,
+                "1623": 1,
+                "2413": 0,
+                "2435": 0,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1346",
+                "world": 0,
+                "order": "3614",
+                "style": "pressure",
+                "swap": false,
+                "seed": 8075,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "1234": 1,
+                "1623": 1,
+                "2413": 1,
+                "2435": 1,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1346",
+                "world": 1,
+                "order": "4136",
+                "style": "reserve",
+                "swap": true,
+                "seed": 14822,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "1234": 1,
+                "1623": 1,
+                "2413": 1,
+                "2435": 0,
+                "4231": 1
+              }
+            }
+          ],
+          "expansion": [
+            {
+              "c": {
+                "four": "1356",
+                "world": 0,
+                "order": "3516",
+                "style": "pressure",
+                "swap": false,
+                "seed": 16418,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 1,
+                "2413": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1256",
+                "world": 1,
+                "order": "2165",
+                "style": "reserve",
+                "swap": false,
+                "seed": 30837,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 1,
+                "2413": 1
+              }
+            },
+            {
+              "c": {
+                "four": "3456",
+                "world": 0,
+                "order": "3546",
+                "style": "pressure",
+                "swap": false,
+                "seed": 16832,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 1,
+                "2413": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1245",
+                "world": 1,
+                "order": "4251",
+                "style": "reserve",
+                "swap": false,
+                "seed": 51790,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "2413": 0
+              }
+            },
+            {
+              "c": {
+                "four": "2346",
+                "world": 0,
+                "order": "2346",
+                "style": "pressure",
+                "swap": false,
+                "seed": 35433,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 1,
+                "2413": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1345",
+                "world": 1,
+                "order": "4153",
+                "style": "reserve",
+                "swap": false,
+                "seed": 29077,
+                "band": "expansion"
+              },
+              "vals": {
+                "1234": 0,
+                "2413": 1
+              }
+            }
+          ],
+          "eliminated": [
+            {
+              "p": "2435",
+              "stage": "sentinel",
+              "after": 6,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "1234",
+              "stage": "expansion",
+              "after": 6,
+              "proof": {
+                "criterion": "negative final cell for this identity",
+                "identity": "1345",
+                "delta": -1
+              }
+            }
+          ],
+          "candidates": [
+            "2413",
+            "2435",
+            "1234",
+            "1623",
+            "4231"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 42,
+          "identityVisited": [
+            "1235",
+            "2456",
+            "1346",
+            "1356",
+            "1256",
+            "3456",
+            "1245",
+            "2346",
+            "1345"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 544,
+            "edges": 466,
+            "visits": 554,
+            "repeated": 10,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            2,
+            2
+          ],
+          "allIdentities": [
+            "1235",
+            "1356",
+            "1256",
+            "1245",
+            "1345",
+            "3456",
+            "2356",
+            "2345",
+            "1456",
+            "1236",
+            "2456",
+            "1246",
+            "1234",
+            "1346",
+            "2346"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "1235",
+              "world": 0,
+              "order": "3512",
+              "style": "pressure",
+              "swap": false,
+              "seed": 3463,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1235",
+              "world": 1,
+              "order": "2135",
+              "style": "reserve",
+              "swap": true,
+              "seed": 35920,
+              "band": "sentinelB"
+            },
+            {
+              "four": "2456",
+              "world": 1,
+              "order": "4265",
+              "style": "reserve",
+              "swap": false,
+              "seed": 5849,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2456",
+              "world": 0,
+              "order": "2564",
+              "style": "pressure",
+              "swap": true,
+              "seed": 43460,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1346",
+              "world": 0,
+              "order": "3614",
+              "style": "pressure",
+              "swap": false,
+              "seed": 8075,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1346",
+              "world": 1,
+              "order": "4136",
+              "style": "reserve",
+              "swap": true,
+              "seed": 14822,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "1356",
+              "world": 0,
+              "order": "3516",
+              "style": "pressure",
+              "swap": false,
+              "seed": 16418,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 1,
+              "order": "2165",
+              "style": "reserve",
+              "swap": false,
+              "seed": 30837,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 0,
+              "order": "3546",
+              "style": "pressure",
+              "swap": false,
+              "seed": 16832,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 1,
+              "order": "4251",
+              "style": "reserve",
+              "swap": false,
+              "seed": 51790,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "2346",
+              "style": "pressure",
+              "swap": false,
+              "seed": 35433,
+              "band": "expansion"
+            },
+            {
+              "four": "1345",
+              "world": 1,
+              "order": "4153",
+              "style": "reserve",
+              "swap": false,
+              "seed": 29077,
+              "band": "expansion"
+            },
+            {
+              "four": "1236",
+              "world": 0,
+              "order": "1236",
+              "style": "pressure",
+              "swap": false,
+              "seed": 1265,
+              "band": "expansion"
+            },
+            {
+              "four": "2345",
+              "world": 1,
+              "order": "4253",
+              "style": "reserve",
+              "swap": false,
+              "seed": 30373,
+              "band": "expansion"
+            },
+            {
+              "four": "2356",
+              "world": 0,
+              "order": "3526",
+              "style": "pressure",
+              "swap": false,
+              "seed": 25707,
+              "band": "expansion"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "4165",
+              "style": "reserve",
+              "swap": false,
+              "seed": 59437,
+              "band": "expansion"
+            },
+            {
+              "four": "1246",
+              "world": 0,
+              "order": "1246",
+              "style": "pressure",
+              "swap": false,
+              "seed": 21728,
+              "band": "expansion"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "4132",
+              "style": "reserve",
+              "swap": false,
+              "seed": 13404,
+              "band": "expansion"
+            }
+          ],
+          "challenger": "1234",
+          "selectedBy": [
+            "1235",
+            "2456",
+            "1346"
+          ]
+        },
+        "complete": true,
+        "reason": "expansion identity harm",
+        "nodes": 638,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 2209.7524569999987,
+        "changed": false
+      }
+    },
+    {
+      "i": 3,
+      "v": 2,
+      "budget": 3000,
+      "record": {
+        "anchor": "2413",
+        "order": "2413",
+        "firstMs": 23.762791000001016,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "2345",
+                "world": 0,
+                "order": "3524",
+                "style": "pressure",
+                "swap": false,
+                "seed": 38320,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 0,
+                "2435": 0,
+                "3412": 1,
+                "3612": 0,
+                "4231": 0
+              }
+            },
+            {
+              "c": {
+                "four": "2345",
+                "world": 1,
+                "order": "4235",
+                "style": "reserve",
+                "swap": true,
+                "seed": 15280,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 0,
+                "2435": 0,
+                "3412": 0,
+                "3612": 0,
+                "4231": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1236",
+                "world": 1,
+                "order": "6321",
+                "style": "reserve",
+                "swap": false,
+                "seed": 52064,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 0,
+                "2435": 1,
+                "3412": 1,
+                "3612": 0,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1236",
+                "world": 0,
+                "order": "2361",
+                "style": "pressure",
+                "swap": true,
+                "seed": 972,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 0,
+                "2435": 0,
+                "3412": 0,
+                "3612": 1,
+                "4231": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1456",
+                "world": 0,
+                "order": "5614",
+                "style": "pressure",
+                "swap": false,
+                "seed": 65027,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 1,
+                "2435": 0,
+                "3412": 1,
+                "3612": 0,
+                "4231": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1456",
+                "world": 1,
+                "order": "4156",
+                "style": "reserve",
+                "swap": true,
+                "seed": 25737,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 1,
+                "3412": 1
+              }
+            }
+          ],
+          "expansion": [
+            {
+              "c": {
+                "four": "1345",
+                "world": 0,
+                "order": "3514",
+                "style": "pressure",
+                "swap": false,
+                "seed": 23664,
+                "band": "expansion"
+              },
+              "vals": {
+                "2413": 0,
+                "3412": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1346",
+                "world": 1,
+                "order": "4163",
+                "style": "reserve",
+                "swap": false,
+                "seed": 46136,
+                "band": "expansion"
+              },
+              "vals": {
+                "2413": 1,
+                "3412": 0
+              }
+            }
+          ],
+          "eliminated": [
+            {
+              "p": "2435",
+              "stage": "sentinel",
+              "after": 5,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "3612",
+              "stage": "sentinel",
+              "after": 5,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "4231",
+              "stage": "sentinel",
+              "after": 5,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "3412",
+              "stage": "expansion",
+              "after": 2,
+              "proof": {
+                "criterion": "negative final cell for this identity",
+                "identity": "1346",
+                "delta": -1
+              }
+            }
+          ],
+          "candidates": [
+            "2413",
+            "2435",
+            "3412",
+            "3612",
+            "4231"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 31,
+          "identityVisited": [
+            "2345",
+            "1236",
+            "1456",
+            "1345",
+            "1346"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 394,
+            "edges": 337,
+            "visits": 402,
+            "repeated": 8,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            2,
+            2
+          ],
+          "allIdentities": [
+            "2345",
+            "1345",
+            "3456",
+            "1356",
+            "2456",
+            "1245",
+            "2356",
+            "1235",
+            "1456",
+            "1346",
+            "1236",
+            "2346",
+            "1234",
+            "1256",
+            "1246"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "2345",
+              "world": 0,
+              "order": "3524",
+              "style": "pressure",
+              "swap": false,
+              "seed": 38320,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2345",
+              "world": 1,
+              "order": "4235",
+              "style": "reserve",
+              "swap": true,
+              "seed": 15280,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1236",
+              "world": 1,
+              "order": "6321",
+              "style": "reserve",
+              "swap": false,
+              "seed": 52064,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1236",
+              "world": 0,
+              "order": "2361",
+              "style": "pressure",
+              "swap": true,
+              "seed": 972,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1456",
+              "world": 0,
+              "order": "5614",
+              "style": "pressure",
+              "swap": false,
+              "seed": 65027,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "4156",
+              "style": "reserve",
+              "swap": true,
+              "seed": 25737,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "1345",
+              "world": 0,
+              "order": "3514",
+              "style": "pressure",
+              "swap": false,
+              "seed": 23664,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 1,
+              "order": "4163",
+              "style": "reserve",
+              "swap": false,
+              "seed": 46136,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 0,
+              "order": "3546",
+              "style": "pressure",
+              "swap": false,
+              "seed": 28871,
+              "band": "expansion"
+            },
+            {
+              "four": "1356",
+              "world": 1,
+              "order": "3165",
+              "style": "reserve",
+              "swap": false,
+              "seed": 45749,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 0,
+              "order": "1524",
+              "style": "pressure",
+              "swap": false,
+              "seed": 54539,
+              "band": "expansion"
+            },
+            {
+              "four": "2456",
+              "world": 1,
+              "order": "4265",
+              "style": "reserve",
+              "swap": false,
+              "seed": 55987,
+              "band": "expansion"
+            },
+            {
+              "four": "1246",
+              "world": 0,
+              "order": "2614",
+              "style": "pressure",
+              "swap": false,
+              "seed": 3570,
+              "band": "expansion"
+            },
+            {
+              "four": "2356",
+              "world": 1,
+              "order": "3265",
+              "style": "reserve",
+              "swap": false,
+              "seed": 45757,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 0,
+              "order": "3512",
+              "style": "pressure",
+              "swap": false,
+              "seed": 55941,
+              "band": "expansion"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "4321",
+              "style": "reserve",
+              "swap": false,
+              "seed": 25223,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "2346",
+              "style": "pressure",
+              "swap": false,
+              "seed": 51713,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 1,
+              "order": "6521",
+              "style": "reserve",
+              "swap": false,
+              "seed": 6845,
+              "band": "expansion"
+            }
+          ],
+          "challenger": "3412",
+          "selectedBy": [
+            "2345",
+            "1236",
+            "1456"
+          ]
+        },
+        "complete": true,
+        "reason": "expansion identity harm",
+        "nodes": 464,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 1865.3928589999996,
+        "changed": false
+      }
+    },
+    {
+      "i": 3,
+      "v": 2,
+      "budget": 18000,
+      "record": {
+        "anchor": "2413",
+        "order": "2413",
+        "firstMs": 5.642921999999089,
+        "stats": {
+          "sentinel": [
+            {
+              "c": {
+                "four": "2345",
+                "world": 0,
+                "order": "3524",
+                "style": "pressure",
+                "swap": false,
+                "seed": 38320,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 0,
+                "2435": 0,
+                "3412": 1,
+                "3612": 0,
+                "4231": 0
+              }
+            },
+            {
+              "c": {
+                "four": "2345",
+                "world": 1,
+                "order": "4235",
+                "style": "reserve",
+                "swap": true,
+                "seed": 15280,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 0,
+                "2435": 0,
+                "3412": 0,
+                "3612": 0,
+                "4231": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1236",
+                "world": 1,
+                "order": "6321",
+                "style": "reserve",
+                "swap": false,
+                "seed": 52064,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 0,
+                "2435": 1,
+                "3412": 1,
+                "3612": 0,
+                "4231": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1236",
+                "world": 0,
+                "order": "2361",
+                "style": "pressure",
+                "swap": true,
+                "seed": 972,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 0,
+                "2435": 0,
+                "3412": 0,
+                "3612": 1,
+                "4231": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1456",
+                "world": 0,
+                "order": "5614",
+                "style": "pressure",
+                "swap": false,
+                "seed": 65027,
+                "band": "sentinelA"
+              },
+              "vals": {
+                "2413": 1,
+                "2435": 0,
+                "3412": 1,
+                "3612": 0,
+                "4231": 0
+              }
+            },
+            {
+              "c": {
+                "four": "1456",
+                "world": 1,
+                "order": "4156",
+                "style": "reserve",
+                "swap": true,
+                "seed": 25737,
+                "band": "sentinelB"
+              },
+              "vals": {
+                "2413": 1,
+                "3412": 1
+              }
+            }
+          ],
+          "expansion": [
+            {
+              "c": {
+                "four": "1345",
+                "world": 0,
+                "order": "3514",
+                "style": "pressure",
+                "swap": false,
+                "seed": 23664,
+                "band": "expansion"
+              },
+              "vals": {
+                "2413": 0,
+                "3412": 1
+              }
+            },
+            {
+              "c": {
+                "four": "1346",
+                "world": 1,
+                "order": "4163",
+                "style": "reserve",
+                "swap": false,
+                "seed": 46136,
+                "band": "expansion"
+              },
+              "vals": {
+                "2413": 1,
+                "3412": 0
+              }
+            }
+          ],
+          "eliminated": [
+            {
+              "p": "2435",
+              "stage": "sentinel",
+              "after": 5,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "3612",
+              "stage": "sentinel",
+              "after": 5,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "4231",
+              "stage": "sentinel",
+              "after": 5,
+              "proof": {
+                "criterion": "all remaining max +1 still below terminal gain floor",
+                "upper": 0.16666666666666666,
+                "limit": 0.25
+              }
+            },
+            {
+              "p": "3412",
+              "stage": "expansion",
+              "after": 2,
+              "proof": {
+                "criterion": "negative final cell for this identity",
+                "identity": "1346",
+                "delta": -1
+              }
+            }
+          ],
+          "candidates": [
+            "2413",
+            "2435",
+            "3412",
+            "3612",
+            "4231"
+          ],
+          "sourceWorlds": 2,
+          "fullIdentityCount": 15,
+          "allRepresented": 15,
+          "pairedTerminalRuns": 31,
+          "identityVisited": [
+            "2345",
+            "1236",
+            "1456",
+            "1345",
+            "1346"
+          ],
+          "rejected": 0,
+          "uncertainBuildTail": "unbounded",
+          "dag": {
+            "nodes": 394,
+            "edges": 337,
+            "visits": 402,
+            "repeated": 8,
+            "conflicts": 0
+          },
+          "donorOverlap": [
+            2,
+            2
+          ],
+          "allIdentities": [
+            "2345",
+            "1345",
+            "3456",
+            "1356",
+            "2456",
+            "1245",
+            "2356",
+            "1235",
+            "1456",
+            "1346",
+            "1236",
+            "2346",
+            "1234",
+            "1256",
+            "1246"
+          ],
+          "sentinelPlan": [
+            {
+              "four": "2345",
+              "world": 0,
+              "order": "3524",
+              "style": "pressure",
+              "swap": false,
+              "seed": 38320,
+              "band": "sentinelA"
+            },
+            {
+              "four": "2345",
+              "world": 1,
+              "order": "4235",
+              "style": "reserve",
+              "swap": true,
+              "seed": 15280,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1236",
+              "world": 1,
+              "order": "6321",
+              "style": "reserve",
+              "swap": false,
+              "seed": 52064,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1236",
+              "world": 0,
+              "order": "2361",
+              "style": "pressure",
+              "swap": true,
+              "seed": 972,
+              "band": "sentinelB"
+            },
+            {
+              "four": "1456",
+              "world": 0,
+              "order": "5614",
+              "style": "pressure",
+              "swap": false,
+              "seed": 65027,
+              "band": "sentinelA"
+            },
+            {
+              "four": "1456",
+              "world": 1,
+              "order": "4156",
+              "style": "reserve",
+              "swap": true,
+              "seed": 25737,
+              "band": "sentinelB"
+            }
+          ],
+          "expansionPlan": [
+            {
+              "four": "1345",
+              "world": 0,
+              "order": "3514",
+              "style": "pressure",
+              "swap": false,
+              "seed": 23664,
+              "band": "expansion"
+            },
+            {
+              "four": "1346",
+              "world": 1,
+              "order": "4163",
+              "style": "reserve",
+              "swap": false,
+              "seed": 46136,
+              "band": "expansion"
+            },
+            {
+              "four": "3456",
+              "world": 0,
+              "order": "3546",
+              "style": "pressure",
+              "swap": false,
+              "seed": 28871,
+              "band": "expansion"
+            },
+            {
+              "four": "1356",
+              "world": 1,
+              "order": "3165",
+              "style": "reserve",
+              "swap": false,
+              "seed": 45749,
+              "band": "expansion"
+            },
+            {
+              "four": "1245",
+              "world": 0,
+              "order": "1524",
+              "style": "pressure",
+              "swap": false,
+              "seed": 54539,
+              "band": "expansion"
+            },
+            {
+              "four": "2456",
+              "world": 1,
+              "order": "4265",
+              "style": "reserve",
+              "swap": false,
+              "seed": 55987,
+              "band": "expansion"
+            },
+            {
+              "four": "1246",
+              "world": 0,
+              "order": "2614",
+              "style": "pressure",
+              "swap": false,
+              "seed": 3570,
+              "band": "expansion"
+            },
+            {
+              "four": "2356",
+              "world": 1,
+              "order": "3265",
+              "style": "reserve",
+              "swap": false,
+              "seed": 45757,
+              "band": "expansion"
+            },
+            {
+              "four": "1235",
+              "world": 0,
+              "order": "3512",
+              "style": "pressure",
+              "swap": false,
+              "seed": 55941,
+              "band": "expansion"
+            },
+            {
+              "four": "1234",
+              "world": 1,
+              "order": "4321",
+              "style": "reserve",
+              "swap": false,
+              "seed": 25223,
+              "band": "expansion"
+            },
+            {
+              "four": "2346",
+              "world": 0,
+              "order": "2346",
+              "style": "pressure",
+              "swap": false,
+              "seed": 51713,
+              "band": "expansion"
+            },
+            {
+              "four": "1256",
+              "world": 1,
+              "order": "6521",
+              "style": "reserve",
+              "swap": false,
+              "seed": 6845,
+              "band": "expansion"
+            }
+          ],
+          "challenger": "3412",
+          "selectedBy": [
+            "2345",
+            "1236",
+            "1456"
+          ]
+        },
+        "complete": true,
+        "reason": "expansion identity harm",
+        "nodes": 464,
+        "lowerBound": false,
+        "parentTimeout": false,
+        "finalMs": 1370.0212210000027,
+        "changed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,4210 @@
+{
+  "groups": [
+    {
+      "tag": "Commander",
+      "six": "blaziken|dondozo|rillaboom|sceptile|sneasler|tatsugiri",
+      "species": [
+        "Dondozo",
+        "Tatsugiri-Droopy",
+        "Sneasler",
+        "Blaziken",
+        "Sceptile",
+        "Rillaboom"
+      ],
+      "partition": "feasibility",
+      "variants": [
+        [
+          {
+            "species": "Dondozo",
+            "item": "Leftovers",
+            "ability": "Unaware",
+            "moves": [
+              "Body Press",
+              "Order Up",
+              "Protect",
+              "Wave Crash"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Dondozo",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Tatsugiri-Droopy",
+            "item": "Tatsugirinite",
+            "ability": "Commander",
+            "moves": [
+              "Draco Meteor",
+              "Helping Hand",
+              "Muddy Water",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Tatsugiri",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sneasler",
+            "item": "Mental Herb",
+            "ability": "Unburden",
+            "moves": [
+              "Close Combat",
+              "Dire Claw",
+              "Fake Out",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Sneasler",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Blaziken",
+            "item": "Blazikenite",
+            "ability": "Speed Boost",
+            "moves": [
+              "Close Combat",
+              "Detect",
+              "Flare Blitz",
+              "Rock Slide"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Blaziken",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sceptile",
+            "item": "Sceptilite",
+            "ability": "Overgrow",
+            "moves": [
+              "Detect",
+              "Dragon Pulse",
+              "Earth Power",
+              "Energy Ball"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Sceptile",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Rillaboom",
+            "item": "Assault Vest",
+            "ability": "Grassy Surge",
+            "moves": [
+              "Fake Out",
+              "Grassy Glide",
+              "High Horsepower",
+              "U-turn"
+            ],
+            "nature": "Brave",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Rillaboom",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ],
+        [
+          {
+            "species": "Dondozo",
+            "item": "Leftovers",
+            "ability": "Unaware",
+            "moves": [
+              "Body Press",
+              "Order Up",
+              "Protect",
+              "Wave Crash"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Dondozo",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Tatsugiri-Droopy",
+            "item": "Tatsugirinite",
+            "ability": "Commander",
+            "moves": [
+              "Draco Meteor",
+              "Helping Hand",
+              "Muddy Water",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Tatsugiri",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sneasler",
+            "item": "Mental Herb",
+            "ability": "Unburden",
+            "moves": [
+              "Close Combat",
+              "Dire Claw",
+              "Fake Out",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Sneasler",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Blaziken",
+            "item": "Blazikenite",
+            "ability": "Speed Boost",
+            "moves": [
+              "Close Combat",
+              "Detect",
+              "Flare Blitz",
+              "Rock Slide"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Blaziken",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sceptile",
+            "item": "Sceptilite",
+            "ability": "Overgrow",
+            "moves": [
+              "Detect",
+              "Dragon Pulse",
+              "Earth Power",
+              "Energy Ball"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Sceptile",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Rillaboom",
+            "item": "Assault Vest",
+            "ability": "Grassy Surge",
+            "moves": [
+              "Fake Out",
+              "Grassy Glide",
+              "High Horsepower",
+              "U-turn"
+            ],
+            "nature": "Brave",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Rillaboom",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ],
+        [
+          {
+            "species": "Dondozo",
+            "item": "Leftovers",
+            "ability": "Unaware",
+            "moves": [
+              "Body Press",
+              "Order Up",
+              "Protect",
+              "Wave Crash"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Dondozo",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Tatsugiri-Droopy",
+            "item": "Tatsugirinite",
+            "ability": "Commander",
+            "moves": [
+              "Draco Meteor",
+              "Helping Hand",
+              "Muddy Water",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Tatsugiri",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sneasler",
+            "item": "Mental Herb",
+            "ability": "Unburden",
+            "moves": [
+              "Close Combat",
+              "Dire Claw",
+              "Fake Out",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Sneasler",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Blaziken",
+            "item": "Blazikenite",
+            "ability": "Speed Boost",
+            "moves": [
+              "Close Combat",
+              "Detect",
+              "Flare Blitz",
+              "Rock Slide"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Blaziken",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sceptile",
+            "item": "Sceptilite",
+            "ability": "Overgrow",
+            "moves": [
+              "Detect",
+              "Dragon Pulse",
+              "Earth Power",
+              "Energy Ball"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Sceptile",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Rillaboom",
+            "item": "Assault Vest",
+            "ability": "Grassy Surge",
+            "moves": [
+              "Fake Out",
+              "Grassy Glide",
+              "High Horsepower",
+              "U-turn"
+            ],
+            "nature": "Brave",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Rillaboom",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ]
+      ]
+    },
+    {
+      "tag": "Garchomp",
+      "six": "archaludon|garchomp|raichu|rotom|sableye|staraptor",
+      "species": [
+        "Garchomp",
+        "Rotom-Heat",
+        "Archaludon",
+        "Staraptor",
+        "Sableye",
+        "Raichu"
+      ],
+      "partition": "feasibility",
+      "variants": [
+        [
+          {
+            "species": "Garchomp",
+            "item": "Choice Band",
+            "ability": "Rough Skin",
+            "moves": [
+              "Dragon Claw",
+              "Earth Power",
+              "Rock Slide",
+              "Stomping Tantrum"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Garchomp",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Rotom-Heat",
+            "item": "Choice Scarf",
+            "ability": "Levitate",
+            "moves": [
+              "Discharge",
+              "Electroweb",
+              "Overheat",
+              "Trick"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Rotom",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Archaludon",
+            "item": "Assault Vest",
+            "ability": "Stamina",
+            "moves": [
+              "Dragon Pulse",
+              "Electro Shot",
+              "Flash Cannon",
+              "Snarl"
+            ],
+            "nature": "Calm",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Archaludon",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Staraptor",
+            "item": "Staraptite",
+            "ability": "Intimidate",
+            "moves": [
+              "Brave Bird",
+              "Close Combat",
+              "Protect",
+              "Tailwind"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Staraptor",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sableye",
+            "item": "Light Clay",
+            "ability": "Prankster",
+            "moves": [
+              "Light Screen",
+              "Rain Dance",
+              "Reflect",
+              "Will-O-Wisp"
+            ],
+            "nature": "Careful",
+            "evs": {
+              "hp": 32,
+              "def": 17,
+              "spd": 17
+            },
+            "level": 50,
+            "name": "Sableye",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Raichu",
+            "item": "Raichunite Y",
+            "ability": "Lightning Rod",
+            "moves": [
+              "Fake Out",
+              "Focus Blast",
+              "Protect",
+              "Zap Cannon"
+            ],
+            "nature": "Hasty",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Raichu",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ],
+        [
+          {
+            "species": "Garchomp",
+            "item": "Choice Band",
+            "ability": "Rough Skin",
+            "moves": [
+              "Dragon Claw",
+              "Earth Power",
+              "Rock Slide",
+              "Stomping Tantrum"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Garchomp",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Rotom-Heat",
+            "item": "Choice Scarf",
+            "ability": "Levitate",
+            "moves": [
+              "Discharge",
+              "Electroweb",
+              "Overheat",
+              "Trick"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Rotom",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Archaludon",
+            "item": "Assault Vest",
+            "ability": "Stamina",
+            "moves": [
+              "Dragon Pulse",
+              "Electro Shot",
+              "Flash Cannon",
+              "Snarl"
+            ],
+            "nature": "Calm",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Archaludon",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Staraptor",
+            "item": "Staraptite",
+            "ability": "Intimidate",
+            "moves": [
+              "Brave Bird",
+              "Close Combat",
+              "Protect",
+              "Tailwind"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Staraptor",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sableye",
+            "item": "Light Clay",
+            "ability": "Prankster",
+            "moves": [
+              "Light Screen",
+              "Rain Dance",
+              "Reflect",
+              "Will-O-Wisp"
+            ],
+            "nature": "Careful",
+            "evs": {
+              "hp": 32,
+              "def": 17,
+              "spd": 17
+            },
+            "level": 50,
+            "name": "Sableye",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Raichu",
+            "item": "Raichunite Y",
+            "ability": "Lightning Rod",
+            "moves": [
+              "Fake Out",
+              "Focus Blast",
+              "Protect",
+              "Zap Cannon"
+            ],
+            "nature": "Hasty",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Raichu",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ],
+        [
+          {
+            "species": "Garchomp",
+            "item": "Choice Band",
+            "ability": "Rough Skin",
+            "moves": [
+              "Dragon Claw",
+              "Earth Power",
+              "Rock Slide",
+              "Stomping Tantrum"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Garchomp",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Rotom-Heat",
+            "item": "Choice Scarf",
+            "ability": "Levitate",
+            "moves": [
+              "Discharge",
+              "Electroweb",
+              "Overheat",
+              "Trick"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Rotom",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Archaludon",
+            "item": "Assault Vest",
+            "ability": "Stamina",
+            "moves": [
+              "Dragon Pulse",
+              "Electro Shot",
+              "Flash Cannon",
+              "Snarl"
+            ],
+            "nature": "Calm",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Archaludon",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Staraptor",
+            "item": "Staraptite",
+            "ability": "Intimidate",
+            "moves": [
+              "Brave Bird",
+              "Close Combat",
+              "Protect",
+              "Tailwind"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Staraptor",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sableye",
+            "item": "Light Clay",
+            "ability": "Prankster",
+            "moves": [
+              "Light Screen",
+              "Rain Dance",
+              "Reflect",
+              "Will-O-Wisp"
+            ],
+            "nature": "Careful",
+            "evs": {
+              "hp": 32,
+              "def": 17,
+              "spd": 17
+            },
+            "level": 50,
+            "name": "Sableye",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Raichu",
+            "item": "Raichunite Y",
+            "ability": "Lightning Rod",
+            "moves": [
+              "Fake Out",
+              "Focus Blast",
+              "Protect",
+              "Zap Cannon"
+            ],
+            "nature": "Hasty",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Raichu",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ]
+      ]
+    },
+    {
+      "tag": "Room",
+      "six": "dragonite|farigiraf|garchomp|sneasler|torkoal|whimsicott",
+      "species": [
+        "Farigiraf",
+        "Torkoal",
+        "Dragonite",
+        "Garchomp",
+        "Whimsicott",
+        "Sneasler"
+      ],
+      "partition": "feasibility",
+      "variants": [
+        [
+          {
+            "species": "Farigiraf",
+            "item": "Sitrus Berry",
+            "ability": "Armor Tail",
+            "moves": [
+              "Beat Up",
+              "Helping Hand",
+              "Psychic",
+              "Trick Room"
+            ],
+            "nature": "Bold",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Farigiraf",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Torkoal",
+            "item": "Charcoal",
+            "ability": "Drought",
+            "moves": [
+              "Earth Power",
+              "Eruption",
+              "Heat Wave",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Torkoal",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Dragonite",
+            "item": "Dragoninite",
+            "ability": "Multiscale",
+            "moves": [
+              "Dragon Pulse",
+              "Haze",
+              "Hydro Pump",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Dragonite",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Garchomp",
+            "item": "Choice Scarf",
+            "ability": "Rough Skin",
+            "moves": [
+              "Dragon Claw",
+              "Earthquake",
+              "Rock Slide",
+              "Stomping Tantrum"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Garchomp",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Whimsicott",
+            "item": "Rocky Helmet",
+            "ability": "Prankster",
+            "moves": [
+              "Encore",
+              "Fake Tears",
+              "Moonblast",
+              "Tailwind"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "def": 17,
+              "spd": 17
+            },
+            "level": 50,
+            "name": "Whimsicott",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sneasler",
+            "item": "Focus Sash",
+            "ability": "Unburden",
+            "moves": [
+              "Close Combat",
+              "Coaching",
+              "Dire Claw",
+              "Fake Out"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Sneasler",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ],
+        [
+          {
+            "species": "Farigiraf",
+            "item": "Sitrus Berry",
+            "ability": "Armor Tail",
+            "moves": [
+              "Beat Up",
+              "Helping Hand",
+              "Psychic",
+              "Trick Room"
+            ],
+            "nature": "Bold",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Farigiraf",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Torkoal",
+            "item": "Charcoal",
+            "ability": "Drought",
+            "moves": [
+              "Earth Power",
+              "Eruption",
+              "Heat Wave",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Torkoal",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Dragonite",
+            "item": "Dragoninite",
+            "ability": "Multiscale",
+            "moves": [
+              "Dragon Pulse",
+              "Haze",
+              "Hydro Pump",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Dragonite",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Garchomp",
+            "item": "Choice Scarf",
+            "ability": "Rough Skin",
+            "moves": [
+              "Dragon Claw",
+              "Earthquake",
+              "Rock Slide",
+              "Stomping Tantrum"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Garchomp",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Whimsicott",
+            "item": "Rocky Helmet",
+            "ability": "Prankster",
+            "moves": [
+              "Encore",
+              "Fake Tears",
+              "Moonblast",
+              "Tailwind"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "spe": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Whimsicott",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sneasler",
+            "item": "Focus Sash",
+            "ability": "Unburden",
+            "moves": [
+              "Close Combat",
+              "Coaching",
+              "Dire Claw",
+              "Fake Out"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Sneasler",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ],
+        [
+          {
+            "species": "Farigiraf",
+            "item": "Sitrus Berry",
+            "ability": "Armor Tail",
+            "moves": [
+              "Beat Up",
+              "Helping Hand",
+              "Psychic",
+              "Trick Room"
+            ],
+            "nature": "Bold",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Farigiraf",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Torkoal",
+            "item": "Charcoal",
+            "ability": "Drought",
+            "moves": [
+              "Earth Power",
+              "Eruption",
+              "Heat Wave",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Torkoal",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Dragonite",
+            "item": "Dragoninite",
+            "ability": "Multiscale",
+            "moves": [
+              "Dragon Pulse",
+              "Haze",
+              "Hydro Pump",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Dragonite",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Garchomp",
+            "item": "Choice Scarf",
+            "ability": "Rough Skin",
+            "moves": [
+              "Dragon Claw",
+              "Earthquake",
+              "Rock Slide",
+              "Stomping Tantrum"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Garchomp",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Whimsicott",
+            "item": "Rocky Helmet",
+            "ability": "Prankster",
+            "moves": [
+              "Encore",
+              "Fake Tears",
+              "Moonblast",
+              "Tailwind"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "spe": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Whimsicott",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sneasler",
+            "item": "Focus Sash",
+            "ability": "Unburden",
+            "moves": [
+              "Close Combat",
+              "Coaching",
+              "Dire Claw",
+              "Fake Out"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Sneasler",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ]
+      ]
+    },
+    {
+      "tag": "Rain",
+      "six": "archaludon|dondozo|floette|gholdengo|indeedee|pelipper",
+      "species": [
+        "Pelipper",
+        "Archaludon",
+        "Floette-Eternal",
+        "Gholdengo",
+        "Dondozo",
+        "Indeedee-F"
+      ],
+      "partition": "feasibility",
+      "variants": [
+        [
+          {
+            "species": "Pelipper",
+            "item": "Choice Scarf",
+            "ability": "Drizzle",
+            "moves": [
+              "Hurricane",
+              "Icy Wind",
+              "Surf",
+              "Weather Ball"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Pelipper",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Archaludon",
+            "item": "Assault Vest",
+            "ability": "Stamina",
+            "moves": [
+              "Aura Sphere",
+              "Dragon Pulse",
+              "Electro Shot",
+              "Snarl"
+            ],
+            "nature": "Bold",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Archaludon",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Floette-Eternal",
+            "item": "Floettite",
+            "ability": "Flower Veil",
+            "moves": [
+              "Dazzling Gleam",
+              "Light of Ruin",
+              "Moonblast",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Floette",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "F"
+          },
+          {
+            "species": "Gholdengo",
+            "item": "Metal Coat",
+            "ability": "Good as Gold",
+            "moves": [
+              "Make It Rain",
+              "Nasty Plot",
+              "Protect",
+              "Shadow Ball"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Gholdengo",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Dondozo",
+            "item": "Leftovers",
+            "ability": "Unaware",
+            "moves": [
+              "Body Press",
+              "Liquidation",
+              "Order Up",
+              "Protect"
+            ],
+            "nature": "Impish",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Dondozo",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Indeedee-F",
+            "item": "Psychic Seed",
+            "ability": "Psychic Surge",
+            "moves": [
+              "Follow Me",
+              "Helping Hand",
+              "Terrain Pulse",
+              "Trick Room"
+            ],
+            "nature": "Relaxed",
+            "evs": {
+              "hp": 32,
+              "def": 17,
+              "spd": 17
+            },
+            "level": 50,
+            "name": "Indeedee",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "F"
+          }
+        ],
+        [
+          {
+            "species": "Pelipper",
+            "item": "Choice Scarf",
+            "ability": "Drizzle",
+            "moves": [
+              "Hurricane",
+              "Icy Wind",
+              "Surf",
+              "Weather Ball"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Pelipper",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Archaludon",
+            "item": "Assault Vest",
+            "ability": "Stamina",
+            "moves": [
+              "Aura Sphere",
+              "Dragon Pulse",
+              "Electro Shot",
+              "Snarl"
+            ],
+            "nature": "Bold",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Archaludon",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Floette-Eternal",
+            "item": "Floettite",
+            "ability": "Flower Veil",
+            "moves": [
+              "Dazzling Gleam",
+              "Light of Ruin",
+              "Moonblast",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Floette",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "F"
+          },
+          {
+            "species": "Gholdengo",
+            "item": "Metal Coat",
+            "ability": "Good as Gold",
+            "moves": [
+              "Make It Rain",
+              "Nasty Plot",
+              "Protect",
+              "Shadow Ball"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Gholdengo",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Dondozo",
+            "item": "Leftovers",
+            "ability": "Unaware",
+            "moves": [
+              "Body Press",
+              "Liquidation",
+              "Order Up",
+              "Protect"
+            ],
+            "nature": "Impish",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Dondozo",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Indeedee-F",
+            "item": "Psychic Seed",
+            "ability": "Psychic Surge",
+            "moves": [
+              "Follow Me",
+              "Helping Hand",
+              "Terrain Pulse",
+              "Trick Room"
+            ],
+            "nature": "Relaxed",
+            "evs": {
+              "hp": 32,
+              "def": 17,
+              "spd": 17
+            },
+            "level": 50,
+            "name": "Indeedee",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "F"
+          }
+        ],
+        [
+          {
+            "species": "Pelipper",
+            "item": "Choice Scarf",
+            "ability": "Drizzle",
+            "moves": [
+              "Hurricane",
+              "Icy Wind",
+              "Surf",
+              "Weather Ball"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Pelipper",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Archaludon",
+            "item": "Assault Vest",
+            "ability": "Stamina",
+            "moves": [
+              "Aura Sphere",
+              "Dragon Pulse",
+              "Electro Shot",
+              "Snarl"
+            ],
+            "nature": "Bold",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Archaludon",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Floette-Eternal",
+            "item": "Floettite",
+            "ability": "Flower Veil",
+            "moves": [
+              "Dazzling Gleam",
+              "Light of Ruin",
+              "Moonblast",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Floette",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "F"
+          },
+          {
+            "species": "Gholdengo",
+            "item": "Metal Coat",
+            "ability": "Good as Gold",
+            "moves": [
+              "Make It Rain",
+              "Nasty Plot",
+              "Protect",
+              "Shadow Ball"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Gholdengo",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Dondozo",
+            "item": "Leftovers",
+            "ability": "Unaware",
+            "moves": [
+              "Body Press",
+              "Liquidation",
+              "Order Up",
+              "Protect"
+            ],
+            "nature": "Impish",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Dondozo",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Indeedee-F",
+            "item": "Psychic Seed",
+            "ability": "Psychic Surge",
+            "moves": [
+              "Follow Me",
+              "Helping Hand",
+              "Terrain Pulse",
+              "Trick Room"
+            ],
+            "nature": "Relaxed",
+            "evs": {
+              "hp": 32,
+              "def": 17,
+              "spd": 17
+            },
+            "level": 50,
+            "name": "Indeedee",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "F"
+          }
+        ]
+      ]
+    },
+    {
+      "tag": "Snow",
+      "six": "basculegion|froslass|metagross|regice|regieleki|scovillain",
+      "species": [
+        "Froslass",
+        "Regice",
+        "Metagross",
+        "Basculegion",
+        "Scovillain",
+        "Regieleki"
+      ],
+      "partition": "unscored-assessment",
+      "variants": [
+        [
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "Snow Cloak",
+            "moves": [
+              "Blizzard",
+              "Disable",
+              "Protect",
+              "Shadow Ball"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Froslass",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "F"
+          },
+          {
+            "species": "Regice",
+            "item": "Assault Vest",
+            "ability": "Clear Body",
+            "moves": [
+              "Ice Beam",
+              "Icy Wind",
+              "Mirror Coat",
+              "Thunderbolt"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Regice",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Metagross",
+            "item": "Metagrossite",
+            "ability": "Clear Body",
+            "moves": [
+              "Bullet Punch",
+              "Protect",
+              "Psychic Fangs",
+              "Thunder Punch"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Metagross",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Basculegion",
+            "item": "Mystic Water",
+            "ability": "Adaptability",
+            "moves": [
+              "Aqua Jet",
+              "Last Respects",
+              "Protect",
+              "Wave Crash"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Basculegion",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "M"
+          },
+          {
+            "species": "Scovillain",
+            "item": "Scovillainite",
+            "ability": "Moody",
+            "moves": [
+              "Fire Spin",
+              "Leech Seed",
+              "Protect",
+              "Rage Powder"
+            ],
+            "nature": "Bold",
+            "evs": {
+              "hp": 32,
+              "def": 17,
+              "spd": 17
+            },
+            "level": 50,
+            "name": "Scovillain",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Regieleki",
+            "item": "Focus Sash",
+            "ability": "Transistor",
+            "moves": [
+              "Electroweb",
+              "Light Screen",
+              "Protect",
+              "Reflect"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "def": 17,
+              "spd": 17
+            },
+            "level": 50,
+            "name": "Regieleki",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          }
+        ],
+        [
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "Snow Cloak",
+            "moves": [
+              "Blizzard",
+              "Disable",
+              "Protect",
+              "Shadow Ball"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Froslass",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "F"
+          },
+          {
+            "species": "Regice",
+            "item": "Assault Vest",
+            "ability": "Clear Body",
+            "moves": [
+              "Ice Beam",
+              "Icy Wind",
+              "Mirror Coat",
+              "Thunderbolt"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Regice",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Metagross",
+            "item": "Metagrossite",
+            "ability": "Clear Body",
+            "moves": [
+              "Bullet Punch",
+              "Protect",
+              "Psychic Fangs",
+              "Thunder Punch"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Metagross",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Basculegion",
+            "item": "Mystic Water",
+            "ability": "Adaptability",
+            "moves": [
+              "Aqua Jet",
+              "Last Respects",
+              "Protect",
+              "Wave Crash"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Basculegion",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "M"
+          },
+          {
+            "species": "Scovillain",
+            "item": "Scovillainite",
+            "ability": "Moody",
+            "moves": [
+              "Fire Spin",
+              "Leech Seed",
+              "Protect",
+              "Rage Powder"
+            ],
+            "nature": "Bold",
+            "evs": {
+              "hp": 32,
+              "spe": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Scovillain",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Regieleki",
+            "item": "Focus Sash",
+            "ability": "Transistor",
+            "moves": [
+              "Electroweb",
+              "Light Screen",
+              "Protect",
+              "Reflect"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "spe": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Regieleki",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          }
+        ],
+        [
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "Snow Cloak",
+            "moves": [
+              "Blizzard",
+              "Disable",
+              "Protect",
+              "Shadow Ball"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Froslass",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "F"
+          },
+          {
+            "species": "Regice",
+            "item": "Assault Vest",
+            "ability": "Clear Body",
+            "moves": [
+              "Ice Beam",
+              "Icy Wind",
+              "Mirror Coat",
+              "Thunderbolt"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Regice",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Metagross",
+            "item": "Metagrossite",
+            "ability": "Clear Body",
+            "moves": [
+              "Bullet Punch",
+              "Protect",
+              "Psychic Fangs",
+              "Thunder Punch"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Metagross",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Basculegion",
+            "item": "Mystic Water",
+            "ability": "Adaptability",
+            "moves": [
+              "Aqua Jet",
+              "Last Respects",
+              "Protect",
+              "Wave Crash"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Basculegion",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "M"
+          },
+          {
+            "species": "Scovillain",
+            "item": "Scovillainite",
+            "ability": "Moody",
+            "moves": [
+              "Fire Spin",
+              "Leech Seed",
+              "Protect",
+              "Rage Powder"
+            ],
+            "nature": "Bold",
+            "evs": {
+              "hp": 32,
+              "spe": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Scovillain",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Regieleki",
+            "item": "Focus Sash",
+            "ability": "Transistor",
+            "moves": [
+              "Electroweb",
+              "Light Screen",
+              "Protect",
+              "Reflect"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "spe": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Regieleki",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          }
+        ]
+      ]
+    },
+    {
+      "tag": "Sand",
+      "six": "conkeldurr|dragonite|excadrill|primarina|regieleki|tyranitar",
+      "species": [
+        "Tyranitar",
+        "Excadrill",
+        "Regieleki",
+        "Conkeldurr",
+        "Primarina",
+        "Dragonite"
+      ],
+      "partition": "unscored-assessment",
+      "variants": [
+        [
+          {
+            "species": "Tyranitar",
+            "item": "Chople Berry",
+            "ability": "Sand Stream",
+            "moves": [
+              "High Horsepower",
+              "Knock Off",
+              "Protect",
+              "Rock Slide"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Tyranitar",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Excadrill",
+            "item": "Focus Sash",
+            "ability": "Mold Breaker",
+            "moves": [
+              "High Horsepower",
+              "Iron Head",
+              "Protect",
+              "Rock Slide"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Excadrill",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Regieleki",
+            "item": "Light Clay",
+            "ability": "Transistor",
+            "moves": [
+              "Electroweb",
+              "Light Screen",
+              "Reflect",
+              "Thunderbolt"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Regieleki",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Conkeldurr",
+            "item": "Flame Orb",
+            "ability": "Guts",
+            "moves": [
+              "Close Combat",
+              "Ice Punch",
+              "Mach Punch",
+              "Thunder Punch"
+            ],
+            "nature": "Brave",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Conkeldurr",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Primarina",
+            "item": "Leftovers",
+            "ability": "Torrent",
+            "moves": [
+              "Flip Turn",
+              "Moonblast",
+              "Perish Song",
+              "Protect"
+            ],
+            "nature": "Sassy",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Primarina",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Dragonite",
+            "item": "Dragoninite",
+            "ability": "Multiscale",
+            "moves": [
+              "Dragon Pulse",
+              "Haze",
+              "Hydro Pump",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Dragonite",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ],
+        [
+          {
+            "species": "Tyranitar",
+            "item": "Chople Berry",
+            "ability": "Sand Stream",
+            "moves": [
+              "High Horsepower",
+              "Knock Off",
+              "Protect",
+              "Rock Slide"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Tyranitar",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Excadrill",
+            "item": "Focus Sash",
+            "ability": "Mold Breaker",
+            "moves": [
+              "High Horsepower",
+              "Iron Head",
+              "Protect",
+              "Rock Slide"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Excadrill",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Regieleki",
+            "item": "Light Clay",
+            "ability": "Transistor",
+            "moves": [
+              "Electroweb",
+              "Light Screen",
+              "Reflect",
+              "Thunderbolt"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Regieleki",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Conkeldurr",
+            "item": "Flame Orb",
+            "ability": "Guts",
+            "moves": [
+              "Close Combat",
+              "Ice Punch",
+              "Mach Punch",
+              "Thunder Punch"
+            ],
+            "nature": "Brave",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Conkeldurr",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Primarina",
+            "item": "Leftovers",
+            "ability": "Torrent",
+            "moves": [
+              "Flip Turn",
+              "Moonblast",
+              "Perish Song",
+              "Protect"
+            ],
+            "nature": "Sassy",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Primarina",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Dragonite",
+            "item": "Dragoninite",
+            "ability": "Multiscale",
+            "moves": [
+              "Dragon Pulse",
+              "Haze",
+              "Hydro Pump",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Dragonite",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ],
+        [
+          {
+            "species": "Tyranitar",
+            "item": "Chople Berry",
+            "ability": "Sand Stream",
+            "moves": [
+              "High Horsepower",
+              "Knock Off",
+              "Protect",
+              "Rock Slide"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Tyranitar",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Excadrill",
+            "item": "Focus Sash",
+            "ability": "Mold Breaker",
+            "moves": [
+              "High Horsepower",
+              "Iron Head",
+              "Protect",
+              "Rock Slide"
+            ],
+            "nature": "Adamant",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Excadrill",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Regieleki",
+            "item": "Light Clay",
+            "ability": "Transistor",
+            "moves": [
+              "Electroweb",
+              "Light Screen",
+              "Reflect",
+              "Thunderbolt"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Regieleki",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Conkeldurr",
+            "item": "Flame Orb",
+            "ability": "Guts",
+            "moves": [
+              "Close Combat",
+              "Ice Punch",
+              "Mach Punch",
+              "Thunder Punch"
+            ],
+            "nature": "Brave",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Conkeldurr",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Primarina",
+            "item": "Leftovers",
+            "ability": "Torrent",
+            "moves": [
+              "Flip Turn",
+              "Moonblast",
+              "Perish Song",
+              "Protect"
+            ],
+            "nature": "Sassy",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Primarina",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Dragonite",
+            "item": "Dragoninite",
+            "ability": "Multiscale",
+            "moves": [
+              "Dragon Pulse",
+              "Haze",
+              "Hydro Pump",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Dragonite",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ]
+      ]
+    },
+    {
+      "tag": "Tailwind",
+      "six": "flamigo|froslass|gardevoir|incineroar|regidrago|whimsicott",
+      "species": [
+        "Whimsicott",
+        "Regidrago",
+        "Gardevoir",
+        "Flamigo",
+        "Froslass",
+        "Incineroar"
+      ],
+      "partition": "unscored-assessment",
+      "variants": [
+        [
+          {
+            "species": "Whimsicott",
+            "item": "Rocky Helmet",
+            "ability": "Prankster",
+            "moves": [
+              "Encore",
+              "Fake Tears",
+              "Moonblast",
+              "Tailwind"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "def": 17,
+              "spd": 17
+            },
+            "level": 50,
+            "name": "Whimsicott",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Regidrago",
+            "item": "Choice Specs",
+            "ability": "Dragon's Maw",
+            "moves": [
+              "Ancient Power",
+              "Draco Meteor",
+              "Dragon Energy",
+              "Earth Power"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Regidrago",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Gardevoir",
+            "item": "Gardevoirite",
+            "ability": "Trace",
+            "moves": [
+              "Aura Sphere",
+              "Expanding Force",
+              "Hyper Voice",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Gardevoir",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Flamigo",
+            "item": "Choice Band",
+            "ability": "Scrappy",
+            "moves": [
+              "Brave Bird",
+              "Close Combat",
+              "Throat Chop",
+              "U-turn"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Flamigo",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "Snow Cloak",
+            "moves": [
+              "Blizzard",
+              "Icy Wind",
+              "Protect",
+              "Shadow Ball"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Froslass",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "F"
+          },
+          {
+            "species": "Incineroar",
+            "item": "Sitrus Berry",
+            "ability": "Intimidate",
+            "moves": [
+              "Darkest Lariat",
+              "Fake Out",
+              "Flare Blitz",
+              "Taunt"
+            ],
+            "nature": "Impish",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Incineroar",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ],
+        [
+          {
+            "species": "Whimsicott",
+            "item": "Rocky Helmet",
+            "ability": "Prankster",
+            "moves": [
+              "Encore",
+              "Fake Tears",
+              "Moonblast",
+              "Tailwind"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "spe": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Whimsicott",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Regidrago",
+            "item": "Choice Specs",
+            "ability": "Dragon's Maw",
+            "moves": [
+              "Ancient Power",
+              "Draco Meteor",
+              "Dragon Energy",
+              "Earth Power"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Regidrago",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Gardevoir",
+            "item": "Gardevoirite",
+            "ability": "Trace",
+            "moves": [
+              "Aura Sphere",
+              "Expanding Force",
+              "Hyper Voice",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Gardevoir",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Flamigo",
+            "item": "Choice Band",
+            "ability": "Scrappy",
+            "moves": [
+              "Brave Bird",
+              "Close Combat",
+              "Throat Chop",
+              "U-turn"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Flamigo",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "Snow Cloak",
+            "moves": [
+              "Blizzard",
+              "Icy Wind",
+              "Protect",
+              "Shadow Ball"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Froslass",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "F"
+          },
+          {
+            "species": "Incineroar",
+            "item": "Sitrus Berry",
+            "ability": "Intimidate",
+            "moves": [
+              "Darkest Lariat",
+              "Fake Out",
+              "Flare Blitz",
+              "Taunt"
+            ],
+            "nature": "Impish",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Incineroar",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ],
+        [
+          {
+            "species": "Whimsicott",
+            "item": "Rocky Helmet",
+            "ability": "Prankster",
+            "moves": [
+              "Encore",
+              "Fake Tears",
+              "Moonblast",
+              "Tailwind"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 32,
+              "spe": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Whimsicott",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Regidrago",
+            "item": "Choice Specs",
+            "ability": "Dragon's Maw",
+            "moves": [
+              "Ancient Power",
+              "Draco Meteor",
+              "Dragon Energy",
+              "Earth Power"
+            ],
+            "nature": "Timid",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Regidrago",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "N"
+          },
+          {
+            "species": "Gardevoir",
+            "item": "Gardevoirite",
+            "ability": "Trace",
+            "moves": [
+              "Aura Sphere",
+              "Expanding Force",
+              "Hyper Voice",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Gardevoir",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Flamigo",
+            "item": "Choice Band",
+            "ability": "Scrappy",
+            "moves": [
+              "Brave Bird",
+              "Close Combat",
+              "Throat Chop",
+              "U-turn"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Flamigo",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "Snow Cloak",
+            "moves": [
+              "Blizzard",
+              "Icy Wind",
+              "Protect",
+              "Shadow Ball"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Froslass",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": "F"
+          },
+          {
+            "species": "Incineroar",
+            "item": "Sitrus Berry",
+            "ability": "Intimidate",
+            "moves": [
+              "Darkest Lariat",
+              "Fake Out",
+              "Flare Blitz",
+              "Taunt"
+            ],
+            "nature": "Impish",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Incineroar",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ]
+      ]
+    },
+    {
+      "tag": "Pivot",
+      "six": "farigiraf|incineroar|primarina|sylveon|talonflame|tatsugiri",
+      "species": [
+        "Incineroar",
+        "Primarina",
+        "Tatsugiri-Droopy",
+        "Talonflame",
+        "Sylveon",
+        "Farigiraf"
+      ],
+      "partition": "unscored-assessment",
+      "variants": [
+        [
+          {
+            "species": "Incineroar",
+            "item": "Sitrus Berry",
+            "ability": "Intimidate",
+            "moves": [
+              "Darkest Lariat",
+              "Fake Out",
+              "Flare Blitz",
+              "Taunt"
+            ],
+            "nature": "Impish",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Incineroar",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Primarina",
+            "item": "Grassy Seed",
+            "ability": "Liquid Voice",
+            "moves": [
+              "Haze",
+              "Hyper Voice",
+              "Moonblast",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Primarina",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Tatsugiri-Droopy",
+            "item": "Tatsugirinite",
+            "ability": "Storm Drain",
+            "moves": [
+              "Draco Meteor",
+              "Icy Wind",
+              "Muddy Water",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Tatsugiri",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Talonflame",
+            "item": "Sharp Beak",
+            "ability": "Gale Wings",
+            "moves": [
+              "Dual Wingbeat",
+              "Flare Blitz",
+              "Protect",
+              "Tailwind"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Talonflame",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sylveon",
+            "item": "Choice Specs",
+            "ability": "Pixilate",
+            "moves": [
+              "Hyper Beam",
+              "Hyper Voice",
+              "Moonblast",
+              "Quick Attack"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Sylveon",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Farigiraf",
+            "item": "Mirror Herb",
+            "ability": "Armor Tail",
+            "moves": [
+              "Expanding Force",
+              "Grass Knot",
+              "Hyper Beam",
+              "Trick Room"
+            ],
+            "nature": "Quiet",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Farigiraf",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ],
+        [
+          {
+            "species": "Incineroar",
+            "item": "Sitrus Berry",
+            "ability": "Intimidate",
+            "moves": [
+              "Darkest Lariat",
+              "Fake Out",
+              "Flare Blitz",
+              "Taunt"
+            ],
+            "nature": "Impish",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Incineroar",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Primarina",
+            "item": "Grassy Seed",
+            "ability": "Liquid Voice",
+            "moves": [
+              "Haze",
+              "Hyper Voice",
+              "Moonblast",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Primarina",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Tatsugiri-Droopy",
+            "item": "Tatsugirinite",
+            "ability": "Storm Drain",
+            "moves": [
+              "Draco Meteor",
+              "Icy Wind",
+              "Muddy Water",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Tatsugiri",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Talonflame",
+            "item": "Sharp Beak",
+            "ability": "Gale Wings",
+            "moves": [
+              "Dual Wingbeat",
+              "Flare Blitz",
+              "Protect",
+              "Tailwind"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Talonflame",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sylveon",
+            "item": "Choice Specs",
+            "ability": "Pixilate",
+            "moves": [
+              "Hyper Beam",
+              "Hyper Voice",
+              "Moonblast",
+              "Quick Attack"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Sylveon",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Farigiraf",
+            "item": "Mirror Herb",
+            "ability": "Armor Tail",
+            "moves": [
+              "Expanding Force",
+              "Grass Knot",
+              "Hyper Beam",
+              "Trick Room"
+            ],
+            "nature": "Quiet",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Farigiraf",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ],
+        [
+          {
+            "species": "Incineroar",
+            "item": "Sitrus Berry",
+            "ability": "Intimidate",
+            "moves": [
+              "Darkest Lariat",
+              "Fake Out",
+              "Flare Blitz",
+              "Taunt"
+            ],
+            "nature": "Impish",
+            "evs": {
+              "hp": 32,
+              "atk": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Incineroar",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Primarina",
+            "item": "Grassy Seed",
+            "ability": "Liquid Voice",
+            "moves": [
+              "Haze",
+              "Hyper Voice",
+              "Moonblast",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Primarina",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Tatsugiri-Droopy",
+            "item": "Tatsugirinite",
+            "ability": "Storm Drain",
+            "moves": [
+              "Draco Meteor",
+              "Icy Wind",
+              "Muddy Water",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 2,
+              "spa": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Tatsugiri",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Talonflame",
+            "item": "Sharp Beak",
+            "ability": "Gale Wings",
+            "moves": [
+              "Dual Wingbeat",
+              "Flare Blitz",
+              "Protect",
+              "Tailwind"
+            ],
+            "nature": "Jolly",
+            "evs": {
+              "hp": 2,
+              "atk": 32,
+              "spe": 32
+            },
+            "level": 50,
+            "name": "Talonflame",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Sylveon",
+            "item": "Choice Specs",
+            "ability": "Pixilate",
+            "moves": [
+              "Hyper Beam",
+              "Hyper Voice",
+              "Moonblast",
+              "Quick Attack"
+            ],
+            "nature": "Modest",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Sylveon",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          },
+          {
+            "species": "Farigiraf",
+            "item": "Mirror Herb",
+            "ability": "Armor Tail",
+            "moves": [
+              "Expanding Force",
+              "Grass Knot",
+              "Hyper Beam",
+              "Trick Room"
+            ],
+            "nature": "Quiet",
+            "evs": {
+              "hp": 32,
+              "spa": 32,
+              "spd": 2
+            },
+            "level": 50,
+            "name": "Farigiraf",
+            "ivs": {
+              "hp": 31,
+              "atk": 31,
+              "def": 31,
+              "spa": 31,
+              "spd": 31,
+              "spe": 31
+            },
+            "gender": ""
+          }
+        ]
+      ]
+    }
+  ],
+  "missing": [],
+  "trainingRows": 461,
+  "excludedPrevious": 231,
+  "publishedDistinctSixes": 1124,
+  "seedSalt": "terminal-preview-dev-salt-2937",
+  "meaning": "Eight invented coherent native legal full sixes. Individual sets only from reported earlier registrations. Not event/ladder results; no human bring labels."
+}

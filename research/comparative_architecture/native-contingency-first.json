@@ -1,0 +1,1927 @@
+{
+  "schema": "directed-info-reveal-first-attempt-v1",
+  "protocolSha": "903a5cf6e3b996ca85b6e32e9ff6e5c0b2a4d48b53c31c52a8b031f0223d7865",
+  "locked": {
+    "actor": "3bf59e6bbdc9ceb03c730b85e5a6b1afb0e25d63d38278876f28f65ab069d4e9",
+    "grammar": "04cc3ac20adfb2c86ac203902383d01916b4ca5370641e1a2ae0b1d73b8f9bb3",
+    "independent": "b1ab1339d3934e83c21964fb9d244667f357e16005a46337d0fdef6aef1121ae"
+  },
+  "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "gateOnly": false,
+  "blocks": [
+    {
+      "seed": 41077,
+      "seat": 0,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "dbb7d60ec3593ee4d557f5c3ec96e5d07e0bf6c2a19572c2fc68161280c70dbf",
+        "dbb7d60ec3593ee4d557f5c3ec96e5d07e0bf6c2a19572c2fc68161280c70dbf",
+        "dbb7d60ec3593ee4d557f5c3ec96e5d07e0bf6c2a19572c2fc68161280c70dbf"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 41077,
+        "seat": 0,
+        "rootHash": "dbb7d60ec3593ee4d557f5c3ec96e5d07e0bf6c2a19572c2fc68161280c70dbf",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|35da096eaa37c0bbdffaf76b845f4fd9f0b7e695adeeef747e67c1bc0c29c9cb",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 600.049626,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|58ac9bed1deeeeebf21d653b9b0533557f13ffe20ef5cbbdcda05b493408644c",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 495.4443580000002,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|b48fee3965f6114b3aded752952dc72fe3a4cf28b2b704295fc4b4d267d72f3e",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 350.6752409999999,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|c71ba00585f42eda4114c0ea136118364743e3bd4e7c578ce18cb0d8da8a03ed",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 278.7214640000002,
+            "nativeCalls": 18
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "61372632276dead886d06a8c905ffb8234b8f219c95af0cab59675284527e98a",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "7b0b393f6b4d73dd2e821b69443a30c365a3d66861e63b33e035e008352df89d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "fe7b1711fba97c2f7cc2f8d2a632da914ace52ff2ce442275c64a0edada65a27",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "fa5acb067e018d4ec6a4c5f5752bdc70a91393ccddf25d0bfe7855d29d39ecbb",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "ee8f388732709cc3f7bad5af8947a4a4e46944d494a32efedf8f08128b8118d6",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "027f8cbe97ba8592820b02ac9c58feb58d90539f29ed035bd631cdf6d63b4b52",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "2f8796db20c6dc8547c885b70c158d17796851e14fcf2a338a09e504b305299b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "a61d1d55c90d3788c0e7980fb31f2448dbbd6427c8cd9a046a73f7fac1bd99c1",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "87b6b9e424bea2c609f3b6b377e68df4773002ce1190ed1e95c88617427a17d9",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "b65752ca9314f5f0e04055c4f00e1968b1b10076f5f57eb41ee1fa75843a45a2",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "4344d6a1811d071079ee3bc1a58b3f570c116f59527da1cf9a0bfec2af4673a6",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "0176bfabe946a7d842beaa9684c95e78c65802a4bacb14c3a8a343f74fcf890a",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "67313e5753fa237c743f628972aff50244d70688dd35146e9a7d76752b6f4f17",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "875601655f9670c241bd4f84ac19ac0cc92096cf55ff8a13f74acd7ff8d2df9b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "a4d407cfa54edb807616a0ee5e01998ade20ffb8b8db246887d3180bfbcfa7e4",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "7f3e1a0587dd1e089c3219ca59dd7129577da7b360b7acb7da8add007576989e",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "3115d797111e108da8c2a5a5a4cad3d5331e1e80eed3aa9303e423a4368f3797",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reason": "global CPU/wall cap",
+        "abstained": true,
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 6,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 224,
+          "cpuMs": 2516.805,
+          "wallMs": 2546.308604,
+          "firstMs": 181.783496,
+          "lastStage": "T2 paired contingency edges"
+        }
+      }
+    },
+    {
+      "seed": 41077,
+      "seat": 1,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "92e8fe62ffa85fe9b3cca24b0301c6a7f0dae4e20f6ee9bab5c434ffce097e8b",
+        "92e8fe62ffa85fe9b3cca24b0301c6a7f0dae4e20f6ee9bab5c434ffce097e8b",
+        "92e8fe62ffa85fe9b3cca24b0301c6a7f0dae4e20f6ee9bab5c434ffce097e8b"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 41077,
+        "seat": 1,
+        "rootHash": "92e8fe62ffa85fe9b3cca24b0301c6a7f0dae4e20f6ee9bab5c434ffce097e8b",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|9d0888e22c08241be803f9c4e1e7e7308aff3bedba1cdd5a0e2c2e61ab81f0c9",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 673.8751579999998,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|fb4b3a5612fcc5115a60741d22078a86bfe8580f3e80eeb668af33bf76fe32ca",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 499.8497950000001,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|41c170abaa4b4fafef4116306895de3bbf105aff694d9ccc89fb03c593419e1c",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 342.5913849999997,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|d34649053b61cf765174ea20aaae17981bc3d50e0759d26d55ccd727624e4156",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 172.96179200000006,
+            "nativeCalls": 18
+          },
+          {
+            "key": "independent|83a3f5a0508d54ec8f98d68d76480bc6695e8e9ed47b55f7d3b572046191602b",
+            "status": "fallback",
+            "reason": "deadline",
+            "elapsedMs": 129.09254699999929,
+            "nativeCalls": 10
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "93b3278444eff6e5e8b02a8ee6a4daf29b65c59d40a0193c402c9ba5a7732850",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "8fd0dca81616ab84b0b581fd84830af8694326fa9e754e19746ce741bbea81cf",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "a3d8625db0b0de0be9dadd72cdd9cdaafc4ceabdb9b2de2d22a93f5c1988240f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "0860324fbf312986413619b99f55a2ae213dfafbafa59521af351318c2e4a9bc",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "1a4f04c6593300ce6153efddc24fa7fc38b12a6494d03fe940bcae0f47d4e803",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "c344f083eec9746153de3a257604d53d5f831d0fc7ffbdd18146d7b877a07862",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "538c6f561c19305382d6e6cf02aa59abe8f6f0e908fa40e63b71f092f85a6a21",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "4deff714f26148bd169eb732054c6ac72314b52c73d96a089665da8dd25b8d84",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "37e177fe1893783f6a2de0a4653cb5c9607c967bc3f0d0c4601a84f1903d6c07",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "e5cca36a98bdcd9c910b6e0fea3f7ee902bd5d6eb4965f0b849831c6cc22b3b6",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "368aa665aa589bdb7e4ff5db6c2829d3562f37657a5a8df2e30650e60b0035fd",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "43eee6119a5aaf1c82e21c1a11778eea9043a29c11e1790f4bbbccd16cd77970",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "aab78ba88bd3c7a2fda4b31a37fb9dffb655ded6270d2699f308d433017fdf9d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "68874c3f34525a8221d33c0975be9d21e3b05dc44e225638e4a102cf360af5de",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "76a3eed5ea3f5f91364f87a47e3c7046cb7782acb959c1490fd3c0b6a6f2a094",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "f8678548bcb712470e5ae1b425c9406a97e82ac9f7a225786b76e34788dd26ae",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "0ecb9ae8ee7bdaa2e39fc0c5ee1ab83d6d56021e1950f3e3ab9eafb1dd0689f0",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reason": "Qualified independent reply unavailable: deadline",
+        "abstained": true,
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 8,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 235,
+          "cpuMs": 2513.484,
+          "wallMs": 2515.3058009999995,
+          "firstMs": 156.097487,
+          "lastStage": "T2 paired contingency edges"
+        }
+      }
+    },
+    {
+      "seed": 45833,
+      "seat": 0,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "88b64fd716d1f1623a8e284a59883b67b0b7f22a1cec96a0278926bc3fdb8765",
+        "88b64fd716d1f1623a8e284a59883b67b0b7f22a1cec96a0278926bc3fdb8765",
+        "88b64fd716d1f1623a8e284a59883b67b0b7f22a1cec96a0278926bc3fdb8765"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 45833,
+        "seat": 0,
+        "rootHash": "88b64fd716d1f1623a8e284a59883b67b0b7f22a1cec96a0278926bc3fdb8765",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|2e000909931fa90dce22033a2b4c9efbea47fee3c587f40c3448bfa9b8a49a54",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 342.31466699999964,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|06ed60eaa65f005351453d3576cd3ccb5badfac2758907b70c588ea1071e08ed",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 324.5614880000003,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|37f3ae75f6f157d31fc369e4bf7a8a87cd3a22af3b2abc05125029d38bc3b98d",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 321.42034799999965,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|645263a1585571321f6c7ce6af9ae9423c44e7ae31cb86cf6058e854ec3850bf",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 165.65397900000062,
+            "nativeCalls": 18
+          },
+          {
+            "key": "independent|20edb7991799cdc15da2da9e251a0459d5d993335fd3165f0b4fa93cb8f77406",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 258.9598929999993,
+            "nativeCalls": 34
+          },
+          {
+            "key": "independent|cc06fbd6ae865ca6f088277327f244a0fe64cd91eea4f16ed439ef53e52e8a12",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 166.09093799999937,
+            "nativeCalls": 18
+          },
+          {
+            "key": "independent|0388c2ef51ca04c86b6963c0a4050014d078ec7394a78fa4f568ad8596863183",
+            "status": "fallback",
+            "reason": "deadline",
+            "elapsedMs": 164.05393999999978,
+            "nativeCalls": 14
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "0902a2313eb01d48063f49af9708350c8957efebb2fe2601671f8c095cf5e795",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "829cbaa93f1c2d3803669dec1f212c8321d21147df546e89563c25b59450c84f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "e4b1083255f2d0be1005f6f98394f2bd5dba54318f2c8769e2dd05141276ba27",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "2b3acb7f6438477968b86875d042e2da7f6bc0aabbac850a6edc5472f8a6a29b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "e0fa596565deb8952465ca9d0fb767d563ef6641e37cd0c557973863599d7786",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "4123bd21543978d35d6404bb80e1365a7bd5a79f6e2a84d22e7c2578cec78545",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "375d1a289ecef44beb8682fcecb850fc95ca94808d6c5eb5601c9e61238aee89",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "f262dc7f9a43f3f6f51c4db0ba82a347d5cd27e7d685e896ee94c04aac1e5eb3",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "6a22376c3fd7da25a8769a456440ddda0f7f8d21e7aec164ccd9a690a5fae812",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "368cdf03a7c6d451e4971fd928377b369d700927977a6457accd4c81dbb1747f",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "ebe77e4a41801abf70aeedc0e34823ce764ba01864635d930a86aa6bf1d87791",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "7adec1588c65f4fc644c399fcc53c3cc700e2f5d0a451b21554de6afa02ac59d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "5e0eebd243fbb1a911ab9d25d1d0c1402ac1519adff82d0521e153c55c924716",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "f41b53477dfb064cb4ba5637b2d99d37a4141e7b79fcfb1885e0ff84af621242",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "d7c48b3fd9b3ff349f39ae4e876756b77dadca04085ca15346c813177a19248c",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "4b873ef734b0b85d170df8cf8bec0d713722b8a6c67304cd8aeb973616c726bc",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "d24cdfbb43a36f099ffe8601fd2d2a9a9c359bc1f13a495718422e40090b67d0",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reason": "Qualified independent reply unavailable: deadline",
+        "abstained": true,
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 24,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 330,
+          "cpuMs": 2507.308,
+          "wallMs": 2509.9040730000006,
+          "firstMs": 50.98479700000007,
+          "lastStage": "T2 paired contingency edges"
+        }
+      }
+    },
+    {
+      "seed": 45833,
+      "seat": 1,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "84a7d84f3227ca5e74140f53b6603599ca825b7444c30a80a7fe0d99b7d20cb7",
+        "84a7d84f3227ca5e74140f53b6603599ca825b7444c30a80a7fe0d99b7d20cb7",
+        "84a7d84f3227ca5e74140f53b6603599ca825b7444c30a80a7fe0d99b7d20cb7"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 45833,
+        "seat": 1,
+        "rootHash": "84a7d84f3227ca5e74140f53b6603599ca825b7444c30a80a7fe0d99b7d20cb7",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|17780c77bc58cd778848e8233589a8eee1af345525e0bb894f06683aaa580e59",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 410.90975499999877,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|66b45e1eccf72891a24dc1d3298b39ddfdcc76a65b8ea30ef1f0e0604a1eb10a",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 380.6343130000005,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|311b2e4d80f1c3e87c9c324f0b0a5eaa602e59fe2c8f7c799fea93f35edd5784",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 475.6874079999998,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|ebb6f7b6f5a679411343bb1cf6b9f05407595abf96e7f8b4085a40b0f8db2bdb",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 180.0236249999998,
+            "nativeCalls": 18
+          },
+          {
+            "key": "independent|1497fa9458ded09da254d56d0c2f996d45f0c242f39362da0387f7b206baf289",
+            "status": "fallback",
+            "reason": "deadline",
+            "elapsedMs": 501.4702500000003,
+            "nativeCalls": 26
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "04ecd410529241cb3bdf8ce9f07d531b91516d79e0f3a40bd5254d25fb39efd1",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "bdab3f2294d00ee89b35f04e596e529f9b2be569950c149516e4c3f95cfe720d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "3dfe8366ebe494c8b6a643d3ce0566352ab9dd7ef9a5b5a712a65bad70e54e7a",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "7cacabac1964b584cfc84452ffabfa56e3b020dacd4fd4991b64ef0cd532c022",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "b3d11791b96fd81cb63ea9ba04e0b9128480dafa8f4e1bd0fc17dac82f29faca",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "f6b4ea520a3e3e7e7e69aaf83ee97a27f6c6a1813d3ce6171d2e2a1490afbf17",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "20291eebef3977beab5820643c9e88cb1e8a8f0e4cec0bdbe29d5b1de23a4892",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "644a400abca98d8329d736767224c65b28a2d56380fbefaa5ef9fe28c2a3614f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "aca7d52e36125c650c7c36755deb4c4f2be177e994b87c3fbdf080edf0489593",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "3133e89db5271a15e8773e8625aa7419f2c4ea115066518ce01d755426451ca4",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "89d5a4e99d7dab42613ef4f2929880e61a1f5826d03b70da3e080c0cecc3bd90",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "80a0c7aac3c677753351019f21bdcdf2afd643c4ae86a608d762d31d3bbeb675",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "dffc054ac316f6963181a269f4e7e2d0db19f6a51a00aaf9f1c43f3b244401f5",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "585bb6e4c4ac3d725d760cef91ae81c0e43e3f0ac3227ece9ab405c23381b9cc",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "b0d50405c7894ced42e8712d28c55f430b20252463d2723ad469bf074518a0a7",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "5951c6dee2e6ad8b490029cc70c880ea647e44f4468526aac8c71d209b519db6",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "998a384b2c6c218dd382c3cd12becce181598afe5a78fc5b17c2abb5702bc44d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reason": "Qualified independent reply unavailable: deadline",
+        "abstained": true,
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 8,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 253,
+          "cpuMs": 2507.524,
+          "wallMs": 2510.575736999999,
+          "firstMs": 45.65459799999917,
+          "lastStage": "T2 paired contingency edges"
+        }
+      }
+    },
+    {
+      "seed": 51229,
+      "seat": 0,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "79cd7bb36ed4d354f452cc71d8673ef1900afae77019629f4c2492eae3f74665",
+        "79cd7bb36ed4d354f452cc71d8673ef1900afae77019629f4c2492eae3f74665",
+        "79cd7bb36ed4d354f452cc71d8673ef1900afae77019629f4c2492eae3f74665"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 51229,
+        "seat": 0,
+        "rootHash": "79cd7bb36ed4d354f452cc71d8673ef1900afae77019629f4c2492eae3f74665",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|f5c2e21a80af6e154f19eefa6e5abbb88543706ea4a4009e1612fed08135ea17",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 264.071946,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|5f7e2f05a7b54db8b2da74f685ac2a82867a1a712fa29bad071ef58efe51f9d8",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 289.59220600000117,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|eda4b0a05c742647d92dda6d1d3ba0fc6b34d6d71fd08ed2a4a39dced6b9b9dd",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 276.6020950000002,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|2973d413cc153a2c33754e24f9c491863df18e43a7435046cc72d1a0162d970e",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 147.6467560000001,
+            "nativeCalls": 18
+          },
+          {
+            "key": "independent|e76dcac9d1515e9419a6614f98901d72a7a2eca37a1c902887a4dfa8b0195be2",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 235.29161000000022,
+            "nativeCalls": 34
+          },
+          {
+            "key": "independent|9e9a8a570bce7ac6604d767e69ea8daa64735719990bafb08a921cf1e1d630af",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 370.46141499999976,
+            "nativeCalls": 18
+          },
+          {
+            "key": "independent|30fb2529d2fc0e327425fbb314b1e4faaa254b4e3226f27359d49af71899de89",
+            "status": "fallback",
+            "reason": "deadline",
+            "elapsedMs": 162.3984240000009,
+            "nativeCalls": 20
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "981cf6cdb3db14c86b22104592fc96836363e6caa204c94e3abbb106e98e4995",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "54147859c34bb258d8e99d6c1c00c478b349fd616a7c6c9396b56fb49238f888",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "f188b2ff0584fc6c57bd0d9d7a0987b2a275230ff2d9479adcb541297fc013f6",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "ec25e51c30dd7c06e5b3aabc8f6f1fbee0287dd7a8978c85e550450e3702f814",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "d0bce8138fb6283207bab320adfb698ff4bb1c6c30b60ef5e24766a0601c2b5c",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "0cfe4c4299c865fe064457e70ebd1de6ce0a342abcac0d10a57c4c785f8b8c1f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "3758c27d99cd601092abcadce2954a9e683e80a9059750b3bf8c3ae02d99d028",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "5f63d510320a4e46295d20c64d55035e07f48a15c9c675386f99dcd3dd81d5c4",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "d8bae2f736af1403d3189f25cf337b9881053776640179a8bbb6307d4e0a103b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "927f6c187740e9f90a2597338883dcfc4012426371e5226d26af1a042ab617e9",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "63adb7238b1afd8475be4fdc4d15a05f61600cb190b369c72c2b8f23c714bd2d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "bd9b87751d0ce44335d6dc058df831e7d7b7e6e9c7d6040796fc21ce561eec24",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "85685be74c515262fe6ce07c6004f8236411c06584a58211e281dce002690d35",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "55d0f67b5c2233179d9ea135f2d67d48772819e12ad36e5e6a225b681e12a00d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "4cf8662a918edbd69bc7dbc947c09477945006bbfcbb95a5a3a62bcf2e128e1f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "cd02fe5574cd1cea7832ac6bbe870a5fc467d8e5c6411b4c76fff493c9c5ad86",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "3c3eb62e2afc756d2933855963d8cf5c773f43c6164d4fb02eee37c35329f495",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reason": "Qualified independent reply unavailable: deadline",
+        "abstained": true,
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 24,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 338,
+          "cpuMs": 2502.687,
+          "wallMs": 2515.912107,
+          "firstMs": 67.89305500000046,
+          "lastStage": "T2 paired contingency edges"
+        }
+      }
+    },
+    {
+      "seed": 51229,
+      "seat": 1,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "43620c862e5e784bbdffd7ea1883045cad68e388d702ebba23c184909fb63b75",
+        "43620c862e5e784bbdffd7ea1883045cad68e388d702ebba23c184909fb63b75",
+        "43620c862e5e784bbdffd7ea1883045cad68e388d702ebba23c184909fb63b75"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 51229,
+        "seat": 1,
+        "rootHash": "43620c862e5e784bbdffd7ea1883045cad68e388d702ebba23c184909fb63b75",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|dc208009b5f4daeb32cd5b636030b2efbb0c1e9f21f0cbf5c63b1e83f6d7ea1f",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 265.2401229999996,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|24a3a5b678ebe8e26137ffbce36b03ee4221407070cdadc42a30fc50dac2a40e",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 440.55276500000036,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|7c0a7c7c9dca2f69717ab8b69255fc55fb0b0b667a8cc37f980cc31d9844388c",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 272.013293,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|8c250a87c972a42cd2d4166771502c87838907ffc4f8b3e9d77ff6e57b153137",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 150.21524399999907,
+            "nativeCalls": 18
+          },
+          {
+            "key": "independent|bb4fa39fd243f42f9fe742a9c5752000e21f3e0ed2d7b3f3ca06974430a1f753",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 380.71916000000056,
+            "nativeCalls": 34
+          },
+          {
+            "key": "independent|f170767653c2bdf3bd0e7b37b3aa71089150e2cc52608c8e1ce8570e7d394912",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 208.90353499999765,
+            "nativeCalls": 18
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "1beecd2d0928ba557aa28259ddab60c7d0fea7d430213bdd57ba78ef8d1b5ef5",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "2c591d7cf87a401b34bc9561b3282964ff200e63ccd93e9c314c9a627ab49484",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "88f41973784860b8c7a4a821c2b15f6a026e6b65b51daa2c871ee0663113b78c",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "0009898d7057083f6b4e8965b03b4288aff124ee536ccbf3c433fb35217bf69c",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "a2a6d53e3e21a233a8a1a0aaf2f0e92d914827ce6060e31c184ebe687e2d8f2e",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "d932f9d429d4aaa5135862ca716830d1139a3b3a34a5082e1b986317868f2c34",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "a3cf4b3009d7fb58e8222a98fda8d5b72874293fb43f65618e5e45234859e924",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "ab0e85634014523e995ec6f819f55a001c29112aab1d065fae6cb4ded231e26b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "65fb4abfa3379aa58ebb8bfb9a8ac082f76a605db8c2c0e352a2224e2b0a046b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "bb802577a6d8afea256a9dd9f55b6fbb24847e13543876482a910b1a5c387276",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "dd35c43c5cd0bef8c42448f70917019ea1b1df38510b8ac7e07b14568c202e1d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "9afbde7b3c97aacb50472384ab0b5ec215f64aede72f8554f9adbf536c6f8b83",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "06e51a3ade5e573044a2e0073ce685219fb17856cd67816fc1fb9b33b061a3ea",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "dca5e12cc3c7ff9e2145868326f8f34b915adab15a986e24cae797ea5fdc5421",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "7662e302e099625ac9669fa5f0609c55d0b88b802b25d2adde96e8ff89700a98",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "329a47292265c5b55216c0f3b3ef863d9c2eec4da262ac1bc3c11c7991bdc21b",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "578630853496592b8cc19fbdb95f603a3b4fa9832ca014257a72dc14cbb7bbe5",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reason": "global CPU/wall cap",
+        "abstained": true,
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 21,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 314,
+          "cpuMs": 2500.294,
+          "wallMs": 2501.115132000001,
+          "firstMs": 43.8666600000015,
+          "lastStage": "T2 paired contingency edges"
+        }
+      }
+    },
+    {
+      "seed": 59417,
+      "seat": 0,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "c1ee1dbc9435d9e8c166e4742bb353de3e4fc4ac5a6f5fd95eb03ca8c1ebece0",
+        "c1ee1dbc9435d9e8c166e4742bb353de3e4fc4ac5a6f5fd95eb03ca8c1ebece0",
+        "c1ee1dbc9435d9e8c166e4742bb353de3e4fc4ac5a6f5fd95eb03ca8c1ebece0"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 59417,
+        "seat": 0,
+        "rootHash": "c1ee1dbc9435d9e8c166e4742bb353de3e4fc4ac5a6f5fd95eb03ca8c1ebece0",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|871cf68abe9c9bb8516280c44d31b4612aeebc05749409d88052ec308eec72a6",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 256.19755200000145,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|a1c66cbc8e784ebaa2434034ceb31af8926ebfa23de7691b2c98c558c60e2a07",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 285.2505369999999,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|0cd90e7369af284cd63ce4416b02502926f0cb0f18f0953004eb8030f6308434",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 251.51692800000092,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|16dbe82cce5350c3d0833de6789e8eb748327368daa13b83ca28f04e10c7d58a",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 161.5527809999985,
+            "nativeCalls": 18
+          },
+          {
+            "key": "independent|1e01e69d5a17a100a482274990b43c2178354e8171d24f027362d8722a3de1f4",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 241.89922099999967,
+            "nativeCalls": 34
+          },
+          {
+            "key": "independent|42121f8b692b9ec1d0a26dca0731f03f86325fadfd1e3f17d038d4fcab9c4233",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 119.3811620000015,
+            "nativeCalls": 18
+          },
+          {
+            "key": "independent|1ee67e051af3a7e16c44865745bf60d533ab27bf78d1e568aae1b8649f17fb57",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 228.0791019999997,
+            "nativeCalls": 34
+          },
+          {
+            "key": "independent|abe27476ed10614b47c99fb2a803dbad155b2add83d1e2bef572906530eae4b0",
+            "status": "fallback",
+            "reason": "deadline",
+            "elapsedMs": 63.18263499999739,
+            "nativeCalls": 4
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "7584b728e8830cf0eaab581d9c44a095bb480e5d4075477a9c43948b586c9e91",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "cb3cacb399f715f3a3556449c046a495474a7df7b1f5e5d1b67fdf675f136582",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "9157c57843788d0651e1e3f66281413e5ceb4efaadbeab91b38f5449d825cf92",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "048206483563f4d88a0745b60c085af53a4a653f7b15cef23b9dfbd6b5485abe",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "b48664446ffc549eba964e2cfb04ce57e3bc31d5961ca430099360de0c659ab7",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "697bf2f3d6a2b5e289c8268f3632e856fcb85ca35f4501a365eeacf5a3bd0834",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "3cb9e102948f13ab31bbf7338379c71e94c2348dd4f22de13d0ef1c692d7defb",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "4ee872aa0c24feae040f0672620a8f1c874651c712d96600bbe7fc7eb75ec7c7",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "1d8a12452356bb5e3309d05522842e4d2cc4799a0866bd9e5c81ded204b47a0f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "328acf67dd66fd9eeda8e602afe3c61ac9241fece6e297d1df1b173fbbf7fae0",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "91e0c2f1bdfc924058ced08699f5affd6e630ece27ad74b06dcb1cb0d4b41fd6",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "bf46913eba14440569c94efa68d3916bbb149e99e82d009b47e84303b2becc13",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "c94d5e291d2816a09cf575a28d66ecef02bb71644bc24ffbf6b50ce7ec32b503",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "7af78216cc4390fa60659e41bc1d8c76817ebb43ba632bd58093e3c992d85894",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "9eb6dbf16cc645128ce2cce139e5ba2264683d14818dee2aa822d2077e2a7969",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "f26d7d77fa71e7953907a78781b644783d93bf243ea217000a49fd846e6a22e4",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "40106ba1b435096c8d8d0cd75604dc00fe7d357523bf7caf0d66f76122e1eda0",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reason": "Qualified independent reply unavailable: deadline",
+        "abstained": true,
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 32,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 381,
+          "cpuMs": 2503.438,
+          "wallMs": 2514.8490759999986,
+          "firstMs": 65.13936900000044,
+          "lastStage": "T2 paired contingency edges"
+        }
+      }
+    },
+    {
+      "seed": 59417,
+      "seat": 1,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "486c0bd1c6ef3be6fdf9ce4721ffa9373dc223149dd45bdb178fa497756aa07e",
+        "486c0bd1c6ef3be6fdf9ce4721ffa9373dc223149dd45bdb178fa497756aa07e",
+        "486c0bd1c6ef3be6fdf9ce4721ffa9373dc223149dd45bdb178fa497756aa07e"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent",
+      "study": {
+        "seed": 59417,
+        "seat": 1,
+        "rootHash": "486c0bd1c6ef3be6fdf9ce4721ffa9373dc223149dd45bdb178fa497756aa07e",
+        "rootActions": [
+          "move 1 1 mega, move 2 1",
+          "move 4 mega, move 1",
+          "move 3 mega, move 4"
+        ],
+        "incumbent": "move 1 1 mega, move 2 1",
+        "t1Complete": true,
+        "t2Complete": false,
+        "studied": false,
+        "edgePhases": [
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible",
+          "forced-visible"
+        ],
+        "replyReceipts": [
+          {
+            "key": "independent|90f82c4cd9ea060072bb4c2207449ba2445114b37a3473477668ebae64b46603",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 341.8517490000013,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|bf643eea512c660f645d3cdbcebb0913288f881833ef06390873b46a2b5bf3b5",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 319.85724499999924,
+            "nativeCalls": 50
+          },
+          {
+            "key": "independent|fcb9fdf75725753994c94246b0ebf667c91938b277c5b53744e20bdb2f163bec",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 591.6623849999996,
+            "nativeCalls": 42
+          },
+          {
+            "key": "independent|d1b0db89b63e323be6e130330efc5d7a3b5f6b1c07c86057fe9c43e58f870e51",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 134.43104900000253,
+            "nativeCalls": 18
+          },
+          {
+            "key": "independent|584119377b18a223ae30f227d11d931a1782c2683d7680ce1d9aac896adf22fd",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 224.23000599999796,
+            "nativeCalls": 34
+          },
+          {
+            "key": "independent|2090097157440cae17a57e74c1cf5f4909a02a435315ebe6c9ae9a463fa5de5b",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 142.95937600000252,
+            "nativeCalls": 18
+          },
+          {
+            "key": "independent|ff1d9752610548fb823fa46f8a6bccd9010eb8eb99216bdeb2624169bd16bc38",
+            "status": "fallback",
+            "reason": "deadline",
+            "elapsedMs": 68.93868999999904,
+            "nativeCalls": 6
+          }
+        ],
+        "observableChildren": 17,
+        "t1ObservationCounts": [
+          {
+            "root": "move 1 1 mega, move 2 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "9e13292a3391072b281929ee6ec448d274a844ac128e509e9d8aace00cc1f5ce",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "8e022ee0569fed4430f74b3c467742b3fa9dbba7f0e0fb755fe6aae7d116af7a",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "eaef153c7f030aff598f00ab5e7b883d0350f442bbea8b07154df55560c25bef",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "2a7ff46aa478dac41dfbbb7d686c04da026b2d521de55865f301ac114e08148f",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "8727a9f0dbf5b213712d64c89dfc7c095ddf08f348494faacb85599997a7d3d4",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "c1400fe506b753d169a29b6145334dd25d09c26fe4397b11f9a626623aa1ba01",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 4 mega, move 1",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "80812d76ce482e847f63442d894ccb760c4fb4481441a1c47109b7fe22d6935c",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "bb6ea942d0640083b122930d45395819f13d66be64e099b216c909c375ab4756",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "0fe7a439830db35ec3583a3f413a87adc51940b3942182c0cbf6b52b2a1d8502",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "ed1f4714c6d8251ba9107476e126154903f1c29230e2f3a5aeca8786461fead1",
+                "knownCells": 2,
+                "sourceWorldCount": 2,
+                "terminal": false
+              },
+              {
+                "key": "07ded1e6f257d3e3f338e59741e2e01c988435d998d4934a000ee20414899e0d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          },
+          {
+            "root": "move 3 mega, move 4",
+            "worldReplyCells": 6,
+            "publicBranches": [
+              {
+                "key": "36686be5c5deb5bb01790333c27b9e8f66b9fdda2cce10ddce908f3d6b98aa1d",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "d2cc983e49205a4d481b963456f079ac71bb4e8c6d253d9bd2a46d81606d74c7",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "116ee136044d8605d4e85e1b2c314aa363c95f24a99d4d4eb84079eb8c86982e",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "30d4c1e8fa196e4b0e942920fcca5b352fcc9616ce3fd96c178d8a1f3676671e",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "5032a7ad5824e323bbbbd469e626d691d40ae062e1d2239c1a168b18a935d1fa",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              },
+              {
+                "key": "1f70ac948c42b53b225a31c2ab8bee2c3b19c33ade91e71ed2b2f2e8dcb9c741",
+                "knownCells": 1,
+                "sourceWorldCount": 1,
+                "terminal": false
+              }
+            ]
+          }
+        ],
+        "reason": "Qualified independent reply unavailable: deadline",
+        "abstained": true,
+        "strategyFusionGap": null,
+        "t1Edges": 18,
+        "t2Edges": 24,
+        "rootResponses": 6,
+        "cost": {
+          "calls": 327,
+          "cpuMs": 2509.823,
+          "wallMs": 2511.268785,
+          "firstMs": 31.520204000000376,
+          "lastStage": "T2 paired contingency edges"
+        }
+      }
+    }
+  ],
+  "gatePassed": true
+}

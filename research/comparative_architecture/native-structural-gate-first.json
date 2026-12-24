@@ -1,0 +1,166 @@
+{
+  "schema": "directed-info-reveal-first-attempt-v1",
+  "protocolSha": "903a5cf6e3b996ca85b6e32e9ff6e5c0b2a4d48b53c31c52a8b031f0223d7865",
+  "locked": {
+    "actor": "3bf59e6bbdc9ceb03c730b85e5a6b1afb0e25d63d38278876f28f65ab069d4e9",
+    "grammar": "04cc3ac20adfb2c86ac203902383d01916b4ca5370641e1a2ae0b1d73b8f9bb3",
+    "independent": "b1ab1339d3934e83c21964fb9d244667f357e16005a46337d0fdef6aef1121ae"
+  },
+  "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "gateOnly": true,
+  "blocks": [
+    {
+      "seed": 41077,
+      "seat": 0,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "dbb7d60ec3593ee4d557f5c3ec96e5d07e0bf6c2a19572c2fc68161280c70dbf",
+        "dbb7d60ec3593ee4d557f5c3ec96e5d07e0bf6c2a19572c2fc68161280c70dbf",
+        "dbb7d60ec3593ee4d557f5c3ec96e5d07e0bf6c2a19572c2fc68161280c70dbf"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent"
+    },
+    {
+      "seed": 41077,
+      "seat": 1,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "92e8fe62ffa85fe9b3cca24b0301c6a7f0dae4e20f6ee9bab5c434ffce097e8b",
+        "92e8fe62ffa85fe9b3cca24b0301c6a7f0dae4e20f6ee9bab5c434ffce097e8b",
+        "92e8fe62ffa85fe9b3cca24b0301c6a7f0dae4e20f6ee9bab5c434ffce097e8b"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent"
+    },
+    {
+      "seed": 45833,
+      "seat": 0,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "88b64fd716d1f1623a8e284a59883b67b0b7f22a1cec96a0278926bc3fdb8765",
+        "88b64fd716d1f1623a8e284a59883b67b0b7f22a1cec96a0278926bc3fdb8765",
+        "88b64fd716d1f1623a8e284a59883b67b0b7f22a1cec96a0278926bc3fdb8765"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent"
+    },
+    {
+      "seed": 45833,
+      "seat": 1,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "84a7d84f3227ca5e74140f53b6603599ca825b7444c30a80a7fe0d99b7d20cb7",
+        "84a7d84f3227ca5e74140f53b6603599ca825b7444c30a80a7fe0d99b7d20cb7",
+        "84a7d84f3227ca5e74140f53b6603599ca825b7444c30a80a7fe0d99b7d20cb7"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent"
+    },
+    {
+      "seed": 51229,
+      "seat": 0,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "79cd7bb36ed4d354f452cc71d8673ef1900afae77019629f4c2492eae3f74665",
+        "79cd7bb36ed4d354f452cc71d8673ef1900afae77019629f4c2492eae3f74665",
+        "79cd7bb36ed4d354f452cc71d8673ef1900afae77019629f4c2492eae3f74665"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent"
+    },
+    {
+      "seed": 51229,
+      "seat": 1,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "43620c862e5e784bbdffd7ea1883045cad68e388d702ebba23c184909fb63b75",
+        "43620c862e5e784bbdffd7ea1883045cad68e388d702ebba23c184909fb63b75",
+        "43620c862e5e784bbdffd7ea1883045cad68e388d702ebba23c184909fb63b75"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent"
+    },
+    {
+      "seed": 59417,
+      "seat": 0,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "c1ee1dbc9435d9e8c166e4742bb353de3e4fc4ac5a6f5fd95eb03ca8c1ebece0",
+        "c1ee1dbc9435d9e8c166e4742bb353de3e4fc4ac5a6f5fd95eb03ca8c1ebece0",
+        "c1ee1dbc9435d9e8c166e4742bb353de3e4fc4ac5a6f5fd95eb03ca8c1ebece0"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent"
+    },
+    {
+      "seed": 59417,
+      "seat": 1,
+      "worlds": [
+        0,
+        1,
+        7
+      ],
+      "hashes": [
+        "486c0bd1c6ef3be6fdf9ce4721ffa9373dc223149dd45bdb178fa497756aa07e",
+        "486c0bd1c6ef3be6fdf9ce4721ffa9373dc223149dd45bdb178fa497756aa07e",
+        "486c0bd1c6ef3be6fdf9ce4721ffa9373dc223149dd45bdb178fa497756aa07e"
+      ],
+      "firstDifferences": [
+        null,
+        null
+      ],
+      "status": "equivalent"
+    }
+  ],
+  "gatePassed": true
+}

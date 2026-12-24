@@ -1,0 +1,972 @@
+{
+  "manifest_sha256": "23ab7cfcae127bd878b9112c2cc02695ba66c8a8ba6f1ca10425d21d6100bdeb",
+  "first_attempts": {
+    "base:complete": 128,
+    "paired:complete": 128,
+    "candidate:complete": 256,
+    "unattempted_fork_candidates": 0
+  },
+  "raw_ledger": {
+    "base:phases": 2050,
+    "base:views": 3714,
+    "base:offered_raw": 316578,
+    "base:native_authority_only": 0,
+    "base:own_offer_only": 199,
+    "base:authority_exact_views": 3687,
+    "base:attempts:native": 3718,
+    "base:accepted:native": 3714,
+    "base:unavailable:native": 4,
+    "base:attempts:rust": 3718,
+    "base:accepted:rust": 3714,
+    "base:unavailable:rust": 4,
+    "fork:phases": 3608,
+    "fork:views": 6489,
+    "fork:offered_raw": 397999,
+    "fork:native_authority_only": 0,
+    "fork:own_offer_only": 402,
+    "fork:authority_exact_views": 6434,
+    "fork:attempts:native": 6498,
+    "fork:accepted:native": 6489,
+    "fork:unavailable:native": 9,
+    "fork:attempts:rust": 6498,
+    "fork:accepted:rust": 6489,
+    "fork:unavailable:rust": 9
+  },
+  "event_coverage_descriptive": {
+    "base:forced_switch": 1232,
+    "base:mega": 227,
+    "base:weather": 745,
+    "base:tailwind": 339,
+    "base:protect": 885,
+    "base:encore": 106,
+    "fork:forced_switch": 2461,
+    "fork:mega": 442,
+    "fork:weather": 1411,
+    "fork:tailwind": 690,
+    "fork:protect": 1677,
+    "fork:encore": 288,
+    "base:terrain": 795,
+    "base:imprison": 39,
+    "fork:terrain": 1574,
+    "fork:imprison": 89,
+    "fork:trickroom": 370,
+    "base:trickroom": 180,
+    "base:commander": 4,
+    "fork:commander": 8
+  },
+  "directed": {
+    "complete accepted update parity": 4
+  },
+  "hidden_preview": {
+    "complete": 64
+  },
+  "all_controls_passed": true,
+  "ordered_pair_scopes": 64,
+  "qualified_ordered_pairs": 64,
+  "qualified_pairs": [
+    {
+      "team_hashes": [
+        "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720",
+        "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58"
+      ],
+      "group": "4d5c33-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-1-v00-seat1-seed61333",
+        "4d5c33-1-v00-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720",
+        "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95"
+      ],
+      "group": "4d5c33-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-1-v10-seat1-seed61333",
+        "4d5c33-1-v10-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292",
+        "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd"
+      ],
+      "group": "3f0c28-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-2-v00-seat0-seed61333",
+        "3f0c28-2-v00-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292",
+        "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b"
+      ],
+      "group": "3f0c28-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-2-v01-seat0-seed61333",
+        "3f0c28-2-v01-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4",
+        "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08"
+      ],
+      "group": "3f0c28-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-1-v10-seat0-seed61333",
+        "3f0c28-1-v10-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4",
+        "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59"
+      ],
+      "group": "3f0c28-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-1-v11-seat0-seed61333",
+        "3f0c28-1-v11-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e",
+        "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232"
+      ],
+      "group": "4d4ca6-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-2-v10-seat1-seed61333",
+        "4d4ca6-2-v10-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e",
+        "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054"
+      ],
+      "group": "4d4ca6-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-2-v00-seat1-seed61333",
+        "4d4ca6-2-v00-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a",
+        "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c"
+      ],
+      "group": "4d5d7f-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-1-v00-seat0-seed61333",
+        "4d5d7f-1-v00-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a",
+        "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682"
+      ],
+      "group": "4d5d7f-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-1-v01-seat0-seed61333",
+        "4d5d7f-1-v01-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c",
+        "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a"
+      ],
+      "group": "4d5d7f-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-1-v00-seat1-seed61333",
+        "4d5d7f-1-v00-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c",
+        "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66"
+      ],
+      "group": "4d5d7f-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-1-v10-seat1-seed61333",
+        "4d5d7f-1-v10-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a",
+        "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549"
+      ],
+      "group": "4d5d7f-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-2-v01-seat0-seed61333",
+        "4d5d7f-2-v01-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a",
+        "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f"
+      ],
+      "group": "4d5d7f-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-2-v00-seat0-seed61333",
+        "4d5d7f-2-v00-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd",
+        "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292"
+      ],
+      "group": "3f0c28-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-2-v00-seat1-seed61333",
+        "3f0c28-2-v00-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd",
+        "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda"
+      ],
+      "group": "3f0c28-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-2-v10-seat1-seed61333",
+        "3f0c28-2-v10-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62",
+        "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549"
+      ],
+      "group": "4d5d7f-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-2-v11-seat0-seed61333",
+        "4d5d7f-2-v11-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62",
+        "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f"
+      ],
+      "group": "4d5d7f-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-2-v10-seat0-seed61333",
+        "4d5d7f-2-v10-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2",
+        "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232"
+      ],
+      "group": "4d4ca6-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-2-v11-seat1-seed61333",
+        "4d4ca6-2-v11-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2",
+        "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054"
+      ],
+      "group": "4d4ca6-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-2-v01-seat1-seed61333",
+        "4d4ca6-2-v01-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673",
+        "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58"
+      ],
+      "group": "4d5c33-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-1-v01-seat1-seed61333",
+        "4d5c33-1-v01-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673",
+        "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95"
+      ],
+      "group": "4d5c33-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-1-v11-seat1-seed61333",
+        "4d5c33-1-v11-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e",
+        "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36"
+      ],
+      "group": "4d4ca6-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-1-v11-seat0-seed61333",
+        "4d4ca6-1-v11-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e",
+        "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc"
+      ],
+      "group": "4d4ca6-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-1-v10-seat0-seed61333",
+        "4d4ca6-1-v10-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58",
+        "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720"
+      ],
+      "group": "4d5c33-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-1-v00-seat0-seed61333",
+        "4d5c33-1-v00-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58",
+        "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673"
+      ],
+      "group": "4d5c33-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-1-v01-seat0-seed61333",
+        "4d5c33-1-v01-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95",
+        "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720"
+      ],
+      "group": "4d5c33-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-1-v10-seat0-seed61333",
+        "4d5c33-1-v10-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95",
+        "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673"
+      ],
+      "group": "4d5c33-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-1-v11-seat0-seed61333",
+        "4d5c33-1-v11-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682",
+        "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a"
+      ],
+      "group": "4d5d7f-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-1-v01-seat1-seed61333",
+        "4d5d7f-1-v01-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682",
+        "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66"
+      ],
+      "group": "4d5d7f-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-1-v11-seat1-seed61333",
+        "4d5d7f-1-v11-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda",
+        "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd"
+      ],
+      "group": "3f0c28-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-2-v10-seat0-seed61333",
+        "3f0c28-2-v10-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda",
+        "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b"
+      ],
+      "group": "3f0c28-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-2-v11-seat0-seed61333",
+        "3f0c28-2-v11-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b",
+        "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292"
+      ],
+      "group": "3f0c28-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-2-v01-seat1-seed61333",
+        "3f0c28-2-v01-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b",
+        "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda"
+      ],
+      "group": "3f0c28-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-2-v11-seat1-seed61333",
+        "3f0c28-2-v11-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36",
+        "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e"
+      ],
+      "group": "4d4ca6-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-1-v11-seat1-seed61333",
+        "4d4ca6-1-v11-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36",
+        "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697"
+      ],
+      "group": "4d4ca6-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-1-v01-seat1-seed61333",
+        "4d4ca6-1-v01-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697",
+        "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36"
+      ],
+      "group": "4d4ca6-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-1-v01-seat0-seed61333",
+        "4d4ca6-1-v01-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697",
+        "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc"
+      ],
+      "group": "4d4ca6-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-1-v00-seat0-seed61333",
+        "4d4ca6-1-v00-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc",
+        "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873"
+      ],
+      "group": "4d5c33-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-2-v11-seat0-seed61333",
+        "4d5c33-2-v11-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc",
+        "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82"
+      ],
+      "group": "4d5c33-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-2-v10-seat0-seed61333",
+        "4d5c33-2-v10-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08",
+        "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4"
+      ],
+      "group": "3f0c28-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-1-v10-seat1-seed61333",
+        "3f0c28-1-v10-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08",
+        "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0"
+      ],
+      "group": "3f0c28-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-1-v00-seat1-seed61333",
+        "3f0c28-1-v00-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549",
+        "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a"
+      ],
+      "group": "4d5d7f-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-2-v01-seat1-seed61333",
+        "4d5d7f-2-v01-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549",
+        "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62"
+      ],
+      "group": "4d5d7f-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-2-v11-seat1-seed61333",
+        "4d5d7f-2-v11-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc",
+        "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e"
+      ],
+      "group": "4d4ca6-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-1-v10-seat1-seed61333",
+        "4d4ca6-1-v10-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc",
+        "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697"
+      ],
+      "group": "4d4ca6-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-1-v00-seat1-seed61333",
+        "4d4ca6-1-v00-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873",
+        "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc"
+      ],
+      "group": "4d5c33-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-2-v11-seat1-seed61333",
+        "4d5c33-2-v11-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873",
+        "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c"
+      ],
+      "group": "4d5c33-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-2-v01-seat1-seed61333",
+        "4d5c33-2-v01-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232",
+        "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e"
+      ],
+      "group": "4d4ca6-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-2-v10-seat0-seed61333",
+        "4d4ca6-2-v10-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232",
+        "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2"
+      ],
+      "group": "4d4ca6-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-2-v11-seat0-seed61333",
+        "4d4ca6-2-v11-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82",
+        "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc"
+      ],
+      "group": "4d5c33-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-2-v10-seat1-seed61333",
+        "4d5c33-2-v10-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82",
+        "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c"
+      ],
+      "group": "4d5c33-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-2-v00-seat1-seed61333",
+        "4d5c33-2-v00-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f",
+        "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a"
+      ],
+      "group": "4d5d7f-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-2-v00-seat1-seed61333",
+        "4d5d7f-2-v00-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f",
+        "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62"
+      ],
+      "group": "4d5d7f-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-2-v10-seat1-seed61333",
+        "4d5d7f-2-v10-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c",
+        "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873"
+      ],
+      "group": "4d5c33-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-2-v01-seat0-seed61333",
+        "4d5c33-2-v01-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c",
+        "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82"
+      ],
+      "group": "4d5c33-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5c33-2-v00-seat0-seed61333",
+        "4d5c33-2-v00-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054",
+        "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e"
+      ],
+      "group": "4d4ca6-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-2-v00-seat0-seed61333",
+        "4d4ca6-2-v00-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054",
+        "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2"
+      ],
+      "group": "4d4ca6-2",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d4ca6-2-v01-seat0-seed61333",
+        "4d4ca6-2-v01-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66",
+        "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c"
+      ],
+      "group": "4d5d7f-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-1-v10-seat0-seed61333",
+        "4d5d7f-1-v10-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66",
+        "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682"
+      ],
+      "group": "4d5d7f-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "4d5d7f-1-v11-seat0-seed61333",
+        "4d5d7f-1-v11-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59",
+        "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4"
+      ],
+      "group": "3f0c28-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-1-v11-seat1-seed61333",
+        "3f0c28-1-v11-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59",
+        "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0"
+      ],
+      "group": "3f0c28-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-1-v01-seat1-seed61333",
+        "3f0c28-1-v01-seat1-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0",
+        "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08"
+      ],
+      "group": "3f0c28-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-1-v00-seat0-seed61333",
+        "3f0c28-1-v00-seat0-seed64103"
+      ]
+    },
+    {
+      "team_hashes": [
+        "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0",
+        "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59"
+      ],
+      "group": "3f0c28-1",
+      "full_fork_complete": true,
+      "directed_privacy_gate": true,
+      "eligible_for_offline_teacher_only": true,
+      "cases": [
+        "3f0c28-1-v01-seat0-seed61333",
+        "3f0c28-1-v01-seat0-seed64103"
+      ]
+    }
+  ],
+  "failure_summary": [],
+  "wall_s": 219.27831619000062,
+  "artifacts_sha256": {
+    "manifest.json": "23ab7cfcae127bd878b9112c2cc02695ba66c8a8ba6f1ca10425d21d6100bdeb",
+    "first-attempt.json.gz": "b162adb961a6ca23bb8737afdcc6997f0068845d01576ac2b7caee2bd5457633",
+    "directed-first-attempt.json": "362d83a8927874f232b0fb543e119facc86050971e9f44f7676147066e2fc032",
+    "hidden-preview-first-attempt.json": "22e60a0b7e2dc1970b41440a27caa6e410b7b6eec1ac2f346856eb40b14482b9"
+  }
+}

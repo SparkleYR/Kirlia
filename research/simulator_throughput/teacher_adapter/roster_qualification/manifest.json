@@ -1,0 +1,4788 @@
+{
+  "schema": "md-teacher-exact-feasibility-mechanics-v1",
+  "source_export_sha256": "ac0c68e5c06f73972e7b19c40c7a81f725f5c9901cce8aeb370da95b1af89812",
+  "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "extension_sha256": "3448609bc5aef6d09c92e7c13a2b3f17f0e09a38abd2a54fd1490f5725990982",
+  "retry": "teacher-raw-visible-unavailable-v2",
+  "policy": "public-teacher-frozen-rule-v1",
+  "scope": "mechanics parity only, eight feasibility dyads, all within-dyad 2x2 hidden variants, both ordered seats, two seeds; no calibration/assessment metadata or outcomes",
+  "groups": [
+    {
+      "id": "3f0c28-1",
+      "event": "6ad8f1978a8383117e3f0c28",
+      "title": "Alpensee Tour (Reg M-D) #86",
+      "date": "2026-12-02",
+      "split": "feasibility"
+    },
+    {
+      "id": "3f0c28-2",
+      "event": "6ad8f1978a8383117e3f0c28",
+      "title": "Alpensee Tour (Reg M-D) #86",
+      "date": "2026-12-02",
+      "split": "feasibility"
+    },
+    {
+      "id": "4d5c33-1",
+      "event": "6b0ccc55ada8eea1c94d5c33",
+      "title": "Off Meta Fight Club #13 (No restrictions) M-D",
+      "date": "2026-12-03",
+      "split": "feasibility"
+    },
+    {
+      "id": "4d5c33-2",
+      "event": "6b0ccc55ada8eea1c94d5c33",
+      "title": "Off Meta Fight Club #13 (No restrictions) M-D",
+      "date": "2026-12-03",
+      "split": "feasibility"
+    },
+    {
+      "id": "4d5d7f-1",
+      "event": "6b0ce453ada8eea1c94d5d7f",
+      "title": "Mons at Noon - #1 - $10 Prize!",
+      "date": "2026-12-03",
+      "split": "feasibility"
+    },
+    {
+      "id": "4d5d7f-2",
+      "event": "6b0ce453ada8eea1c94d5d7f",
+      "title": "Mons at Noon - #1 - $10 Prize!",
+      "date": "2026-12-03",
+      "split": "feasibility"
+    },
+    {
+      "id": "4d4ca6-1",
+      "event": "6b0ae445ada8eea1c94d4ca6",
+      "title": "VGC Indigo League #9 (Prize: Shiny Heatran)",
+      "date": "2026-12-04",
+      "split": "feasibility"
+    },
+    {
+      "id": "4d4ca6-2",
+      "event": "6b0ae445ada8eea1c94d4ca6",
+      "title": "VGC Indigo League #9 (Prize: Shiny Heatran)",
+      "date": "2026-12-04",
+      "split": "feasibility"
+    }
+  ],
+  "teams": [
+    {
+      "group": "3f0c28-1",
+      "registration": 0,
+      "variant": 0,
+      "hash": "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0",
+      "key": "ec5ea2187104f640a67a95bf95e438c42d02b527646497a5ce273ee74f6749dc",
+      "paste": "Charizard @ Charizardite Y  \nAbility: Blaze  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Heat Wave  \n- Protect  \n- Solar Beam  \n- Weather Ball  \n\nWhimsicott @ Focus Sash  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nTimid Nature  \n- Encore  \n- Moonblast  \n- Protect  \n- Tailwind  \n\nGlimmora @ Life Orb  \nAbility: Toxic Debris  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Earth Power  \n- Power Gem  \n- Sludge Bomb  \n- Spiky Shield  \n\nFloette (Floette-Eternal) (F) @ Floettite  \nAbility: Flower Veil  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Dazzling Gleam  \n- Light of Ruin  \n- Moonblast  \n- Protect  \n\nIndeedee (Indeedee-F) (F) @ Psychic Seed  \nAbility: Psychic Surge  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nBold Nature  \n- Follow Me  \n- Imprison  \n- Psychic  \n- Trick Room  \n\nRegidrago @ Choice Scarf  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Breaking Swipe  \n- Draco Meteor  \n- Dragon Energy  \n- Earth Power  \n\n",
+      "public_placing": 2,
+      "family_six": "charizard|floette|glimmora|indeedee|regidrago|whimsicott",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "3f0c28-1",
+      "registration": 0,
+      "variant": 1,
+      "hash": "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4",
+      "key": "91f4f1b92cb5c6925247913207c4e796dc7f1d41e1166fe5983dab958de3c296",
+      "paste": "Charizard @ Charizardite Y  \nAbility: Blaze  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Heat Wave  \n- Protect  \n- Solar Beam  \n- Weather Ball  \n\nWhimsicott @ Focus Sash  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 SpD / 32 Spe  \nTimid Nature  \n- Encore  \n- Moonblast  \n- Protect  \n- Tailwind  \n\nGlimmora @ Life Orb  \nAbility: Toxic Debris  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Power Gem  \n- Sludge Bomb  \n- Spiky Shield  \n\nFloette (Floette-Eternal) (F) @ Floettite  \nAbility: Flower Veil  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Dazzling Gleam  \n- Light of Ruin  \n- Moonblast  \n- Protect  \n\nIndeedee (Indeedee-F) (F) @ Psychic Seed  \nAbility: Psychic Surge  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nBold Nature  \n- Follow Me  \n- Imprison  \n- Psychic  \n- Trick Room  \n\nRegidrago @ Choice Scarf  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Breaking Swipe  \n- Draco Meteor  \n- Dragon Energy  \n- Earth Power  \n\n",
+      "public_placing": 2,
+      "family_six": "charizard|floette|glimmora|indeedee|regidrago|whimsicott",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "3f0c28-1",
+      "registration": 1,
+      "variant": 0,
+      "hash": "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08",
+      "key": "7b1af295910ea74d4f1532a367cae847c3720fedd84c02cbe707f23bb7ce3272",
+      "paste": "Froslass (F) @ Froslassite  \nAbility: Cursed Body  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Aurora Veil  \n- Blizzard  \n- Protect  \n- Shadow Ball  \n\nRegieleki @ Focus Sash  \nAbility: Transistor  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Electroweb  \n- Protect  \n- Thunderbolt  \n- Volt Switch  \n\nHeatran @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Earth Power  \n- Heat Wave  \n- Protect  \n- Substitute  \n\nKingambit @ Assault Vest  \nAbility: Defiant  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Assurance  \n- Iron Head  \n- Low Kick  \n- Sucker Punch  \n\nRillaboom @ Miracle Seed  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nSneasler @ Grassy Seed  \nAbility: Unburden  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Acrobatics  \n- Close Combat  \n- Dire Claw  \n- Protect  \n\n",
+      "public_placing": 8,
+      "family_six": "froslass|heatran|kingambit|regieleki|rillaboom|sneasler",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "3f0c28-1",
+      "registration": 1,
+      "variant": 1,
+      "hash": "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59",
+      "key": "41cf680869903738b7481dbdc640d55e15fdb85be6993dd79b35065a527f5881",
+      "paste": "Froslass (F) @ Froslassite  \nAbility: Cursed Body  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Aurora Veil  \n- Blizzard  \n- Protect  \n- Shadow Ball  \n\nRegieleki @ Focus Sash  \nAbility: Transistor  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Electroweb  \n- Protect  \n- Thunderbolt  \n- Volt Switch  \n\nHeatran @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Heat Wave  \n- Protect  \n- Substitute  \n\nKingambit @ Assault Vest  \nAbility: Defiant  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Assurance  \n- Iron Head  \n- Low Kick  \n- Sucker Punch  \n\nRillaboom @ Miracle Seed  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nSneasler @ Grassy Seed  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Acrobatics  \n- Close Combat  \n- Dire Claw  \n- Protect  \n\n",
+      "public_placing": 8,
+      "family_six": "froslass|heatran|kingambit|regieleki|rillaboom|sneasler",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "3f0c28-2",
+      "registration": 0,
+      "variant": 0,
+      "hash": "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292",
+      "key": "bde252509df0c45a0142431a4f2ab51395ed77b970709d81cbd8ee4d260870cd",
+      "paste": "Sneasler @ Psychic Seed  \nAbility: Unburden  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Protect  \n- Throat Chop  \n\nPrimarina @ Assault Vest  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Aqua Jet  \n- Dazzling Gleam  \n- Energy Ball  \n- Hyper Voice  \n\nArmarouge @ Weakness Policy  \nAbility: Weak Armor  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Expanding Force  \n- Heat Wave  \n- Protect  \n- Stored Power  \n\nDragonite @ Dragoninite  \nAbility: Multiscale  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Dragon Pulse  \n- Haze  \n- Hydro Pump  \n- Protect  \n\nHeliolisk @ Focus Sash  \nAbility: Dry Skin  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Ally Switch  \n- Hyper Voice  \n- Protect  \n- Thunderbolt  \n\nIndeedee (Indeedee-F) (F) @ Rocky Helmet  \nAbility: Psychic Surge  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nBold Nature  \n- Follow Me  \n- Helping Hand  \n- Psychic  \n- Trick Room  \n\n",
+      "public_placing": 4,
+      "family_six": "armarouge|dragonite|heliolisk|indeedee|primarina|sneasler",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "3f0c28-2",
+      "registration": 0,
+      "variant": 1,
+      "hash": "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda",
+      "key": "1f16dc758f81b4a06e794660d535180f16285d48d8c8f1894dbd6f6609330d70",
+      "paste": "Sneasler @ Psychic Seed  \nAbility: Unburden  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Close Combat  \n- Dire Claw  \n- Protect  \n- Throat Chop  \n\nPrimarina @ Assault Vest  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Aqua Jet  \n- Dazzling Gleam  \n- Energy Ball  \n- Hyper Voice  \n\nArmarouge @ Weakness Policy  \nAbility: Weak Armor  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Expanding Force  \n- Heat Wave  \n- Protect  \n- Stored Power  \n\nDragonite @ Dragoninite  \nAbility: Multiscale  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Dragon Pulse  \n- Haze  \n- Hydro Pump  \n- Protect  \n\nHeliolisk @ Focus Sash  \nAbility: Dry Skin  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Ally Switch  \n- Hyper Voice  \n- Protect  \n- Thunderbolt  \n\nIndeedee (Indeedee-F) (F) @ Rocky Helmet  \nAbility: Psychic Surge  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nBold Nature  \n- Follow Me  \n- Helping Hand  \n- Psychic  \n- Trick Room  \n\n",
+      "public_placing": 4,
+      "family_six": "armarouge|dragonite|heliolisk|indeedee|primarina|sneasler",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "3f0c28-2",
+      "registration": 1,
+      "variant": 0,
+      "hash": "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd",
+      "key": "eac2389f07aa2002b79d8cb0ffe60f10c73a3c1237a8eb69e4cf4414e6f75b1f",
+      "paste": "Whimsicott @ Focus Sash  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nTimid Nature  \n- Encore  \n- Moonblast  \n- Protect  \n- Tailwind  \n\nRegidrago @ Life Orb  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Earth Power  \n- Protect  \n\nRegisteel @ Leftovers  \nAbility: Clear Body  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nImpish Nature  \n- Body Press  \n- Heavy Slam  \n- Iron Defense  \n- Protect  \n\nCharizard @ Charizardite Y  \nAbility: Blaze  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Heat Wave  \n- Protect  \n- Scorching Sands  \n- Weather Ball  \n\nRillaboom @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nTerrakion @ Choice Band  \nAbility: Justified  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nJolly Nature  \n- Close Combat  \n- High Horsepower  \n- Iron Head  \n- Rock Slide  \n\n",
+      "public_placing": 6,
+      "family_six": "charizard|regidrago|registeel|rillaboom|terrakion|whimsicott",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "3f0c28-2",
+      "registration": 1,
+      "variant": 1,
+      "hash": "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b",
+      "key": "f7509589db848781c74010785dec418848696901c8eb0b88cd85f5d7c9487197",
+      "paste": "Whimsicott @ Focus Sash  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 SpD / 32 Spe  \nTimid Nature  \n- Encore  \n- Moonblast  \n- Protect  \n- Tailwind  \n\nRegidrago @ Life Orb  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Earth Power  \n- Protect  \n\nRegisteel @ Leftovers  \nAbility: Clear Body  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nImpish Nature  \n- Body Press  \n- Heavy Slam  \n- Iron Defense  \n- Protect  \n\nCharizard @ Charizardite Y  \nAbility: Blaze  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Heat Wave  \n- Protect  \n- Scorching Sands  \n- Weather Ball  \n\nRillaboom @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nTerrakion @ Choice Band  \nAbility: Justified  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Close Combat  \n- High Horsepower  \n- Iron Head  \n- Rock Slide  \n\n",
+      "public_placing": 6,
+      "family_six": "charizard|regidrago|registeel|rillaboom|terrakion|whimsicott",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5c33-1",
+      "registration": 0,
+      "variant": 0,
+      "hash": "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58",
+      "key": "152c88b09b133563db61eb08d980354362e6c64f274e9679f07e00da0899524f",
+      "paste": "Heatran @ Leftovers  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nCalm Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nTyranitar @ Tyranitarite  \nAbility: Sand Stream  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Knock Off  \n- Low Kick  \n- Protect  \n- Rock Slide  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Trick Room  \n\nExcadrill @ Focus Sash  \nAbility: Sand Rush  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- High Horsepower  \n- Iron Head  \n- Protect  \n- Rock Slide  \n\nSalamence @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nPrimarina @ Mystic Water  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\n",
+      "public_placing": 3,
+      "family_six": "excadrill|heatran|primarina|salamence|sinistcha|tyranitar",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5c33-1",
+      "registration": 0,
+      "variant": 1,
+      "hash": "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95",
+      "key": "a17e9519afc493bd752446871608153b7a62df2bedd192303b7340b9027c4ef6",
+      "paste": "Heatran @ Leftovers  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nCalm Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nTyranitar @ Tyranitarite  \nAbility: Sand Stream  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Knock Off  \n- Low Kick  \n- Protect  \n- Rock Slide  \n\nSinistcha @ Rocky Helmet  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nBold Nature  \n- Matcha Gotcha  \n- Protect  \n- Rage Powder  \n- Trick Room  \n\nExcadrill @ Focus Sash  \nAbility: Sand Rush  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- High Horsepower  \n- Iron Head  \n- Protect  \n- Rock Slide  \n\nSalamence @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nPrimarina @ Mystic Water  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\n",
+      "public_placing": 3,
+      "family_six": "excadrill|heatran|primarina|salamence|sinistcha|tyranitar",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5c33-1",
+      "registration": 1,
+      "variant": 0,
+      "hash": "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720",
+      "key": "5c8f2d5191166b49aa881e8e8f014538d70a52463b9958cd6de25923fb9052ca",
+      "paste": "Archaludon @ Assault Vest  \nAbility: Stamina  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Dragon Pulse  \n- Electro Shot  \n- Flash Cannon  \n- Snarl  \n\nPelipper @ Sitrus Berry  \nAbility: Drizzle  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nCalm Nature  \n- Hurricane  \n- Tailwind  \n- Weather Ball  \n- Wide Guard  \n\nGrimmsnarl (M) @ Light Clay  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nCareful Nature  \n- Light Screen  \n- Parting Shot  \n- Reflect  \n- Spirit Break  \n\nBasculegion (M) @ Choice Band  \nAbility: Swift Swim  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Aqua Jet  \n- Flip Turn  \n- Last Respects  \n- Wave Crash  \n\nCharizard @ Charizardite Y  \nAbility: Solar Power  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Heat Wave  \n- Hurricane  \n- Protect  \n- Weather Ball  \n\nSinistcha @ Colbur Berry  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nCalm Nature  \n- Matcha Gotcha  \n- Rage Powder  \n- Strength Sap  \n- Trick Room  \n\n",
+      "public_placing": 4,
+      "family_six": "archaludon|basculegion|charizard|grimmsnarl|pelipper|sinistcha",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5c33-1",
+      "registration": 1,
+      "variant": 1,
+      "hash": "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673",
+      "key": "a5f23a682df6eb1a9b2e7235fcf1b523e580b984d60e818f55c81f7562cc3ded",
+      "paste": "Archaludon @ Assault Vest  \nAbility: Stamina  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Dragon Pulse  \n- Electro Shot  \n- Flash Cannon  \n- Snarl  \n\nPelipper @ Sitrus Berry  \nAbility: Drizzle  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nCalm Nature  \n- Hurricane  \n- Tailwind  \n- Weather Ball  \n- Wide Guard  \n\nGrimmsnarl (M) @ Light Clay  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 SpD / 32 Spe  \nCareful Nature  \n- Light Screen  \n- Parting Shot  \n- Reflect  \n- Spirit Break  \n\nBasculegion (M) @ Choice Band  \nAbility: Swift Swim  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Aqua Jet  \n- Flip Turn  \n- Last Respects  \n- Wave Crash  \n\nCharizard @ Charizardite Y  \nAbility: Solar Power  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Heat Wave  \n- Hurricane  \n- Protect  \n- Weather Ball  \n\nSinistcha @ Colbur Berry  \nAbility: Hospitality  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nCalm Nature  \n- Matcha Gotcha  \n- Rage Powder  \n- Strength Sap  \n- Trick Room  \n\n",
+      "public_placing": 4,
+      "family_six": "archaludon|basculegion|charizard|grimmsnarl|pelipper|sinistcha",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5c33-2",
+      "registration": 0,
+      "variant": 0,
+      "hash": "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c",
+      "key": "0a1759dad44edd086853e9fcc1ee1b8027aad3513f8701af6934939f4addacc8",
+      "paste": "Regidrago @ Choice Specs  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Dragon Pulse  \n- Earth Power  \n\nWhimsicott @ Kebia Berry  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nTimid Nature  \n- Encore  \n- Moonblast  \n- Protect  \n- Tailwind  \n\nHeatran @ Heatranite  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Heat Wave  \n- Heavy Slam  \n- Magma Storm  \n- Protect  \n\nDondozo @ Leftovers  \nAbility: Unaware  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nCareful Nature  \n- Earthquake  \n- Order Up  \n- Protect  \n- Substitute  \n\nGlimmora @ Focus Sash  \nAbility: Toxic Debris  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Earth Power  \n- Mortal Spin  \n- Power Gem  \n- Spiky Shield  \n\nTatsugiri (Tatsugiri-Droopy) @ Tatsugirinite  \nAbility: Commander  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Draco Meteor  \n- Hydro Pump  \n- Muddy Water  \n- Protect  \n\n",
+      "public_placing": 8,
+      "family_six": "dondozo|glimmora|heatran|regidrago|tatsugiri|whimsicott",
+      "base_ability_assumptions": [
+        {
+          "slot": 2,
+          "species": "Heatran",
+          "reportedMegaAbility": "Water Compaction",
+          "nativeLegalBaseAbility": "flashfire",
+          "otherLegalBaseAbilities": [
+            "flamebody"
+          ],
+          "meaning": "source reports post-Mega ability, pre-Mega ability not established"
+        },
+        {
+          "slot": 5,
+          "species": "Tatsugiri-Droopy",
+          "reportedMegaAbility": "Special Order",
+          "nativeLegalBaseAbility": "commander",
+          "otherLegalBaseAbilities": [
+            "stormdrain"
+          ],
+          "meaning": "source reports post-Mega ability, pre-Mega ability not established"
+        }
+      ],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5c33-2",
+      "registration": 0,
+      "variant": 1,
+      "hash": "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc",
+      "key": "daa6163083ea8457686a2a7f93b6b80af3e4f687a1ddaae0f5586996a97d34b5",
+      "paste": "Regidrago @ Choice Specs  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Dragon Pulse  \n- Earth Power  \n\nWhimsicott @ Kebia Berry  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 SpD / 32 Spe  \nTimid Nature  \n- Encore  \n- Moonblast  \n- Protect  \n- Tailwind  \n\nHeatran @ Heatranite  \nAbility: Flame Body  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Heat Wave  \n- Heavy Slam  \n- Magma Storm  \n- Protect  \n\nDondozo @ Leftovers  \nAbility: Unaware  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nCareful Nature  \n- Earthquake  \n- Order Up  \n- Protect  \n- Substitute  \n\nGlimmora @ Focus Sash  \nAbility: Toxic Debris  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Earth Power  \n- Mortal Spin  \n- Power Gem  \n- Spiky Shield  \n\nTatsugiri (Tatsugiri-Droopy) @ Tatsugirinite  \nAbility: Storm Drain  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hydro Pump  \n- Muddy Water  \n- Protect  \n\n",
+      "public_placing": 8,
+      "family_six": "dondozo|glimmora|heatran|regidrago|tatsugiri|whimsicott",
+      "base_ability_assumptions": [
+        {
+          "slot": 2,
+          "species": "Heatran",
+          "reportedMegaAbility": "Water Compaction",
+          "nativeLegalBaseAbility": "flamebody",
+          "otherLegalBaseAbilities": [
+            "flashfire"
+          ],
+          "meaning": "source reports post-Mega ability, pre-Mega ability not established"
+        },
+        {
+          "slot": 5,
+          "species": "Tatsugiri-Droopy",
+          "reportedMegaAbility": "Special Order",
+          "nativeLegalBaseAbility": "stormdrain",
+          "otherLegalBaseAbilities": [
+            "commander"
+          ],
+          "meaning": "source reports post-Mega ability, pre-Mega ability not established"
+        }
+      ],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5c33-2",
+      "registration": 1,
+      "variant": 0,
+      "hash": "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82",
+      "key": "c7ee6ca0ba08db29b3ba5d5dd1e1efe259a8f929f0dcf68fc118c9a7dcf2aebc",
+      "paste": "Scovillain @ Scovillainite  \nAbility: Moody  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nCalm Nature  \n- Leech Seed  \n- Overheat  \n- Protect  \n- Rage Powder  \n\nFlamigo @ Choice Band  \nAbility: Scrappy  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nJolly Nature  \n- Brave Bird  \n- Close Combat  \n- Throat Chop  \n- U-turn  \n\nRegieleki @ Life Orb  \nAbility: Transistor  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Electroweb  \n- Extreme Speed  \n- Protect  \n- Thunderbolt  \n\nFarigiraf @ Sitrus Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nCalm Nature  \n- Imprison  \n- Protect  \n- Trick Room  \n- Twin Beam  \n\nSylveon @ Choice Specs  \nAbility: Pixilate  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Hyper Voice  \n- Moonblast  \n- Mystical Fire  \n- Psyshock  \n\nTatsugiri (Tatsugiri-Droopy) @ Tatsugirinite  \nAbility: Storm Drain  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Draco Meteor  \n- Icy Wind  \n- Muddy Water  \n- Protect  \n\n",
+      "public_placing": 7,
+      "family_six": "farigiraf|flamigo|regieleki|scovillain|sylveon|tatsugiri",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5c33-2",
+      "registration": 1,
+      "variant": 1,
+      "hash": "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873",
+      "key": "6d389c2fd1e20601770374bd397ace2b327b50bc110c0c7d01eb35b72efe9681",
+      "paste": "Scovillain @ Scovillainite  \nAbility: Moody  \nLevel: 50  \nEVs: 32 HP / 2 SpD / 32 Spe  \nCalm Nature  \n- Leech Seed  \n- Overheat  \n- Protect  \n- Rage Powder  \n\nFlamigo @ Choice Band  \nAbility: Scrappy  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Brave Bird  \n- Close Combat  \n- Throat Chop  \n- U-turn  \n\nRegieleki @ Life Orb  \nAbility: Transistor  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Electroweb  \n- Extreme Speed  \n- Protect  \n- Thunderbolt  \n\nFarigiraf @ Sitrus Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nCalm Nature  \n- Imprison  \n- Protect  \n- Trick Room  \n- Twin Beam  \n\nSylveon @ Choice Specs  \nAbility: Pixilate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Hyper Voice  \n- Moonblast  \n- Mystical Fire  \n- Psyshock  \n\nTatsugiri (Tatsugiri-Droopy) @ Tatsugirinite  \nAbility: Storm Drain  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Draco Meteor  \n- Icy Wind  \n- Muddy Water  \n- Protect  \n\n",
+      "public_placing": 7,
+      "family_six": "farigiraf|flamigo|regieleki|scovillain|sylveon|tatsugiri",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5d7f-1",
+      "registration": 0,
+      "variant": 0,
+      "hash": "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a",
+      "key": "0911cf62304b639014afb7cd69e9cd921fdb9d4086b28b6e54cc5f0cb9bd1847",
+      "paste": "Froslass (F) @ Froslassite  \nAbility: Cursed Body  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Aurora Veil  \n- Blizzard  \n- Protect  \n- Shadow Ball  \n\nHeatran @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Magma Storm  \n- Protect  \n\nRillaboom @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- U-turn  \n- Wood Hammer  \n\nRaichu @ Raichunite Y  \nAbility: Lightning Rod  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Encore  \n- Focus Blast  \n- Protect  \n- Zap Cannon  \n\nPrimarina @ Sitrus Berry  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Haze  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nRegidrago @ Choice Scarf  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Dragon Pulse  \n- Earth Power  \n\n",
+      "public_placing": 2,
+      "family_six": "froslass|heatran|primarina|raichu|regidrago|rillaboom",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5d7f-1",
+      "registration": 0,
+      "variant": 1,
+      "hash": "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66",
+      "key": "c1bb5f9bb290d3959dda0249d90a48a2a8de6b3760a18ede71f184784eefb2f8",
+      "paste": "Froslass (F) @ Froslassite  \nAbility: Cursed Body  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Aurora Veil  \n- Blizzard  \n- Protect  \n- Shadow Ball  \n\nHeatran @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Magma Storm  \n- Protect  \n\nRillaboom @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- U-turn  \n- Wood Hammer  \n\nRaichu @ Raichunite Y  \nAbility: Lightning Rod  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Encore  \n- Focus Blast  \n- Protect  \n- Zap Cannon  \n\nPrimarina @ Sitrus Berry  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Haze  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nRegidrago @ Choice Scarf  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Dragon Pulse  \n- Earth Power  \n\n",
+      "public_placing": 2,
+      "family_six": "froslass|heatran|primarina|raichu|regidrago|rillaboom",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5d7f-1",
+      "registration": 1,
+      "variant": 0,
+      "hash": "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c",
+      "key": "7d4d1bb0d1d91f59b346b0c7bd668c0f16bf7bc0bfa1cc1a699e778312359baa",
+      "paste": "Pelipper @ Sitrus Berry  \nAbility: Drizzle  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Hurricane  \n- Tailwind  \n- Weather Ball  \n- Wide Guard  \n\nVenusaur @ Focus Sash  \nAbility: Chlorophyll  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Earth Power  \n- Protect  \n- Sleep Powder  \n- Sludge Bomb  \n\nArchaludon @ Assault Vest  \nAbility: Stamina  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nBold Nature  \n- Draco Meteor  \n- Electro Shot  \n- Flash Cannon  \n- Snarl  \n\nCharizard @ Charizardite Y  \nAbility: Blaze  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Heat Wave  \n- Protect  \n- Solar Beam  \n- Weather Ball  \n\nSwampert @ Swampertite  \nAbility: Torrent  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- High Horsepower  \n- Ice Punch  \n- Protect  \n- Wave Crash  \n\nGrimmsnarl (M) @ Light Clay  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nSassy Nature  \n- Light Screen  \n- Parting Shot  \n- Reflect  \n- Spirit Break  \n\n",
+      "public_placing": 5,
+      "family_six": "archaludon|charizard|grimmsnarl|pelipper|swampert|venusaur",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5d7f-1",
+      "registration": 1,
+      "variant": 1,
+      "hash": "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682",
+      "key": "c2e893079c6e088410d990d7d44b453043df84f20ab11b9cae547699b4f696c6",
+      "paste": "Pelipper @ Sitrus Berry  \nAbility: Drizzle  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Hurricane  \n- Tailwind  \n- Weather Ball  \n- Wide Guard  \n\nVenusaur @ Focus Sash  \nAbility: Chlorophyll  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Protect  \n- Sleep Powder  \n- Sludge Bomb  \n\nArchaludon @ Assault Vest  \nAbility: Stamina  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nBold Nature  \n- Draco Meteor  \n- Electro Shot  \n- Flash Cannon  \n- Snarl  \n\nCharizard @ Charizardite Y  \nAbility: Blaze  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Heat Wave  \n- Protect  \n- Solar Beam  \n- Weather Ball  \n\nSwampert @ Swampertite  \nAbility: Torrent  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- High Horsepower  \n- Ice Punch  \n- Protect  \n- Wave Crash  \n\nGrimmsnarl (M) @ Light Clay  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nSassy Nature  \n- Light Screen  \n- Parting Shot  \n- Reflect  \n- Spirit Break  \n\n",
+      "public_placing": 5,
+      "family_six": "archaludon|charizard|grimmsnarl|pelipper|swampert|venusaur",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5d7f-2",
+      "registration": 0,
+      "variant": 0,
+      "hash": "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a",
+      "key": "bd57ec49c3b8b227d9f3bdd2ed3972d54ed7707003d69641a0066e687471cf9f",
+      "paste": "Regieleki @ Focus Sash  \nAbility: Transistor  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Electroweb  \n- Protect  \n- Thunderbolt  \n- Volt Switch  \n\nRillaboom @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- U-turn  \n- Wood Hammer  \n\nPrimarina @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nFroslass (F) @ Froslassite  \nAbility: Cursed Body  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Aurora Veil  \n- Blizzard  \n- Protect  \n- Shadow Ball  \n\nHeatran @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nGarchomp @ Life Orb  \nAbility: Sand Veil  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nJolly Nature  \n- Dragon Claw  \n- Protect  \n- Rock Slide  \n- Stomping Tantrum  \n\n",
+      "public_placing": 8,
+      "family_six": "froslass|garchomp|heatran|primarina|regieleki|rillaboom",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5d7f-2",
+      "registration": 0,
+      "variant": 1,
+      "hash": "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62",
+      "key": "2af7fcc18a1d2e9548834f5a10df1c5e41ffe4b25eccbfc5cb4565ea81fd0997",
+      "paste": "Regieleki @ Focus Sash  \nAbility: Transistor  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Electroweb  \n- Protect  \n- Thunderbolt  \n- Volt Switch  \n\nRillaboom @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- U-turn  \n- Wood Hammer  \n\nPrimarina @ Leftovers  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Calm Mind  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nFroslass (F) @ Froslassite  \nAbility: Cursed Body  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Aurora Veil  \n- Blizzard  \n- Protect  \n- Shadow Ball  \n\nHeatran @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nGarchomp @ Life Orb  \nAbility: Sand Veil  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Dragon Claw  \n- Protect  \n- Rock Slide  \n- Stomping Tantrum  \n\n",
+      "public_placing": 8,
+      "family_six": "froslass|garchomp|heatran|primarina|regieleki|rillaboom",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5d7f-2",
+      "registration": 1,
+      "variant": 0,
+      "hash": "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f",
+      "key": "4c784850fe4a50ef46c65db3a08cb1b8df515d216cdccf7b4782506ec34dc4dd",
+      "paste": "Whimsicott @ Focus Sash  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nTimid Nature  \n- Encore  \n- Moonblast  \n- Protect  \n- Tailwind  \n\nRegidrago @ Life Orb  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Earth Power  \n- Protect  \n\nFloette (Floette-Eternal) (F) @ Floettite  \nAbility: Flower Veil  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Dazzling Gleam  \n- Light of Ruin  \n- Moonblast  \n- Protect  \n\nBasculegion (M) @ Mystic Water  \nAbility: Adaptability  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Aqua Jet  \n- Last Respects  \n- Protect  \n- Wave Crash  \n\nCharizard @ Charizardite Y  \nAbility: Blaze  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Heat Wave  \n- Protect  \n- Solar Beam  \n- Weather Ball  \n\nKingambit @ Occa Berry  \nAbility: Defiant  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Iron Head  \n- Kowtow Cleave  \n- Low Kick  \n- Sucker Punch  \n\n",
+      "public_placing": 6,
+      "family_six": "basculegion|charizard|floette|kingambit|regidrago|whimsicott",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d5d7f-2",
+      "registration": 1,
+      "variant": 1,
+      "hash": "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549",
+      "key": "535fd83d57433fbcc489eae9c17f584f6e0bf90602e9ad316e32f2accc29bb5c",
+      "paste": "Whimsicott @ Focus Sash  \nAbility: Prankster  \nLevel: 50  \nEVs: 32 HP / 2 SpD / 32 Spe  \nTimid Nature  \n- Encore  \n- Moonblast  \n- Protect  \n- Tailwind  \n\nRegidrago @ Life Orb  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Earth Power  \n- Protect  \n\nFloette (Floette-Eternal) (F) @ Floettite  \nAbility: Flower Veil  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Dazzling Gleam  \n- Light of Ruin  \n- Moonblast  \n- Protect  \n\nBasculegion (M) @ Mystic Water  \nAbility: Adaptability  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Aqua Jet  \n- Last Respects  \n- Protect  \n- Wave Crash  \n\nCharizard @ Charizardite Y  \nAbility: Blaze  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Heat Wave  \n- Protect  \n- Solar Beam  \n- Weather Ball  \n\nKingambit @ Occa Berry  \nAbility: Defiant  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Iron Head  \n- Kowtow Cleave  \n- Low Kick  \n- Sucker Punch  \n\n",
+      "public_placing": 6,
+      "family_six": "basculegion|charizard|floette|kingambit|regidrago|whimsicott",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d4ca6-1",
+      "registration": 0,
+      "variant": 0,
+      "hash": "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697",
+      "key": "c12e82e53fece55acbf615696800bbc19471e71f67591b44b283b90aeea0d3ea",
+      "paste": "Raichu @ Raichunite Y  \nAbility: Lightning Rod  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Fake Out  \n- Focus Blast  \n- Protect  \n- Zap Cannon  \n\nStaraptor @ Staraptite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nJolly Nature  \n- Brave Bird  \n- Close Combat  \n- Protect  \n- Tailwind  \n\nRillaboom @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nPrimarina @ Mystic Water  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Haze  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nFarigiraf @ Sitrus Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nCalm Nature  \n- Helping Hand  \n- Protect  \n- Psychic  \n- Trick Room  \n\nHeatran @ Life Orb  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\n",
+      "public_placing": 1,
+      "family_six": "farigiraf|heatran|primarina|raichu|rillaboom|staraptor",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d4ca6-1",
+      "registration": 0,
+      "variant": 1,
+      "hash": "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e",
+      "key": "2d987ae9dd3aaac15f0c057771e8bd8f8aec527db4fa8a76ce5f4e065ffe06d8",
+      "paste": "Raichu @ Raichunite Y  \nAbility: Lightning Rod  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Fake Out  \n- Focus Blast  \n- Protect  \n- Zap Cannon  \n\nStaraptor @ Staraptite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Brave Bird  \n- Close Combat  \n- Protect  \n- Tailwind  \n\nRillaboom @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nPrimarina @ Mystic Water  \nAbility: Liquid Voice  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Haze  \n- Hyper Voice  \n- Moonblast  \n- Protect  \n\nFarigiraf @ Sitrus Berry  \nAbility: Armor Tail  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nCalm Nature  \n- Helping Hand  \n- Protect  \n- Psychic  \n- Trick Room  \n\nHeatran @ Life Orb  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\n",
+      "public_placing": 1,
+      "family_six": "farigiraf|heatran|primarina|raichu|rillaboom|staraptor",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d4ca6-1",
+      "registration": 1,
+      "variant": 0,
+      "hash": "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc",
+      "key": "f2d8cd54a819fceda1bd807cab6db271a6e96a36ab9bd8797c99edea0c87526f",
+      "paste": "Regidrago @ Dragon Fang  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Earth Power  \n- Protect  \n\nIndeedee (Indeedee-F) (F) @ Rocky Helmet  \nAbility: Psychic Surge  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nRelaxed Nature  \n- Follow Me  \n- Helping Hand  \n- Psychic  \n- Trick Room  \n\nHatterene (F) @ Life Orb  \nAbility: Magic Bounce  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nQuiet Nature  \n- Dazzling Gleam  \n- Expanding Force  \n- Protect  \n- Trick Room  \n\nSwampert @ Swampertite  \nAbility: Torrent  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- High Horsepower  \n- Ice Punch  \n- Protect  \n- Wave Crash  \n\nGolisopod @ Golisopite  \nAbility: Emergency Exit  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nBrave Nature  \n- Drill Run  \n- Iron Head  \n- Leech Life  \n- Protect  \n\nPelipper @ Focus Sash  \nAbility: Drizzle  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Hurricane  \n- Muddy Water  \n- Protect  \n- Tailwind  \n\n",
+      "public_placing": 5,
+      "family_six": "golisopod|hatterene|indeedee|pelipper|regidrago|swampert",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d4ca6-1",
+      "registration": 1,
+      "variant": 1,
+      "hash": "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36",
+      "key": "b7445d3cb529782034d15a44dddbb44141f48efa9aaf2eed8c8639c71168f44c",
+      "paste": "Regidrago @ Dragon Fang  \nAbility: Dragon's Maw  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Draco Meteor  \n- Dragon Energy  \n- Earth Power  \n- Protect  \n\nIndeedee (Indeedee-F) (F) @ Rocky Helmet  \nAbility: Psychic Surge  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nRelaxed Nature  \n- Follow Me  \n- Helping Hand  \n- Psychic  \n- Trick Room  \n\nHatterene (F) @ Life Orb  \nAbility: Magic Bounce  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nQuiet Nature  \n- Dazzling Gleam  \n- Expanding Force  \n- Protect  \n- Trick Room  \n\nSwampert @ Swampertite  \nAbility: Torrent  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- High Horsepower  \n- Ice Punch  \n- Protect  \n- Wave Crash  \n\nGolisopod @ Golisopite  \nAbility: Emergency Exit  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nBrave Nature  \n- Drill Run  \n- Iron Head  \n- Leech Life  \n- Protect  \n\nPelipper @ Focus Sash  \nAbility: Drizzle  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Hurricane  \n- Muddy Water  \n- Protect  \n- Tailwind  \n\n",
+      "public_placing": 5,
+      "family_six": "golisopod|hatterene|indeedee|pelipper|regidrago|swampert",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d4ca6-2",
+      "registration": 0,
+      "variant": 0,
+      "hash": "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054",
+      "key": "f89b8378520d10fe5666e31a63611bbae10ae3d9d0c8da873a27ff1e589fef0b",
+      "paste": "Excadrill @ Focus Sash  \nAbility: Sand Rush  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- High Horsepower  \n- Iron Head  \n- Protect  \n- Rock Slide  \n\nTyranitar @ Tyranitarite  \nAbility: Sand Stream  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nJolly Nature  \n- Knock Off  \n- Low Kick  \n- Protect  \n- Rock Slide  \n\nSalamence @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nRillaboom @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- U-turn  \n- Wood Hammer  \n\nMilotic @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nCalm Nature  \n- Haze  \n- Ice Beam  \n- Protect  \n- Scald  \n\nHeatran @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\n",
+      "public_placing": 2,
+      "family_six": "excadrill|heatran|milotic|rillaboom|salamence|tyranitar",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d4ca6-2",
+      "registration": 0,
+      "variant": 1,
+      "hash": "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232",
+      "key": "e84a0ae5ac6a9cd8af24baa0d1e6d6eeaf630b1c341540c29bbf5967526071de",
+      "paste": "Excadrill @ Focus Sash  \nAbility: Sand Rush  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- High Horsepower  \n- Iron Head  \n- Protect  \n- Rock Slide  \n\nTyranitar @ Tyranitarite  \nAbility: Sand Stream  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nJolly Nature  \n- Knock Off  \n- Low Kick  \n- Protect  \n- Rock Slide  \n\nSalamence @ Salamencite  \nAbility: Intimidate  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nTimid Nature  \n- Draco Meteor  \n- Hyper Voice  \n- Protect  \n- Tailwind  \n\nRillaboom @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- U-turn  \n- Wood Hammer  \n\nMilotic @ Sitrus Berry  \nAbility: Competitive  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nCalm Nature  \n- Haze  \n- Ice Beam  \n- Protect  \n- Scald  \n\nHeatran @ Shuca Berry  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\n",
+      "public_placing": 2,
+      "family_six": "excadrill|heatran|milotic|rillaboom|salamence|tyranitar",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": []
+    },
+    {
+      "group": "4d4ca6-2",
+      "registration": 1,
+      "variant": 0,
+      "hash": "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e",
+      "key": "f22450ff8a18f500c189a0d7db472a4511bbd39deb45ec2be8a7e16f4576efd2",
+      "paste": "Greninja (Greninja-Bond) (M) @ Greninjite  \nAbility: Battle Bond  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Dark Pulse  \n- Ice Beam  \n- Protect  \n- Water Shuriken  \n\nHeatran @ Life Orb  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 32 HP / 32 SpA / 2 SpD  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nRillaboom @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nScovillain @ Scovillainite  \nAbility: Moody  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nBold Nature  \n- Fire Spin  \n- Leech Seed  \n- Protect  \n- Rage Powder  \n\nDragonite @ Silk Scarf  \nAbility: Multiscale  \nLevel: 50  \nEVs: 32 HP / 32 Atk / 2 SpD  \nAdamant Nature  \n- Dragon Claw  \n- Extreme Speed  \n- Haze  \n- Protect  \n\nNinetales (Ninetales-Alola) @ Focus Sash  \nAbility: Snow Warning  \nLevel: 50  \nEVs: 32 HP / 17 Def / 17 SpD  \nTimid Nature  \n- Aurora Veil  \n- Encore  \n- Freeze-Dry  \n- Protect  \n\n",
+      "public_placing": 7,
+      "family_six": "dragonite|greninja|heatran|ninetales|rillaboom|scovillain",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": [
+        {
+          "original": "Greninja",
+          "native": "Greninja-Bond",
+          "meaning": "native validator canonical form for reported ability"
+        }
+      ]
+    },
+    {
+      "group": "4d4ca6-2",
+      "registration": 1,
+      "variant": 1,
+      "hash": "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2",
+      "key": "417f4a86d599a6de7f6709d5c039f4087946ea2229eb630aa757dbc8f463cf5f",
+      "paste": "Greninja (Greninja-Bond) (M) @ Greninjite  \nAbility: Battle Bond  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Dark Pulse  \n- Ice Beam  \n- Protect  \n- Water Shuriken  \n\nHeatran @ Life Orb  \nAbility: Flash Fire  \nLevel: 50  \nEVs: 2 HP / 32 SpA / 32 Spe  \nModest Nature  \n- Earth Power  \n- Flash Cannon  \n- Heat Wave  \n- Protect  \n\nRillaboom @ Assault Vest  \nAbility: Grassy Surge  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Fake Out  \n- Grassy Glide  \n- High Horsepower  \n- Wood Hammer  \n\nScovillain @ Scovillainite  \nAbility: Moody  \nLevel: 50  \nEVs: 32 HP / 2 SpD / 32 Spe  \nBold Nature  \n- Fire Spin  \n- Leech Seed  \n- Protect  \n- Rage Powder  \n\nDragonite @ Silk Scarf  \nAbility: Multiscale  \nLevel: 50  \nEVs: 2 HP / 32 Atk / 32 Spe  \nAdamant Nature  \n- Dragon Claw  \n- Extreme Speed  \n- Haze  \n- Protect  \n\nNinetales (Ninetales-Alola) @ Focus Sash  \nAbility: Snow Warning  \nLevel: 50  \nEVs: 32 HP / 2 SpD / 32 Spe  \nTimid Nature  \n- Aurora Veil  \n- Encore  \n- Freeze-Dry  \n- Protect  \n\n",
+      "public_placing": 7,
+      "family_six": "dragonite|greninja|heatran|ninetales|rillaboom|scovillain",
+      "base_ability_assumptions": [],
+      "canonical_form_mappings": [
+        {
+          "original": "Greninja",
+          "native": "Greninja-Bond",
+          "meaning": "native validator canonical form for reported ability"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "3f0c28-1-v00-seat0-seed61333",
+      "group": "3f0c28-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2701,
+        61333,
+        129,
+        61333
+      ],
+      "branch_seed": [
+        4321,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0",
+        "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 71921
+    },
+    {
+      "id": "3f0c28-1-v00-seat0-seed64103",
+      "group": "3f0c28-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2701,
+        64103,
+        129,
+        64103
+      ],
+      "branch_seed": [
+        4321,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0",
+        "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 72192
+    },
+    {
+      "id": "3f0c28-1-v00-seat1-seed61333",
+      "group": "3f0c28-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2701,
+        61333,
+        130,
+        61333
+      ],
+      "branch_seed": [
+        4321,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08",
+        "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 71921
+    },
+    {
+      "id": "3f0c28-1-v00-seat1-seed64103",
+      "group": "3f0c28-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2701,
+        64103,
+        130,
+        64103
+      ],
+      "branch_seed": [
+        4321,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08",
+        "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 72192
+    },
+    {
+      "id": "3f0c28-1-v01-seat0-seed61333",
+      "group": "3f0c28-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2701,
+        61333,
+        129,
+        61490
+      ],
+      "branch_seed": [
+        4321,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0",
+        "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 71921
+    },
+    {
+      "id": "3f0c28-1-v01-seat0-seed64103",
+      "group": "3f0c28-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2701,
+        64103,
+        129,
+        64260
+      ],
+      "branch_seed": [
+        4321,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0",
+        "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 72192
+    },
+    {
+      "id": "3f0c28-1-v01-seat1-seed61333",
+      "group": "3f0c28-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2701,
+        61333,
+        130,
+        61490
+      ],
+      "branch_seed": [
+        4321,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59",
+        "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 71921
+    },
+    {
+      "id": "3f0c28-1-v01-seat1-seed64103",
+      "group": "3f0c28-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2701,
+        64103,
+        130,
+        64260
+      ],
+      "branch_seed": [
+        4321,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59",
+        "eb98899015b22e82719d0920fc96394662183c6b36dea3dd5074d008b81062e0"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 72192
+    },
+    {
+      "id": "3f0c28-1-v10-seat0-seed61333",
+      "group": "3f0c28-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2701,
+        61333,
+        129,
+        62004
+      ],
+      "branch_seed": [
+        4321,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4",
+        "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 71921
+    },
+    {
+      "id": "3f0c28-1-v10-seat0-seed64103",
+      "group": "3f0c28-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2701,
+        64103,
+        129,
+        64774
+      ],
+      "branch_seed": [
+        4321,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4",
+        "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 72192
+    },
+    {
+      "id": "3f0c28-1-v10-seat1-seed61333",
+      "group": "3f0c28-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2701,
+        61333,
+        130,
+        62004
+      ],
+      "branch_seed": [
+        4321,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08",
+        "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 71921
+    },
+    {
+      "id": "3f0c28-1-v10-seat1-seed64103",
+      "group": "3f0c28-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2701,
+        64103,
+        130,
+        64774
+      ],
+      "branch_seed": [
+        4321,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "878ef70ceb5652d96d6a880ee969f7de7b14e624b12373c50318e112601e2a08",
+        "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 72192
+    },
+    {
+      "id": "3f0c28-1-v11-seat0-seed61333",
+      "group": "3f0c28-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2701,
+        61333,
+        129,
+        62161
+      ],
+      "branch_seed": [
+        4321,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4",
+        "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 71921
+    },
+    {
+      "id": "3f0c28-1-v11-seat0-seed64103",
+      "group": "3f0c28-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2701,
+        64103,
+        129,
+        64931
+      ],
+      "branch_seed": [
+        4321,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4",
+        "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 72192
+    },
+    {
+      "id": "3f0c28-1-v11-seat1-seed61333",
+      "group": "3f0c28-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2701,
+        61333,
+        130,
+        62161
+      ],
+      "branch_seed": [
+        4321,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59",
+        "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 71921
+    },
+    {
+      "id": "3f0c28-1-v11-seat1-seed64103",
+      "group": "3f0c28-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2701,
+        64103,
+        130,
+        64931
+      ],
+      "branch_seed": [
+        4321,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "d90112109760541e6c861a60ebe4db1165210ebb276682a9e4d4d09ca5580c59",
+        "14294f88eb48b55fc9dedf8fd1624909ed4042f136a20ab09da447f6a9d5d9b4"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 72192
+    },
+    {
+      "id": "3f0c28-2-v00-seat0-seed61333",
+      "group": "3f0c28-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2702,
+        61333,
+        129,
+        61352
+      ],
+      "branch_seed": [
+        4322,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292",
+        "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 72774
+    },
+    {
+      "id": "3f0c28-2-v00-seat0-seed64103",
+      "group": "3f0c28-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2702,
+        64103,
+        129,
+        64122
+      ],
+      "branch_seed": [
+        4322,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292",
+        "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 73045
+    },
+    {
+      "id": "3f0c28-2-v00-seat1-seed61333",
+      "group": "3f0c28-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2702,
+        61333,
+        130,
+        61352
+      ],
+      "branch_seed": [
+        4322,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd",
+        "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 72774
+    },
+    {
+      "id": "3f0c28-2-v00-seat1-seed64103",
+      "group": "3f0c28-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2702,
+        64103,
+        130,
+        64122
+      ],
+      "branch_seed": [
+        4322,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd",
+        "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 73045
+    },
+    {
+      "id": "3f0c28-2-v01-seat0-seed61333",
+      "group": "3f0c28-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2702,
+        61333,
+        129,
+        61509
+      ],
+      "branch_seed": [
+        4322,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292",
+        "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 72774
+    },
+    {
+      "id": "3f0c28-2-v01-seat0-seed64103",
+      "group": "3f0c28-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2702,
+        64103,
+        129,
+        64279
+      ],
+      "branch_seed": [
+        4322,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292",
+        "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 73045
+    },
+    {
+      "id": "3f0c28-2-v01-seat1-seed61333",
+      "group": "3f0c28-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2702,
+        61333,
+        130,
+        61509
+      ],
+      "branch_seed": [
+        4322,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b",
+        "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 72774
+    },
+    {
+      "id": "3f0c28-2-v01-seat1-seed64103",
+      "group": "3f0c28-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2702,
+        64103,
+        130,
+        64279
+      ],
+      "branch_seed": [
+        4322,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b",
+        "0a0a44e581f22c05d04b103ead56ebca05e8b87cf6d5a4f12fcae8ce4b7e6292"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 73045
+    },
+    {
+      "id": "3f0c28-2-v10-seat0-seed61333",
+      "group": "3f0c28-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2702,
+        61333,
+        129,
+        62023
+      ],
+      "branch_seed": [
+        4322,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda",
+        "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 72774
+    },
+    {
+      "id": "3f0c28-2-v10-seat0-seed64103",
+      "group": "3f0c28-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2702,
+        64103,
+        129,
+        64793
+      ],
+      "branch_seed": [
+        4322,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda",
+        "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 73045
+    },
+    {
+      "id": "3f0c28-2-v10-seat1-seed61333",
+      "group": "3f0c28-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2702,
+        61333,
+        130,
+        62023
+      ],
+      "branch_seed": [
+        4322,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd",
+        "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 72774
+    },
+    {
+      "id": "3f0c28-2-v10-seat1-seed64103",
+      "group": "3f0c28-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2702,
+        64103,
+        130,
+        64793
+      ],
+      "branch_seed": [
+        4322,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "3d9ae8f9b08b33d5d3a58b95068a47047f4ba330eccea2e33bc35b6b8b60fbdd",
+        "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 73045
+    },
+    {
+      "id": "3f0c28-2-v11-seat0-seed61333",
+      "group": "3f0c28-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2702,
+        61333,
+        129,
+        62180
+      ],
+      "branch_seed": [
+        4322,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda",
+        "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 72774
+    },
+    {
+      "id": "3f0c28-2-v11-seat0-seed64103",
+      "group": "3f0c28-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2702,
+        64103,
+        129,
+        64950
+      ],
+      "branch_seed": [
+        4322,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda",
+        "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 73045
+    },
+    {
+      "id": "3f0c28-2-v11-seat1-seed61333",
+      "group": "3f0c28-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2702,
+        61333,
+        130,
+        62180
+      ],
+      "branch_seed": [
+        4322,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b",
+        "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 72774
+    },
+    {
+      "id": "3f0c28-2-v11-seat1-seed64103",
+      "group": "3f0c28-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2702,
+        64103,
+        130,
+        64950
+      ],
+      "branch_seed": [
+        4322,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "678072a65478d3918e557986b8c146bbddf5ee10f2fa4acfae15edd9196a3e0b",
+        "65982398218cc2060e0b0cb2203d3a9cb11fbe9e03b157a92a034e55a41efbda"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 73045
+    },
+    {
+      "id": "4d5c33-1-v00-seat0-seed61333",
+      "group": "4d5c33-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2703,
+        61333,
+        129,
+        61371
+      ],
+      "branch_seed": [
+        4323,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58",
+        "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 73627
+    },
+    {
+      "id": "4d5c33-1-v00-seat0-seed64103",
+      "group": "4d5c33-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2703,
+        64103,
+        129,
+        64141
+      ],
+      "branch_seed": [
+        4323,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58",
+        "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 73898
+    },
+    {
+      "id": "4d5c33-1-v00-seat1-seed61333",
+      "group": "4d5c33-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2703,
+        61333,
+        130,
+        61371
+      ],
+      "branch_seed": [
+        4323,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720",
+        "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 73627
+    },
+    {
+      "id": "4d5c33-1-v00-seat1-seed64103",
+      "group": "4d5c33-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2703,
+        64103,
+        130,
+        64141
+      ],
+      "branch_seed": [
+        4323,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720",
+        "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 73898
+    },
+    {
+      "id": "4d5c33-1-v01-seat0-seed61333",
+      "group": "4d5c33-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2703,
+        61333,
+        129,
+        61528
+      ],
+      "branch_seed": [
+        4323,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58",
+        "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 73627
+    },
+    {
+      "id": "4d5c33-1-v01-seat0-seed64103",
+      "group": "4d5c33-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2703,
+        64103,
+        129,
+        64298
+      ],
+      "branch_seed": [
+        4323,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58",
+        "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 73898
+    },
+    {
+      "id": "4d5c33-1-v01-seat1-seed61333",
+      "group": "4d5c33-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2703,
+        61333,
+        130,
+        61528
+      ],
+      "branch_seed": [
+        4323,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673",
+        "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 73627
+    },
+    {
+      "id": "4d5c33-1-v01-seat1-seed64103",
+      "group": "4d5c33-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2703,
+        64103,
+        130,
+        64298
+      ],
+      "branch_seed": [
+        4323,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673",
+        "5644500d8ca220aa1da7e7c2179d58d9dcd934be797b6363a00513cb05162b58"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 73898
+    },
+    {
+      "id": "4d5c33-1-v10-seat0-seed61333",
+      "group": "4d5c33-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2703,
+        61333,
+        129,
+        62042
+      ],
+      "branch_seed": [
+        4323,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95",
+        "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 73627
+    },
+    {
+      "id": "4d5c33-1-v10-seat0-seed64103",
+      "group": "4d5c33-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2703,
+        64103,
+        129,
+        64812
+      ],
+      "branch_seed": [
+        4323,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95",
+        "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 73898
+    },
+    {
+      "id": "4d5c33-1-v10-seat1-seed61333",
+      "group": "4d5c33-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2703,
+        61333,
+        130,
+        62042
+      ],
+      "branch_seed": [
+        4323,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720",
+        "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 73627
+    },
+    {
+      "id": "4d5c33-1-v10-seat1-seed64103",
+      "group": "4d5c33-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2703,
+        64103,
+        130,
+        64812
+      ],
+      "branch_seed": [
+        4323,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "055717165870ae1b5d7c7dedf3fc5f4a1c563fe012cc1628b3735e4e31383720",
+        "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 73898
+    },
+    {
+      "id": "4d5c33-1-v11-seat0-seed61333",
+      "group": "4d5c33-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2703,
+        61333,
+        129,
+        62199
+      ],
+      "branch_seed": [
+        4323,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95",
+        "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 73627
+    },
+    {
+      "id": "4d5c33-1-v11-seat0-seed64103",
+      "group": "4d5c33-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2703,
+        64103,
+        129,
+        64969
+      ],
+      "branch_seed": [
+        4323,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95",
+        "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 73898
+    },
+    {
+      "id": "4d5c33-1-v11-seat1-seed61333",
+      "group": "4d5c33-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2703,
+        61333,
+        130,
+        62199
+      ],
+      "branch_seed": [
+        4323,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673",
+        "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 73627
+    },
+    {
+      "id": "4d5c33-1-v11-seat1-seed64103",
+      "group": "4d5c33-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2703,
+        64103,
+        130,
+        64969
+      ],
+      "branch_seed": [
+        4323,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "4c6353fc4d8f6bb19572c013d8a18f4027695bc0b083dfd96d64a44ae65ef673",
+        "5fee9dda75e88aa411c95f6f4299d2c01f62903cfd1d53a6eec5789d206cfc95"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 73898
+    },
+    {
+      "id": "4d5c33-2-v00-seat0-seed61333",
+      "group": "4d5c33-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2704,
+        61333,
+        129,
+        61390
+      ],
+      "branch_seed": [
+        4324,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c",
+        "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 74480
+    },
+    {
+      "id": "4d5c33-2-v00-seat0-seed64103",
+      "group": "4d5c33-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2704,
+        64103,
+        129,
+        64160
+      ],
+      "branch_seed": [
+        4324,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c",
+        "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82"
+      ],
+      "preview": [
+        "team 4635",
+        "team 4365"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 74751
+    },
+    {
+      "id": "4d5c33-2-v00-seat1-seed61333",
+      "group": "4d5c33-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2704,
+        61333,
+        130,
+        61390
+      ],
+      "branch_seed": [
+        4324,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82",
+        "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 74480
+    },
+    {
+      "id": "4d5c33-2-v00-seat1-seed64103",
+      "group": "4d5c33-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2704,
+        64103,
+        130,
+        64160
+      ],
+      "branch_seed": [
+        4324,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82",
+        "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c"
+      ],
+      "preview": [
+        "team 4365",
+        "team 4635"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 74751
+    },
+    {
+      "id": "4d5c33-2-v01-seat0-seed61333",
+      "group": "4d5c33-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2704,
+        61333,
+        129,
+        61547
+      ],
+      "branch_seed": [
+        4324,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c",
+        "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 74480
+    },
+    {
+      "id": "4d5c33-2-v01-seat0-seed64103",
+      "group": "4d5c33-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2704,
+        64103,
+        129,
+        64317
+      ],
+      "branch_seed": [
+        4324,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c",
+        "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873"
+      ],
+      "preview": [
+        "team 4635",
+        "team 4365"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 74751
+    },
+    {
+      "id": "4d5c33-2-v01-seat1-seed61333",
+      "group": "4d5c33-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2704,
+        61333,
+        130,
+        61547
+      ],
+      "branch_seed": [
+        4324,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873",
+        "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 74480
+    },
+    {
+      "id": "4d5c33-2-v01-seat1-seed64103",
+      "group": "4d5c33-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2704,
+        64103,
+        130,
+        64317
+      ],
+      "branch_seed": [
+        4324,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873",
+        "b362194b796b86299c02ff5194785c392ff26c5f1d1df2d7c069df42b22e0c6c"
+      ],
+      "preview": [
+        "team 4365",
+        "team 4635"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 74751
+    },
+    {
+      "id": "4d5c33-2-v10-seat0-seed61333",
+      "group": "4d5c33-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2704,
+        61333,
+        129,
+        62061
+      ],
+      "branch_seed": [
+        4324,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc",
+        "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 74480
+    },
+    {
+      "id": "4d5c33-2-v10-seat0-seed64103",
+      "group": "4d5c33-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2704,
+        64103,
+        129,
+        64831
+      ],
+      "branch_seed": [
+        4324,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc",
+        "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82"
+      ],
+      "preview": [
+        "team 4635",
+        "team 4365"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 74751
+    },
+    {
+      "id": "4d5c33-2-v10-seat1-seed61333",
+      "group": "4d5c33-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2704,
+        61333,
+        130,
+        62061
+      ],
+      "branch_seed": [
+        4324,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82",
+        "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 74480
+    },
+    {
+      "id": "4d5c33-2-v10-seat1-seed64103",
+      "group": "4d5c33-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2704,
+        64103,
+        130,
+        64831
+      ],
+      "branch_seed": [
+        4324,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "b0281b04f5f26da6c987d9f771bdf53968ebf72a65a53e42c99a4750617e5e82",
+        "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc"
+      ],
+      "preview": [
+        "team 4365",
+        "team 4635"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 74751
+    },
+    {
+      "id": "4d5c33-2-v11-seat0-seed61333",
+      "group": "4d5c33-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2704,
+        61333,
+        129,
+        62218
+      ],
+      "branch_seed": [
+        4324,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc",
+        "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 74480
+    },
+    {
+      "id": "4d5c33-2-v11-seat0-seed64103",
+      "group": "4d5c33-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2704,
+        64103,
+        129,
+        64988
+      ],
+      "branch_seed": [
+        4324,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc",
+        "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873"
+      ],
+      "preview": [
+        "team 4635",
+        "team 4365"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 74751
+    },
+    {
+      "id": "4d5c33-2-v11-seat1-seed61333",
+      "group": "4d5c33-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2704,
+        61333,
+        130,
+        62218
+      ],
+      "branch_seed": [
+        4324,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873",
+        "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 74480
+    },
+    {
+      "id": "4d5c33-2-v11-seat1-seed64103",
+      "group": "4d5c33-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2704,
+        64103,
+        130,
+        64988
+      ],
+      "branch_seed": [
+        4324,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "a92a6fac88a9cb0a1d8f6352410c0e815f71797ba74ad28ca095a321f9d7d873",
+        "82d803843d57d2b540eddbc6b297f9b91ddb2cacbb34c774b635e26141ca1dcc"
+      ],
+      "preview": [
+        "team 4365",
+        "team 4635"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 74751
+    },
+    {
+      "id": "4d5d7f-1-v00-seat0-seed61333",
+      "group": "4d5d7f-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2705,
+        61333,
+        129,
+        61409
+      ],
+      "branch_seed": [
+        4325,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a",
+        "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 75333
+    },
+    {
+      "id": "4d5d7f-1-v00-seat0-seed64103",
+      "group": "4d5d7f-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2705,
+        64103,
+        129,
+        64179
+      ],
+      "branch_seed": [
+        4325,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a",
+        "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 75604
+    },
+    {
+      "id": "4d5d7f-1-v00-seat1-seed61333",
+      "group": "4d5d7f-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2705,
+        61333,
+        130,
+        61409
+      ],
+      "branch_seed": [
+        4325,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c",
+        "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 75333
+    },
+    {
+      "id": "4d5d7f-1-v00-seat1-seed64103",
+      "group": "4d5d7f-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2705,
+        64103,
+        130,
+        64179
+      ],
+      "branch_seed": [
+        4325,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c",
+        "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 75604
+    },
+    {
+      "id": "4d5d7f-1-v01-seat0-seed61333",
+      "group": "4d5d7f-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2705,
+        61333,
+        129,
+        61566
+      ],
+      "branch_seed": [
+        4325,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a",
+        "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 75333
+    },
+    {
+      "id": "4d5d7f-1-v01-seat0-seed64103",
+      "group": "4d5d7f-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2705,
+        64103,
+        129,
+        64336
+      ],
+      "branch_seed": [
+        4325,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a",
+        "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 75604
+    },
+    {
+      "id": "4d5d7f-1-v01-seat1-seed61333",
+      "group": "4d5d7f-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2705,
+        61333,
+        130,
+        61566
+      ],
+      "branch_seed": [
+        4325,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682",
+        "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 75333
+    },
+    {
+      "id": "4d5d7f-1-v01-seat1-seed64103",
+      "group": "4d5d7f-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2705,
+        64103,
+        130,
+        64336
+      ],
+      "branch_seed": [
+        4325,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682",
+        "35badc5a6cac80b4dbe1f45cfeafa814f0dc30d0a180ae89e7ee88ced871273a"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 75604
+    },
+    {
+      "id": "4d5d7f-1-v10-seat0-seed61333",
+      "group": "4d5d7f-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2705,
+        61333,
+        129,
+        62080
+      ],
+      "branch_seed": [
+        4325,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66",
+        "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 75333
+    },
+    {
+      "id": "4d5d7f-1-v10-seat0-seed64103",
+      "group": "4d5d7f-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2705,
+        64103,
+        129,
+        64850
+      ],
+      "branch_seed": [
+        4325,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66",
+        "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 75604
+    },
+    {
+      "id": "4d5d7f-1-v10-seat1-seed61333",
+      "group": "4d5d7f-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2705,
+        61333,
+        130,
+        62080
+      ],
+      "branch_seed": [
+        4325,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c",
+        "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 75333
+    },
+    {
+      "id": "4d5d7f-1-v10-seat1-seed64103",
+      "group": "4d5d7f-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2705,
+        64103,
+        130,
+        64850
+      ],
+      "branch_seed": [
+        4325,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "36e6b23a200cb77d7f9a974e58b79077d3f698f6a561310228d9123236d00d0c",
+        "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 75604
+    },
+    {
+      "id": "4d5d7f-1-v11-seat0-seed61333",
+      "group": "4d5d7f-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2705,
+        61333,
+        129,
+        62237
+      ],
+      "branch_seed": [
+        4325,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66",
+        "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 75333
+    },
+    {
+      "id": "4d5d7f-1-v11-seat0-seed64103",
+      "group": "4d5d7f-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2705,
+        64103,
+        129,
+        65007
+      ],
+      "branch_seed": [
+        4325,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66",
+        "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 75604
+    },
+    {
+      "id": "4d5d7f-1-v11-seat1-seed61333",
+      "group": "4d5d7f-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2705,
+        61333,
+        130,
+        62237
+      ],
+      "branch_seed": [
+        4325,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682",
+        "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 75333
+    },
+    {
+      "id": "4d5d7f-1-v11-seat1-seed64103",
+      "group": "4d5d7f-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2705,
+        64103,
+        130,
+        65007
+      ],
+      "branch_seed": [
+        4325,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "623f77c47035439213275d3b277b12de8f78603956e0e4b0d241e23dd7441682",
+        "cc1b61b1be6d4a7888bc5b3e9d4a57377cf704d04854519e24ae3edb431f9d66"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 75604
+    },
+    {
+      "id": "4d5d7f-2-v00-seat0-seed61333",
+      "group": "4d5d7f-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2706,
+        61333,
+        129,
+        61428
+      ],
+      "branch_seed": [
+        4326,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a",
+        "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 76186
+    },
+    {
+      "id": "4d5d7f-2-v00-seat0-seed64103",
+      "group": "4d5d7f-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2706,
+        64103,
+        129,
+        64198
+      ],
+      "branch_seed": [
+        4326,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a",
+        "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 76457
+    },
+    {
+      "id": "4d5d7f-2-v00-seat1-seed61333",
+      "group": "4d5d7f-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2706,
+        61333,
+        130,
+        61428
+      ],
+      "branch_seed": [
+        4326,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f",
+        "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 76186
+    },
+    {
+      "id": "4d5d7f-2-v00-seat1-seed64103",
+      "group": "4d5d7f-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2706,
+        64103,
+        130,
+        64198
+      ],
+      "branch_seed": [
+        4326,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f",
+        "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 76457
+    },
+    {
+      "id": "4d5d7f-2-v01-seat0-seed61333",
+      "group": "4d5d7f-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2706,
+        61333,
+        129,
+        61585
+      ],
+      "branch_seed": [
+        4326,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a",
+        "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 76186
+    },
+    {
+      "id": "4d5d7f-2-v01-seat0-seed64103",
+      "group": "4d5d7f-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2706,
+        64103,
+        129,
+        64355
+      ],
+      "branch_seed": [
+        4326,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a",
+        "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 76457
+    },
+    {
+      "id": "4d5d7f-2-v01-seat1-seed61333",
+      "group": "4d5d7f-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2706,
+        61333,
+        130,
+        61585
+      ],
+      "branch_seed": [
+        4326,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549",
+        "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 76186
+    },
+    {
+      "id": "4d5d7f-2-v01-seat1-seed64103",
+      "group": "4d5d7f-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2706,
+        64103,
+        130,
+        64355
+      ],
+      "branch_seed": [
+        4326,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549",
+        "39f7a08c6a674823e67739a136bb7c02868f1c28626d9dc804c78284fd07158a"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 76457
+    },
+    {
+      "id": "4d5d7f-2-v10-seat0-seed61333",
+      "group": "4d5d7f-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2706,
+        61333,
+        129,
+        62099
+      ],
+      "branch_seed": [
+        4326,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62",
+        "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 76186
+    },
+    {
+      "id": "4d5d7f-2-v10-seat0-seed64103",
+      "group": "4d5d7f-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2706,
+        64103,
+        129,
+        64869
+      ],
+      "branch_seed": [
+        4326,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62",
+        "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 76457
+    },
+    {
+      "id": "4d5d7f-2-v10-seat1-seed61333",
+      "group": "4d5d7f-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2706,
+        61333,
+        130,
+        62099
+      ],
+      "branch_seed": [
+        4326,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f",
+        "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 76186
+    },
+    {
+      "id": "4d5d7f-2-v10-seat1-seed64103",
+      "group": "4d5d7f-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2706,
+        64103,
+        130,
+        64869
+      ],
+      "branch_seed": [
+        4326,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "b097a029fba42042cb513403529aa3b4e3f1a69e649b6572bc2261a7ff93652f",
+        "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 76457
+    },
+    {
+      "id": "4d5d7f-2-v11-seat0-seed61333",
+      "group": "4d5d7f-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2706,
+        61333,
+        129,
+        62256
+      ],
+      "branch_seed": [
+        4326,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62",
+        "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 76186
+    },
+    {
+      "id": "4d5d7f-2-v11-seat0-seed64103",
+      "group": "4d5d7f-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2706,
+        64103,
+        129,
+        65026
+      ],
+      "branch_seed": [
+        4326,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62",
+        "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 76457
+    },
+    {
+      "id": "4d5d7f-2-v11-seat1-seed61333",
+      "group": "4d5d7f-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2706,
+        61333,
+        130,
+        62256
+      ],
+      "branch_seed": [
+        4326,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549",
+        "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 76186
+    },
+    {
+      "id": "4d5d7f-2-v11-seat1-seed64103",
+      "group": "4d5d7f-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2706,
+        64103,
+        130,
+        65026
+      ],
+      "branch_seed": [
+        4326,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "9c0524df5c44d811f8ad0859f58b406cd0a266b21107c1a5a06276fd99a3f549",
+        "3ef36e0d12d5066cd31d5dbe2ec7f514e991520c058b3f1c7957f509fba9fa62"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 76457
+    },
+    {
+      "id": "4d4ca6-1-v00-seat0-seed61333",
+      "group": "4d4ca6-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2707,
+        61333,
+        129,
+        61447
+      ],
+      "branch_seed": [
+        4327,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697",
+        "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 77039
+    },
+    {
+      "id": "4d4ca6-1-v00-seat0-seed64103",
+      "group": "4d4ca6-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2707,
+        64103,
+        129,
+        64217
+      ],
+      "branch_seed": [
+        4327,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697",
+        "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 77310
+    },
+    {
+      "id": "4d4ca6-1-v00-seat1-seed61333",
+      "group": "4d4ca6-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2707,
+        61333,
+        130,
+        61447
+      ],
+      "branch_seed": [
+        4327,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc",
+        "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 77039
+    },
+    {
+      "id": "4d4ca6-1-v00-seat1-seed64103",
+      "group": "4d4ca6-1",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2707,
+        64103,
+        130,
+        64217
+      ],
+      "branch_seed": [
+        4327,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc",
+        "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 77310
+    },
+    {
+      "id": "4d4ca6-1-v01-seat0-seed61333",
+      "group": "4d4ca6-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2707,
+        61333,
+        129,
+        61604
+      ],
+      "branch_seed": [
+        4327,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697",
+        "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 77039
+    },
+    {
+      "id": "4d4ca6-1-v01-seat0-seed64103",
+      "group": "4d4ca6-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2707,
+        64103,
+        129,
+        64374
+      ],
+      "branch_seed": [
+        4327,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697",
+        "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 77310
+    },
+    {
+      "id": "4d4ca6-1-v01-seat1-seed61333",
+      "group": "4d4ca6-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2707,
+        61333,
+        130,
+        61604
+      ],
+      "branch_seed": [
+        4327,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36",
+        "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 77039
+    },
+    {
+      "id": "4d4ca6-1-v01-seat1-seed64103",
+      "group": "4d4ca6-1",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2707,
+        64103,
+        130,
+        64374
+      ],
+      "branch_seed": [
+        4327,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36",
+        "71644582b456df0bcc9bab4565e1092bdb0ecfd1cffc9ef7d1480a097b4b5697"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 77310
+    },
+    {
+      "id": "4d4ca6-1-v10-seat0-seed61333",
+      "group": "4d4ca6-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2707,
+        61333,
+        129,
+        62118
+      ],
+      "branch_seed": [
+        4327,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e",
+        "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 77039
+    },
+    {
+      "id": "4d4ca6-1-v10-seat0-seed64103",
+      "group": "4d4ca6-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2707,
+        64103,
+        129,
+        64888
+      ],
+      "branch_seed": [
+        4327,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e",
+        "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 77310
+    },
+    {
+      "id": "4d4ca6-1-v10-seat1-seed61333",
+      "group": "4d4ca6-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2707,
+        61333,
+        130,
+        62118
+      ],
+      "branch_seed": [
+        4327,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc",
+        "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 77039
+    },
+    {
+      "id": "4d4ca6-1-v10-seat1-seed64103",
+      "group": "4d4ca6-1",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2707,
+        64103,
+        130,
+        64888
+      ],
+      "branch_seed": [
+        4327,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "a89310c9eefa2abb719d7bb14cc200e60104aa05d9823c2219ce845e245414bc",
+        "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 77310
+    },
+    {
+      "id": "4d4ca6-1-v11-seat0-seed61333",
+      "group": "4d4ca6-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2707,
+        61333,
+        129,
+        62275
+      ],
+      "branch_seed": [
+        4327,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e",
+        "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 77039
+    },
+    {
+      "id": "4d4ca6-1-v11-seat0-seed64103",
+      "group": "4d4ca6-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2707,
+        64103,
+        129,
+        65045
+      ],
+      "branch_seed": [
+        4327,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e",
+        "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 77310
+    },
+    {
+      "id": "4d4ca6-1-v11-seat1-seed61333",
+      "group": "4d4ca6-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2707,
+        61333,
+        130,
+        62275
+      ],
+      "branch_seed": [
+        4327,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36",
+        "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 77039
+    },
+    {
+      "id": "4d4ca6-1-v11-seat1-seed64103",
+      "group": "4d4ca6-1",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2707,
+        64103,
+        130,
+        65045
+      ],
+      "branch_seed": [
+        4327,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "6e62c496203d145c9daf7eab0ee023a512f0b1d3f7edc2f2f05eb5a7d8e8bc36",
+        "4f54fe7c3edfc6fc460c2b438454dbda8277731fc0eda615ac313f2633ecc67e"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 77310
+    },
+    {
+      "id": "4d4ca6-2-v00-seat0-seed61333",
+      "group": "4d4ca6-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2708,
+        61333,
+        129,
+        61466
+      ],
+      "branch_seed": [
+        4328,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054",
+        "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 77892
+    },
+    {
+      "id": "4d4ca6-2-v00-seat0-seed64103",
+      "group": "4d4ca6-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2708,
+        64103,
+        129,
+        64236
+      ],
+      "branch_seed": [
+        4328,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054",
+        "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 78163
+    },
+    {
+      "id": "4d4ca6-2-v00-seat1-seed61333",
+      "group": "4d4ca6-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2708,
+        61333,
+        130,
+        61466
+      ],
+      "branch_seed": [
+        4328,
+        64572,
+        31,
+        52927
+      ],
+      "team_hashes": [
+        "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e",
+        "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 77892
+    },
+    {
+      "id": "4d4ca6-2-v00-seat1-seed64103",
+      "group": "4d4ca6-2",
+      "variants": [
+        0,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2708,
+        64103,
+        130,
+        64236
+      ],
+      "branch_seed": [
+        4328,
+        1806,
+        31,
+        61237
+      ],
+      "team_hashes": [
+        "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e",
+        "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 78163
+    },
+    {
+      "id": "4d4ca6-2-v01-seat0-seed61333",
+      "group": "4d4ca6-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2708,
+        61333,
+        129,
+        61623
+      ],
+      "branch_seed": [
+        4328,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054",
+        "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 77892
+    },
+    {
+      "id": "4d4ca6-2-v01-seat0-seed64103",
+      "group": "4d4ca6-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2708,
+        64103,
+        129,
+        64393
+      ],
+      "branch_seed": [
+        4328,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054",
+        "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 78163
+    },
+    {
+      "id": "4d4ca6-2-v01-seat1-seed61333",
+      "group": "4d4ca6-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2708,
+        61333,
+        130,
+        61623
+      ],
+      "branch_seed": [
+        4328,
+        64572,
+        31,
+        53054
+      ],
+      "team_hashes": [
+        "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2",
+        "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 77892
+    },
+    {
+      "id": "4d4ca6-2-v01-seat1-seed64103",
+      "group": "4d4ca6-2",
+      "variants": [
+        0,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2708,
+        64103,
+        130,
+        64393
+      ],
+      "branch_seed": [
+        4328,
+        1806,
+        31,
+        61364
+      ],
+      "team_hashes": [
+        "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2",
+        "bb2c93095f8b803b38c66c77b7feb7370ff75ec268423b30c3bde9602e677054"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 78163
+    },
+    {
+      "id": "4d4ca6-2-v10-seat0-seed61333",
+      "group": "4d4ca6-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2708,
+        61333,
+        129,
+        62137
+      ],
+      "branch_seed": [
+        4328,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232",
+        "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 77892
+    },
+    {
+      "id": "4d4ca6-2-v10-seat0-seed64103",
+      "group": "4d4ca6-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2708,
+        64103,
+        129,
+        64907
+      ],
+      "branch_seed": [
+        4328,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232",
+        "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 78163
+    },
+    {
+      "id": "4d4ca6-2-v10-seat1-seed61333",
+      "group": "4d4ca6-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2708,
+        61333,
+        130,
+        62137
+      ],
+      "branch_seed": [
+        4328,
+        64572,
+        32,
+        52927
+      ],
+      "team_hashes": [
+        "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e",
+        "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 77892
+    },
+    {
+      "id": "4d4ca6-2-v10-seat1-seed64103",
+      "group": "4d4ca6-2",
+      "variants": [
+        1,
+        0
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2708,
+        64103,
+        130,
+        64907
+      ],
+      "branch_seed": [
+        4328,
+        1806,
+        32,
+        61237
+      ],
+      "team_hashes": [
+        "3058b1cd8fbc91ba5ff23bfa84bc35fa28c70a6c3a83d5d46031e788416e150e",
+        "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 78163
+    },
+    {
+      "id": "4d4ca6-2-v11-seat0-seed61333",
+      "group": "4d4ca6-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 0,
+      "seed": [
+        2708,
+        61333,
+        129,
+        62294
+      ],
+      "branch_seed": [
+        4328,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232",
+        "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 0,
+      "policy_salt": 77892
+    },
+    {
+      "id": "4d4ca6-2-v11-seat0-seed64103",
+      "group": "4d4ca6-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 0,
+      "seed_index": 1,
+      "seed": [
+        2708,
+        64103,
+        129,
+        65064
+      ],
+      "branch_seed": [
+        4328,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232",
+        "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 0,
+      "policy_salt": 78163
+    },
+    {
+      "id": "4d4ca6-2-v11-seat1-seed61333",
+      "group": "4d4ca6-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 0,
+      "seed": [
+        2708,
+        61333,
+        130,
+        62294
+      ],
+      "branch_seed": [
+        4328,
+        64572,
+        32,
+        53054
+      ],
+      "team_hashes": [
+        "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2",
+        "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232"
+      ],
+      "preview": [
+        "team 1234",
+        "team 1234"
+      ],
+      "branch_turn": 1,
+      "focus": 1,
+      "policy_salt": 77892
+    },
+    {
+      "id": "4d4ca6-2-v11-seat1-seed64103",
+      "group": "4d4ca6-2",
+      "variants": [
+        1,
+        1
+      ],
+      "order": 1,
+      "seed_index": 1,
+      "seed": [
+        2708,
+        64103,
+        130,
+        65064
+      ],
+      "branch_seed": [
+        4328,
+        1806,
+        32,
+        61364
+      ],
+      "team_hashes": [
+        "4106d445b6d795d978ed963721f4d8b5005430468a00a620d2f76c1c49a1f0c2",
+        "ab35935d0201ea35680f8190f450cd7362353a0d4e19bbf86d1a4bb3c4188232"
+      ],
+      "preview": [
+        "team 3456",
+        "team 3456"
+      ],
+      "branch_turn": 2,
+      "focus": 1,
+      "policy_salt": 78163
+    }
+  ],
+  "phase_limit": 220,
+  "submission_cap": 480,
+  "mechanics_seconds": 120,
+  "paired_fork_rule": "first clean ordinary root with turn>=branch_turn; same independent roll_seed two candidate raw alternatives; opposite fixed; baseline policy command and first different raw offer; unavailable root discards entire paired block, never relabel; no partial terminal labels; all actual commands, update retries, rejections recorded; no policy authority or hidden mask",
+  "directed_imprison": {
+    "group": "4d5c33-2",
+    "variants": [
+      0,
+      0
+    ],
+    "both_orders": true,
+    "seed": [
+      81,
+      243,
+      729,
+      5129
+    ],
+    "preview": [
+      "team 2314",
+      "team 4312"
+    ],
+    "unrevealed_opening": [
+      [
+        "move 4, move 4",
+        "move 1, move 3"
+      ]
+    ],
+    "revealed_opening": [
+      [
+        "move 3, move 4",
+        "move 2, move 3"
+      ],
+      [
+        "move 4, move 4",
+        "move 1, move 3"
+      ]
+    ],
+    "attempt": [
+      "move 4, move 4",
+      "move 3, move 3"
+    ],
+    "replacement": "move 4, move 1",
+    "note": "Whimsicott Tailwind/Heatran Protect; Farigiraf Imprison+Regieleki Protect. Root proposed choice discarded under cap; legitimate same own restrictive update may retry in ordinary full-game trajectory. Both seats, revealed and unrevealed sealed Protect."
+  },
+  "files": {
+    "adapter.py": "fced3bfcf9bc2b7786ee8dbd892eadc2a15737071ce43747ba5d39b7e660ec51",
+    "menu.py": "0df723ddca79cb0edb636b887eb8b45070621253b4256b9bf4aa9febaf8cf0fd",
+    "public_view.py": "06b01a089f15ff742101f08b4521fe3404321ad78641fe835faede13ae0c9caf",
+    "retry.py": "69250d569f2d2a92f5b6baf858028b2c38d464751665f89ab5b98f260a6d1335",
+    "policy.py": "110b7c7dea4f97b1892bec42a0600a29bc9bd5040700f95c3cda4b95a510b24b",
+    "native_retry_worker.cjs": "fb592a7d6ff8f4362f1056ba377a6ab2eefa4dcb4bbc02d623734e67a5303e76",
+    "roster_qualification/qualification_worker.cjs": "ad7271d88ff17280e2fdfa83b89c57e966fd23641a1c76ba84feab90d5f4d86b",
+    "roster_qualification/qualify.py": "8e120b602de2c35cf1d7ca1417cca25a2151981e4b9cf355dfc606abffe80922",
+    "roster_qualification/freeze.py": "7348a58f8d81be073ba1200b46c36dfa174deceb557f3763d601b5fbb96d5642"
+  }
+}

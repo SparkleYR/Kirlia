@@ -98,3 +98,12 @@ research/preview_breadth/*.json text eol=lf
 research/preview_breadth/*.md text eol=lf
 research/preview_breadth/*.sha256 text eol=lf
 research/preview_breadth/*.json.gz -text
+
+# Byte-addressed offline terminal-DAG and expanded Rust qualification artifacts.
+research/preview_terminal_dag/*.cjs text eol=lf
+research/preview_terminal_dag/*.json text eol=lf
+research/preview_terminal_dag/*.sha256 text eol=lf
+research/preview_terminal_dag/*.json.gz -text
+research/simulator_throughput/teacher_adapter/roster_qualification/*.json text eol=lf
+research/simulator_throughput/teacher_adapter/roster_qualification/*.json.gz -text
+research/comparative_architecture/*.json text eol=lf
