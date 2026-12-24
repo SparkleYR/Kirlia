@@ -1,0 +1,347 @@
+{
+  "version": "kirlia-offline-match-1",
+  "revision": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "format": "gen9championsvgc2026regmd",
+  "seed": 23,
+  "opponent": "rain-1",
+  "opponent_hash": "bd86c26195d2944258e7b9d6cdbe14150245601a795a5e680c70a2b3fcc63e86",
+  "team": [
+    {
+      "name": "Salamence",
+      "species": "Salamence",
+      "item": "Salamencite",
+      "ability": "Intimidate",
+      "gender": "",
+      "nature": "Timid",
+      "evs": {
+        "hp": 2,
+        "atk": 0,
+        "def": 0,
+        "spa": 32,
+        "spd": 0,
+        "spe": 32
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "level": 50,
+      "moves": [
+        "Draco Meteor",
+        "Hyper Voice",
+        "Tailwind",
+        "Protect"
+      ]
+    },
+    {
+      "name": "Incineroar",
+      "species": "Incineroar",
+      "item": "Sitrus Berry",
+      "ability": "Intimidate",
+      "gender": "",
+      "nature": "Careful",
+      "evs": {
+        "hp": 32,
+        "atk": 0,
+        "def": 14,
+        "spa": 0,
+        "spd": 20,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "level": 50,
+      "moves": [
+        "Fake Out",
+        "Flare Blitz",
+        "Darkest Lariat",
+        "Parting Shot"
+      ]
+    },
+    {
+      "name": "Rillaboom",
+      "species": "Rillaboom",
+      "item": "Assault Vest",
+      "ability": "Grassy Surge",
+      "gender": "",
+      "nature": "Adamant",
+      "evs": {
+        "hp": 29,
+        "atk": 32,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 5
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "level": 50,
+      "moves": [
+        "Fake Out",
+        "Grassy Glide",
+        "Wood Hammer",
+        "High Horsepower"
+      ]
+    },
+    {
+      "name": "Heatran",
+      "species": "Heatran",
+      "item": "Shuca Berry",
+      "ability": "Flash Fire",
+      "gender": "",
+      "nature": "Modest",
+      "evs": {
+        "hp": 21,
+        "atk": 0,
+        "def": 0,
+        "spa": 32,
+        "spd": 0,
+        "spe": 13
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "level": 50,
+      "moves": [
+        "Heat Wave",
+        "Earth Power",
+        "Flash Cannon",
+        "Protect"
+      ]
+    },
+    {
+      "name": "Primarina",
+      "species": "Primarina",
+      "item": "Leftovers",
+      "ability": "Liquid Voice",
+      "gender": "",
+      "nature": "Modest",
+      "evs": {
+        "hp": 32,
+        "atk": 0,
+        "def": 14,
+        "spa": 20,
+        "spd": 0,
+        "spe": 0
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "level": 50,
+      "moves": [
+        "Hyper Voice",
+        "Moonblast",
+        "Haze",
+        "Protect"
+      ]
+    },
+    {
+      "name": "Sneasler",
+      "species": "Sneasler",
+      "item": "White Herb",
+      "ability": "Unburden",
+      "gender": "",
+      "nature": "Jolly",
+      "evs": {
+        "hp": 2,
+        "atk": 32,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 32
+      },
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "level": 50,
+      "moves": [
+        "Close Combat",
+        "Dire Claw",
+        "Fake Out",
+        "Protect"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": [
+        "teampreview",
+        "teampreview"
+      ],
+      "commands": [
+        "team 1345",
+        "team 4523"
+      ]
+    },
+    {
+      "phase": [
+        "move",
+        "move"
+      ],
+      "commands": [
+        "move 1 1 mega, move 4 1",
+        "move 4 1 mega, move 3 2"
+      ]
+    },
+    {
+      "phase": [
+        "",
+        "switch"
+      ],
+      "commands": [
+        null,
+        "switch 4, pass"
+      ]
+    },
+    {
+      "phase": [
+        "move",
+        "move"
+      ],
+      "commands": [
+        "move 1 1, move 4 1",
+        "move 1 1, move 3 2"
+      ]
+    },
+    {
+      "phase": [
+        "switch",
+        ""
+      ],
+      "commands": [
+        "switch 3, pass",
+        null
+      ]
+    },
+    {
+      "phase": [
+        "move",
+        "move"
+      ],
+      "commands": [
+        "move 1, move 4 1",
+        "move 2 1, move 1 1"
+      ]
+    },
+    {
+      "phase": [
+        "move",
+        "move"
+      ],
+      "commands": [
+        "move 1, move 4 1",
+        "move 1, move 1 1"
+      ]
+    },
+    {
+      "phase": [
+        "switch",
+        "switch"
+      ],
+      "commands": [
+        "switch 4, pass",
+        "switch 3, pass"
+      ]
+    },
+    {
+      "phase": [
+        "move",
+        "move"
+      ],
+      "commands": [
+        "move 2 1, move 3 1",
+        "move 4 1, move 3 1"
+      ]
+    }
+  ],
+  "report": {
+    "status": "complete",
+    "outcome": "loss",
+    "turns": 5,
+    "requests": 9,
+    "replacements": 3,
+    "opening": {
+      "trainer": [
+        "Salamence",
+        "Rillaboom"
+      ],
+      "kirlia": [
+        "Raichu",
+        "Toxicroak"
+      ]
+    },
+    "fainted": {
+      "trainer": 4,
+      "kirlia": 3
+    },
+    "faint_events": [
+      {
+        "turn": 1,
+        "side": "kirlia",
+        "display": "Raichu"
+      },
+      {
+        "turn": 2,
+        "side": "trainer",
+        "display": "Salamence"
+      },
+      {
+        "turn": 4,
+        "side": "trainer",
+        "display": "Heatran"
+      },
+      {
+        "turn": 4,
+        "side": "kirlia",
+        "display": "Archaludon"
+      },
+      {
+        "turn": 5,
+        "side": "trainer",
+        "display": "Primarina"
+      },
+      {
+        "turn": 5,
+        "side": "kirlia",
+        "display": "Basculegion"
+      },
+      {
+        "turn": 5,
+        "side": "trainer",
+        "display": "Rillaboom"
+      }
+    ],
+    "transcript_sha256": "264cd196bb5db767a0d019588a31456ad741e5ada39ad3d245b7253cdd5f0606"
+  }
+}
