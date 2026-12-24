@@ -32,7 +32,7 @@ def metadata(m,seasonRaw,regRaw,rankRaw,dailyRaw,checked):
     # All source scopes verified; only metadata retained from the one species response.
     if not notice_matches(seasonRaw,regRaw) or DIGEST(seasonRaw)!=m['seasonWindow']['sha256'] or DIGEST(regRaw)!=m['regulationWindow']['sha256']:
         raise ValueError('Official notice changed; review before treating data as current')
-    rank=json.loads(rankRaw);q=json.loads(dailyRaw)
+    rank=json.loads(rankRaw.decode('utf-8'));q=json.loads(dailyRaw.decode('utf-8'))
     if rank.get('season')!='M9' or rank.get('format')!='Doubles' or rank.get('count')!=1 or len(rank.get('rankings',[]))!=1:
         raise ValueError('Wrong provider rank slice')
     if q.get('season')!='M9' or q.get('format')!='Doubles' or q.get('showdownId')!='garchomp' or q.get('requestedDays')!=1 or len(q.get('daily',[]))!=1:
@@ -49,13 +49,13 @@ def metadata(m,seasonRaw,regRaw,rankRaw,dailyRaw,checked):
       'conclusion':'Use the offline guard to compare dates; never assume all species updated from this one probe.'}
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--prepare-metadata',action='store_true',required=True);p.add_argument('--output',type=pathlib.Path,required=True);args=p.parse_args()
-    m=json.loads((HERE/'manifest.json').read_text());before=dt.datetime.now(UTC)
+    m=json.loads((HERE/'manifest.json').read_text(encoding='utf-8'));before=dt.datetime.now(UTC)
     w=window(m,'seasonWindow');rw=window(m,'regulationWindow')
     if not w[0]<=before<w[1] or not rw[0]<=before<rw[1]:raise ValueError('Frozen official season/regulation not currently verified; manually research the new notice. No network attempted.')
     s=get_notice(m['seasonWindow']['notice']);r=get_notice(m['regulationWindow']['notice'])
     if not notice_matches(s,r) or DIGEST(s)!=m['seasonWindow']['sha256'] or DIGEST(r)!=m['regulationWindow']['sha256']:
         raise ValueError('Official notice changed; stop before provider fetch')
     rank=get_provider(RANK,10000);daily=get_provider(DAILY,50000)
-    x=metadata(m,s,r,rank,daily,dt.datetime.now(UTC));args.output.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
+    x=metadata(m,s,r,rank,daily,dt.datetime.now(UTC));args.output.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     print('Metadata only saved; frozen corpus unchanged. Latest probe date:',x['dailyProbe']['latestDate'])
 if __name__=='__main__':main()
