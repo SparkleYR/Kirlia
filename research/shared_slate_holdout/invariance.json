@@ -1,0 +1,16 @@
+{
+  "native_hidden_or_rng_twins": 6,
+  "untouched_authoritative_native": 2,
+  "samples": [
+    {
+      "seat": 0,
+      "checks": 3,
+      "public_hash": "2c7ba0100f5e4ca9a132bde9c412dd799febeeb73f37284c02eb0ea5ea27bdca"
+    },
+    {
+      "seat": 1,
+      "checks": 3,
+      "public_hash": "f69f219e52e3094340785e41e78ac891bb306b68df1e696c27da1d3496fe0dcf"
+    }
+  ]
+}

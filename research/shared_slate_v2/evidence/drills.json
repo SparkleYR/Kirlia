@@ -1,0 +1,228 @@
+{
+  "schema": "offline-md-verified-drills-1",
+  "deck": "Untouched synthetic diagnostic boards",
+  "warning": "Retrospective synthetic counterfactuals only. Two plausible hidden worlds and fixed reply/continuation policies do not prove a universal best move. The other proposed actions have no independent confirmation here. Ties score half a point.",
+  "cards": [
+    {
+      "id": "63-1-6",
+      "turn": 4,
+      "source": "synthetic diagnostic roster; not used to fit or calibrate",
+      "own_active": [
+        "A: Pelipper 137/137",
+        "B: Basculegion 197/197"
+      ],
+      "own_bench": [
+        "Swampert-Mega 0/177",
+        "Armarouge 162/162"
+      ],
+      "foe_active": [
+        "A: Kingambit 100/100",
+        "B: Swampert-Mega 5/100"
+      ],
+      "own_resources": [
+        {
+          "name": "Pelipper",
+          "active": true,
+          "hp": "137/137",
+          "ability": "drizzle",
+          "item": "sitrusberry",
+          "boosts": [
+            "atk -1"
+          ],
+          "moves": [
+            "hurricane (10/12)",
+            "tailwind (15/16)",
+            "weatherball (12/12)",
+            "wideguard (12/12)"
+          ]
+        },
+        {
+          "name": "Basculegion",
+          "active": true,
+          "hp": "197/197",
+          "ability": "swiftswim",
+          "item": "choiceband",
+          "boosts": [],
+          "moves": [
+            "aquajet (20/20)",
+            "flipturn (20/20)",
+            "lastrespects (12/12)",
+            "wavecrash (12/12)"
+          ]
+        },
+        {
+          "name": "Swampert-Mega",
+          "active": false,
+          "hp": "0/177",
+          "ability": "swiftswim",
+          "item": "swampertite",
+          "boosts": [],
+          "moves": [
+            "highhorsepower (12/12)",
+            "icepunch (16/16)",
+            "protect (8/8)",
+            "wavecrash (9/12)"
+          ]
+        },
+        {
+          "name": "Armarouge",
+          "active": false,
+          "hp": "162/162",
+          "ability": "weakarmor",
+          "item": "weaknesspolicy",
+          "boosts": [],
+          "moves": [
+            "armorcannon (8/8)",
+            "aurasphere (20/20)",
+            "endure (12/12)",
+            "expandingforce (12/12)"
+          ]
+        }
+      ],
+      "observed_foes": [
+        {
+          "name": "Kingambit",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": []
+        },
+        {
+          "name": "Swampert-Mega",
+          "ability": "swiftswim",
+          "item": "swampertite",
+          "moves": [
+            "highhorsepower"
+          ],
+          "boosts": []
+        }
+      ],
+      "observed_side_effects": [
+        "own: tailwind",
+        "opponent: tailwind"
+      ],
+      "public_foe_six": [
+        "Dragonite",
+        "Incineroar",
+        "Gliscor",
+        "Arcanine",
+        "Kingambit",
+        "Swampert"
+      ],
+      "field": [
+        "weather: raindance"
+      ],
+      "options": [
+        {
+          "id": "5016afc9cdb1",
+          "text": "Pelipper: Weather Ball → foe B: Swampert-Mega  /  Basculegion: Wave Crash → foe A: Kingambit"
+        },
+        {
+          "id": "5bdfa6a08970",
+          "text": "Pelipper: Tailwind  /  Basculegion: Wave Crash → foe A: Kingambit"
+        },
+        {
+          "id": "8bf3db7f7966",
+          "text": "Pelipper: Weather Ball → foe B: Swampert-Mega  /  Basculegion: Aqua Jet → foe B: Swampert-Mega"
+        },
+        {
+          "id": "92ca5cec24ef",
+          "text": "Pelipper → switch to Armarouge  /  Basculegion: Aqua Jet → foe B: Swampert-Mega"
+        },
+        {
+          "id": "d12dd321e839",
+          "text": "Pelipper: Weather Ball → foe A: Kingambit  /  Basculegion: Aqua Jet → foe B: Swampert-Mega"
+        },
+        {
+          "id": "fc9e9308eff9",
+          "text": "Pelipper: Hurricane → foe A: Kingambit  /  Basculegion: Aqua Jet → foe B: Swampert-Mega"
+        }
+      ],
+      "incumbent": "8bf3db7f7966",
+      "confirmed": "5016afc9cdb1",
+      "training_evidence": [
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 4,
+          "robust_delta": 0.5125
+        },
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 6,
+          "robust_delta": 0.59375
+        }
+      ],
+      "independent": [
+        {
+          "paired_samples": 12,
+          "anchor_points": 7,
+          "preferred_points": 12,
+          "net_outcome_points": 5
+        },
+        {
+          "paired_samples": 12,
+          "anchor_points": 7,
+          "preferred_points": 11,
+          "net_outcome_points": 4
+        }
+      ],
+      "public_history": [
+        "|clearpoke",
+        "|start",
+        "|switch|p1a: Gliscor|Gliscor, L50, M|100/100",
+        "|switch|p1b: Arcanine|Arcanine, L50, M|100/100",
+        "|switch|p2a: Pelipper|Pelipper, L50, F|100/100",
+        "|switch|p2b: Swampert|Swampert, L50, M|100/100",
+        "|-ability|p1b: Arcanine|Intimidate|boost",
+        "|-unboost|p2a: Pelipper|atk|1",
+        "|-unboost|p2b: Swampert|atk|1",
+        "|-weather|RainDance|[from] ability: Drizzle|[of] p2a: Pelipper",
+        "|turn|1",
+        "|detailschange|p2b: Swampert|Swampert-Mega, L50, M",
+        "|-mega|p2b: Swampert|Swampert|Swampertite",
+        "|move|p2b: Swampert|Wave Crash|p1b: Arcanine",
+        "|-supereffective|p1b: Arcanine|1",
+        "|-damage|p1b: Arcanine|0 fnt",
+        "|faint|p1b: Arcanine",
+        "|-damage|p2b: Swampert|68/100|[from] Recoil",
+        "|move|p1a: Gliscor|Tailwind|p1a: Gliscor",
+        "|-sidestart|p1: A|move: Tailwind",
+        "|move|p2a: Pelipper|Tailwind|p2a: Pelipper",
+        "|-sidestart|p2: B|move: Tailwind",
+        "|-weather|RainDance|[upkeep]",
+        "|-status|p1a: Gliscor|tox|[from] item: Toxic Orb",
+        "|upkeep",
+        "|switch|p1b: Swampert|Swampert, L50, F|100/100",
+        "|turn|2",
+        "|detailschange|p1b: Swampert|Swampert-Mega, L50, F",
+        "|-mega|p1b: Swampert|Swampert|Swampertite",
+        "|move|p1a: Gliscor|Protect|p1a: Gliscor",
+        "|-singleturn|p1a: Gliscor|Protect",
+        "|move|p1b: Swampert|High Horsepower|p2b: Swampert",
+        "|-damage|p2b: Swampert|14/100",
+        "|move|p2b: Swampert|Wave Crash|p1a: Gliscor",
+        "|-activate|p1a: Gliscor|move: Protect",
+        "|move|p2a: Pelipper|Hurricane|p1b: Swampert",
+        "|-damage|p1b: Swampert|50/100g",
+        "|-weather|RainDance|[upkeep]",
+        "|upkeep",
+        "|turn|3",
+        "|move|p2b: Swampert|Wave Crash|p1a: Gliscor",
+        "|-supereffective|p1a: Gliscor|1",
+        "|-damage|p1a: Gliscor|0 fnt",
+        "|faint|p1a: Gliscor",
+        "|-damage|p2b: Swampert|0 fnt|[from] Recoil",
+        "|faint|p2b: Swampert",
+        "|move|p1b: Swampert|High Horsepower|p2a: Pelipper",
+        "|-immune|p2a: Pelipper",
+        "|move|p2a: Pelipper|Hurricane|p1b: Swampert",
+        "|-damage|p1b: Swampert|5/100",
+        "|-weather|RainDance|[upkeep]",
+        "|upkeep",
+        "|switch|p1a: Kingambit|Kingambit, L50, M|100/100",
+        "|switch|p2b: Basculegion|Basculegion, L50, M|100/100",
+        "|turn|4"
+      ]
+    }
+  ]
+}

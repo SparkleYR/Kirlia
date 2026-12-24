@@ -1,0 +1,2038 @@
+{
+  "schema": "shared-slate-tourney-seal-1",
+  "format": "gen9championsvgc2026regmd",
+  "teacher_manifest_sha256": "4cf4ae441120e03437e470658f0137b8d024ba25b52012d89be0d53ae6a929ca",
+  "teacher_fours": 1920,
+  "index_pages": [
+    {
+      "page": 1,
+      "url": "https://play.limitlesstcg.com/tournaments/completed?game=VGC&show=100&page=1",
+      "sha256": "cc2b2b4f40604c1941a52f446e1954aee9b7f59590bb039115e87a14c6551dd3",
+      "rows": 100
+    },
+    {
+      "page": 2,
+      "url": "https://play.limitlesstcg.com/tournaments/completed?game=VGC&show=100&page=2",
+      "sha256": "73d19857420506399d41bdc34011e95152b977a54d55bd95ddea49110b9d6a02",
+      "rows": 100
+    },
+    {
+      "page": 3,
+      "url": "https://play.limitlesstcg.com/tournaments/completed?game=VGC&show=100&page=3",
+      "sha256": "16a632426483f2ee6388ed117c56d2008abbe522a6b94b6dbb8691dd536a9a65",
+      "rows": 48
+    }
+  ],
+  "imputation": "Species, moves, ability, item and nature from each published registration; unknown stat investment imputed transparently (32/32/2); no assertion of original IV, gender or spread; simulator uses format defaults.",
+  "sources": [
+    {
+      "event": "6b020ccde0b5cca158bbacdc",
+      "title": "[$80] Donuts Grand Championship Qualifier #1",
+      "organizer": "Donut's Bakery",
+      "entrants": 152,
+      "index_players": 152,
+      "date": "2026-12-05T23:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b020ccde0b5cca158bbacdc/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b020ccde0b5cca158bbacdc/standings",
+      "source_sha256": "31600b2e3f4516758bacc937babf0f3cd9077e2e1bb7ab815a9cf72a437c9f2a",
+      "details_sha256": "a351795e5f9829640496ab638661b4454b5abafd6f0244e6e6e188aa8efecd59",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 1
+    },
+    {
+      "event": "6afff3f6e0b5cca158bb96d1",
+      "title": "Alpensee Tour (Reg M-D) #88",
+      "organizer": "Alpensee eSports e.V.",
+      "entrants": 128,
+      "index_players": 128,
+      "date": "2026-12-16T18:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6afff3f6e0b5cca158bb96d1/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6afff3f6e0b5cca158bb96d1/standings",
+      "source_sha256": "9712c63e9679df3ec30b46f1d769c33cacfd610abba406aedd1700cd5e9beb46",
+      "details_sha256": "cb5064746440df03105639dcc73bacd0cb93fca958afd1dbd44a79123e2270a5",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 1
+    },
+    {
+      "event": "6b0e28fee0b5cca158bc15e7",
+      "title": "Amyverse VGC Champions Arena #22 ❤️ Cash Prize!",
+      "organizer": "The Amyverse",
+      "entrants": 109,
+      "index_players": 109,
+      "date": "2026-12-07T19:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b0e28fee0b5cca158bc15e7/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b0e28fee0b5cca158bc15e7/standings",
+      "source_sha256": "19df18e87e6bec978c163d86b5be86c2249b6c8df4a5c30eb123d38bc4b3ec5e",
+      "details_sha256": "5ec7daa7e92ccd935f87095d1a058cde4cb831c6cb1008d768a48b824642eb32",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 0
+    },
+    {
+      "event": "6b1e01250b0fde77631dcba8",
+      "title": "⛩️Chadweezy95 VGC $15 | SHINY REGIS | TMEp45!⛩️",
+      "organizer": "Chadweezy95",
+      "entrants": 101,
+      "index_players": 101,
+      "date": "2026-12-13T20:30:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b1e01250b0fde77631dcba8/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b1e01250b0fde77631dcba8/standings",
+      "source_sha256": "878c2e6517a4be57b9ea122bad401e21eea9620446b497e469f05160d41fe174",
+      "details_sha256": "cf76d827a403ce1517b8939b84e4aa32aad3da59f4f66a541a5b6f8c74a5a768",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 0
+    },
+    {
+      "event": "6b240ad7d3a8bbad6366be01",
+      "title": "GLORY OF CHAMPIONS #4 - REGULATION M-D",
+      "organizer": "TenkiPK",
+      "entrants": 97,
+      "index_players": 97,
+      "date": "2026-12-23T17:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b240ad7d3a8bbad6366be01/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b240ad7d3a8bbad6366be01/standings",
+      "source_sha256": "d47250e68c729b483b561acd48413e4b61add628e6ea3c9bf25f6376aba88926",
+      "details_sha256": "500dac27f2197f86ca10ff12734f524070ec0de5515132d1766b0decb860a400",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 2
+    },
+    {
+      "event": "6b17575f13afd1a674546770",
+      "title": "Off Meta Fight Club #14 ($50+ USD prize pool)",
+      "organizer": "DevinTLegend",
+      "entrants": 81,
+      "index_players": 81,
+      "date": "2026-12-10T01:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b17575f13afd1a674546770/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b17575f13afd1a674546770/standings",
+      "source_sha256": "3954e851f083d87b4e5ee7ab5c12ef8515b6128621f003bb09f894e03fb86cab",
+      "details_sha256": "ed3e7cd3b26cff66d896bc48c0b955820a60111490c14ee749a2a4e824dde5a4",
+      "explicit_md": true,
+      "special_restriction": true,
+      "top8": 0,
+      "complete": 0,
+      "eligible": 0
+    },
+    {
+      "event": "6b16c9a913afd1a674545fdf",
+      "title": "[Shiny Rillaboom to 1st] The Grim Challenge #15",
+      "organizer": "The Grim Team ",
+      "entrants": 76,
+      "index_players": 76,
+      "date": "2026-12-08T10:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b16c9a913afd1a674545fdf/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b16c9a913afd1a674545fdf/standings",
+      "source_sha256": "cee72deeede35f0d10f06c476481d05473adb2ded8a4eba8f80cfb128f244469",
+      "details_sha256": "91e4a0c9a724eafd2482d5582da3ef82e8020ceaf188dd20ebe4cc814a0e7818",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 1
+    },
+    {
+      "event": "6b0698daada8eea1c94d233d",
+      "title": "Sheep Cup#16[Reg M-D](TWD600 to 1st)",
+      "organizer": "Wow_yang",
+      "entrants": 74,
+      "index_players": 74,
+      "date": "2026-12-13T05:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b0698daada8eea1c94d233d/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b0698daada8eea1c94d233d/standings",
+      "source_sha256": "6465985119ba25b28db306b37cf8daf8e99a3d13818e9be9f3725802ac0771e7",
+      "details_sha256": "7564321aedb1956d8f759ab5e4c00260016f95a5dd7382dec9f729ebd334e965",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 1
+    },
+    {
+      "event": "6aeb39360c463890f304b1c9",
+      "title": "London Corviknights VGC Weekly Tour 25! (Reg M-D)",
+      "organizer": "London Corviknights VGC",
+      "entrants": 64,
+      "index_players": 64,
+      "date": "2026-12-10T18:30:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6aeb39360c463890f304b1c9/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6aeb39360c463890f304b1c9/standings",
+      "source_sha256": "72248aa20ec506f7746209f5fecfc14a912f8f1c5cb69c189c16c7bf233a8b54",
+      "details_sha256": "8f60ddd22d0df81c2f128f2c2e40f8e316e55ae5b398298efecf5b5b2e67540d",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 3
+    },
+    {
+      "event": "6b0cc4d0e0b5cca158bc0701",
+      "title": "ValkrixVGC Champions League #12 |Shiny Heatran|",
+      "organizer": "Valkrix/ Pokemon Champions VGC",
+      "entrants": 63,
+      "index_players": 63,
+      "date": "2026-12-06T13:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b0cc4d0e0b5cca158bc0701/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b0cc4d0e0b5cca158bc0701/standings",
+      "source_sha256": "702335e7d1a51772912302c4659ee6dfd58b8e50649fabe97cdb3a0fd948b3ac",
+      "details_sha256": "d888f7893725c0d245b58f68a5b93ead6e653fefe80f18766029f986005c5793",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 7,
+      "eligible": 0
+    },
+    {
+      "event": "6b0ae445ada8eea1c94d4ca6",
+      "title": "VGC Indigo League #9 (Prize: Shiny Heatran)",
+      "organizer": "Champions International ",
+      "entrants": 60,
+      "index_players": 60,
+      "date": "2026-12-04T13:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b0ae445ada8eea1c94d4ca6/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b0ae445ada8eea1c94d4ca6/standings",
+      "source_sha256": "d2dd7331ad6342119775eb7ece1b8671c1ad0910768f7949a33eadb48b31fb15",
+      "details_sha256": "bad1a9480acb2a7aaf1c52f9bd653fb59107ad7021592744e0a28f583f95cd66",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 2
+    },
+    {
+      "event": "6b0d71a9ada8eea1c94d5fa8",
+      "title": "Sunday Showdown #8",
+      "organizer": "BoTS PTCG Pocket",
+      "entrants": 60,
+      "index_players": 60,
+      "date": "2026-12-06T13:30:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b0d71a9ada8eea1c94d5fa8/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b0d71a9ada8eea1c94d5fa8/standings",
+      "source_sha256": "478d2260e68ea5229328204ed0a2f7f316b238559807d9dd9102c5a2a6c7edf6",
+      "details_sha256": "583cbfe9a8fec0d93fd9be93c8bec3ea8d6b16f9d3618d194b44d7e5aadda385",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 0
+    },
+    {
+      "event": "6b0cca30ada8eea1c94d5c1d",
+      "title": "VGC Trainer School; champions M/D #1",
+      "organizer": "VGC Trainers School",
+      "entrants": 57,
+      "index_players": 57,
+      "date": "2026-12-06T16:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b0cca30ada8eea1c94d5c1d/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b0cca30ada8eea1c94d5c1d/standings",
+      "source_sha256": "5cd72d9d9f3b52857a8c0d003cb7548228ef948acee198fad9920307e28d0ab8",
+      "details_sha256": "c9731794153e65398f47280ccba0214aaa99c36ecee2ed9166abb64265deabe2",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 2
+    },
+    {
+      "event": "6b171d6613afd1a6745463e2",
+      "title": "Wolfey Patreon Tournament - Pokémon Champions #6",
+      "organizer": "Wolfey Sub Server",
+      "entrants": 56,
+      "index_players": 56,
+      "date": "2026-12-12T15:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/standings",
+      "source_sha256": "49594be155c8b78d6654dbcb24db43549df33f0ad9efb8a3d83156c3474733c9",
+      "details_sha256": "9e4c2cae60748c302ad81275698ca0410489a2244e56b7ecdeb25178d66ab6ad",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 2
+    },
+    {
+      "event": "6b17385210f9412be58b825a",
+      "title": "HeroicTitan’s VGC Battle Arena",
+      "organizer": "The PokeKitchen Battle Series",
+      "entrants": 54,
+      "index_players": 54,
+      "date": "2026-12-09T01:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b17385210f9412be58b825a/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b17385210f9412be58b825a/standings",
+      "source_sha256": "3427ed9d58842c6cc8d14838f7ece4efa8c484d4f0c333325136f72a4f84bbf6",
+      "details_sha256": "56751f989e8f42663fc0e6dd2babf9cb843be74777c61f0f1b43024efd882ffb",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 2
+    },
+    {
+      "event": "6ac16df185920e4d25363417",
+      "title": "RookideeVGC Qualifier| Prize Shiny Dondozo",
+      "organizer": "RookideeVGC",
+      "entrants": 53,
+      "index_players": 53,
+      "date": "2026-12-07T22:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6ac16df185920e4d25363417/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6ac16df185920e4d25363417/standings",
+      "source_sha256": "9793a1d5b8d6b810235e20ac26ef5c3957e58bd7b5bb2558d472c2313f46eb31",
+      "details_sha256": "d3997db6176c3abd6788b78133bb750030a757cc427cf3a19e0f1e680d574c8e",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 2
+    },
+    {
+      "event": "6b0ce453ada8eea1c94d5d7f",
+      "title": "Mons at Noon - #1 - $10 Prize!",
+      "organizer": "Cards At Night",
+      "entrants": 51,
+      "index_players": 51,
+      "date": "2026-12-03T18:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/standings",
+      "source_sha256": "9be91e6ce35230cf35019eb2b05fe19a76dbb4a05c6ce085239d6dcf025114c4",
+      "details_sha256": "1bac6e56dda416bdb9f9fbaf0c6524d0a4b183c449976c93618b1e43a13f01d1",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 1
+    },
+    {
+      "event": "6b175cf213afd1a6745467a2",
+      "title": "Texas Throwdown #4 [NTX + STX USPA Tryout]",
+      "organizer": "SyncTours",
+      "entrants": 47,
+      "index_players": 47,
+      "date": "2026-12-12T01:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b175cf213afd1a6745467a2/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b175cf213afd1a6745467a2/standings",
+      "source_sha256": "2547e1bc3c8ca730de285f1c3a0a313eaa05748f95aaed22f150c769a49a0455",
+      "details_sha256": "2931240b6841b24db7f1d75cd495fabeb6e1d31cdddf37cf2ac48cde96a28fbd",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 3
+    },
+    {
+      "event": "6b15a32dc7486bd27a15f315",
+      "title": "The Drywalls Series #29",
+      "organizer": "The Drywalls Series",
+      "entrants": 45,
+      "index_players": 45,
+      "date": "2026-12-07T23:30:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b15a32dc7486bd27a15f315/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b15a32dc7486bd27a15f315/standings",
+      "source_sha256": "3554cd344eefd4063cd152136ce7aea37a5819219dc41938551ea6da3f18ebac",
+      "details_sha256": "29e67093a45d6d5010b45a348834deffa531d72f87dcda07411582b26ad69e16",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 1
+    },
+    {
+      "event": "6afff40aada8eea1c94ce8cc",
+      "title": "Alpensee Tour (Reg M-D) #89",
+      "organizer": "Alpensee eSports e.V.",
+      "entrants": 118,
+      "index_players": 118,
+      "date": "2026-12-23T18:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/standings",
+      "source_sha256": "352b8e6665722d7451132384dca2f574b39156aeee9fbeca9f5e7c6a4bf255f1",
+      "details_sha256": "9da9e4d6448a9cb46c296aee9124b09e87e96a70b0cfe6c3293fa0b225d7b88e",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 4
+    },
+    {
+      "event": "6b232b570b0fde77631dfa92",
+      "title": "⛩️Chadweezy95 M-D $20 | SHINY REGIS | TM Ep46!⛩️",
+      "organizer": "Chadweezy95",
+      "entrants": 69,
+      "index_players": 69,
+      "date": "2026-12-18T20:30:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b232b570b0fde77631dfa92/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b232b570b0fde77631dfa92/standings",
+      "source_sha256": "83c0f80bdac697af90a557f3e36bb19fbc48dce6d8ab73c0973a664cc7e24c89",
+      "details_sha256": "94f9642525de790771107fc251657732c96d2dfcff416e44ab410b7f6e435a06",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 2
+    },
+    {
+      "event": "6b0ccc55ada8eea1c94d5c33",
+      "title": "Off Meta Fight Club #13 (No restrictions) M-D",
+      "organizer": "DevinTLegend",
+      "entrants": 59,
+      "index_players": 59,
+      "date": "2026-12-03T01:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b0ccc55ada8eea1c94d5c33/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b0ccc55ada8eea1c94d5c33/standings",
+      "source_sha256": "e505a64854d4d18b94dfdd707ceef763281f284283caa0113417d5f406955dd8",
+      "details_sha256": "bd31b19d4831c44361c83e271d3aadae3f7e03a4c7290e8a1e97136284020c3d",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 1
+    },
+    {
+      "event": "6b12ebf6ada8eea1c94d8f5e",
+      "title": "Regidrago Rampage - Themed Cup #1",
+      "organizer": "BoTS PTCG Pocket",
+      "entrants": 51,
+      "index_players": 51,
+      "date": "2026-12-14T09:30:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b12ebf6ada8eea1c94d8f5e/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b12ebf6ada8eea1c94d8f5e/standings",
+      "source_sha256": "666634624a258d708ee1eafbcb587cd450ebf8f289ebbdcfbbe57ade586ab2c1",
+      "details_sha256": "350f223bc1191e146c2a494e87b60586bec47cbc5feb272c3a845af9685fb7b6",
+      "explicit_md": true,
+      "special_restriction": true,
+      "top8": 0,
+      "complete": 0,
+      "eligible": 0
+    },
+    {
+      "event": "6b16324a10f9412be58b7a34",
+      "title": "ValkrixVGC Champions League #13 |Shiny Latios|",
+      "organizer": "Valkrix/ Pokemon Champions VGC",
+      "entrants": 50,
+      "index_players": 50,
+      "date": "2026-12-13T13:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b16324a10f9412be58b7a34/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b16324a10f9412be58b7a34/standings",
+      "source_sha256": "970dce49c3b17df883665941589998c5abbed63aaecbf87f04be96f48d401fdc",
+      "details_sha256": "5850f8106f7fcc63f5bf1d819e0e006b23f84ccc98afc934b8c657ec2e80a071",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 2
+    },
+    {
+      "event": "6b0ed74bada8eea1c94d6d9d",
+      "title": "[MD Shiny Tatsu to 1st] The Grim Challenge #14",
+      "organizer": "The Grim Team ",
+      "entrants": 45,
+      "index_players": 45,
+      "date": "2026-12-05T09:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b0ed74bada8eea1c94d6d9d/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b0ed74bada8eea1c94d6d9d/standings",
+      "source_sha256": "88b9d99644ac19b8adb616b47ba556aabcce80fa66612994aac0f36126e77e22",
+      "details_sha256": "080f1b56f6ecca711b2d186631ad80210c53a2cd126a1bbe1e4131913b32aee7",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 2
+    },
+    {
+      "event": "6ad8f1978a8383117e3f0c28",
+      "title": "Alpensee Tour (Reg M-D) #86",
+      "organizer": "Alpensee eSports e.V.",
+      "entrants": 116,
+      "index_players": 116,
+      "date": "2026-12-02T18:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/standings",
+      "source_sha256": "c79c741df528603e5588186eacb077ada552f5757680d5acee61819272466242",
+      "details_sha256": "93017e0e2977ab2d9f20469a23a7e3c525d93245195bfca832c36d640dc26051",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 2
+    },
+    {
+      "event": "6b1f44990b0fde77631dd8a9",
+      "title": "Off Meta Fight Club #15 (NEW RULES!)",
+      "organizer": "DevinTLegend",
+      "entrants": 52,
+      "index_players": 52,
+      "date": "2026-12-17T01:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6b1f44990b0fde77631dd8a9/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6b1f44990b0fde77631dd8a9/standings",
+      "source_sha256": "4c5629e4dce127d200b74f9e60e07c8a1c47fb883ef459a98cefb09a7b39544c",
+      "details_sha256": "d8ce2e9c141f029bbf81357d5c6cb80dbcc81edc2e3439c878ad846a2bcaa925",
+      "explicit_md": false,
+      "special_restriction": true,
+      "top8": 0,
+      "complete": 0,
+      "eligible": 0
+    },
+    {
+      "event": "6afff366ada8eea1c94ce8ca",
+      "title": "Alpensee Tour (Reg M-D) #87",
+      "organizer": "Alpensee eSports e.V.",
+      "entrants": 106,
+      "index_players": 106,
+      "date": "2026-12-09T18:00:00.000Z",
+      "details": "https://play.limitlesstcg.com/tournament/6afff366ada8eea1c94ce8ca/details",
+      "standings": "https://play.limitlesstcg.com/tournament/6afff366ada8eea1c94ce8ca/standings",
+      "source_sha256": "a224a382ac0199ccd5e1e3c42934b640a76100dd7631bdd85af4e3bd901a80f5",
+      "details_sha256": "186749d343c22e9afd01c92b832d6652b1c4c001fca46cd38061c4c347c1124b",
+      "explicit_md": true,
+      "special_restriction": false,
+      "top8": 8,
+      "complete": 8,
+      "eligible": 0
+    }
+  ],
+  "rosters": [
+    {
+      "id": "event-01",
+      "event": "6b020ccde0b5cca158bbacdc",
+      "title": "[$80] Donuts Grand Championship Qualifier #1",
+      "organizer": "Donut's Bakery",
+      "entrants": 152,
+      "place": 6,
+      "source": "https://play.limitlesstcg.com/tournament/6b020ccde0b5cca158bbacdc/player/mariosr/teamlist",
+      "tags": [
+        "trickroom"
+      ],
+      "family": "aerodactyl/farigiraf/floette/heatran/latios/rillaboom",
+      "brings": [
+        "5123",
+        "4256"
+      ],
+      "team": [
+        {
+          "species": "Latios",
+          "item": "Choice Scarf",
+          "ability": "Levitate",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Luster Purge",
+            "Trick",
+            "Aura Sphere"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Heatran",
+          "item": "Life Orb",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Earth Power",
+            "Flash Cannon",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Protect",
+            "Grassy Glide",
+            "Wood Hammer"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Floette-Eternal",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "moves": [
+            "Moonblast",
+            "Dazzling Gleam",
+            "Light of Ruin",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Calm",
+          "moves": [
+            "Psychic",
+            "Helping Hand",
+            "Trick Room",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spd": 32,
+            "hp": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Aerodactyl",
+          "item": "Focus Sash",
+          "ability": "Unnerve",
+          "nature": "Jolly",
+          "moves": [
+            "Protect",
+            "Dual Wingbeat",
+            "Rock Slide",
+            "Tailwind"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "atk": 32,
+            "hp": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-02",
+      "event": "6afff3f6e0b5cca158bb96d1",
+      "title": "Alpensee Tour (Reg M-D) #88",
+      "organizer": "Alpensee eSports e.V.",
+      "entrants": 128,
+      "place": 6,
+      "source": "https://play.limitlesstcg.com/tournament/6afff3f6e0b5cca158bb96d1/player/deluludondozo/teamlist",
+      "tags": [
+        "trickroom",
+        "priority"
+      ],
+      "family": "charizard/farigiraf/flamigo/kingambit/raichu/rillaboom",
+      "brings": [
+        "5123",
+        "4256"
+      ],
+      "team": [
+        {
+          "species": "Raichu",
+          "item": "Raichunite Y",
+          "ability": "Lightning Rod",
+          "nature": "Timid",
+          "moves": [
+            "Zap Cannon",
+            "Focus Blast",
+            "Substitute",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Flamigo",
+          "item": "Focus Sash",
+          "ability": "Scrappy",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dual Wingbeat",
+            "Wide Guard",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "item": "Life Orb",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "moves": [
+            "Assurance",
+            "Sucker Punch",
+            "Iron Head",
+            "Low Kick"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Charizard",
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "nature": "Modest",
+          "moves": [
+            "Weather Ball",
+            "Heat Wave",
+            "Ancient Power",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Calm",
+          "moves": [
+            "Psychic",
+            "Trick Room",
+            "Helping Hand",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spd": 32,
+            "hp": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Wood Hammer",
+            "Grassy Glide",
+            "U-turn"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-03",
+      "event": "6b240ad7d3a8bbad6366be01",
+      "title": "GLORY OF CHAMPIONS #4 - REGULATION M-D",
+      "organizer": "TenkiPK",
+      "entrants": 97,
+      "place": 2,
+      "source": "https://play.limitlesstcg.com/tournament/6b240ad7d3a8bbad6366be01/player/darthglacies/teamlist",
+      "tags": [
+        "snow"
+      ],
+      "family": "armarouge/froslass/glimmora/kingambit/staraptor/whimsicott",
+      "brings": [
+        "1234",
+        "5316"
+      ],
+      "team": [
+        {
+          "species": "Froslass",
+          "item": "Froslassite",
+          "ability": "Cursed Body",
+          "nature": "Timid",
+          "moves": [
+            "Blizzard",
+            "Shadow Ball",
+            "Aurora Veil",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Whimsicott",
+          "item": "Fairy Feather",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "moves": [
+            "Moonblast",
+            "Tailwind",
+            "Encore",
+            "Charm"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Glimmora",
+          "item": "Focus Sash",
+          "ability": "Toxic Debris",
+          "nature": "Modest",
+          "moves": [
+            "Power Gem",
+            "Earth Power",
+            "Sludge Bomb",
+            "Spiky Shield"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Armarouge",
+          "item": "Sitrus Berry",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "moves": [
+            "Psyshock",
+            "Armor Cannon",
+            "Wide Guard",
+            "Trick Room"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "item": "Life Orb",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Sucker Punch",
+            "Iron Head",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Staraptor",
+          "item": "Staraptite",
+          "ability": "Intimidate",
+          "nature": "Jolly",
+          "moves": [
+            "Brave Bird",
+            "Close Combat",
+            "Roost",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "atk": 32,
+            "hp": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-04",
+      "event": "6b16c9a913afd1a674545fdf",
+      "title": "[Shiny Rillaboom to 1st] The Grim Challenge #15",
+      "organizer": "The Grim Team ",
+      "entrants": 76,
+      "place": 8,
+      "source": "https://play.limitlesstcg.com/tournament/6b16c9a913afd1a674545fdf/player/quanxi/teamlist",
+      "tags": [
+        "sand",
+        "priority",
+        "setup"
+      ],
+      "family": "annihilape/excadrill/kingambit/latios/rillaboom/tyranitar",
+      "brings": [
+        "2314",
+        "5126"
+      ],
+      "team": [
+        {
+          "species": "Latios",
+          "item": "Latiosite",
+          "ability": "Levitate",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Luster Purge",
+            "Aura Sphere",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Tyranitar",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "nature": "Adamant",
+          "moves": [
+            "Knock Off",
+            "Rock Slide",
+            "Dragon Dance",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Excadrill",
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "nature": "Adamant",
+          "moves": [
+            "Iron Head",
+            "High Horsepower",
+            "Rock Slide",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Grassy Glide",
+            "Fake Out",
+            "High Horsepower",
+            "Wood Hammer"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Sucker Punch",
+            "Iron Head",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Annihilape",
+          "item": "Choice Band",
+          "ability": "Defiant",
+          "nature": "Jolly",
+          "moves": [
+            "Phantom Force",
+            "Close Combat",
+            "Ice Punch",
+            "U-turn"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "atk": 32,
+            "hp": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-05",
+      "event": "6b0698daada8eea1c94d233d",
+      "title": "Sheep Cup#16[Reg M-D](TWD600 to 1st)",
+      "organizer": "Wow_yang",
+      "entrants": 74,
+      "place": 5,
+      "source": "https://play.limitlesstcg.com/tournament/6b0698daada8eea1c94d233d/player/edward0516/teamlist",
+      "tags": [
+        "trickroom"
+      ],
+      "family": "charizard/farigiraf/garchomp/regieleki/rillaboom/whimsicott",
+      "brings": [
+        "5123",
+        "4256"
+      ],
+      "team": [
+        {
+          "species": "Whimsicott",
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "moves": [
+            "Tailwind",
+            "Moonblast",
+            "Encore",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Charizard",
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Weather Ball",
+            "Scorching Sands",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Life Orb",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "Wood Hammer",
+            "High Horsepower"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Regieleki",
+          "item": "Choice Specs",
+          "ability": "Transistor",
+          "nature": "Timid",
+          "moves": [
+            "Thunderbolt",
+            "Volt Switch",
+            "Electroweb",
+            "Electro Ball"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Bold",
+          "moves": [
+            "Psychic",
+            "Helping Hand",
+            "Protect",
+            "Trick Room"
+          ],
+          "level": 50,
+          "evs": {
+            "def": 32,
+            "hp": 32,
+            "spd": 2
+          }
+        },
+        {
+          "species": "Garchomp",
+          "item": "Garchompite Z",
+          "ability": "Rough Skin",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Earth Power",
+            "Power Gem",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-06",
+      "event": "6aeb39360c463890f304b1c9",
+      "title": "London Corviknights VGC Weekly Tour 25! (Reg M-D)",
+      "organizer": "London Corviknights VGC",
+      "entrants": 64,
+      "place": 3,
+      "source": "https://play.limitlesstcg.com/tournament/6aeb39360c463890f304b1c9/player/erinus/teamlist",
+      "tags": [
+        "defense"
+      ],
+      "family": "heatran/latias/ninetales/raichu/regieleki/staraptor",
+      "brings": [
+        "1234",
+        "5316"
+      ],
+      "team": [
+        {
+          "species": "Regieleki",
+          "item": "Life Orb",
+          "ability": "Transistor",
+          "nature": "Timid",
+          "moves": [
+            "Rising Voltage",
+            "Protect",
+            "Volt Switch",
+            "Electroweb"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Ninetales-Alola",
+          "item": "Light Clay",
+          "ability": "Snow Cloak",
+          "nature": "Timid",
+          "moves": [
+            "Protect",
+            "Freeze-Dry",
+            "Blizzard",
+            "Aurora Veil"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Raichu",
+          "item": "Raichunite X",
+          "ability": "Lightning Rod",
+          "nature": "Jolly",
+          "moves": [
+            "Volt Tackle",
+            "Volt Switch",
+            "Fake Out",
+            "Encore"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "atk": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Latias",
+          "item": "Haban Berry",
+          "ability": "Levitate",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Tailwind",
+            "Mist Ball",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Staraptor",
+          "item": "Staraptite",
+          "ability": "Intimidate",
+          "nature": "Jolly",
+          "moves": [
+            "Close Combat",
+            "Brave Bird",
+            "Roost",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "atk": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Heatran",
+          "item": "Shuca Berry",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Earth Power",
+            "Magma Storm",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-07",
+      "event": "6b0ae445ada8eea1c94d4ca6",
+      "title": "VGC Indigo League #9 (Prize: Shiny Heatran)",
+      "organizer": "Champions International ",
+      "entrants": 60,
+      "place": 4,
+      "source": "https://play.limitlesstcg.com/tournament/6b0ae445ada8eea1c94d4ca6/player/taccat/teamlist",
+      "tags": [
+        "priority"
+      ],
+      "family": "basculegion/baxcalibur/heatran/regieleki/rillaboom/sylveon",
+      "brings": [
+        "1234",
+        "5316"
+      ],
+      "team": [
+        {
+          "species": "Baxcalibur",
+          "item": "Baxcalibrite",
+          "ability": "Thermal Exchange",
+          "nature": "Adamant",
+          "moves": [
+            "Protect",
+            "Glaive Rush",
+            "Ice Shard",
+            "High Horsepower"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Regieleki",
+          "item": "Magnet",
+          "ability": "Transistor",
+          "nature": "Modest",
+          "moves": [
+            "Protect",
+            "Thunderbolt",
+            "Electroweb",
+            "Screech"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Sylveon",
+          "item": "Fairy Feather",
+          "ability": "Pixilate",
+          "nature": "Modest",
+          "moves": [
+            "Protect",
+            "Hyper Voice",
+            "Yawn",
+            "Quick Attack"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Heatran",
+          "item": "Shuca Berry",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "moves": [
+            "Protect",
+            "Heat Wave",
+            "Earth Power",
+            "Flash Cannon"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Basculegion",
+          "item": "Focus Sash",
+          "ability": "Adaptability",
+          "nature": "Jolly",
+          "moves": [
+            "Liquidation",
+            "Aqua Jet",
+            "Last Respects",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "atk": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Grassy Glide",
+            "Fake Out",
+            "Wood Hammer",
+            "High Horsepower"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-08",
+      "event": "6b0cca30ada8eea1c94d5c1d",
+      "title": "VGC Trainer School; champions M/D #1",
+      "organizer": "VGC Trainers School",
+      "entrants": 57,
+      "place": 7,
+      "source": "https://play.limitlesstcg.com/tournament/6b0cca30ada8eea1c94d5c1d/player/nullith/teamlist",
+      "tags": [
+        "redirection",
+        "priority"
+      ],
+      "family": "gengar/incineroar/kingambit/politoed/rillaboom/vivillon",
+      "brings": [
+        "1234",
+        "5316"
+      ],
+      "team": [
+        {
+          "species": "Gengar",
+          "item": "Gengarite",
+          "ability": "Cursed Body",
+          "nature": "Modest",
+          "moves": [
+            "Perish Song",
+            "Shadow Ball",
+            "Sludge Bomb",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Kingambit",
+          "item": "Assault Vest",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Sucker Punch",
+            "Low Kick",
+            "Iron Head"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "moves": [
+            "Fake Out",
+            "Throat Chop",
+            "Parting Shot",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spd": 32,
+            "hp": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Politoed",
+          "item": "Leftovers",
+          "ability": "Drizzle",
+          "nature": "Calm",
+          "moves": [
+            "Perish Song",
+            "Protect",
+            "Encore",
+            "Muddy Water"
+          ],
+          "level": 50,
+          "evs": {
+            "spd": 32,
+            "hp": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Occa Berry",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Grassy Glide",
+            "Fake Out",
+            "U-turn",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Vivillon",
+          "item": "Focus Sash",
+          "ability": "Compound Eyes",
+          "nature": "Timid",
+          "moves": [
+            "Rage Powder",
+            "Sleep Powder",
+            "Protect",
+            "Hurricane"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-09",
+      "event": "6b171d6613afd1a6745463e2",
+      "title": "Wolfey Patreon Tournament - Pokémon Champions #6",
+      "organizer": "Wolfey Sub Server",
+      "entrants": 56,
+      "place": 3,
+      "source": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/player/squib/teamlist",
+      "tags": [
+        "trickroom"
+      ],
+      "family": "dragapult/farigiraf/heatran/raichu/staraptor/sylveon",
+      "brings": [
+        "3124",
+        "5236"
+      ],
+      "team": [
+        {
+          "species": "Heatran",
+          "item": "Shuca Berry",
+          "ability": "Flash Fire",
+          "nature": "Timid",
+          "moves": [
+            "Heat Wave",
+            "Earth Power",
+            "Substitute",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Dragapult",
+          "item": "Choice Specs",
+          "ability": "Clear Body",
+          "nature": "Modest",
+          "moves": [
+            "Draco Meteor",
+            "Shadow Ball",
+            "U-turn",
+            "Flamethrower"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Bold",
+          "moves": [
+            "Psychic",
+            "Helping Hand",
+            "Trick Room",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "def": 32,
+            "hp": 32,
+            "spd": 2
+          }
+        },
+        {
+          "species": "Staraptor",
+          "item": "Staraptite",
+          "ability": "Intimidate",
+          "nature": "Jolly",
+          "moves": [
+            "Brave Bird",
+            "Close Combat",
+            "Tailwind",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "atk": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Raichu",
+          "item": "Raichunite Y",
+          "ability": "Lightning Rod",
+          "nature": "Timid",
+          "moves": [
+            "Fake Out",
+            "Zap Cannon",
+            "Focus Blast",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Sylveon",
+          "item": "Fairy Feather",
+          "ability": "Pixilate",
+          "nature": "Modest",
+          "moves": [
+            "Hyper Voice",
+            "Moonblast",
+            "Yawn",
+            "Detect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-10",
+      "event": "6b17385210f9412be58b825a",
+      "title": "HeroicTitan’s VGC Battle Arena",
+      "organizer": "The PokeKitchen Battle Series",
+      "entrants": 54,
+      "place": 4,
+      "source": "https://play.limitlesstcg.com/tournament/6b17385210f9412be58b825a/player/profskarmoryyt/teamlist",
+      "tags": [
+        "trickroom"
+      ],
+      "family": "farigiraf/golisopod/pelipper/rillaboom/tatsugiri/whimsicott",
+      "brings": [
+        "2134",
+        "5326"
+      ],
+      "team": [
+        {
+          "species": "Pelipper",
+          "item": "Choice Specs",
+          "ability": "Drizzle",
+          "nature": "Modest",
+          "moves": [
+            "Weather Ball",
+            "Icy Wind",
+            "Muddy Water",
+            "Hurricane"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Calm",
+          "moves": [
+            "Trick Room",
+            "Psychic",
+            "Helping Hand",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spd": 32,
+            "hp": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Golisopod",
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "nature": "Adamant",
+          "moves": [
+            "Drill Run",
+            "Iron Head",
+            "Leech Life",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Whimsicott",
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "nature": "Timid",
+          "moves": [
+            "Tailwind",
+            "Moonblast",
+            "Protect",
+            "Fake Tears"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Wood Hammer",
+            "Grassy Glide",
+            "U-turn"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Tatsugiri",
+          "item": "Tatsugirinite",
+          "ability": "Commander",
+          "nature": "Modest",
+          "moves": [
+            "Muddy Water",
+            "Dragon Pulse",
+            "Draco Meteor",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-11",
+      "event": "6ac16df185920e4d25363417",
+      "title": "RookideeVGC Qualifier| Prize Shiny Dondozo",
+      "organizer": "RookideeVGC",
+      "entrants": 53,
+      "place": 6,
+      "source": "https://play.limitlesstcg.com/tournament/6ac16df185920e4d25363417/player/serper/teamlist",
+      "tags": [
+        "snow",
+        "trickroom",
+        "priority"
+      ],
+      "family": "baxcalibur/camerupt/farigiraf/primarina/rillaboom/vanilluxe",
+      "brings": [
+        "5123",
+        "4256"
+      ],
+      "team": [
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Grassy Glide",
+            "Wood Hammer",
+            "High Horsepower"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Primarina",
+          "item": "Choice Specs",
+          "ability": "Liquid Voice",
+          "nature": "Modest",
+          "moves": [
+            "Hydro Cannon",
+            "Moonblast",
+            "Dazzling Gleam",
+            "Hyper Voice"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Camerupt",
+          "item": "Cameruptite",
+          "ability": "Solid Rock",
+          "nature": "Quiet",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Ancient Power",
+            "Earth Power"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "hp": 32,
+            "spd": 2
+          }
+        },
+        {
+          "species": "Farigiraf",
+          "item": "Grassy Seed",
+          "ability": "Armor Tail",
+          "nature": "Relaxed",
+          "moves": [
+            "Psyshock",
+            "Helping Hand",
+            "Trick Room",
+            "Roar"
+          ],
+          "level": 50,
+          "evs": {
+            "def": 32,
+            "hp": 32,
+            "spd": 2
+          }
+        },
+        {
+          "species": "Vanilluxe",
+          "item": "Choice Scarf",
+          "ability": "Snow Warning",
+          "nature": "Hasty",
+          "moves": [
+            "Ice Shard",
+            "Freeze-Dry",
+            "Icy Wind",
+            "Blizzard"
+          ],
+          "level": 50,
+          "evs": {
+            "spe": 32,
+            "spa": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Baxcalibur",
+          "item": "Baxcalibrite",
+          "ability": "Thermal Exchange",
+          "nature": "Adamant",
+          "moves": [
+            "Glaive Rush",
+            "Ice Shard",
+            "Protect",
+            "High Horsepower"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "event-12",
+      "event": "6b0ce453ada8eea1c94d5d7f",
+      "title": "Mons at Noon - #1 - $10 Prize!",
+      "organizer": "Cards At Night",
+      "entrants": 51,
+      "place": 3,
+      "source": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/player/magic_rana/teamlist",
+      "tags": [
+        "priority",
+        "setup"
+      ],
+      "family": "garchomp/incineroar/primarina/regirock/rillaboom/volcarona",
+      "brings": [
+        "1234",
+        "5316"
+      ],
+      "team": [
+        {
+          "species": "Regirock",
+          "item": "Grassy Seed",
+          "ability": "Clear Body",
+          "nature": "Impish",
+          "moves": [
+            "Rock Tomb",
+            "Body Press",
+            "Protect",
+            "Iron Defense"
+          ],
+          "level": 50,
+          "evs": {
+            "def": 32,
+            "hp": 32,
+            "spd": 2
+          }
+        },
+        {
+          "species": "Primarina",
+          "item": "Focus Sash",
+          "ability": "Liquid Voice",
+          "nature": "Modest",
+          "moves": [
+            "Hyper Voice",
+            "Moonblast",
+            "Haze",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Volcarona",
+          "item": "Leftovers",
+          "ability": "Flame Body",
+          "nature": "Modest",
+          "moves": [
+            "Fiery Dance",
+            "Struggle Bug",
+            "Quiver Dance",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "moves": [
+            "Fake Out",
+            "Flare Blitz",
+            "Parting Shot",
+            "Throat Chop"
+          ],
+          "level": 50,
+          "evs": {
+            "spd": 32,
+            "hp": 32,
+            "def": 2
+          }
+        },
+        {
+          "species": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "moves": [
+            "U-turn",
+            "Wood Hammer",
+            "Grassy Glide",
+            "Fake Out"
+          ],
+          "level": 50,
+          "evs": {
+            "atk": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        },
+        {
+          "species": "Garchomp",
+          "item": "Garchompite Z",
+          "ability": "Rough Skin",
+          "nature": "Modest",
+          "moves": [
+            "Earth Power",
+            "Draco Meteor",
+            "Power Gem",
+            "Protect"
+          ],
+          "level": 50,
+          "evs": {
+            "spa": 32,
+            "spe": 32,
+            "hp": 2
+          }
+        }
+      ]
+    }
+  ]
+}

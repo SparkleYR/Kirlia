@@ -1,0 +1,11 @@
+{
+  "verified_calibration_contexts": 46,
+  "verified_revisions": 0,
+  "diagnostic": true,
+  "student_only_ms": {
+    "p50": 17.532879999999977,
+    "p95": 53.878296999999975,
+    "max": 200.9909150000001
+  },
+  "note": "Single-process online feature/nomination/ranking timing on calibration public records, excludes actor generation. Explicit diagnostic scoring if rejected."
+}

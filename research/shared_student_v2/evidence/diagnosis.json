@@ -1,0 +1,100 @@
+{
+  "train": {
+    "complete_positions": 163,
+    "complete_nonanchor": 812,
+    "by_outcome_class": {
+      "measured-other": 656,
+      "negative": 101,
+      "positive": 55
+    },
+    "predicted_rank1": {
+      "anchor": 121,
+      "measured-other": 36,
+      "positive": 6
+    },
+    "actual_teacher_sensitive_positions": 39,
+    "best_teacher_positive_rank_histogram": {
+      "6": 8,
+      "2": 7,
+      "1": 6,
+      "5": 4,
+      "3": 5,
+      "4": 9
+    },
+    "all_strong_positive_raw_means": {
+      "min": -0.08020677737565773,
+      "median": -0.013450375727332315,
+      "max": 0.08627442439592908
+    },
+    "positive_candidate_mean_predictions": {
+      "min": -0.08020677737565773,
+      "median": -0.010876986072795152,
+      "max": 0.08627442439592908
+    },
+    "positive_candidate_adjusted_predictions": {
+      "min": -0.0891492059037326,
+      "median": -0.02104556663613184,
+      "max": 0.0678060478941065
+    },
+    "positive_candidates_above_05_before_penalty": 2,
+    "positive_candidates_above_05_after_penalty": 1,
+    "best_adjusted_gain_all_positions": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.11353096605613544
+    },
+    "target_mean": -0.04961197275246305,
+    "model_mean": -0.033316221746210455,
+    "correlation": 0.34111877305339017,
+    "mse_actor_zero": 0.032828588709337955,
+    "mse_model": 0.02764782024890039
+  },
+  "calibrate": {
+    "complete_positions": 45,
+    "complete_nonanchor": 225,
+    "by_outcome_class": {
+      "measured-other": 199,
+      "positive": 10,
+      "negative": 16
+    },
+    "predicted_rank1": {
+      "anchor": 31,
+      "measured-other": 13,
+      "negative": 1
+    },
+    "actual_teacher_sensitive_positions": 7,
+    "best_teacher_positive_rank_histogram": {
+      "5": 1,
+      "4": 2,
+      "2": 3,
+      "6": 1
+    },
+    "all_strong_positive_raw_means": {
+      "min": -0.10894134094357362,
+      "median": -0.05623687118036429,
+      "max": -0.01603780235298011
+    },
+    "positive_candidate_mean_predictions": {
+      "min": -0.08397989334828328,
+      "median": -0.02900668199994672,
+      "max": -0.01603780235298011
+    },
+    "positive_candidate_adjusted_predictions": {
+      "min": -0.10287465765994168,
+      "median": -0.03977454997649894,
+      "max": -0.028810462112165862
+    },
+    "positive_candidates_above_05_before_penalty": 0,
+    "positive_candidates_above_05_after_penalty": 0,
+    "best_adjusted_gain_all_positions": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.03404935570172958
+    },
+    "target_mean": -0.02579305555555555,
+    "model_mean": -0.03144336529024155,
+    "correlation": -0.19069701772989506,
+    "mse_actor_zero": 0.020644293402777777,
+    "mse_model": 0.02284387650515632
+  }
+}

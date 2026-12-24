@@ -1,0 +1,260 @@
+{
+  "protocol": "teacher-shared-slate-2",
+  "manifest_sha256": "4cf4ae441120e03437e470658f0137b8d024ba25b52012d89be0d53ae6a929ca",
+  "split": {
+    "train": {
+      "groups": 44,
+      "positions": 172,
+      "comparable_contexts": 163,
+      "full_slate_contexts": 163,
+      "world_kinds": {
+        "alternate-bring": 56,
+        "hidden-item": 80,
+        "hidden-speed": 27,
+        "none": 9
+      },
+      "exhaustive_legal": 17420,
+      "nominated": 1029,
+      "adequately_evaluated": 975,
+      "remaining_legal_unknown": 16445,
+      "strong_negative_alternatives": 80,
+      "strong_positive_alternatives": 48,
+      "opposite_delta_sign": 113,
+      "all_comparable_alternatives": 812,
+      "strong_positive_contexts": 34,
+      "positive_groups": 25,
+      "positive_context_rate_equal_roster_95": [
+        0.19318181818181818,
+        0.13636363636363635,
+        0.25
+      ],
+      "mask_gaps": {
+        "no consistent positive paired comparison": 129,
+        "preferred": 34,
+        "no observationally equivalent distinct surviving world": 9
+      },
+      "native_calls": 459773,
+      "transitions": 256947,
+      "terminal": 31200,
+      "censored": 0,
+      "repairs": 0,
+      "world_blocks": 5216,
+      "reply_requested_realized": {
+        "greedy": 326,
+        "switch": 248,
+        "guard": 275,
+        "disruption": 208
+      },
+      "worlds": 326,
+      "worlds_distinct_four_replies": 324,
+      "both_worlds_ms_p50_p95": [
+        8499.129936999994,
+        15295.188059000007
+      ],
+      "elapsed_sum_secs": 1406.060135558
+    },
+    "calibrate": {
+      "groups": 12,
+      "positions": 46,
+      "comparable_contexts": 45,
+      "full_slate_contexts": 45,
+      "world_kinds": {
+        "hidden-speed": 3,
+        "alternate-bring": 19,
+        "hidden-item": 23,
+        "none": 1
+      },
+      "exhaustive_legal": 4352,
+      "nominated": 276,
+      "adequately_evaluated": 270,
+      "remaining_legal_unknown": 4082,
+      "strong_negative_alternatives": 13,
+      "strong_positive_alternatives": 8,
+      "opposite_delta_sign": 31,
+      "all_comparable_alternatives": 225,
+      "strong_positive_contexts": 7,
+      "positive_groups": 6,
+      "positive_context_rate_equal_roster_95": [
+        0.16666666666666666,
+        0.0625,
+        0.2708333333333333
+      ],
+      "mask_gaps": {
+        "no consistent positive paired comparison": 38,
+        "preferred": 7,
+        "no observationally equivalent distinct surviving world": 1
+      },
+      "native_calls": 92051,
+      "transitions": 52144,
+      "terminal": 8640,
+      "censored": 0,
+      "repairs": 0,
+      "world_blocks": 1440,
+      "reply_requested_realized": {
+        "greedy": 90,
+        "switch": 66,
+        "guard": 76,
+        "disruption": 76
+      },
+      "worlds": 90,
+      "worlds_distinct_four_replies": 90,
+      "both_worlds_ms_p50_p95": [
+        7072.704606499989,
+        11605.734556999989
+      ],
+      "elapsed_sum_secs": 319.15439196499995
+    },
+    "evaluate": {
+      "groups": 8,
+      "positions": 30,
+      "comparable_contexts": 29,
+      "full_slate_contexts": 29,
+      "world_kinds": {
+        "alternate-bring": 15,
+        "hidden-item": 10,
+        "hidden-speed": 4,
+        "none": 1
+      },
+      "exhaustive_legal": 2625,
+      "nominated": 180,
+      "adequately_evaluated": 174,
+      "remaining_legal_unknown": 2451,
+      "strong_negative_alternatives": 18,
+      "strong_positive_alternatives": 2,
+      "opposite_delta_sign": 27,
+      "all_comparable_alternatives": 145,
+      "strong_positive_contexts": 1,
+      "positive_groups": 1,
+      "positive_context_rate_equal_roster_95": [
+        0.03125,
+        0.0,
+        0.09375
+      ],
+      "mask_gaps": {
+        "no consistent positive paired comparison": 28,
+        "no observationally equivalent distinct surviving world": 1,
+        "preferred": 1
+      },
+      "native_calls": 72847,
+      "transitions": 40968,
+      "terminal": 5568,
+      "censored": 0,
+      "repairs": 0,
+      "world_blocks": 928,
+      "reply_requested_realized": {
+        "greedy": 58,
+        "switch": 44,
+        "guard": 48,
+        "disruption": 46
+      },
+      "worlds": 58,
+      "worlds_distinct_four_replies": 58,
+      "both_worlds_ms_p50_p95": [
+        7922.319701,
+        14926.158163000015
+      ],
+      "elapsed_sum_secs": 229.88839807700018
+    }
+  },
+  "all": {
+    "groups": 64,
+    "positions": 248,
+    "comparable_contexts": 237,
+    "full_slate_contexts": 237,
+    "world_kinds": {
+      "alternate-bring": 90,
+      "hidden-item": 113,
+      "hidden-speed": 34,
+      "none": 11
+    },
+    "exhaustive_legal": 24397,
+    "nominated": 1485,
+    "adequately_evaluated": 1419,
+    "remaining_legal_unknown": 22978,
+    "strong_negative_alternatives": 111,
+    "strong_positive_alternatives": 58,
+    "opposite_delta_sign": 171,
+    "all_comparable_alternatives": 1182,
+    "strong_positive_contexts": 42,
+    "positive_groups": 32,
+    "positive_context_rate_equal_roster_95": [
+      0.16796875,
+      0.12109375,
+      0.21484375
+    ],
+    "mask_gaps": {
+      "no consistent positive paired comparison": 195,
+      "preferred": 42,
+      "no observationally equivalent distinct surviving world": 11
+    },
+    "native_calls": 624671,
+    "transitions": 350059,
+    "terminal": 45408,
+    "censored": 0,
+    "repairs": 0,
+    "world_blocks": 7584,
+    "reply_requested_realized": {
+      "greedy": 474,
+      "switch": 358,
+      "guard": 399,
+      "disruption": 330
+    },
+    "worlds": 474,
+    "worlds_distinct_four_replies": 472,
+    "both_worlds_ms_p50_p95": [
+      8057.7355779999925,
+      14139.420398999995
+    ],
+    "elapsed_sum_secs": 1955.1029256000002
+  },
+  "public_sha256": "59c4b55e51b9063268b2d29d6af496339e4e0eb759ac2eb0980d356f1487ab38",
+  "evidence_sha256": "35db60342f5f73acafcad45bf72926d555df3e0a5394dac90a07af34960d9f2a",
+  "nomination_comparison": {
+    "matched": 237,
+    "legacy_pair_intersection": 947,
+    "new_available": 1419,
+    "legacy_covers_new": 569,
+    "new_equal_width_nominated": 947,
+    "legacy_covers_new_first_four": 468,
+    "by_source": {
+      "defensive-preservation": [
+        78,
+        221
+      ],
+      "defensive-switch": [
+        51,
+        163
+      ],
+      "direct-pressure-priority": [
+        86,
+        236
+      ],
+      "frozen-public-actor": [
+        237,
+        237
+      ],
+      "remaining-pressure": [
+        41,
+        162
+      ],
+      "tempo-disruption": [
+        12,
+        163
+      ],
+      "v1-disagreement-query": [
+        64,
+        237
+      ]
+    }
+  },
+  "confirmation": {
+    "contexts": 42,
+    "confirmed": 17,
+    "opposite_sign_any": 12,
+    "two_worlds_n": 84,
+    "paired_complete": 1008,
+    "anchor_points": 383,
+    "preferred_points": 539,
+    "repairs": 0
+  }
+}

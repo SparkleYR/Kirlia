@@ -69,3 +69,6 @@ tests/fixtures/engine/recovery-*.cjs text eol=lf
 tests/js/recovery-*.test.cjs text eol=lf
 tests/python/test_recovery_*.py text eol=lf
 tools/offline_arena.cjs text eol=lf
+
+# Isolated v2 sealed research checks hash this frozen public encoder.
+research/distillation_v2/encoder.cjs text eol=lf

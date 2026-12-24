@@ -1,0 +1,9 @@
+{
+  "intended_attempts": 192,
+  "complete": 192,
+  "double_replayed": 192,
+  "no_menu_native_choices": 3346,
+  "checked_native_menus": 3346,
+  "public_readouts_reproduced": 561,
+  "public_overrides_reproduced": 0
+}

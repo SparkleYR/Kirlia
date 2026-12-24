@@ -1,0 +1,111 @@
+{
+  "manifest_sha256": "4cf4ae441120e03437e470658f0137b8d024ba25b52012d89be0d53ae6a929ca",
+  "prepared_sha256": "75b078515a1ad45709fe8b32ee59ee170257c9f275fd9abc3bfa1bda65b781a9",
+  "coverage": {
+    "train": {
+      "positions": 172,
+      "groups": 44,
+      "measured_positions": 163,
+      "measured_groups": 44,
+      "positive_positions": 39,
+      "positive_groups": 27,
+      "unknown_contexts": 0,
+      "native_legal": 17420,
+      "slate_actions": 1029,
+      "matched_actions": 975,
+      "matched_nonanchor": 812
+    },
+    "calibrate": {
+      "positions": 46,
+      "groups": 12,
+      "measured_positions": 45,
+      "measured_groups": 12,
+      "positive_positions": 7,
+      "positive_groups": 6,
+      "unknown_contexts": 0,
+      "native_legal": 4352,
+      "slate_actions": 276,
+      "matched_actions": 270,
+      "matched_nonanchor": 225
+    }
+  },
+  "data_gate": true,
+  "calibration_gate": false,
+  "model_sha256": "7b3e7d871321648f80ab53e9fb1a5c19977168fd808902fe1da7903f091029c3",
+  "calibration": [
+    {
+      "margin": 0.025,
+      "overrides": 2,
+      "overridden_groups": 2,
+      "positive": 0,
+      "positive_groups": 0,
+      "negative": 0,
+      "unknown": 0,
+      "measured_other": 2,
+      "unconditional_group_worst_mean": -0.0026041666666666665,
+      "bootstrap_lower_0125": -0.010416666666666666,
+      "qualifies": false,
+      "proposals": [
+        {
+          "id": "49-1-1",
+          "group": 49,
+          "command": "move 3, move 1",
+          "score": 0.025608710758980174,
+          "worst_mean": -0.125,
+          "verdict": "measured-other"
+        },
+        {
+          "id": "54-0-6",
+          "group": 54,
+          "command": "move 2, move 2 2",
+          "score": 0.03404935570172958,
+          "worst_mean": 0.0,
+          "verdict": "measured-other"
+        }
+      ]
+    },
+    {
+      "margin": 0.05,
+      "overrides": 0,
+      "overridden_groups": 0,
+      "positive": 0,
+      "positive_groups": 0,
+      "negative": 0,
+      "unknown": 0,
+      "measured_other": 0,
+      "unconditional_group_worst_mean": 0.0,
+      "bootstrap_lower_0125": 0.0,
+      "qualifies": false,
+      "proposals": []
+    },
+    {
+      "margin": 0.075,
+      "overrides": 0,
+      "overridden_groups": 0,
+      "positive": 0,
+      "positive_groups": 0,
+      "negative": 0,
+      "unknown": 0,
+      "measured_other": 0,
+      "unconditional_group_worst_mean": 0.0,
+      "bootstrap_lower_0125": 0.0,
+      "qualifies": false,
+      "proposals": []
+    },
+    {
+      "margin": 0.1,
+      "overrides": 0,
+      "overridden_groups": 0,
+      "positive": 0,
+      "positive_groups": 0,
+      "negative": 0,
+      "unknown": 0,
+      "measured_other": 0,
+      "unconditional_group_worst_mean": 0.0,
+      "bootstrap_lower_0125": 0.0,
+      "qualifies": false,
+      "proposals": []
+    }
+  ],
+  "locked_margin": 0.05
+}

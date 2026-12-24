@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "model_sha256": "7b3e7d871321648f80ab53e9fb1a5c19977168fd808902fe1da7903f091029c3",
+  "panel_sha256": "c506ede8b070812cd860ca48f9dada4ce07b1a4a7bc61bf131487bf0d49f5344",
+  "teacher_manifest_sha256": "4cf4ae441120e03437e470658f0137b8d024ba25b52012d89be0d53ae6a929ca",
+  "calibration_gate": false,
+  "margin": 0.05,
+  "diagnostic": true,
+  "source_hashes": {
+    "match.cjs": "77ce6d37e7087a7d2de402c6dd2711ae915092a1aefa7ee7c38d899fe4e9ce89",
+    "audit.cjs": "c23cb6d646e0fdb7febd975f2a877206c48dff062784008890adf8790b379e0c",
+    "verify.cjs": "8b45fad0c5097e318427e29b7daed81aa9277dfdd46c72f72296afb4139b9e27",
+    "report.py": "b2ba9cf0f19c8320695f9a1301812584a407c6014ee1c76d70cdf18bf4e6ce05",
+    "forks.cjs": "2c6140c50b828cb3c195e4b5ca4bbbce00856e117e1a219d5d7a4ef1da83571c",
+    "invariance.cjs": "a740c2a62608289321a381906508aad68b5e1cc030c989b0fc13ef4070593c2b",
+    "panel.cjs": "9c0fc2efb7433c46192275a42fd0cfa169d82cee9bb2feb6adc688342f438e84",
+    "PROTOCOL.md": "5c04c13f734b8db89843e5a467823b2950ed767864d383d9e00884c0bd2f1c42",
+    "panel.json": "c506ede8b070812cd860ca48f9dada4ce07b1a4a7bc61bf131487bf0d49f5344",
+    "../shared_student_v2/student.cjs": "aa5e969e223204a4a23da5dddbf53b325b634910dc46b655e1a74d24664cd7b9",
+    "../shared_student_v2/features.cjs": "5f413b93c6c9000ada3ed59bf995435aa76d6cf6f2520e60cf2c4b3170620233",
+    "../shared_slate_v2/slate.cjs": "7729ad2675d52d07a31dd99393030cfb3cbf9ed9492719797e5c72abc4a93e05",
+    "../distillation_v2/encoder.cjs": "c0c550340428612ad38cdeec403017db05032b4470a5b92871b36e0979475b17",
+    "../../tools/recovery_slot_remap_bot.cjs": "723d19dfc9f9e71aa629bf96d2b30072bfcee88f8e751d02e6fc45059efbaba2",
+    "../../tools/recovery_actor_policy.cjs": "746a0aeef581ad342c55698978d6dc477d6f7685596e7f7df02ff701faedf31d",
+    "../../tools/recovery_campaign_policy.cjs": "08c971227831c9f23a72aaeff43a8b19a8091944bb52ee49ca99b89ec9ef76fb",
+    "../../tools/recovery_campaign.cjs": "c0902f4cff3a2714c3038f8e2fdfa40c5a40513a42dbea825032e0dd54904337"
+  }
+}

@@ -1,0 +1,1409 @@
+{
+  "schema": "offline-md-verified-drills-1",
+  "deck": "Development examples from training, NOT independent evaluation",
+  "warning": "Retrospective synthetic counterfactuals only. Two plausible hidden worlds and fixed reply/continuation policies do not prove a universal best move. The other proposed actions have no independent confirmation here. Ties score half a point.",
+  "cards": [
+    {
+      "id": "3-1-1",
+      "turn": 1,
+      "source": "TRAINING DEMONSTRATION: synthetic roster used to develop the student. Not held-out evidence.",
+      "own_active": [
+        "A: Ninetales-Alola 180/180",
+        "B: Gliscor 152/152"
+      ],
+      "own_bench": [
+        "Beartic 172/172",
+        "Gengar 137/137"
+      ],
+      "foe_active": [
+        "A: Archaludon 100/100",
+        "B: Ninetales-Alola 100/100"
+      ],
+      "own_resources": [
+        {
+          "name": "Ninetales-Alola",
+          "active": true,
+          "hp": "180/180",
+          "ability": "snowwarning",
+          "item": "lightclay",
+          "boosts": [],
+          "moves": [
+            "auroraveil (20/20)",
+            "blizzard (8/8)",
+            "encore (8/8)",
+            "protect (8/8)"
+          ]
+        },
+        {
+          "name": "Gliscor",
+          "active": true,
+          "hp": "152/152",
+          "ability": "poisonheal",
+          "item": "toxicorb",
+          "boosts": [],
+          "moves": [
+            "dualwingbeat (12/12)",
+            "highhorsepower (12/12)",
+            "protect (8/8)",
+            "tailwind (16/16)"
+          ]
+        },
+        {
+          "name": "Beartic",
+          "active": false,
+          "hp": "172/172",
+          "ability": "slushrush",
+          "item": "lifeorb",
+          "boosts": [],
+          "moves": [
+            "iciclecrash (12/12)",
+            "lowkick (20/20)",
+            "protect (8/8)",
+            "rockslide (12/12)"
+          ]
+        },
+        {
+          "name": "Gengar",
+          "active": false,
+          "hp": "137/137",
+          "ability": "cursedbody",
+          "item": "gengarite",
+          "boosts": [],
+          "moves": [
+            "perishsong (8/8)",
+            "protect (8/8)",
+            "shadowball (16/16)",
+            "sludgebomb (12/12)"
+          ]
+        }
+      ],
+      "observed_foes": [
+        {
+          "name": "Archaludon",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": []
+        },
+        {
+          "name": "Ninetales-Alola",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": []
+        }
+      ],
+      "observed_side_effects": [],
+      "public_foe_six": [
+        "Milotic",
+        "Corviknight",
+        "Archaludon",
+        "Sableye",
+        "Ninetales-Alola",
+        "Primarina"
+      ],
+      "field": [
+        "weather: snowscape"
+      ],
+      "options": [
+        {
+          "id": "359c5f2ad596",
+          "text": "Ninetales-Alola: Protect  /  Gliscor: Tailwind"
+        },
+        {
+          "id": "52c028b79dc3",
+          "text": "Ninetales-Alola: Blizzard → opposing side (spread)  /  Gliscor: Protect"
+        },
+        {
+          "id": "675eff519d86",
+          "text": "Ninetales-Alola → switch to Gengar  /  Gliscor → switch to Beartic"
+        },
+        {
+          "id": "d3bfc85c6b2a",
+          "text": "Ninetales-Alola → switch to Gengar  /  Gliscor: Tailwind"
+        },
+        {
+          "id": "dd9afa7e797c",
+          "text": "Ninetales-Alola: Protect  /  Gliscor: High Horsepower → foe A: Archaludon"
+        },
+        {
+          "id": "fef499dbcd99",
+          "text": "Ninetales-Alola: Blizzard → opposing side (spread)  /  Gliscor: High Horsepower → foe A: Archaludon"
+        }
+      ],
+      "incumbent": "d3bfc85c6b2a",
+      "confirmed": "fef499dbcd99",
+      "training_evidence": [
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 8,
+          "robust_delta": 0.325
+        },
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 10,
+          "robust_delta": 0.40625
+        }
+      ],
+      "independent": [
+        {
+          "paired_samples": 12,
+          "anchor_points": 0,
+          "preferred_points": 10,
+          "net_outcome_points": 10
+        },
+        {
+          "paired_samples": 12,
+          "anchor_points": 0,
+          "preferred_points": 9,
+          "net_outcome_points": 9
+        }
+      ],
+      "public_history": [
+        "|clearpoke",
+        "|start",
+        "|switch|p1a: Archaludon|Archaludon, L50, F|100/100",
+        "|switch|p1b: Ninetales|Ninetales-Alola, L50, M|100/100",
+        "|switch|p2a: Ninetales|Ninetales-Alola, L50, F|100/100",
+        "|switch|p2b: Gliscor|Gliscor, L50, F|100/100",
+        "|-weather|Snowscape|[from] ability: Snow Warning|[of] p2a: Ninetales",
+        "|turn|1"
+      ]
+    },
+    {
+      "id": "4-1-1",
+      "turn": 1,
+      "source": "TRAINING DEMONSTRATION: synthetic roster used to develop the student. Not held-out evidence.",
+      "own_active": [
+        "A: Farigiraf 227/227",
+        "B: Torkoal 177/177"
+      ],
+      "own_bench": [
+        "Garchomp 185/185",
+        "Milotic 202/202"
+      ],
+      "foe_active": [
+        "A: Kommo-o 100/100",
+        "B: Archaludon 100/100"
+      ],
+      "own_resources": [
+        {
+          "name": "Farigiraf",
+          "active": true,
+          "hp": "227/227",
+          "ability": "armortail",
+          "item": "sitrusberry",
+          "boosts": [],
+          "moves": [
+            "helpinghand (20/20)",
+            "protect (8/8)",
+            "psychic (12/12)",
+            "trickroom (8/8)"
+          ]
+        },
+        {
+          "name": "Torkoal",
+          "active": true,
+          "hp": "177/177",
+          "ability": "drought",
+          "item": "charcoal",
+          "boosts": [],
+          "moves": [
+            "earthpower (12/12)",
+            "eruption (8/8)",
+            "protect (8/8)",
+            "weatherball (12/12)"
+          ]
+        },
+        {
+          "name": "Garchomp",
+          "active": false,
+          "hp": "185/185",
+          "ability": "roughskin",
+          "item": "garchompitez",
+          "boosts": [],
+          "moves": [
+            "dracometeor (8/8)",
+            "earthpower (12/12)",
+            "powergem (20/20)",
+            "protect (8/8)"
+          ]
+        },
+        {
+          "name": "Milotic",
+          "active": false,
+          "hp": "202/202",
+          "ability": "competitive",
+          "item": "leftovers",
+          "boosts": [],
+          "moves": [
+            "coil (20/20)",
+            "hypnosis (20/20)",
+            "muddywater (12/12)",
+            "recover (8/8)"
+          ]
+        }
+      ],
+      "observed_foes": [
+        {
+          "name": "Kommo-o",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": []
+        },
+        {
+          "name": "Archaludon",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": []
+        }
+      ],
+      "observed_side_effects": [],
+      "public_foe_six": [
+        "Grimmsnarl",
+        "Kommo-o",
+        "Gholdengo",
+        "Archaludon",
+        "Maushold",
+        "Gardevoir"
+      ],
+      "field": [
+        "weather: sunnyday"
+      ],
+      "options": [
+        {
+          "id": "028759a65ab8",
+          "text": "Farigiraf: Psychic → foe A: Kommo-o  /  Torkoal → switch to Milotic"
+        },
+        {
+          "id": "851dbf2171db",
+          "text": "Farigiraf: Psychic → foe B: Archaludon  /  Torkoal: Eruption → opposing side (spread)"
+        },
+        {
+          "id": "964f098dd2f8",
+          "text": "Farigiraf: Trick Room  /  Torkoal: Protect"
+        },
+        {
+          "id": "9e53d31ed344",
+          "text": "Farigiraf: Psychic → foe A: Kommo-o  /  Torkoal: Eruption → opposing side (spread)"
+        },
+        {
+          "id": "bccb63718f39",
+          "text": "Farigiraf: Psychic → foe A: Kommo-o  /  Torkoal: Protect"
+        },
+        {
+          "id": "f10269437b4c",
+          "text": "Farigiraf: Trick Room  /  Torkoal: Eruption → opposing side (spread)"
+        }
+      ],
+      "incumbent": "f10269437b4c",
+      "confirmed": "964f098dd2f8",
+      "training_evidence": [
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 5,
+          "robust_delta": 0.37812500000000004
+        },
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 3,
+          "robust_delta": 0.29687500000000006
+        }
+      ],
+      "independent": [
+        {
+          "paired_samples": 12,
+          "anchor_points": 3,
+          "preferred_points": 7,
+          "net_outcome_points": 4
+        },
+        {
+          "paired_samples": 12,
+          "anchor_points": 5,
+          "preferred_points": 12,
+          "net_outcome_points": 7
+        }
+      ],
+      "public_history": [
+        "|clearpoke",
+        "|start",
+        "|switch|p1a: Kommo-o|Kommo-o, L50, M|100/100",
+        "|switch|p1b: Archaludon|Archaludon, L50, F|100/100",
+        "|switch|p2a: Farigiraf|Farigiraf, L50, F|100/100",
+        "|switch|p2b: Torkoal|Torkoal, L50, F|100/100",
+        "|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Torkoal",
+        "|turn|1"
+      ]
+    },
+    {
+      "id": "6-0-1",
+      "turn": 1,
+      "source": "TRAINING DEMONSTRATION: synthetic roster used to develop the student. Not held-out evidence.",
+      "own_active": [
+        "A: Raichu 137/137",
+        "B: Arcanine 167/167"
+      ],
+      "own_bench": [
+        "Annihilape 187/187",
+        "Gengar 137/137"
+      ],
+      "foe_active": [
+        "A: Venusaur 100/100",
+        "B: Gengar 100/100"
+      ],
+      "own_resources": [
+        {
+          "name": "Raichu",
+          "active": true,
+          "hp": "137/137",
+          "ability": "lightningrod",
+          "item": "raichunitey",
+          "boosts": [],
+          "moves": [
+            "fakeout (12/12)",
+            "focusblast (8/8)",
+            "protect (8/8)",
+            "zapcannon (8/8)"
+          ]
+        },
+        {
+          "name": "Arcanine",
+          "active": true,
+          "hp": "167/167",
+          "ability": "intimidate",
+          "item": "assaultvest",
+          "boosts": [],
+          "moves": [
+            "extremespeed (8/8)",
+            "flareblitz (16/16)",
+            "snarl (16/16)",
+            "wildcharge (16/16)"
+          ]
+        },
+        {
+          "name": "Annihilape",
+          "active": false,
+          "hp": "187/187",
+          "ability": "defiant",
+          "item": "sitrusberry",
+          "boosts": [],
+          "moves": [
+            "bulkup (20/20)",
+            "drainpunch (12/12)",
+            "protect (8/8)",
+            "ragefist (12/12)"
+          ]
+        },
+        {
+          "name": "Gengar",
+          "active": false,
+          "hp": "137/137",
+          "ability": "cursedbody",
+          "item": "gengarite",
+          "boosts": [],
+          "moves": [
+            "perishsong (8/8)",
+            "protect (8/8)",
+            "shadowball (16/16)",
+            "sludgebomb (12/12)"
+          ]
+        }
+      ],
+      "observed_foes": [
+        {
+          "name": "Venusaur",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": [
+            "atk -1"
+          ]
+        },
+        {
+          "name": "Gengar",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": [
+            "atk -1"
+          ]
+        }
+      ],
+      "observed_side_effects": [],
+      "public_foe_six": [
+        "Torkoal",
+        "Venusaur",
+        "Kingambit",
+        "Gengar",
+        "Rillaboom",
+        "Heatran"
+      ],
+      "field": [],
+      "options": [
+        {
+          "id": "26c7ba714fd6",
+          "text": "Raichu: Zap Cannon → foe B: Gengar  /  Arcanine: Flare Blitz → foe A: Venusaur"
+        },
+        {
+          "id": "706286749901",
+          "text": "Raichu: Fake Out → foe A: Venusaur  /  Arcanine: Flare Blitz → foe B: Gengar"
+        },
+        {
+          "id": "913a14d60f57",
+          "text": "Raichu: Protect  /  Arcanine: Flare Blitz → foe A: Venusaur"
+        },
+        {
+          "id": "954bd60e891d",
+          "text": "Raichu → switch to Annihilape  /  Arcanine: Flare Blitz → foe A: Venusaur"
+        },
+        {
+          "id": "d2878e2a8721",
+          "text": "Raichu: Mega + Zap Cannon → foe B: Gengar  /  Arcanine: Flare Blitz → foe A: Venusaur"
+        },
+        {
+          "id": "ec891bec73ed",
+          "text": "Raichu: Mega + Fake Out → foe A: Venusaur  /  Arcanine: Flare Blitz → foe B: Gengar"
+        }
+      ],
+      "incumbent": "ec891bec73ed",
+      "confirmed": "913a14d60f57",
+      "training_evidence": [
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 7,
+          "robust_delta": 0.459375
+        },
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 4,
+          "robust_delta": 0.3374999999999999
+        }
+      ],
+      "independent": [
+        {
+          "paired_samples": 12,
+          "anchor_points": 7,
+          "preferred_points": 10,
+          "net_outcome_points": 3
+        },
+        {
+          "paired_samples": 12,
+          "anchor_points": 7,
+          "preferred_points": 11,
+          "net_outcome_points": 4
+        }
+      ],
+      "public_history": [
+        "|clearpoke",
+        "|start",
+        "|switch|p1a: Raichu|Raichu, L50, F|100/100",
+        "|switch|p1b: Arcanine|Arcanine, L50, F|100/100",
+        "|switch|p2a: Venusaur|Venusaur, L50, F|100/100",
+        "|switch|p2b: Gengar|Gengar, L50, F|100/100",
+        "|-ability|p1b: Arcanine|Intimidate|boost",
+        "|-unboost|p2a: Venusaur|atk|1",
+        "|-unboost|p2b: Gengar|atk|1",
+        "|turn|1"
+      ]
+    },
+    {
+      "id": "7-1-1",
+      "turn": 1,
+      "source": "TRAINING DEMONSTRATION: synthetic roster used to develop the student. Not held-out evidence.",
+      "own_active": [
+        "A: Milotic 202/202",
+        "B: Venusaur 157/157"
+      ],
+      "own_bench": [
+        "Gyarados 172/172",
+        "Dragonite 168/168"
+      ],
+      "foe_active": [
+        "A: Tatsugiri 100/100",
+        "B: Pawmot 100/100"
+      ],
+      "own_resources": [
+        {
+          "name": "Milotic",
+          "active": true,
+          "hp": "202/202",
+          "ability": "competitive",
+          "item": "leftovers",
+          "boosts": [],
+          "moves": [
+            "coil (20/20)",
+            "hypnosis (20/20)",
+            "muddywater (12/12)",
+            "recover (8/8)"
+          ]
+        },
+        {
+          "name": "Venusaur",
+          "active": true,
+          "hp": "157/157",
+          "ability": "chlorophyll",
+          "item": "focussash",
+          "boosts": [],
+          "moves": [
+            "leafstorm (8/8)",
+            "protect (8/8)",
+            "sleeppowder (16/16)",
+            "sludgebomb (12/12)"
+          ]
+        },
+        {
+          "name": "Gyarados",
+          "active": false,
+          "hp": "172/172",
+          "ability": "intimidate",
+          "item": "gyaradosite",
+          "boosts": [],
+          "moves": [
+            "crunch (16/16)",
+            "dragondance (20/20)",
+            "protect (8/8)",
+            "waterfall (16/16)"
+          ]
+        },
+        {
+          "name": "Dragonite",
+          "active": false,
+          "hp": "168/168",
+          "ability": "innerfocus",
+          "item": "choiceband",
+          "boosts": [],
+          "moves": [
+            "dragonclaw (16/16)",
+            "extremespeed (8/8)",
+            "icespinner (16/16)",
+            "stompingtantrum (12/12)"
+          ]
+        }
+      ],
+      "observed_foes": [
+        {
+          "name": "Tatsugiri",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": []
+        },
+        {
+          "name": "Pawmot",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": []
+        }
+      ],
+      "observed_side_effects": [],
+      "public_foe_six": [
+        "Dondozo",
+        "Tatsugiri",
+        "Incineroar",
+        "Pawmot",
+        "Corviknight",
+        "Sableye"
+      ],
+      "field": [],
+      "options": [
+        {
+          "id": "2f84a82fe029",
+          "text": "Milotic → switch to Dragonite  /  Venusaur: Leaf Storm → foe B: Pawmot"
+        },
+        {
+          "id": "43af89eb1e94",
+          "text": "Milotic: Coil  /  Venusaur: Leaf Storm → foe B: Pawmot"
+        },
+        {
+          "id": "45211248f19e",
+          "text": "Milotic: Muddy Water → opposing side (spread)  /  Venusaur: Leaf Storm → foe B: Pawmot"
+        },
+        {
+          "id": "8bbc099f29bf",
+          "text": "Milotic: Coil  /  Venusaur: Protect"
+        },
+        {
+          "id": "b4b1d21b79c0",
+          "text": "Milotic: Muddy Water → opposing side (spread)  /  Venusaur: Leaf Storm → foe A: Tatsugiri"
+        },
+        {
+          "id": "e6e4f693eb9d",
+          "text": "Milotic: Muddy Water → opposing side (spread)  /  Venusaur: Protect"
+        }
+      ],
+      "incumbent": "45211248f19e",
+      "confirmed": "2f84a82fe029",
+      "training_evidence": [
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 8,
+          "robust_delta": 0.5
+        },
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 4,
+          "robust_delta": 0.25
+        }
+      ],
+      "independent": [
+        {
+          "paired_samples": 12,
+          "anchor_points": 3,
+          "preferred_points": 7,
+          "net_outcome_points": 4
+        },
+        {
+          "paired_samples": 12,
+          "anchor_points": 5,
+          "preferred_points": 7,
+          "net_outcome_points": 2
+        }
+      ],
+      "public_history": [
+        "|clearpoke",
+        "|start",
+        "|switch|p1a: Tatsugiri|Tatsugiri, L50, M|100/100",
+        "|switch|p1b: Pawmot|Pawmot, L50, F|100/100",
+        "|switch|p2a: Milotic|Milotic, L50, F|100/100",
+        "|switch|p2b: Venusaur|Venusaur, L50, M|100/100",
+        "|turn|1"
+      ]
+    },
+    {
+      "id": "13-1-7",
+      "turn": 4,
+      "source": "TRAINING DEMONSTRATION: synthetic roster used to develop the student. Not held-out evidence.",
+      "own_active": [
+        "A: Annihilape 10/187",
+        "B: Corviknight 120/175"
+      ],
+      "own_bench": [
+        "Venusaur 0/157",
+        "Baxcalibur 192/192"
+      ],
+      "foe_active": [
+        "A: Ninetales-Alola 76/100",
+        "B: Baxcalibur 100/100"
+      ],
+      "own_resources": [
+        {
+          "name": "Annihilape",
+          "active": true,
+          "hp": "10/187",
+          "ability": "defiant",
+          "item": "none",
+          "boosts": [],
+          "moves": [
+            "bulkup (20/20)",
+            "drainpunch (10/12)",
+            "protect (8/8)",
+            "ragefist (12/12)"
+          ]
+        },
+        {
+          "name": "Corviknight",
+          "active": true,
+          "hp": "120/175",
+          "ability": "mirrorarmor",
+          "item": "psychicseed",
+          "boosts": [],
+          "moves": [
+            "bravebird (15/16)",
+            "bulkup (20/20)",
+            "powertrip (12/12)",
+            "roost (8/8)"
+          ]
+        },
+        {
+          "name": "Venusaur",
+          "active": false,
+          "hp": "0/157",
+          "ability": "chlorophyll",
+          "item": "focussash",
+          "boosts": [],
+          "moves": [
+            "leafstorm (7/8)",
+            "protect (8/8)",
+            "sleeppowder (16/16)",
+            "sludgebomb (12/12)"
+          ]
+        },
+        {
+          "name": "Baxcalibur",
+          "active": false,
+          "hp": "192/192",
+          "ability": "thermalexchange",
+          "item": "baxcalibrite",
+          "boosts": [],
+          "moves": [
+            "glaiverush (8/8)",
+            "iceshard (20/20)",
+            "protect (8/8)",
+            "stompingtantrum (12/12)"
+          ]
+        }
+      ],
+      "observed_foes": [
+        {
+          "name": "Ninetales-Alola",
+          "ability": "snowwarning",
+          "item": "unrevealed",
+          "moves": [
+            "blizzard"
+          ],
+          "boosts": []
+        },
+        {
+          "name": "Baxcalibur",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": []
+        }
+      ],
+      "observed_side_effects": [],
+      "public_foe_six": [
+        "Ninetales-Alola",
+        "Beartic",
+        "Swampert",
+        "Dondozo",
+        "Primarina",
+        "Baxcalibur"
+      ],
+      "field": [
+        "weather: snowscape"
+      ],
+      "options": [
+        {
+          "id": "3c7d77591913",
+          "text": "Annihilape: Drain Punch → foe B: Baxcalibur  /  Corviknight: Brave Bird → foe A: Ninetales-Alola"
+        },
+        {
+          "id": "8322f255d295",
+          "text": "Annihilape: Protect  /  Corviknight: Bulk Up"
+        },
+        {
+          "id": "9e0c2b52e34f",
+          "text": "Annihilape: Drain Punch → foe B: Baxcalibur  /  Corviknight: Brave Bird → foe B: Baxcalibur"
+        },
+        {
+          "id": "9f296d366a85",
+          "text": "Annihilape: Bulk Up  /  Corviknight: Bulk Up"
+        },
+        {
+          "id": "a8e697ace1ec",
+          "text": "Annihilape: Protect  /  Corviknight: Power Trip → foe A: Ninetales-Alola"
+        },
+        {
+          "id": "e57f819d81cb",
+          "text": "Annihilape → switch to Baxcalibur  /  Corviknight: Brave Bird → foe B: Baxcalibur"
+        }
+      ],
+      "incumbent": "3c7d77591913",
+      "confirmed": "9e0c2b52e34f",
+      "training_evidence": [
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 8,
+          "robust_delta": 0.49999999999999994
+        },
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 8,
+          "robust_delta": 0.49999999999999994
+        }
+      ],
+      "independent": [
+        {
+          "paired_samples": 12,
+          "anchor_points": 7,
+          "preferred_points": 9,
+          "net_outcome_points": 2
+        },
+        {
+          "paired_samples": 12,
+          "anchor_points": 7,
+          "preferred_points": 9,
+          "net_outcome_points": 2
+        }
+      ],
+      "public_history": [
+        "|clearpoke",
+        "|start",
+        "|switch|p1a: Ninetales|Ninetales-Alola, L50, F|100/100",
+        "|switch|p1b: Primarina|Primarina, L50, F|100/100",
+        "|switch|p2a: Annihilape|Annihilape, L50, F|100/100",
+        "|switch|p2b: Venusaur|Venusaur, L50, F|100/100",
+        "|-weather|Snowscape|[from] ability: Snow Warning|[of] p1a: Ninetales",
+        "|turn|1",
+        "|move|p2a: Annihilape|Drain Punch|p1a: Ninetales",
+        "|-damage|p1a: Ninetales|76/100",
+        "|move|p1a: Ninetales|Blizzard|p2a: Annihilape|[spread] p2a,p2b",
+        "|-supereffective|p2b: Venusaur|1",
+        "|-damage|p2a: Annihilape|77/100",
+        "|-damage|p2b: Venusaur|42/100",
+        "|move|p2b: Venusaur|Leaf Storm|p1b: Primarina",
+        "|-supereffective|p1b: Primarina|1",
+        "|-damage|p1b: Primarina|0 fnt",
+        "|-unboost|p2b: Venusaur|spa|2",
+        "|faint|p1b: Primarina",
+        "|-weather|Snowscape|[upkeep]",
+        "|upkeep",
+        "|switch|p1b: Beartic|Beartic, L50, F|100/100",
+        "|turn|2",
+        "|move|p1b: Beartic|Icicle Crash|p2b: Venusaur",
+        "|-supereffective|p2b: Venusaur|1",
+        "|-damage|p2b: Venusaur|0 fnt",
+        "|faint|p2b: Venusaur",
+        "|-damage|p1b: Beartic|90/100|[from] item: Life Orb",
+        "|move|p2a: Annihilape|Drain Punch|p1b: Beartic",
+        "|-supereffective|p1b: Beartic|1",
+        "|-damage|p1b: Beartic|33/100",
+        "|-heal|p2a: Annihilape|100/100|[from] drain|[of] p1b: Beartic",
+        "|move|p1a: Ninetales|Blizzard|p2a: Annihilape",
+        "|-damage|p2a: Annihilape|71/100",
+        "|-weather|Snowscape|[upkeep]",
+        "|upkeep",
+        "|switch|p2b: Corviknight|Corviknight, L50, M|100/100",
+        "|turn|3",
+        "|move|p1b: Beartic|Icicle Crash|p2a: Annihilape",
+        "|-damage|p2a: Annihilape|2/100",
+        "|-enditem|p2a: Annihilape|Sitrus Berry|[eat]",
+        "|-heal|p2a: Annihilape|26/100|[from] item: Sitrus Berry",
+        "|-damage|p1b: Beartic|23/100|[from] item: Life Orb",
+        "|cant|p2a: Annihilape|flinch",
+        "|move|p1a: Ninetales|Blizzard|p2a: Annihilape|[spread] p2a,p2b",
+        "|-damage|p2a: Annihilape|5/100",
+        "|-damage|p2b: Corviknight|76/100",
+        "|move|p2b: Corviknight|Brave Bird|p1b: Beartic",
+        "|-damage|p1b: Beartic|0 fnt",
+        "|faint|p1b: Beartic",
+        "|-damage|p2b: Corviknight|68/100|[from] Recoil",
+        "|-weather|Snowscape|[upkeep]",
+        "|upkeep",
+        "|switch|p1b: Baxcalibur|Baxcalibur, L50, F|100/100",
+        "|turn|4"
+      ]
+    },
+    {
+      "id": "14-0-1",
+      "turn": 1,
+      "source": "TRAINING DEMONSTRATION: synthetic roster used to develop the student. Not held-out evidence.",
+      "own_active": [
+        "A: Farigiraf 227/227",
+        "B: Toxicroak 160/160"
+      ],
+      "own_bench": [
+        "Torkoal 177/177",
+        "Primarina 157/157"
+      ],
+      "foe_active": [
+        "A: Dondozo 100/100",
+        "B: Tatsugiri 100/100 (Commander)"
+      ],
+      "own_resources": [
+        {
+          "name": "Farigiraf",
+          "active": true,
+          "hp": "227/227",
+          "ability": "armortail",
+          "item": "sitrusberry",
+          "boosts": [],
+          "moves": [
+            "helpinghand (20/20)",
+            "protect (8/8)",
+            "psychic (12/12)",
+            "trickroom (8/8)"
+          ]
+        },
+        {
+          "name": "Toxicroak",
+          "active": true,
+          "hp": "160/160",
+          "ability": "dryskin",
+          "item": "focussash",
+          "boosts": [],
+          "moves": [
+            "closecombat (8/8)",
+            "fakeout (12/12)",
+            "poisonjab (20/20)",
+            "protect (8/8)"
+          ]
+        },
+        {
+          "name": "Torkoal",
+          "active": false,
+          "hp": "177/177",
+          "ability": "drought",
+          "item": "charcoal",
+          "boosts": [],
+          "moves": [
+            "earthpower (12/12)",
+            "eruption (8/8)",
+            "protect (8/8)",
+            "weatherball (12/12)"
+          ]
+        },
+        {
+          "name": "Primarina",
+          "active": false,
+          "hp": "157/157",
+          "ability": "liquidvoice",
+          "item": "leftovers",
+          "boosts": [],
+          "moves": [
+            "calmmind (20/20)",
+            "hypervoice (12/12)",
+            "moonblast (16/16)",
+            "protect (8/8)"
+          ]
+        }
+      ],
+      "observed_foes": [
+        {
+          "name": "Dondozo",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": [
+            "atk 2",
+            "spa 2",
+            "spe 2",
+            "def 2",
+            "spd 2"
+          ]
+        },
+        {
+          "name": "Tatsugiri",
+          "ability": "commander",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": []
+        }
+      ],
+      "observed_side_effects": [],
+      "public_foe_six": [
+        "Dondozo",
+        "Tatsugiri",
+        "Corviknight",
+        "Pelipper",
+        "Terrakion",
+        "Rillaboom"
+      ],
+      "field": [],
+      "options": [
+        {
+          "id": "1f81f747b5e4",
+          "text": "Farigiraf: Protect  /  Toxicroak: Close Combat → foe A: Dondozo"
+        },
+        {
+          "id": "2e0aa416d047",
+          "text": "Farigiraf → switch to Primarina  /  Toxicroak: Close Combat → foe A: Dondozo"
+        },
+        {
+          "id": "34030d78d038",
+          "text": "Farigiraf: Psychic → foe A: Dondozo  /  Toxicroak: Fake Out → foe A: Dondozo"
+        },
+        {
+          "id": "b1886e5fd30b",
+          "text": "Farigiraf: Psychic → foe A: Dondozo  /  Toxicroak: Close Combat → foe A: Dondozo"
+        },
+        {
+          "id": "bd006507ab32",
+          "text": "Farigiraf: Psychic → foe B: Tatsugiri  /  Toxicroak: Fake Out → foe A: Dondozo"
+        },
+        {
+          "id": "c7403ff80d68",
+          "text": "Farigiraf: Trick Room  /  Toxicroak: Fake Out → foe A: Dondozo"
+        }
+      ],
+      "incumbent": "bd006507ab32",
+      "confirmed": "c7403ff80d68",
+      "training_evidence": [
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 8,
+          "robust_delta": 0.4125
+        },
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 5,
+          "robust_delta": 0.203125
+        }
+      ],
+      "independent": [
+        {
+          "paired_samples": 12,
+          "anchor_points": 2,
+          "preferred_points": 4,
+          "net_outcome_points": 2
+        },
+        {
+          "paired_samples": 12,
+          "anchor_points": 2,
+          "preferred_points": 5,
+          "net_outcome_points": 3
+        }
+      ],
+      "public_history": [
+        "|clearpoke",
+        "|start",
+        "|switch|p1a: Farigiraf|Farigiraf, L50, F|100/100",
+        "|switch|p1b: Toxicroak|Toxicroak, L50, F|100/100",
+        "|switch|p2a: Dondozo|Dondozo, L50, M|100/100",
+        "|switch|p2b: Tatsugiri|Tatsugiri, L50, M|100/100",
+        "|-activate|p2b: Tatsugiri|ability: Commander|[of] p2a: Dondozo",
+        "|-boost|p2a: Dondozo|atk|2",
+        "|-boost|p2a: Dondozo|spa|2",
+        "|-boost|p2a: Dondozo|spe|2",
+        "|-boost|p2a: Dondozo|def|2",
+        "|-boost|p2a: Dondozo|spd|2",
+        "|turn|1"
+      ]
+    },
+    {
+      "id": "16-1-1",
+      "turn": 1,
+      "source": "TRAINING DEMONSTRATION: synthetic roster used to develop the student. Not held-out evidence.",
+      "own_active": [
+        "A: Incineroar 172/172",
+        "B: Venusaur 157/157"
+      ],
+      "own_bench": [
+        "Arcanine 167/167",
+        "Baxcalibur 192/192"
+      ],
+      "foe_active": [
+        "A: Torkoal 100/100",
+        "B: Venusaur 100/100"
+      ],
+      "own_resources": [
+        {
+          "name": "Incineroar",
+          "active": true,
+          "hp": "172/172",
+          "ability": "intimidate",
+          "item": "sitrusberry",
+          "boosts": [],
+          "moves": [
+            "fakeout (12/12)",
+            "flareblitz (16/16)",
+            "partingshot (20/20)",
+            "throatchop (16/16)"
+          ]
+        },
+        {
+          "name": "Venusaur",
+          "active": true,
+          "hp": "157/157",
+          "ability": "chlorophyll",
+          "item": "focussash",
+          "boosts": [],
+          "moves": [
+            "leafstorm (8/8)",
+            "protect (8/8)",
+            "sleeppowder (16/16)",
+            "sludgebomb (12/12)"
+          ]
+        },
+        {
+          "name": "Arcanine",
+          "active": false,
+          "hp": "167/167",
+          "ability": "intimidate",
+          "item": "assaultvest",
+          "boosts": [],
+          "moves": [
+            "extremespeed (8/8)",
+            "flareblitz (16/16)",
+            "snarl (16/16)",
+            "wildcharge (16/16)"
+          ]
+        },
+        {
+          "name": "Baxcalibur",
+          "active": false,
+          "hp": "192/192",
+          "ability": "thermalexchange",
+          "item": "baxcalibrite",
+          "boosts": [],
+          "moves": [
+            "glaiverush (8/8)",
+            "iceshard (20/20)",
+            "protect (8/8)",
+            "stompingtantrum (12/12)"
+          ]
+        }
+      ],
+      "observed_foes": [
+        {
+          "name": "Torkoal",
+          "ability": "drought",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": [
+            "atk -1"
+          ]
+        },
+        {
+          "name": "Venusaur",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": [
+            "atk -1"
+          ]
+        }
+      ],
+      "observed_side_effects": [],
+      "public_foe_six": [
+        "Torkoal",
+        "Venusaur",
+        "Swampert",
+        "Maushold",
+        "Vaporeon",
+        "Beartic"
+      ],
+      "field": [
+        "weather: sunnyday"
+      ],
+      "options": [
+        {
+          "id": "3b925225866b",
+          "text": "Incineroar: Flare Blitz → foe B: Venusaur  /  Venusaur: Protect"
+        },
+        {
+          "id": "422748acee5c",
+          "text": "Incineroar: Flare Blitz → foe B: Venusaur  /  Venusaur: Sleep Powder → foe A: Torkoal"
+        },
+        {
+          "id": "51e382928264",
+          "text": "Incineroar: Flare Blitz → foe B: Venusaur  /  Venusaur: Sludge Bomb → foe A: Torkoal"
+        },
+        {
+          "id": "6ccbd6542fa4",
+          "text": "Incineroar: Flare Blitz → foe B: Venusaur  /  Venusaur: Leaf Storm → foe A: Torkoal"
+        },
+        {
+          "id": "d1a1385786b0",
+          "text": "Incineroar: Flare Blitz → foe B: Venusaur  /  Venusaur → switch to Arcanine"
+        },
+        {
+          "id": "d3f2eecb4131",
+          "text": "Incineroar: Fake Out → foe B: Venusaur  /  Venusaur: Sludge Bomb → foe A: Torkoal"
+        }
+      ],
+      "incumbent": "422748acee5c",
+      "confirmed": "d3f2eecb4131",
+      "training_evidence": [
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 4,
+          "robust_delta": 0.3375
+        },
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 3,
+          "robust_delta": 0.20937499999999987
+        }
+      ],
+      "independent": [
+        {
+          "paired_samples": 12,
+          "anchor_points": 8,
+          "preferred_points": 12,
+          "net_outcome_points": 4
+        },
+        {
+          "paired_samples": 12,
+          "anchor_points": 9,
+          "preferred_points": 12,
+          "net_outcome_points": 3
+        }
+      ],
+      "public_history": [
+        "|clearpoke",
+        "|start",
+        "|switch|p1a: Torkoal|Torkoal, L50, F|100/100",
+        "|switch|p1b: Venusaur|Venusaur, L50, F|100/100",
+        "|switch|p2a: Incineroar|Incineroar, L50, F|100/100",
+        "|switch|p2b: Venusaur|Venusaur, L50, F|100/100",
+        "|-ability|p2a: Incineroar|Intimidate|boost",
+        "|-unboost|p1a: Torkoal|atk|1",
+        "|-unboost|p1b: Venusaur|atk|1",
+        "|-weather|SunnyDay|[from] ability: Drought|[of] p1a: Torkoal",
+        "|turn|1"
+      ]
+    },
+    {
+      "id": "17-1-1",
+      "turn": 1,
+      "source": "TRAINING DEMONSTRATION: synthetic roster used to develop the student. Not held-out evidence.",
+      "own_active": [
+        "A: Ninetales-Alola 180/180",
+        "B: Raichu 137/137"
+      ],
+      "own_bench": [
+        "Beartic 172/172",
+        "Arcanine 167/167"
+      ],
+      "foe_active": [
+        "A: Farigiraf 100/100",
+        "B: Gengar 100/100"
+      ],
+      "own_resources": [
+        {
+          "name": "Ninetales-Alola",
+          "active": true,
+          "hp": "180/180",
+          "ability": "snowwarning",
+          "item": "lightclay",
+          "boosts": [],
+          "moves": [
+            "auroraveil (20/20)",
+            "blizzard (8/8)",
+            "encore (8/8)",
+            "protect (8/8)"
+          ]
+        },
+        {
+          "name": "Raichu",
+          "active": true,
+          "hp": "137/137",
+          "ability": "lightningrod",
+          "item": "raichunitey",
+          "boosts": [],
+          "moves": [
+            "fakeout (12/12)",
+            "focusblast (8/8)",
+            "protect (8/8)",
+            "zapcannon (8/8)"
+          ]
+        },
+        {
+          "name": "Beartic",
+          "active": false,
+          "hp": "172/172",
+          "ability": "slushrush",
+          "item": "lifeorb",
+          "boosts": [],
+          "moves": [
+            "iciclecrash (12/12)",
+            "lowkick (20/20)",
+            "protect (8/8)",
+            "rockslide (12/12)"
+          ]
+        },
+        {
+          "name": "Arcanine",
+          "active": false,
+          "hp": "167/167",
+          "ability": "intimidate",
+          "item": "assaultvest",
+          "boosts": [],
+          "moves": [
+            "extremespeed (8/8)",
+            "flareblitz (16/16)",
+            "snarl (16/16)",
+            "wildcharge (16/16)"
+          ]
+        }
+      ],
+      "observed_foes": [
+        {
+          "name": "Farigiraf",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": []
+        },
+        {
+          "name": "Gengar",
+          "ability": "unrevealed",
+          "item": "unrevealed",
+          "moves": [],
+          "boosts": []
+        }
+      ],
+      "observed_side_effects": [],
+      "public_foe_six": [
+        "Milotic",
+        "Corviknight",
+        "Archaludon",
+        "Farigiraf",
+        "Gengar",
+        "Flygon"
+      ],
+      "field": [
+        "weather: snowscape"
+      ],
+      "options": [
+        {
+          "id": "04207ff75ae3",
+          "text": "Ninetales-Alola: Protect  /  Raichu: Fake Out → foe A: Farigiraf"
+        },
+        {
+          "id": "1e7515d037ca",
+          "text": "Ninetales-Alola: Blizzard → opposing side (spread)  /  Raichu: Fake Out → foe A: Farigiraf"
+        },
+        {
+          "id": "6fbb7531f84c",
+          "text": "Ninetales-Alola: Blizzard → opposing side (spread)  /  Raichu: Mega + Zap Cannon → foe B: Gengar"
+        },
+        {
+          "id": "7ffe59dbfa6d",
+          "text": "Ninetales-Alola → switch to Arcanine  /  Raichu: Mega + Zap Cannon → foe B: Gengar"
+        },
+        {
+          "id": "d66609c3fd06",
+          "text": "Ninetales-Alola: Blizzard → opposing side (spread)  /  Raichu: Mega + Zap Cannon → foe A: Farigiraf"
+        },
+        {
+          "id": "e47a3bb2063e",
+          "text": "Ninetales-Alola: Blizzard → opposing side (spread)  /  Raichu: Mega + Fake Out → foe A: Farigiraf"
+        }
+      ],
+      "incumbent": "e47a3bb2063e",
+      "confirmed": "6fbb7531f84c",
+      "training_evidence": [
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 9,
+          "robust_delta": 0.453125
+        },
+        {
+          "paired_samples": 16,
+          "net_outcome_points": 8,
+          "robust_delta": 0.41250000000000003
+        }
+      ],
+      "independent": [
+        {
+          "paired_samples": 12,
+          "anchor_points": 0,
+          "preferred_points": 11,
+          "net_outcome_points": 11
+        },
+        {
+          "paired_samples": 12,
+          "anchor_points": 0,
+          "preferred_points": 5,
+          "net_outcome_points": 5
+        }
+      ],
+      "public_history": [
+        "|clearpoke",
+        "|start",
+        "|switch|p1a: Farigiraf|Farigiraf, L50, M|100/100",
+        "|switch|p1b: Gengar|Gengar, L50, M|100/100",
+        "|switch|p2a: Ninetales|Ninetales-Alola, L50, F|100/100",
+        "|switch|p2b: Raichu|Raichu, L50, M|100/100",
+        "|-weather|Snowscape|[from] ability: Snow Warning|[of] p2a: Ninetales",
+        "|turn|1"
+      ]
+    }
+  ]
+}
