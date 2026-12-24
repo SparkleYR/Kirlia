@@ -1,0 +1,60 @@
+{
+  "contexts": 64,
+  "firstAttempts": 64,
+  "slatesComplete": 64,
+  "allSixIdentitySourceNativeContexts": 58,
+  "bothRepresentativeSourceContexts": 44,
+  "atLeastOneComputedReplyPerIdentityPolicyContexts": 54,
+  "bothComputedRepliesPerIdentityPolicyContexts": 8,
+  "replyCellsAtLeastOne": 682,
+  "replyCellsBoth": 277,
+  "replyComputed": 959,
+  "replyAttempts": 995,
+  "policies": {
+    "actor": {
+      "attempts": 492,
+      "computed": 485,
+      "outerMs": {
+        "median": 45.07435600000463,
+        "p95": 103.02794200001517,
+        "max": 798.3760489999986
+      }
+    },
+    "independent": {
+      "attempts": 503,
+      "computed": 474,
+      "outerMs": {
+        "median": 192.20138600000064,
+        "p95": 406.6929710000113,
+        "max": 787.6076770000218
+      }
+    }
+  },
+  "slateSources": {
+    "actor anchor": 64,
+    "first distinct corrected independent fully scored row": 64,
+    "speed-control plan probe": 16,
+    "different exact-target or action alternative": 6,
+    "defensive position probe": 36,
+    "next distinct fully scored row": 6
+  },
+  "failure": {
+    "shared deadline/native ceiling before balanced reply coverage": 32,
+    "no thrown/early failure": 26,
+    "incomplete exact source identity support": 6
+  },
+  "wallMs": {
+    "median": 3001.3897780000007,
+    "p95": 3071.988228,
+    "max": 3397.008857000008
+  },
+  "nativeChoose": {
+    "total": 17948,
+    "median": 288.0,
+    "p95": 392,
+    "max": 440
+  },
+  "rootExecutions": 0,
+  "terminalLabels": 0,
+  "receiptSha": "39ab57b3878d38fb473fcd214131dc83a13d227a1219372d919a7a73e4e786f5"
+}

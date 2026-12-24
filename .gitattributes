@@ -88,3 +88,37 @@ research/meta_ranked/cross-check.json text eol=lf
 research/meta_marginal/catalog.json text eol=lf
 research/meta_trajectories/public-showdown-manifest.json text eol=lf
 research/md_rule_audit/results.json text eol=lf
+
+# Byte-exact early-engine research manifests and sources.
+research/meta_independent_next/**/*.cjs text eol=lf
+research/meta_independent_next/**/*.json text eol=lf
+research/meta_independent_next/**/*.json.gz -text
+research/meta_independent_next/**/*.jsonl.gz -text
+research/meta_detached_t1/**/*.cjs text eol=lf
+research/meta_detached_t1/**/*.json text eol=lf
+research/meta_detached_t1/**/*.json.gz -text
+research/meta_detached_t1/**/*.jsonl.gz -text
+research/meta_regret_early/**/*.cjs text eol=lf
+research/meta_regret_early/**/*.json text eol=lf
+research/meta_regret_early/**/*.json.gz -text
+research/meta_regret_early/**/*.jsonl.gz -text
+research/md_rule_audit/flashfire_adapter.cjs text eol=lf
+research/meta_actor_next/actor-visible-request.cjs text eol=lf
+research/meta_belief/belief.cjs text eol=lf
+research/meta_independent_next/imprison-fixture.json text eol=lf
+research/meta_independent_next/independent.cjs text eol=lf
+research/meta_independent_next/qualify.cjs text eol=lf
+research/meta_independent_next/ranker.cjs text eol=lf
+research/meta_independent_next/raw-menu.cjs text eol=lf
+research/meta_only/registration-teams.json text eol=lf
+research/meta_ui_next/annotations.cjs text eol=lf
+research/meta_ui_next/scripted.cjs text eol=lf
+research/policy_regret/bring.cjs text eol=lf
+research/policy_regret/source_support.cjs text eol=lf
+research/shared_slate_holdout/panel.json text eol=lf
+src/python/kirlia/simulator/live-model.cjs text eol=lf
+tools/recovery_actions.cjs text eol=lf
+tools/recovery_menu.cjs text eol=lf
+tools/recovery_projection.cjs text eol=lf
+tools/recovery_slot_remap.cjs text eol=lf
+tools/strategy_eval.cjs text eol=lf

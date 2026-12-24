@@ -1,0 +1,64 @@
+{
+  "contexts": 64,
+  "fullLegalIdentityContexts": 64,
+  "legalIdentities": 384,
+  "sourceSupportedIdentities": 360,
+  "exactNativeSupportedIdentities": 348,
+  "nativeAttemptedWorlds": 720,
+  "nativeExactWorlds": 612,
+  "fullSourceContexts": 60,
+  "fullNativeContexts": 58,
+  "twoWorldContexts": 44,
+  "actualIdentityRepresentedSeparateAudit": 58,
+  "unsupported": {
+    "missingSourceContexts": 4,
+    "realPrefixDivergenceContexts": 16
+  },
+  "wallMs": {
+    "median": 87.014408,
+    "p95": 168.44777000000022,
+    "max": 447.57818599999996
+  },
+  "perDyad": {
+    "3f0c28-1": {
+      "contexts": 8,
+      "full": 8,
+      "worlds": 96
+    },
+    "3f0c28-2": {
+      "contexts": 8,
+      "full": 4,
+      "worlds": 48
+    },
+    "4d4ca6-1": {
+      "contexts": 8,
+      "full": 8,
+      "worlds": 72
+    },
+    "4d4ca6-2": {
+      "contexts": 8,
+      "full": 8,
+      "worlds": 48
+    },
+    "4d5c33-1": {
+      "contexts": 8,
+      "full": 6,
+      "worlds": 60
+    },
+    "4d5c33-2": {
+      "contexts": 8,
+      "full": 8,
+      "worlds": 96
+    },
+    "4d5d7f-1": {
+      "contexts": 8,
+      "full": 8,
+      "worlds": 96
+    },
+    "4d5d7f-2": {
+      "contexts": 8,
+      "full": 8,
+      "worlds": 96
+    }
+  }
+}

@@ -1,0 +1,694 @@
+{
+  "checks": 48,
+  "computed": 48,
+  "rows": [
+    {
+      "case": {
+        "j": 0,
+        "tag": "snow",
+        "index": 2,
+        "seed": 17321,
+        "swap": false
+      },
+      "seat": 0,
+      "chosen": "move 1, move 2 2",
+      "computed": true,
+      "rankedMapped": 5,
+      "nativeCalls": 42
+    },
+    {
+      "case": {
+        "j": 0,
+        "tag": "snow",
+        "index": 2,
+        "seed": 17321,
+        "swap": false
+      },
+      "seat": 1,
+      "chosen": "move 4, move 1 2 mega",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 38
+    },
+    {
+      "case": {
+        "j": 0,
+        "tag": "snow",
+        "index": 2,
+        "seed": 17321,
+        "swap": true
+      },
+      "seat": 0,
+      "chosen": "move 4, move 1 2 mega",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 38
+    },
+    {
+      "case": {
+        "j": 0,
+        "tag": "snow",
+        "index": 2,
+        "seed": 17321,
+        "swap": true
+      },
+      "seat": 1,
+      "chosen": "move 1, move 2 2",
+      "computed": true,
+      "rankedMapped": 5,
+      "nativeCalls": 42
+    },
+    {
+      "case": {
+        "j": 0,
+        "tag": "snow",
+        "index": 2,
+        "seed": 23609,
+        "swap": false
+      },
+      "seat": 0,
+      "chosen": "move 1, move 2 2",
+      "computed": true,
+      "rankedMapped": 5,
+      "nativeCalls": 42
+    },
+    {
+      "case": {
+        "j": 0,
+        "tag": "snow",
+        "index": 2,
+        "seed": 23609,
+        "swap": false
+      },
+      "seat": 1,
+      "chosen": "move 4, move 1 2 mega",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 38
+    },
+    {
+      "case": {
+        "j": 0,
+        "tag": "snow",
+        "index": 2,
+        "seed": 23609,
+        "swap": true
+      },
+      "seat": 0,
+      "chosen": "move 4, move 1 2 mega",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 38
+    },
+    {
+      "case": {
+        "j": 0,
+        "tag": "snow",
+        "index": 2,
+        "seed": 23609,
+        "swap": true
+      },
+      "seat": 1,
+      "chosen": "move 1, move 2 2",
+      "computed": true,
+      "rankedMapped": 5,
+      "nativeCalls": 42
+    },
+    {
+      "case": {
+        "j": 1,
+        "tag": "Garchomp-Z",
+        "index": 4,
+        "garchomp": true,
+        "seed": 17321,
+        "swap": false
+      },
+      "seat": 0,
+      "chosen": "move 1 1 mega, move 2 2",
+      "computed": true,
+      "rankedMapped": 5,
+      "nativeCalls": 32
+    },
+    {
+      "case": {
+        "j": 1,
+        "tag": "Garchomp-Z",
+        "index": 4,
+        "garchomp": true,
+        "seed": 17321,
+        "swap": false
+      },
+      "seat": 1,
+      "chosen": "move 1 1 mega, move 4",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 50
+    },
+    {
+      "case": {
+        "j": 1,
+        "tag": "Garchomp-Z",
+        "index": 4,
+        "garchomp": true,
+        "seed": 17321,
+        "swap": true
+      },
+      "seat": 0,
+      "chosen": "move 1 1 mega, move 4",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 50
+    },
+    {
+      "case": {
+        "j": 1,
+        "tag": "Garchomp-Z",
+        "index": 4,
+        "garchomp": true,
+        "seed": 17321,
+        "swap": true
+      },
+      "seat": 1,
+      "chosen": "move 1 1 mega, move 2 2",
+      "computed": true,
+      "rankedMapped": 5,
+      "nativeCalls": 32
+    },
+    {
+      "case": {
+        "j": 1,
+        "tag": "Garchomp-Z",
+        "index": 4,
+        "garchomp": true,
+        "seed": 23609,
+        "swap": false
+      },
+      "seat": 0,
+      "chosen": "move 1 1 mega, move 2 2",
+      "computed": true,
+      "rankedMapped": 5,
+      "nativeCalls": 32
+    },
+    {
+      "case": {
+        "j": 1,
+        "tag": "Garchomp-Z",
+        "index": 4,
+        "garchomp": true,
+        "seed": 23609,
+        "swap": false
+      },
+      "seat": 1,
+      "chosen": "move 1 1 mega, move 4",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 50
+    },
+    {
+      "case": {
+        "j": 1,
+        "tag": "Garchomp-Z",
+        "index": 4,
+        "garchomp": true,
+        "seed": 23609,
+        "swap": true
+      },
+      "seat": 0,
+      "chosen": "move 1 1 mega, move 4",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 50
+    },
+    {
+      "case": {
+        "j": 1,
+        "tag": "Garchomp-Z",
+        "index": 4,
+        "garchomp": true,
+        "seed": 23609,
+        "swap": true
+      },
+      "seat": 1,
+      "chosen": "move 1 1 mega, move 2 2",
+      "computed": true,
+      "rankedMapped": 5,
+      "nativeCalls": 32
+    },
+    {
+      "case": {
+        "j": 2,
+        "tag": "rain",
+        "index": 7,
+        "seed": 17321,
+        "swap": false
+      },
+      "seat": 0,
+      "chosen": "move 2 2, move 2 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 2,
+        "tag": "rain",
+        "index": 7,
+        "seed": 17321,
+        "swap": false
+      },
+      "seat": 1,
+      "chosen": "move 4, move 3",
+      "computed": true,
+      "rankedMapped": 4,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 2,
+        "tag": "rain",
+        "index": 7,
+        "seed": 17321,
+        "swap": true
+      },
+      "seat": 0,
+      "chosen": "move 4, move 3",
+      "computed": true,
+      "rankedMapped": 4,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 2,
+        "tag": "rain",
+        "index": 7,
+        "seed": 17321,
+        "swap": true
+      },
+      "seat": 1,
+      "chosen": "move 2 2, move 2 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 2,
+        "tag": "rain",
+        "index": 7,
+        "seed": 23609,
+        "swap": false
+      },
+      "seat": 0,
+      "chosen": "move 2 2, move 2 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 2,
+        "tag": "rain",
+        "index": 7,
+        "seed": 23609,
+        "swap": false
+      },
+      "seat": 1,
+      "chosen": "move 4, move 3",
+      "computed": true,
+      "rankedMapped": 4,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 2,
+        "tag": "rain",
+        "index": 7,
+        "seed": 23609,
+        "swap": true
+      },
+      "seat": 0,
+      "chosen": "move 4, move 3",
+      "computed": true,
+      "rankedMapped": 4,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 2,
+        "tag": "rain",
+        "index": 7,
+        "seed": 23609,
+        "swap": true
+      },
+      "seat": 1,
+      "chosen": "move 2 2, move 2 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 3,
+        "tag": "general-fast",
+        "index": 8,
+        "seed": 17321,
+        "swap": false
+      },
+      "seat": 0,
+      "chosen": "move 1 2, move 4 2",
+      "computed": true,
+      "rankedMapped": 5,
+      "nativeCalls": 22
+    },
+    {
+      "case": {
+        "j": 3,
+        "tag": "general-fast",
+        "index": 8,
+        "seed": 17321,
+        "swap": false
+      },
+      "seat": 1,
+      "chosen": "move 1 2 mega, move 1 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 50
+    },
+    {
+      "case": {
+        "j": 3,
+        "tag": "general-fast",
+        "index": 8,
+        "seed": 17321,
+        "swap": true
+      },
+      "seat": 0,
+      "chosen": "move 1 2 mega, move 1 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 50
+    },
+    {
+      "case": {
+        "j": 3,
+        "tag": "general-fast",
+        "index": 8,
+        "seed": 17321,
+        "swap": true
+      },
+      "seat": 1,
+      "chosen": "move 1 2, move 4 2",
+      "computed": true,
+      "rankedMapped": 5,
+      "nativeCalls": 22
+    },
+    {
+      "case": {
+        "j": 3,
+        "tag": "general-fast",
+        "index": 8,
+        "seed": 23609,
+        "swap": false
+      },
+      "seat": 0,
+      "chosen": "move 1 2, move 4 2",
+      "computed": true,
+      "rankedMapped": 5,
+      "nativeCalls": 22
+    },
+    {
+      "case": {
+        "j": 3,
+        "tag": "general-fast",
+        "index": 8,
+        "seed": 23609,
+        "swap": false
+      },
+      "seat": 1,
+      "chosen": "move 1 2 mega, move 1 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 50
+    },
+    {
+      "case": {
+        "j": 3,
+        "tag": "general-fast",
+        "index": 8,
+        "seed": 23609,
+        "swap": true
+      },
+      "seat": 0,
+      "chosen": "move 1 2 mega, move 1 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 50
+    },
+    {
+      "case": {
+        "j": 3,
+        "tag": "general-fast",
+        "index": 8,
+        "seed": 23609,
+        "swap": true
+      },
+      "seat": 1,
+      "chosen": "move 1 2, move 4 2",
+      "computed": true,
+      "rankedMapped": 5,
+      "nativeCalls": 22
+    },
+    {
+      "case": {
+        "j": 4,
+        "tag": "Trick Room",
+        "index": 10,
+        "seed": 17321,
+        "swap": false
+      },
+      "seat": 0,
+      "chosen": "move 4 mega, move 2 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 4,
+        "tag": "Trick Room",
+        "index": 10,
+        "seed": 17321,
+        "swap": false
+      },
+      "seat": 1,
+      "chosen": "move 1 2, move 4",
+      "computed": true,
+      "rankedMapped": 4,
+      "nativeCalls": 34
+    },
+    {
+      "case": {
+        "j": 4,
+        "tag": "Trick Room",
+        "index": 10,
+        "seed": 17321,
+        "swap": true
+      },
+      "seat": 0,
+      "chosen": "move 1 2, move 4",
+      "computed": true,
+      "rankedMapped": 4,
+      "nativeCalls": 34
+    },
+    {
+      "case": {
+        "j": 4,
+        "tag": "Trick Room",
+        "index": 10,
+        "seed": 17321,
+        "swap": true
+      },
+      "seat": 1,
+      "chosen": "move 4 mega, move 2 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 4,
+        "tag": "Trick Room",
+        "index": 10,
+        "seed": 23609,
+        "swap": false
+      },
+      "seat": 0,
+      "chosen": "move 4 mega, move 2 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 4,
+        "tag": "Trick Room",
+        "index": 10,
+        "seed": 23609,
+        "swap": false
+      },
+      "seat": 1,
+      "chosen": "move 1 2, move 4",
+      "computed": true,
+      "rankedMapped": 4,
+      "nativeCalls": 34
+    },
+    {
+      "case": {
+        "j": 4,
+        "tag": "Trick Room",
+        "index": 10,
+        "seed": 23609,
+        "swap": true
+      },
+      "seat": 0,
+      "chosen": "move 1 2, move 4",
+      "computed": true,
+      "rankedMapped": 4,
+      "nativeCalls": 34
+    },
+    {
+      "case": {
+        "j": 4,
+        "tag": "Trick Room",
+        "index": 10,
+        "seed": 23609,
+        "swap": true
+      },
+      "seat": 1,
+      "chosen": "move 4 mega, move 2 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 17321,
+        "swap": false
+      },
+      "seat": 0,
+      "chosen": "move 4, move 2 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 17321,
+        "swap": false
+      },
+      "seat": 1,
+      "chosen": "move 1, pass",
+      "computed": true,
+      "rankedMapped": 3,
+      "nativeCalls": 20
+    },
+    {
+      "case": {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 17321,
+        "swap": true
+      },
+      "seat": 0,
+      "chosen": "move 1, pass",
+      "computed": true,
+      "rankedMapped": 3,
+      "nativeCalls": 20
+    },
+    {
+      "case": {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 17321,
+        "swap": true
+      },
+      "seat": 1,
+      "chosen": "move 4, move 2 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 23609,
+        "swap": false
+      },
+      "seat": 0,
+      "chosen": "move 4, move 2 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 26
+    },
+    {
+      "case": {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 23609,
+        "swap": false
+      },
+      "seat": 1,
+      "chosen": "move 1, pass",
+      "computed": true,
+      "rankedMapped": 3,
+      "nativeCalls": 20
+    },
+    {
+      "case": {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 23609,
+        "swap": true
+      },
+      "seat": 0,
+      "chosen": "move 1, pass",
+      "computed": true,
+      "rankedMapped": 3,
+      "nativeCalls": 20
+    },
+    {
+      "case": {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 23609,
+        "swap": true
+      },
+      "seat": 1,
+      "chosen": "move 4, move 2 2",
+      "computed": true,
+      "rankedMapped": 6,
+      "nativeCalls": 26
+    }
+  ]
+}

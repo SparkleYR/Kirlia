@@ -1,0 +1,28 @@
+{
+  "complete": 24,
+  "verified": 24,
+  "firstAttempts": 24,
+  "computed": 166,
+  "decisions": 166,
+  "mutationControls": 166,
+  "hiddenStatePermutationControls": 24,
+  "fireBoostProofDecisions": 2,
+  "nativeChoose": 4788,
+  "comparisons": 2228,
+  "scriptedCommandChanged": 126,
+  "latencyMs": {
+    "median": 159.39392650000082,
+    "p95": 418.4772879999982,
+    "max": 890.8648900000001
+  },
+  "focalWins": 16,
+  "perCase": {
+    "Commander": 4,
+    "Garchomp-Z": 0,
+    "Trick Room": 4,
+    "general-fast": 4,
+    "rain": 2,
+    "snow": 2
+  },
+  "receiptsSha256": "7cf04d1383157a0445c1fc6e58b123ecc0934c46f2ad7cc1f1080740decaab20"
+}

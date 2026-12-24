@@ -1,0 +1,42 @@
+{
+  "orderedScopes": 64,
+  "views": 128,
+  "firstAttempts": 128,
+  "exactFullLedgerAndScenario": 128,
+  "policyComparisons": 256,
+  "chosenAndStatusExact": 256,
+  "bothComputed": 256,
+  "independentExactGridStats": 128,
+  "elapsedMs": {
+    "actor": {
+      "direct": {
+        "median": 40.153652499999225,
+        "p95": 77.24969400000191,
+        "max": 374.68643699999984
+      },
+      "detached": {
+        "median": 35.497527999999875,
+        "p95": 67.35627000000022,
+        "max": 157.657643
+      }
+    },
+    "independent": {
+      "direct": {
+        "median": 232.32889750000322,
+        "p95": 403.7624369999976,
+        "max": 502.7366800000018
+      },
+      "detached": {
+        "median": 228.33838899999955,
+        "p95": 440.058858999997,
+        "max": 714.8048710000003
+      }
+    }
+  },
+  "tacticalRootExecuted": 0,
+  "terminalLabels": 0,
+  "sourceFiles": {
+    "rust-policy-parity-first-attempt.jsonl.gz": "fffd75c471fc01eb65075a477e46255f331f58cbb35b24a6319045a76b1f7947",
+    "rust-actual-t1-views.jsonl.gz": "b1c84e006425f5667ca5468c2f1fabd663de13040225236655d7cac4ac0f36e3"
+  }
+}

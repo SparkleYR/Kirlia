@@ -62,6 +62,10 @@ jobs:
         run: node --test --test-concurrency=1 research/native_migration/migration.test.cjs research/md_rule_audit/flashfire_adapter.test.cjs research/md_rule_audit/audit-results.test.cjs research/reserve_support/support.test.cjs research/meta_marginal/extension.test.cjs research/meta_ui_next/controls.test.cjs research/meta_ui_next/fireboost.test.cjs research/meta_actor_next/worker-controller.test.cjs research/meta_ui_next/request-boundary/controls.test.cjs research/meta_ui_next/request-boundary/directed-ui.test.cjs
         env:
           KIRLIA_NATIVE_7AA: out/engine/md-next/upstream
+      - name: Verify detached early-engine research archive and slate controls
+        run: |
+          node research/meta_regret_early/verify-package.cjs
+          node --test research/meta_regret_early/slate.test.cjs
       - name: Verify frozen data freshness guard without network
         run: python -m unittest discover -s research/meta_freshness -p test_guard.py
       - name: Exercise next owned offline fixture and student games

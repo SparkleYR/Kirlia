@@ -1,0 +1,47 @@
+{
+  "old": {
+    "rankChecks": 78,
+    "gridChecks": 13,
+    "degenerate": 0
+  },
+  "imprison": [
+    {
+      "label": "hidden",
+      "before": 88,
+      "after": 79,
+      "revision": 99,
+      "nativeRevision": "7aa073fb2e466ad984fa24619312f87e42543a46",
+      "status": "computed",
+      "chosen": "move 2 1, move 2",
+      "mapped": 2,
+      "comparisons": 12,
+      "rows": 3,
+      "columns": 4,
+      "boostProofs": [],
+      "nativeCalls": 26,
+      "reason": "complete corrected public independent grid",
+      "elapsedMs": 700.6200389999995,
+      "reply": "move 3, move 3",
+      "policyComputed": true
+    },
+    {
+      "label": "revealed",
+      "before": 88,
+      "after": 79,
+      "revision": 99,
+      "nativeRevision": "7aa073fb2e466ad984fa24619312f87e42543a46",
+      "status": "computed",
+      "chosen": "move 2 1, move 2",
+      "mapped": 4,
+      "comparisons": 25,
+      "rows": 5,
+      "columns": 5,
+      "boostProofs": [],
+      "nativeCalls": 52,
+      "reason": "complete corrected public independent grid",
+      "elapsedMs": 560.5661300000011,
+      "reply": "move 3, move 3",
+      "policyComputed": true
+    }
+  ]
+}

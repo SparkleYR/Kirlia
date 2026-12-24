@@ -1,0 +1,202 @@
+[
+  {
+    "c": {
+      "id": "3f0c28-1",
+      "variant": 0,
+      "seed": 27109,
+      "seat": 0
+    },
+    "firstDiff": {
+      "k": 8,
+      "expected": [
+        "|clearpoke",
+        "|poke|p1|Charizard, L50, F|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, M|",
+        "|poke|p1|Floette-Eternal, L50, F|"
+      ],
+      "actual": [
+        "|clearpoke",
+        "|poke|p1|Charizard, L50, M|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, F|",
+        "|poke|p1|Floette-Eternal, L50, F|"
+      ]
+    }
+  },
+  {
+    "c": {
+      "id": "3f0c28-1",
+      "variant": 0,
+      "seed": 27109,
+      "seat": 1
+    },
+    "firstDiff": {
+      "k": 8,
+      "expected": [
+        "|clearpoke",
+        "|poke|p1|Charizard, L50, F|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, M|",
+        "|poke|p1|Floette-Eternal, L50, F|"
+      ],
+      "actual": [
+        "|clearpoke",
+        "|poke|p1|Charizard, L50, M|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, F|",
+        "|poke|p1|Floette-Eternal, L50, F|"
+      ]
+    }
+  },
+  {
+    "c": {
+      "id": "3f0c28-1",
+      "variant": 0,
+      "seed": 34019,
+      "seat": 0
+    },
+    "firstDiff": {
+      "k": 9,
+      "expected": [
+        "|poke|p1|Charizard, L50, M|",
+        "|poke|p1|Whimsicott, L50, F|",
+        "|poke|p1|Glimmora, L50, M|",
+        "|poke|p1|Floette-Eternal, L50, F|",
+        "|poke|p1|Indeedee-F, L50, F|"
+      ],
+      "actual": [
+        "|poke|p1|Charizard, L50, M|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, F|",
+        "|poke|p1|Floette-Eternal, L50, F|",
+        "|poke|p1|Indeedee-F, L50, F|"
+      ]
+    }
+  },
+  {
+    "c": {
+      "id": "3f0c28-1",
+      "variant": 0,
+      "seed": 34019,
+      "seat": 1
+    },
+    "firstDiff": {
+      "k": 9,
+      "expected": [
+        "|poke|p1|Charizard, L50, M|",
+        "|poke|p1|Whimsicott, L50, F|",
+        "|poke|p1|Glimmora, L50, M|",
+        "|poke|p1|Floette-Eternal, L50, F|",
+        "|poke|p1|Indeedee-F, L50, F|"
+      ],
+      "actual": [
+        "|poke|p1|Charizard, L50, M|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, F|",
+        "|poke|p1|Floette-Eternal, L50, F|",
+        "|poke|p1|Indeedee-F, L50, F|"
+      ]
+    }
+  },
+  {
+    "c": {
+      "id": "3f0c28-1",
+      "variant": 1,
+      "seed": 27109,
+      "seat": 0
+    },
+    "firstDiff": {
+      "k": 8,
+      "expected": [
+        "|clearpoke",
+        "|poke|p1|Charizard, L50, F|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, M|",
+        "|poke|p1|Floette-Eternal, L50, F|"
+      ],
+      "actual": [
+        "|clearpoke",
+        "|poke|p1|Charizard, L50, M|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, F|",
+        "|poke|p1|Floette-Eternal, L50, F|"
+      ]
+    }
+  },
+  {
+    "c": {
+      "id": "3f0c28-1",
+      "variant": 1,
+      "seed": 27109,
+      "seat": 1
+    },
+    "firstDiff": {
+      "k": 8,
+      "expected": [
+        "|clearpoke",
+        "|poke|p1|Charizard, L50, F|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, M|",
+        "|poke|p1|Floette-Eternal, L50, F|"
+      ],
+      "actual": [
+        "|clearpoke",
+        "|poke|p1|Charizard, L50, M|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, F|",
+        "|poke|p1|Floette-Eternal, L50, F|"
+      ]
+    }
+  },
+  {
+    "c": {
+      "id": "3f0c28-1",
+      "variant": 1,
+      "seed": 34019,
+      "seat": 0
+    },
+    "firstDiff": {
+      "k": 9,
+      "expected": [
+        "|poke|p1|Charizard, L50, M|",
+        "|poke|p1|Whimsicott, L50, F|",
+        "|poke|p1|Glimmora, L50, M|",
+        "|poke|p1|Floette-Eternal, L50, F|",
+        "|poke|p1|Indeedee-F, L50, F|"
+      ],
+      "actual": [
+        "|poke|p1|Charizard, L50, M|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, F|",
+        "|poke|p1|Floette-Eternal, L50, F|",
+        "|poke|p1|Indeedee-F, L50, F|"
+      ]
+    }
+  },
+  {
+    "c": {
+      "id": "3f0c28-1",
+      "variant": 1,
+      "seed": 34019,
+      "seat": 1
+    },
+    "firstDiff": {
+      "k": 9,
+      "expected": [
+        "|poke|p1|Charizard, L50, M|",
+        "|poke|p1|Whimsicott, L50, F|",
+        "|poke|p1|Glimmora, L50, M|",
+        "|poke|p1|Floette-Eternal, L50, F|",
+        "|poke|p1|Indeedee-F, L50, F|"
+      ],
+      "actual": [
+        "|poke|p1|Charizard, L50, M|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, F|",
+        "|poke|p1|Floette-Eternal, L50, F|",
+        "|poke|p1|Indeedee-F, L50, F|"
+      ]
+    }
+  }
+]
