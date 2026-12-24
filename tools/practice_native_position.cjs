@@ -5,10 +5,14 @@ const {createPosition:base}=require('../src/python/kirlia/simulator/live-model.c
 function createPosition(owner,scenario,ledger,index=0){
  // The shared snapshot constructor starts volatiles anew. Skip Encore in
  // its input; once built, restore the witnessed running effect exactly.
- let input=ledger;
+ // The observed weather ledger calls it "snow"; the simulator implements
+ // Blizzard's accuracy bypass and Ice's Defense boost under "snowscape".
+ // Preserve the public duration/uncertainty and do not mutate the caller.
+ let input=ledger.field?.weather?.id==='snow'
+  ?{...ledger,field:{...ledger.field,weather:{...ledger.field.weather,id:'snowscape'}}}:ledger;
  for(const k of ['own','opponent'])for(const [sp,row] of Object.entries(ledger.pokemon?.[k]||{})){
   if(!row.volatiles?.encore)continue;
-  if(input===ledger)input={...ledger,pokemon:{...ledger.pokemon}};
+  if(input.pokemon===ledger.pokemon)input={...input,pokemon:{...ledger.pokemon}};
   if(input.pokemon[k]===ledger.pokemon[k])input.pokemon[k]={...input.pokemon[k]};
   const {encore,...rest}=row.volatiles;input.pokemon[k][sp]={...row,volatiles:rest};
  }

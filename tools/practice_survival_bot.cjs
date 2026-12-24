@@ -4,7 +4,7 @@ const {ClockWatchdog}=require('./clock_watchdog.cjs');
 const {decide}=require('./recovery_decision.cjs');
 const {wrap}=require('./recovery_slot_remap.cjs');
 function eligible(r){const s=r?.scenarios?.[0];return !r?.verification_unsupported&&Number.isInteger(r?.ledger?.turn)&&r.ledger.turn>=1&&r.ledger.turn<=3&&s?.own?.length===2&&s?.opponent?.length===2;}
-function transport(a,v,health,tele){
+function transport(a,v,health,tele,entryRisk=true){
  return {
   invalidate(r){a.invalidate(r);v.invalidate(r);},isCurrent(r){return a.isCurrent(r)&&v.isCurrent(r);},
   async decide(args){
@@ -20,7 +20,7 @@ function transport(a,v,health,tele){
    // An ambiguous first row may have been skipped in favor of a lower slate
    // row. Never compare that unaccepted actor against a different candidate.
    if(args.map([{slate:[base]}])!==out.choice){tele.survival_exit='unmapped comparison anchor';return out;}
-   const vres=await v.decide({...args,request:{...args.request,incumbent:base},arm:'survival-verify',
+   const vres=await v.decide({...args,request:{...args.request,incumbent:base},arm:entryRisk?'survival-verify':'survival-pre-entry-ablation',
     deadlineAt:cutoff,options:{...args.options,maxChoose:cap,softMs:Math.max(0,cutoff-performance.now()-100)},
     map(raw){if(!a.isCurrent(args.stateRevision)||!v.isCurrent(args.stateRevision)||args.map([{slate:[raw?.[0]?.compared_against]}])!==out.choice)return null;return args.map(raw);},
     onIncumbent(e){
@@ -40,7 +40,7 @@ function transport(a,v,health,tele){
   }
  };
 }
-async function start(o){
+async function start(o,{entryRisk=false}={}){
  const i=o['bot-side']==='trainer'?0:1,a=new ClockWatchdog({policyModule:require.resolve('./recovery_actor_policy.cjs')}),
   v=new ClockWatchdog({policyModule:require.resolve('./practice_survival_policy.cjs')}),health={available:true};
  const close=()=>Promise.all([a.close(),v.close()]),t=performance.now(),setup={};
@@ -48,11 +48,11 @@ async function start(o){
  try{setup.verifier=await v.warm();}catch(e){health.available=false;setup.verifier_error=e.message;}
  setup.total_ms=performance.now()-t;
  const journal=[],stats={computed:0,fallback:0,refined:0,expired:0,first_ms:[],final_ms:[]};
- return {i,setup,journal,stats,close,async choose(b,registered,revision,turnStart=performance.now(),legal=null){
+ return {i,setup,journal,stats,close,controller:entryRisk?'switch-entry-challenger':'survival-challenger',async choose(b,registered,revision,turnStart=performance.now(),legal=null){
   legal=legal||require('./recovery_menu.cjs').arenaLegal(require('./strategy_eval.cjs').owner,b,i);
-  const tele={};const z=await decide({b,i,ownTeam:registered[i],revision,watchdog:wrap(transport(a,v,health,tele),b,i,legal,tele),
+  const tele={};const z=await decide({b,i,ownTeam:registered[i],revision,watchdog:wrap(transport(a,v,health,tele,entryRisk),b,i,legal,tele),
    deadlineMs:3000,budget:480,turnStart,legal,excludeUnsupported:true});
-  const r={...z.record,...tele,controller:'offline-survival-v4'};
+  const r={...z.record,...tele,controller:entryRisk?'offline-survival-entry-v1':'offline-survival-v4'};
   if(tele.survival){r.completed_batches=1;r.reason='completed matched survival comparison';}
   else if(tele.survival_exit&&!r.generic_fallback)r.reason='retained actor: '+tele.survival_exit;
   stats[r.generic_fallback?'fallback':'computed']++;if(r.changed_from_actor)stats.refined++;if(r.expired)stats.expired++;

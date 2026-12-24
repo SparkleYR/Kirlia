@@ -12,6 +12,7 @@ const {ruleCmd}=require('./offline_arena.cjs');
 const GUARD=new Set('protect detect silktrap spikyshield kingsshield banefulbunker burningbulwark obstruct endure'.split(' '));
 const spread=new Set(['allAdjacent','allAdjacentFoes','all']);
 const alive=m=>m&&!m.fainted&&m.hp>0;
+const entry=require('./practice_switch_entry.cjs');
 function profile(b,i){
  const side=b.sides[i],legal=nativeLegal(b,i),set=new Set(legal);
  const ordered=kind=>rankPairs(b,side,kind).map(r=>r.choice).filter(c=>set.has(c));
@@ -54,7 +55,7 @@ function advance(b,row,col,seed,known,check){
  check();const x=owner.clone(b);try{
   x.prng=new sim.PRNG([1237,193+113*seed,593+31*seed,6221+79*seed]);
   const control=y=>[...(y.p2.sideConditions.tailwind?['tailwind']:[]),...(y.field.pseudoWeather.trickroom?['trickroom']:[])];
-  const initial=control(x),u=count(x.p1),v=count(x.p2),turn=x.turn;play(x,[row,col]);
+  const entrants=entry.entries(x.p1,row),initial=control(x),u=count(x.p1),v=count(x.p2),turn=x.turn;play(x,[row,col]);
   let n=0;
   function settle(){
    // U-turn, forced switches and faint replacements are NOT another turn.
@@ -66,7 +67,7 @@ function advance(b,row,col,seed,known,check){
   }
   settle();
   if(!x.ended&&x.turn!==turn+1)throw Error('Incomplete private root turn');
-  return {own:u-count(x.p1),foe:v-count(x.p2),newTempo:control(x).filter(e=>!initial.includes(e)),v:value(x,known),x:JSON.stringify(x.toJSON())};
+  return {own:u-count(x.p1),foe:v-count(x.p2),entryKOs:entrants.filter(e=>!alive(e.mon)).length,newTempo:control(x).filter(e=>!initial.includes(e)),v:value(x,known),x:JSON.stringify(x.toJSON())};
  }finally{x.destroy();}
 }
 function follow(cell,known,check){
@@ -118,7 +119,7 @@ function measure(b,cmd,known,check){
 function runPolicy(req,arm,emit=()=>{},opt={}){
  const t=performance.now(),end=t+Math.max(0,Math.min(opt.remainingMsAtDispatch??3000,opt.softMs??2800)-80);
  const anchor=req.incumbent,s=req.scenarios[0];
- if(arm!=='survival-verify'||!Array.isArray(anchor)||!anchor.length||req.verification_unsupported||req.ledger.turn<1||req.ledger.turn>3||s.own.length!==2||s.opponent.length!==2)return {complete:false,reason:'outside early survival scope'};
+ if(!['survival-verify','survival-pre-entry-ablation'].includes(arm)||!Array.isArray(anchor)||!anchor.length||req.verification_unsupported||req.ledger.turn<1||req.ledger.turn>3||s.own.length!==2||s.opponent.length!==2)return {complete:false,reason:'outside early survival scope'};
  const abstain=reason=>({complete:false,reason,nodes:n});
  let n=0,b;const old=sim.Battle.prototype.choose,stop=Error('bounded');
  const check=()=>{if(performance.now()>=end)throw stop;};
@@ -127,6 +128,10 @@ function runPolicy(req,arm,emit=()=>{},opt={}){
   check();b=createPosition(owner,s,req.ledger);const pub=privateWorldBoard(b);
   const cmd=menuMap(b.p1,owner.legal(b,0),pub).get(key(anchor));if(!cmd)return abstain('unmapped or inapplicable');
   const r=measure(b,cmd,s.known_four,check);check();if(!r)return abstain('unmapped or inapplicable');
+  if(arm==='survival-verify'&&r.best.split(', ').some(p=>p.startsWith('switch '))){
+   const z=entry.review({b,cmd:r.best,actor:cmd,known:s.known_four,check,ours:profile(b,0),foe:profile(b,1),advance,follow});
+   if(z){const {best,...facts}=z;r.entry_review={...facts,changed:best!==r.best};r.best=best;}
+  }
   const selected=actions(b.p1,r.best,pub);if(!selected)return abstain('unmapped or inapplicable');
   const {best,...data}=r;
   const out={stage:'survival-grid',complete:true,nodes:n,reason:'matched survival comparison',actions:[{slate:[selected],compared_against:anchor}],progress:{...data,changed:best!==cmd,criterion:'early-survival'}};
@@ -134,4 +139,4 @@ function runPolicy(req,arm,emit=()=>{},opt={}){
  }catch(e){if(e===stop)return abstain('survival budget');throw e;}
  finally{b?.destroy();sim.Battle.prototype.choose=old;}
 }
-module.exports={runPolicy,profile,replies,candidates,measure,mitigates};
+module.exports={runPolicy,profile,replies,candidates,measure,mitigates,advance,follow};

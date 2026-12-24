@@ -17,8 +17,8 @@ function design(id){if(!pool.includes(id))throw Error('Expected a registered cas
  return seeds.flatMap((seed,j)=>[0,1].flatMap(seat=>{
   let order=['actor','survival'];if((pool.indexOf(id)+seat+j)%2)order.reverse();
   return order.map(arm=>({id,seed,seat,arm,bring:j?'1256':null}));}));}
-async function game({id,seed,seat,arm,bring}){
- const own=team(owner,require('../src/python/kirlia/resources/md-practice.json').paste),opp=team(owner,reg.get(id));
+async function game({id,seed,seat,arm,bring},{opponentPaste=reg.get(id),startControlled=null}={}){
+ const own=team(owner,require('../src/python/kirlia/resources/md-practice.json').paste),opp=team(owner,opponentPaste);
  const names=seat?['opponent','practice']:['practice','opponent'],teams=seat?[opp,own]:[own,opp];
  const make=()=>new sim.Battle({formatid:FORMAT,seed:[9347,seed,13,(seed*419)%65536],send(){},
   p1:{name:names[0],team:structuredClone(teams[0])},p2:{name:names[1],team:structuredClone(teams[1])}});
@@ -27,7 +27,7 @@ async function game({id,seed,seat,arm,bring}){
   for(let i=0;i<2;i++)if(pending[i]&&!battle.choose(battle.sides[i].id,cmds[i]))throw Error('Native command rejected');};
  try{
   for(let i=0;i<2;i++){const challenger=i===seat&&arm==='survival',opt={'bot-side':i?'opponent':'trainer',actor:!challenger,'survival-challenger':challenger};
-   bots.push(await (challenger?TEST:BASE).start(opt));}
+   bots.push(await (i===seat&&startControlled?startControlled(opt):(challenger?TEST:BASE).start(opt)));}
   for(let n=0;!b.ended&&n<256;n++){
    const pub=board(publicLines(b)),pair=[];
    for(let i=0;i<2;i++){
@@ -49,7 +49,7 @@ async function game({id,seed,seat,arm,bring}){
    if(k==='faint'&&turn<=3){const f=faints[turn]||=[0,0];f[w.startsWith('p'+(seat+1))?0:1]++;}}
   const usage=process.cpuUsage(cpu),tele=n=>bots[n].journal.map(d=>({first:d.first_valid_ms,final:d.final_ms,calls:d.native_calls,fall:d.generic_fallback,
    expired:d.expired,changed:d.changed_from_actor,base_risk:d.survival?.baseline_unanswered_double,comparison:d.survival?.tested,threat:d.survival?.threat,
-   v_exit:d.survival_exit,v_reason:d.survival_completion,v_timeout:d.survival_timeout,v_calls:d.survival_calls,exit:d.actor_exit,reason:d.actor_completion,turn:d.turn}));
+   entry:d.survival?.entry_review,v_exit:d.survival_exit,v_reason:d.survival_completion,v_timeout:d.survival_timeout,v_calls:d.survival_calls,exit:d.actor_exit,reason:d.actor_completion,turn:d.turn}));
   return {score:b.winner==='practice'?1:b.winner==='opponent'?0:.5,turns:b.turn,hash,early,faints,ms:performance.now()-t,cpu_ms:(usage.user+usage.system)/1000,
    replay:true,policy:tele(seat),opponent:tele(1-seat)};
  }finally{b.destroy();await Promise.all(bots.map(bot=>bot.close()));}

@@ -1,4 +1,4 @@
-"""Exercise the baseline, optional survival and replay launchers in a fresh GitHub Actions checkout."""
+"""Exercise the baseline, optional survival, switch exposure and replay launchers in a fresh GitHub Actions checkout."""
 import hashlib
 import json
 import os
@@ -14,10 +14,12 @@ def launch(mode):
         # read from NUL at the launcher's final pause, not the CI console.
         name = {"watch": "Watch and save offline practice.cmd",
                 "survival": "Watch early survival practice.cmd",
+                "switch": "Watch switch exposure practice.cmd",
                 "replay": "Replay last offline practice.cmd"}[mode]
         command = f'cmd.exe /d /c call "{name}"'
     else:
-        command = ["node", "tools/recovery_watch.cjs", mode]
+        command = (["node", "tools/practice_switch_watch.cjs"] if mode == "switch"
+                   else ["node", "tools/recovery_watch.cjs", mode])
     done = subprocess.run(command, cwd=ROOT, stdin=subprocess.DEVNULL, timeout=180,
                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
                           env={**os.environ, "KIRLIA_PRACTICE_SEED": "14051"})
@@ -34,7 +36,8 @@ def main():
     if folder.exists() and any(folder.iterdir()):
         raise SystemExit("Refusing to read or replace existing saved practice.")
     saved = {}
-    for mode, controller in (("watch", "public-actor"), ("survival", "survival-challenger")):
+    for mode, controller in (("watch", "public-actor"), ("survival", "survival-challenger"),
+                             ("switch", "switch-entry-challenger")):
         launch(mode)
         files = set(folder.glob("practice-*.json"))
         new = files - set(saved)
@@ -47,6 +50,7 @@ def main():
             or record.get("offline_policy", {}).get("side") != "trainer"
             or record["offline_policy"].get("controller") != controller
             or not record["offline_policy"].get("decisions")
+            or "single_protect" not in record.get("practice_constraints", {})
             or not record.get("opponent", "").startswith("recovery-top-")
             or record.get("report", {}).get("status") != "complete"):
             raise RuntimeError(f"{mode} did not finish a local practice battle")

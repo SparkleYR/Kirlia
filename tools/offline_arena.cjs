@@ -1,6 +1,7 @@
 'use strict';
 // A two-seat native M-D match; never an adapter for an external battle.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const {singleProtectMenu}=require('./practice_one_protect.cjs');
 const {createInterface}=require('node:readline');
 const {arenaLegal,hasRevivalRequest,describeSwitch,describeTarget}=require('./recovery_menu.cjs');
 const {Simulator}=require('../src/python/kirlia/simulator/bridge.cjs');
@@ -209,7 +210,7 @@ async function run(o,{ask=async()=>null,print=()=>{},startModel=null}={}){
  if(o.save&&fs.existsSync(o.save))throw Error('Save path already exists; choose a new file');
  const owner=runtime(),seed=replay?.seed??o.seed,opp=replay?.opponent??o.opponent;
  const own=team(owner,replay?.team??(o.team?read(o.team):require('../src/python/kirlia/resources/md-practice.json').paste));
- const foe=team(owner,opponentTeam(opp)),registered=[own,foe],steps=[];
+ const foe=team(owner,opponentTeam(opp)),registered=[own,foe],steps=[],guardOverrides=[];
  if(replay&&(replay.revision!==owner.runtime.revision||replay.opponent_hash!==digest(foe)))throw Error('Replay simulator or opposing preset differs');
  const b=new owner.sim.Battle({formatid:FORMAT,seed:[525,seed,733,(seed*419)%65536],send(){},
   p1:{name:'Trainer',team:structuredClone(own)},p2:{name:'Kirlia',team:structuredClone(foe)}});
@@ -231,14 +232,25 @@ async function run(o,{ask=async()=>null,print=()=>{},startModel=null}={}){
    for(let i=0;i<2;i++){
     if(!phase[i]){if(row?.commands[i]!=null)throw Error('Recorded action for waiting seat');continue;}
     const turnStart=performance.now(),legal=arenaLegal(owner,b,i);
+    const automatedMove=!replay&&(i===1||o['self-play'])&&phase[i]==='move';
+    const policyMenu=automatedMove?singleProtectMenu(b.sides[i].activeRequest,legal):legal;
     let c;
     if(replay)c=row.commands[i];
     else if(!i&&!o['self-play'])c=await human(b,i,legal,pub,ask,print);
     else if(phase[i]==='teampreview')c=i===1&&o['opponent-bring']?'team '+o['opponent-bring']:previewCmd(b,i,pub);
-    else if(lean&&i===(lean.i??1)&&phase[i]==='move')c=await lean.choose(b,registered,steps.length,turnStart,legal);
-    else c=ruleCmd(b,i,legal,pub);
+    else if(lean&&i===(lean.i??1)&&phase[i]==='move')c=await lean.choose(b,registered,steps.length,turnStart,policyMenu);
+    else c=ruleCmd(b,i,policyMenu,pub);
     if(c===null&&!i&&!replay&&!o['self-play']){status='quit';break;}
     if(!legal.includes(c))throw Error((replay?'Replay':'Policy')+' produced an illegal native command at request '+steps.length);
+    // Legacy planners may return a native choice from their own unfiltered
+    // menu. Use a permitted rule fallback; never silently accept two guards.
+    if(policyMenu!==legal&&!policyMenu.includes(c)){
+     const proposed=c;
+     c=ruleCmd(b,i,policyMenu,pub);
+     if(!policyMenu.includes(c))throw Error('No permitted offline policy fallback');
+     guardOverrides.push({turn:b.turn,revision:steps.length,seat:b.sides[i].id,proposed,submitted:c});
+     print('Turn '+b.turn+' '+b.sides[i].id+': replaced a double Protect proposal with a legal practice fallback.');
+    }
     cmds[i]=c;
    }
    if(status)break;
@@ -255,8 +267,10 @@ async function run(o,{ask=async()=>null,print=()=>{},startModel=null}={}){
    if(st.first_ms){const p95=a=>a.length?Math.ceil([...a].sort((a,b)=>a-b)[Math.ceil(.95*a.length)-1])+' ms':'unavailable';
     print('Postgame timing: first valid p95 '+p95(st.first_ms)+', final p95 '+p95(st.final_ms)+'; '+st.refined+' revised; '+st.expired+' expired');}
   }
-  if(o.save){const record={version:VERSION,revision:owner.runtime.revision,format:FORMAT,seed,opponent:opp,opponent_hash:digest(foe),team:own,steps,report:result};
-   if(lean?.journal)record.offline_policy={schema:1,controller:o['survival-challenger']?'survival-challenger':o['plan-challenger']?'progress-challenger':o['actor-first']?'actor-first':'public-actor',side:o['bot-side']||'opponent',setup:lean.setup,decisions:lean.journal};
+  if(guardOverrides.length)print('Practice constraint replacements: '+guardOverrides.length+' double Protect proposal(s); separate from model/deadline fallbacks.');
+  if(o.save){const record={version:VERSION,revision:owner.runtime.revision,format:FORMAT,seed,opponent:opp,opponent_hash:digest(foe),team:own,steps,report:result,
+   practice_constraints:{single_protect:{override_count:guardOverrides.length,overrides:guardOverrides}}};
+   if(lean?.journal)record.offline_policy={schema:1,controller:lean.controller??(o['survival-challenger']?'survival-challenger':o['plan-challenger']?'progress-challenger':o['actor-first']?'actor-first':'public-actor'),side:o['bot-side']||'opponent',setup:lean.setup,decisions:lean.journal};
    fs.writeFileSync(o.save,JSON.stringify(record,null,2)+'\n',{flag:'wx',mode:0o600});print('Saved local replay: '+o.save);}
   if(replay)print('Replay verified against the pinned simulator.');
   return result;
