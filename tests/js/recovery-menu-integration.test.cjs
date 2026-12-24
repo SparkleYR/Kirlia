@@ -1,6 +1,6 @@
 'use strict';
 // Actual standalone human menu -> save -> replay. Test opponent selects
-// native Protect commands only; no state mutation, no outcome simulation.
+// non-damaging Helping Hand + Protect; no state mutation, no outcome simulation.
 const test=require('node:test'),assert=require('node:assert/strict');
 const fs=require('node:fs'),path=require('node:path'),os=require('node:os');
 const {runtime,team,run,parse}=require('../../tools/offline_arena.cjs');
@@ -19,7 +19,10 @@ test('human Explosion, replacement and actual Revival Blessing survive saved qui
   async function ask(prompt){if(prompt.startsWith('Choose four'))return '6213';if(phase==='replacement')return option('Switch to Salamence');if(phase==='revival')return option('Revive Metagross');
    assert.equal(phase,'move');if(turn>=3)return 'quit';const slot=/^Slot ([AB]):/.exec(menu)?.[1];assert.ok(slot);if(turn===1)return option(slot==='A'?'Protect [':'Explosion [');if(turn===2)return option(slot==='A'?'Revival Blessing [':'Protect [');throw Error('Unexpected human request');}
   const startModel=async()=>({i:1,stats,close:async()=>{},choose:async(b,_registered,_revision,_start,legal)=>{
-   const parts=b.p2.activeRequest.active.map(a=>{const n=a.moves.findIndex(m=>m.id==='protect');assert.ok(n>=0);return 'move '+(n+1);});const c=parts.join(', ');assert.ok(legal.includes(c));stats.computed++;return c;
+   const [a,z]=b.p2.activeRequest.active;const h=a.moves.findIndex(m=>m.id==='helpinghand'),p=z.moves.findIndex(m=>m.id==='protect');assert.ok(h>=0&&p>=0);
+   // Helping Hand targets the protecting partner, so neither foe damages the
+   // player and the one-Protect automated policy remains enforced.
+   const c='move '+(h+1)+' -2, move '+(p+1);assert.ok(legal.includes(c),c+' not in '+legal.join('; '));stats.computed++;return c;
   }});
   const result=await run(parse(['--actor','--team',sheet,'--opponent','trick-room-1','--opponent-bring','1234','--seed','23','--save',save]),{ask,print,startModel});
   assert.equal(result.status,'quit');assert.equal(result.outcome,null);assert.equal(result.replacements,2);
