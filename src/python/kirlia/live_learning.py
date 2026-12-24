@@ -195,3 +195,16 @@ def collect_reveals(advisor, ocr):
                 and move in advisor.known['opponent'].get(mon, {}).get('moves', ())
                 and advisor.legal_moves(mon, [move])):
             advisor.match_reveals.add((mon, move))
+
+
+def completed_executions(advisor, trace):
+    """Reconcile a closed trace with later visible boards before updating priors."""
+    from .completed_opponent_moves import CompletedOpponentMoves
+    from .match_recording import open_trace
+    evidence = CompletedOpponentMoves(advisor.data)
+    with open_trace(trace, 'rt') as source:
+        for line in source:
+            evidence.feed(json.loads(line))
+    return {(row['species'],row['move']) for turn in evidence.report()
+            for row in turn['missing_prior_executions']
+            if advisor.legal_moves(row['species'], [row['move']])}

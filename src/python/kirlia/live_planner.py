@@ -3,6 +3,7 @@ from copy import deepcopy
 from datetime import datetime, timezone
 import json
 import math
+import os
 from pathlib import Path
 
 from .form_identity import registered_source
@@ -58,6 +59,7 @@ class LivePlanner:
         budget = {}
         if getattr(self.client,'live_md',False) and joint:
             budget['budget_ms'] = getattr(self,'budget_ms',8000)
+            budget['review'] = os.environ.get('KIRLIA_LIVE_REVIEW','standard')
         try:
             return self.client.request('live-model', scenarios=scenarios, ledger=state, joint=joint,
                                        depth=depth, **budget)
@@ -488,6 +490,9 @@ class LivePlanner:
                 reasons = ['Paired line across possible identities for the '+slot+' slot. Confirm the portrait before committing.']
             else:
                 reasons = [self.reason(advisor, result, action) for action in actions]
+            review = model.get('search', {}).get('review', {})
+            if review.get('changed') and recommendation is model['recommendations'][0]:
+                reasons.insert(0,review['reason'])
             save=recommendation.get('preservation',{})
             if save:
                 actor=advisor.data['species'][save['actor']]['name']

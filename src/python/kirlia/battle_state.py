@@ -8,12 +8,15 @@ import re
 from .effect_events import EffectReducer, STATS as STAT_NAMES
 
 MAJOR = {'slp', 'brn', 'par', 'psn', 'tox', 'frz', None}
-GUARDS = {'protect','detect','spikyshield','kingsshield','banefulbunker','silktrap','burningbulwark'}
+GUARDS = {'protect','detect','spikyshield','kingsshield','banefulbunker','silktrap','burningbulwark','obstruct','maxguard'}
+STALL_MOVES = GUARDS | {'endure', 'quickguard', 'wideguard'}
 
 
 class BattleLedger:
     def __init__(self):
         self.turn = 0
+        self.guard_votes = {}
+        self.capture_epoch = None
         self.turn_source = 'unknown'
         self.mons = {'own': {}, 'opponent': {}}
         self.field = {'weather': None, 'terrain': None, 'trickroom': None}
@@ -107,6 +110,8 @@ class BattleLedger:
     def faint(record):
         health = record.get('health') or ''
         zero = '0/'+health.split('/')[-1].strip() if '/' in health else '0%'
+        record.pop('protect_chain',None)
+        record.pop('protected_turn',None)
         record.update(fainted=True, hp=0, health=zero, boosts={}, volatiles={}, was_active=True)
         record.pop('rest_sleep',None)
 
@@ -124,6 +129,7 @@ class BattleLedger:
                     for elapsed in range(self.turn,turn):
                         self.account_rest_turn(record,elapsed)
         self.turn, self.turn_source = turn, source
+        self.guard_votes.clear()
         self.seen.clear()
         self.reducer.pending.clear()
         for side in self.mons.values():
@@ -194,6 +200,7 @@ class BattleLedger:
                         old.pop('awaiting_first_action',None)
                         old.pop('protect_chain',None)
                         old.pop('protected_turn',None)
+                        self.guard_votes.pop((side,previous),None)
                     if species not in previous_slots.values():
                         # Entry/activation banners can appear before the first HUD
                         # that identifies their user. Clear only on withdrawal.
@@ -229,6 +236,56 @@ class BattleLedger:
                              self.mons[trap['side']].get(trap['actor'],{}).get('fainted')):
                     del record['volatiles']['partiallytrapped']
 
+    def observe_capture_epoch(self, epoch):
+        """A switch or failed guard could have occurred during a gap."""
+        if self.capture_epoch is not None and self.capture_epoch != epoch:
+            self.guard_votes.clear()
+            for side in self.mons.values():
+                for row in side.values():
+                    row.pop('protected_turn',None)
+                    row.pop('protect_chain',None)
+                    if row.get('last_move') in STALL_MOVES:
+                        row.pop('last_move_turn',None)
+        self.capture_epoch = epoch
+
+    def guard_success(self, text, capture):
+        """Only count a matching success after a personal guard by this active."""
+        hit = re.fullmatch(r"(?:the opposing )?(.+?) protected (itself|itsel|itse f)[!. ]*", text, re.I)
+        brace = re.fullmatch(r"(?:the opposing )?(.+?) (?:braced itself|is bracing itself)[!. ]*",text,re.I)
+        team = re.fullmatch(r"(quick guard|wide guard) protected (the opposing team|your team)[!. ]*",text,re.I)
+        if team:
+            side = 'opponent' if team[2].lower()=='the opposing team' else 'own'
+            moves = {advisor_id(team[1])}
+        elif hit or brace:
+            side = 'opponent' if text.lower().startswith('the opposing ') else 'own'
+            moves = GUARDS if hit else {'endure'}
+        else:
+            return
+        actors = [mon for mon in self.slots[side].values()
+                  if self.mon(side,mon).get('last_move_turn') == self.turn
+                  and self.mon(side,mon).get('last_move') in moves]
+        if not team:
+            label = advisor_id((hit or brace)[1])
+            actors = [mon for mon in actors if self.forms[side].get(label,label)==mon]
+        if len(actors)!=1:
+            return
+        actor = actors[0]
+        row = self.mon(side,actor)
+        if row.get('fainted') or row.get('protected_turn') == self.turn:
+            return
+        if capture:
+            frames = self.guard_votes.setdefault((side,actor), set())
+            if any(t == capture[0] or f == capture[1] for t,f in frames):
+                return
+            frames.add(tuple(capture))
+            if len(frames) < 2:
+                return
+        elif hit and hit[2].lower() != 'itself':
+            return
+        previous = row.get('protected_turn')
+        row['protect_chain'] = min(6, row.get('protect_chain',0)+1) if previous == self.turn-1 else 1
+        row['protected_turn'] = self.turn
+
     def ingest(self, lines, normalized, advisor, decision=None):
         # A turn number is accepted only from the most recent visible log page.
         explicit = [int(n) for n in re.findall(r'\bTurn\s+(\d{1,3})\b', ' '.join(line['text'] for line in lines), re.I)]
@@ -246,6 +303,8 @@ class BattleLedger:
             if not .50 < line['y'] < .87:
                 continue
             text = line['text'].strip()
+            if getattr(advisor,'live_md',False) and (' protected ' in text.lower() or 'brac' in text.lower()):
+                self.guard_success(text,line.get('capture'))
             key = (self.turn, advisor_id(text))
             if key in self.seen:
                 continue
@@ -314,6 +373,7 @@ class BattleLedger:
             if record is not None:
                 if 'withdrew ' in lower or 'come back' in lower:
                     record.update(boosts={},volatiles={},active_turns=None,last_move=None)
+                    self.guard_votes.pop((side,actor),None)
                     for name in ('protect_chain','protected_turn','last_move_turn','awaiting_first_action','pending_stat_change'):
                         record.pop(name,None)
                     for slot,occupant in list(self.slots[side].items()):
@@ -345,6 +405,8 @@ class BattleLedger:
                     'leechseed': ('was seeded',), 'yawn': ('grew drowsy',), 'protect': ('protected itself',),
                     'recharge': ('must recharge',)}
                 for name, phrases in patterns.items():
+                    if name == 'protect' and getattr(advisor,'live_md',False):
+                        continue
                     if any(phrase in lower for phrase in phrases):
                         record['volatiles'][name] = {'source': 'observed text', 'turn': self.turn}
                 for name, phrase in (('confusion', 'snapped out of'), ('taunt', 'taunt wore off'),
@@ -360,7 +422,8 @@ class BattleLedger:
                         record.pop('awaiting_first_action',None)
                         if record['active_turns'] is None:
                             record['active_turns'] = 0
-                        if record['last_move'] not in GUARDS:
+                        if record['last_move'] not in STALL_MOVES:
+                            self.guard_votes.pop((side,actor),None)
                             record.pop('protected_turn',None)
                             record.pop('protect_chain',None)
                         self.reducer.infer_move(self,advisor,side,actor,moves[0])
@@ -372,7 +435,7 @@ class BattleLedger:
                     items = advisor.match('items', text)
                     if len(items) == 1:
                         advisor.note(actor, side=side, item=items[0]['id'], source='observed item loss/consumption')
-                if 'protected itself' in lower:
+                if 'protected itself' in lower and not getattr(advisor,'live_md',False):
                     previous = record.get('protected_turn')
                     if previous!=self.turn:
                         record['protect_chain'] = record.get('protect_chain', 0)+1 if previous == self.turn-1 else 1

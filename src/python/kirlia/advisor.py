@@ -281,7 +281,8 @@ class LiveAdvisor:
             y = min(word['y'] for word in words)/height
             right = max(word['x']+word['width'] for word in words)/width
             bottom = max(word['y']+word['height'] for word in words)/height
-            result.append({**line, 'x': x, 'y': y, 'right': right, 'bottom': bottom})
+            result.append({**line, 'x': x, 'y': y, 'right': right, 'bottom': bottom,
+                           **({'capture':ocr['capture']} if ocr.get('capture') else {})})
         return result
 
     @staticmethod
@@ -733,7 +734,8 @@ class LiveAdvisor:
                 from .manual_state import messages
                 lines = messages(self,lines,False)
             visible = {identifier(line['text']) for line in lines}
-            fresh_lines = [line for line in lines if identifier(line['text']) not in self.stream_visible]
+            fresh_lines = [line for line in lines if identifier(line['text']) not in self.stream_visible or
+                           line.get('capture') and (' protected ' in line['text'].lower() or 'brac' in line['text'].lower())]
             self.stream_visible = visible
             active = {side:[{'species':mon} for mon in self.ledger.slots[side].values()] for side in ('own','opponent')}
             self._read_messages(lines, active)

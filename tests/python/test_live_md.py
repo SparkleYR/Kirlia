@@ -202,6 +202,45 @@ class LiveIntegration(unittest.TestCase):
         self.say('The opposing Charizard fainted!')
         self.assertNotIn('partiallytrapped',target)
 
+    def test_guard_needs_same_actor_execution_and_independent_successes(self):
+        self.prepare('gallade charizard')
+        a=self.a
+        record=a.ledger.mon('opponent','gallade')
+        def frame(text,i,f):
+            a.observe_manual_events(dict(screen([('The opposing Gallade '+text,.4,.72)]),capture=(i,f)))
+        for turn in (1,2):
+            a.ledger.advance(turn,'test')
+            frame('used Protect!',0,'used')
+            frame('protected itse f!',1,'a')
+            frame('protected itself!',1,'b')
+            frame('protected itself!',2,'a')
+            self.assertNotEqual(record.get('protected_turn'),turn)
+            frame('protected itself!',3,'c')
+            self.assertEqual(record.get('protect_chain'),turn)
+        a.ledger.advance(3,'test')
+        self.say('The opposing Gallade used Protect!')
+        self.say('But it failed!')
+        a.ledger.advance(4,'test')
+        self.assertNotIn('protect_chain',record)
+        self.say('The opposing Gallade protected itself!')
+        self.assertNotIn('protect_chain',record)
+        self.a.ledger.observe_capture_epoch(1)
+        self.say('The opposing Gallade used Protect!')
+        frame('protected itself!',4,'x')
+        self.a.ledger.observe_capture_epoch(2)
+        frame('protected itself!',5,'y')
+        self.assertNotIn('protect_chain',record)
+
+    def test_completed_trace_reconciles_prior_execution_once(self):
+        from test_completed_opponent_moves import menu, line, X, Y
+        from kirlia.live_learning import completed_executions
+        import json
+        path=self.service.state_directory/'closed.jsonl'
+        for rows,expected in (([menu(1,1),line(X,2),line(Y,3)],set()),
+                              ([menu(1,1),line(X,2),line(Y,3),menu(2,4)],{('starmie','surf')})):
+            path.write_text(''.join(json.dumps(r)+chr(10) for r in rows), encoding='utf8')
+            self.assertEqual(completed_executions(self.a,path),expected)
+
     def test_only_completed_manual_ranked_execution_is_learned(self):
         monitor=self.service.monitor
         monitor.manual_archive_root = self.service.state_directory

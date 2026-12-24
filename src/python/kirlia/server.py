@@ -4,7 +4,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from datetime import datetime, timezone
 import json
 import hashlib
-from os import fstat
+from os import environ, fstat
 from pathlib import Path
 import random
 import re
@@ -339,6 +339,8 @@ def handler_for(service):
                         'simulator':service.planner.client.metadata if service.planner else None,
                         'learning':service.advisor.learning.status() if getattr(service.advisor,'learning',None) else None,
                         'manual_policies':getattr(service.advisor,'policy_status',None),
+                        'live_policy':dict(max_personal_guards=1, review=environ.get('KIRLIA_LIVE_REVIEW','standard'))
+                                      if getattr(service.advisor,'live_md',False) else None,
                         'loaded_replay_model':bool(service.planner and service.planner.replay.model),
                         'tournament_model':service.planner.tournaments.metadata() if service.planner else {},
                         'loaded_tournament_model':bool(service.planner and service.planner.tournaments.model)})

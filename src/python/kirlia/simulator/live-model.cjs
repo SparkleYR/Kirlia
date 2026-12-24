@@ -4,7 +4,7 @@
 // modify the simulator's research sessions. All hidden set inputs are assumptions.
 const SIDES = ['own', 'opponent'];
 const STATS = ['hp', 'atk', 'def', 'spa', 'spd', 'spe'];
-const PROTECT = new Set(['protect', 'detect', 'spikyshield', 'kingsshield', 'banefulbunker', 'silktrap', 'burningbulwark']);
+const {singleProtectMenu, personal:PROTECT} = require('./single-protect.cjs');
 
 function createPosition(owner, scenario, ledger, scenarioIndex=0) {
   const dex = owner.sim.Dex.mod('champions');
@@ -97,9 +97,11 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0) {
           mon.addVolatile('choicelock',mon);
           battle.clearActiveMove();
         }
-        if (observed.protected_turn === ledger.turn-1 && observed.protect_chain) {
+        if (observed.protected_turn === ledger.turn-1 && Number.isInteger(observed.protect_chain) && observed.protect_chain>0) {
           mon.addVolatile('stall',mon);
-          mon.volatiles.stall.counter=Math.min(729,3**observed.protect_chain);
+          mon.volatiles.stall.counter=3**Math.min(6,observed.protect_chain);
+          // The previous turn's residual tick already happened on the phone.
+          if (owner.runtime?.live) mon.volatiles.stall.duration=1;
         }
         for (let name of Object.keys(observed.volatiles || {})) {
           if (name==='itemlost' && slot<2 && !mon.item && mon.hasAbility('unburden')) mon.addVolatile('unburden',mon);
@@ -124,7 +126,10 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0) {
     const source = battle.p1.active[0];
     const field = ledger.field || {};
     const stillActive=effect=>effect && effect.remaining?.[Math.min(1,scenarioIndex)]!==0;
-    if (stillActive(field.weather) && field.weather.id) battle.field.setWeather(field.weather.id,source);
+    if (stillActive(field.weather) && field.weather.id) {
+      const weather = owner.runtime?.live && field.weather.id==='snow' ? 'snowscape' : field.weather.id;
+      battle.field.setWeather(weather,source);
+    }
     if (stillActive(field.terrain) && field.terrain.id) battle.field.setTerrain(field.terrain.id,source);
     if (stillActive(field.trickroom)) battle.field.addPseudoWeather('trickroom',source);
     for (const [key,effect] of Object.entries(field)) {
@@ -323,8 +328,13 @@ function choiceDetails(battle, side, choice) {
   }).filter(Boolean);
 }
 
-function liveChoices(owner,battle,side,scenario) {
-  const legal=owner.legal(battle,side).filter(choice=>scenario.allow_mega?.[SIDES[side]] || !choice.includes('mega'));
+function liveChoices(owner,battle,side,scenario,advise=true) {
+  let legal=owner.legal(battle,side).filter(choice=>scenario.allow_mega?.[SIDES[side]] || !choice.includes('mega'));
+  // Constrain our advice before screening, including fallback and follow-ups.
+  // Legal opposing double guards remain possible.
+  if (advise && owner.runtime?.live && side===0 && battle.p1.requestState==='move') {
+    legal=singleProtectMenu(battle.p1.activeRequest,legal);
+  }
   const occupied=legal.filter(choice=>choice.split(',').every(command=>{
     const match=/^move \d+ (-?\d+)/.exec(command.trim());
     if (!match) return true;
@@ -775,7 +785,9 @@ function guardAlternatives(battle,commands,table) {
   return guards;
 }
 
-function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=null}, publishFallback) {
+function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=null,
+                            review='standard',budget_ms=8000}, publishFallback) {
+  const deadline=performance.now()+Math.min(10000,Math.max(100,budget_ms))-100;
   if (!Array.isArray(scenarios) || scenarios.length<1 || scenarios.length>5) throw new Error('Require one to five live set scenarios');
   if (![1,2].includes(depth)) throw new Error('Live search depth must be one or two turns');
   const all = [], screens = [], combined = new Map();
@@ -841,7 +853,7 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
           }
         });
       }
-      const legal = [0,1].map(side=>liveChoices(owner,battle,side,scenario));
+      const legal = [0,1].map(side=>liveChoices(owner,battle,side,scenario,joint));
       const rows = screen(battle,0,legal[0],table,12), columns = screen(battle,1,legal[1],table,8);
       const guardBypasses = [];
       if (owner.runtime?.live && joint) {
@@ -1031,9 +1043,8 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
   }
   const complete=[...combined.values()].filter(row=>row.scenarios===scenarios.length);
   let productive=complete.filter(row=>!hasProductiveAlternative(row,complete,all));
-  if (manual) {
-    // Do not win the short search horizon by burning both actions. Keep
-    // double guards for a concrete timer or opposing residual damage.
+  if (manual && !owner.runtime?.live) {
+    // A single survivor can still benefit from stalling a timer.
     const expires=effect=>effect?.remaining?.[1]===1;
     const stall=Object.values(ledger.field||{}).some(expires) ||
       Object.values(ledger.sides?.opponent||{}).some(expires) ||
@@ -1184,11 +1195,28 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
     row.search_score=row.score;
     row.score+=bonus(row);
   }
-  const recommendations=finalists.sort((a,b)=>b.score-a.score).slice(0,3).map(({branches,sum,ineffective,...row})=>{
+  let recommendations=finalists.sort((a,b)=>b.score-a.score).slice(0,3).map(({branches,sum,ineffective,...row})=>{
     const threat=branches.flatMap(branch=>branch.responses).sort((a,b)=>a.score-b.score)[0];
     return {...row,adverse_reply:threat.actions};
   });
-  const selected=new Set(finalists.slice(0,3).map(row=>row.choice));
+  if (owner.runtime?.live && joint && recommendations.length && !audit_moves && review!=='standard') {
+    // Keep the fully scored incumbent available to the watchdog during the
+    // optional review. A partial grid never changes the recommendation.
+    publishFallback?.({backend:'Pokemon Showdown Champions',scenarios:all,recommendations,
+      policy:{...policy,active:Boolean(policy?.active)},search:{...search,review:{mode:review,complete:false}},
+      limitations:['Review deadline reached. Using the completed primary search.']});
+    const outcome=require('./live-review.cjs').verify({owner,scenarios,ledger,screens,review,
+      anchor:recommendations[0].choice,deadline,createPosition,liveChoices,value,ownChoiceKey});
+    const {key,...report}=outcome;
+    search.review=report;
+    if (report.changed) {
+      const choice=screens[0].commands.get(key);
+      recommendations=[{choice,actions:screens[0].details.get(key),score:report.margin,
+        score_components:{review_margin:report.margin}}];
+      if (policy) policy={...policy,active:false,reason:report.reason};
+    }
+  }
+  const selected=new Set(recommendations.map(row=>row.choice));
   const candidate_evidence=[];
   const candidate_counts={};
   const rejected_examples={};
@@ -1272,4 +1300,4 @@ function checkOpenings(owner, {teams, lineups}) {
   } finally {root.destroy();}
 }
 
-module.exports = {analyzeLive,createPosition,value,sharedFollowups,checkOpenings,jointImpact,replyWeights};
+module.exports = {analyzeLive,createPosition,value,liveChoices,ownChoiceKey,sharedFollowups,checkOpenings,jointImpact,replyWeights};

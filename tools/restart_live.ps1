@@ -1,5 +1,8 @@
-param([int]$Port = 8765, [switch]$NoCapture, [switch]$LegacyMC, [switch]$IfNotRunning)
+param([int]$Port = 8765, [switch]$NoCapture, [switch]$LegacyMC, [switch]$IfNotRunning,
+      [ValidateSet('standard','survival','switch-entry','winpath','broader')]
+      [string]$Review = 'standard')
 $ErrorActionPreference = 'Stop'
+$env:KIRLIA_LIVE_REVIEW = $Review.ToLowerInvariant()
 $kirliaRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $kirliaDirectory = Join-Path $kirliaRoot 'out/live'
 $kirliaModels = 'models/md-live'
@@ -58,7 +61,7 @@ for ($kirliaAttempt=0; $kirliaAttempt -lt 15; $kirliaAttempt++) {
         $kirliaModel = Invoke-RestMethod "http://127.0.0.1:$Port/api/live/model" -TimeoutSec 2
         $kirliaLive = Invoke-RestMethod "http://127.0.0.1:$Port/api/live" -TimeoutSec 2
         [ordered]@{pid=$kirliaProcess.Id;backend=$kirliaModel.backend;replay_loaded=$kirliaModel.loaded_replay_model;
-            simulator=$kirliaModel.simulator.revision;teams=$kirliaModel.tournament_model.teams;
+            simulator=$kirliaModel.simulator.revision;live_policy=$kirliaModel.live_policy;teams=$kirliaModel.tournament_model.teams;
             learning=$kirliaModel.learning;execution_model=$kirliaModel.execution_model_id;
             autoplay_available=$null -ne $kirliaLive.autoplay;status=$kirliaLive.status;message=$kirliaLive.message} | ConvertTo-Json
         exit 0

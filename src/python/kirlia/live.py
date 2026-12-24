@@ -404,7 +404,15 @@ class LiveMonitor:
             journal.write('session.json',{'session':journal.directory.name,'state':state,'mode':'manual',
                           'format':mode,'trace':trace.name,'outcome':journal.outcome})
             if learn:
-                learning.complete(journal.directory.name, self.observer.match_reveals)
+                from .live_learning import completed_executions
+                pairs = set(self.observer.match_reveals)
+                try:
+                    recovered = completed_executions(self.observer, trace)
+                    self.latest['reconciled_executions'] = len(recovered - pairs)
+                    pairs.update(recovered)
+                except (OSError, EOFError, ValueError, KeyError, TypeError, AttributeError) as error:
+                    self.latest['reconciliation_error'] = str(error)
+                learning.complete(journal.directory.name, pairs)
                 self.latest['learning'] = learning.status()
         finally:
             journal.close()
@@ -572,6 +580,7 @@ class LiveMonitor:
     def _capture_loop(self):
         sequence, previous, previous_at = 0, None, 0
         gap_started = None
+        continuity = 0
         times = deque(maxlen=20)
         phase = 'sampling'
         try:
@@ -589,6 +598,7 @@ class LiveMonitor:
                     with self.lock:
                         self._pause_capture(error, issue)
                         if gap_started is None:
+                            continuity += 1
                             gap_started = started
                             phase = 'archive'
                             self._record_capture_event('capture_gap', error=str(error), issue=issue)
@@ -627,10 +637,12 @@ class LiveMonitor:
                     if digest != previous or moment-previous_at>=refresh:
                         sequence += 1
                         packet={'seq':sequence,'png':png,'digest':digest,'width':width,'height':height,'captured_at':stamp,
-                                'mono':moment,'capture_start':started,'epoch':self.epoch}
+                                'mono':moment,'capture_start':started,'epoch':self.epoch,'continuity':continuity}
                         self.frames.append(packet);self.buffer_bytes += len(png)
                         while self.frames and (len(self.frames)>self.max_frames or self.buffer_bytes>self.max_bytes or moment-self.frames[0]['mono']>30):
                             self.buffer_bytes -= len(self.frames.popleft()['png']);self.metrics['dropped_frames'] += 1
+                            if self.frames:
+                                self.frames[0]['gap_before']=True
                         self.metrics['max_backlog']=max(self.metrics['max_backlog'],len(self.frames))
                         self.frames_ready.set();previous_at=moment
                     previous = digest
@@ -647,6 +659,7 @@ class LiveMonitor:
 
     def _process_frames(self, pool):
         last_full = 0
+        gaps = 0
         analysis_times = deque(maxlen=20)
         while not self.stop_event.is_set():
             self.frames_ready.wait(.2)
@@ -656,6 +669,9 @@ class LiveMonitor:
                     packet=self.frames.popleft();self.buffer_bytes-=len(packet['png']);batch.append(packet)
                 if not self.frames:self.frames_ready.clear()
             if not batch:continue
+            for packet in batch:
+                gaps += int(packet.get('gap_before',False))
+                packet['guard_epoch']=(packet['epoch'],packet.get('continuity'),gaps)
             newest=batch[-1]
             path=self.directory/'analysis.png'
             full=None
@@ -676,7 +692,7 @@ class LiveMonitor:
                             if not self._valid(packet):continue
                             manual = self.archive is None or self.archive is self.manual_journal
                         read = getattr(self.observer,'observe_manual_events',None) if manual else None
-                        changed=(read or self.observer.observe_events)(message)
+                        changed=(read or self.observer.observe_events)(dict(message,capture=(packet['captured_at'],packet['digest']),guard_epoch=packet['guard_epoch']))
                         with self.lock:
                             self.metrics['event_frames']+=1
                             self.record_packet('event_ocr', packet, seq=packet['seq'], ocr=message)
@@ -706,7 +722,7 @@ class LiveMonitor:
                     manual = self.archive is None or self.archive is self.manual_journal
                 observe = getattr(self.observer,'observe_manual',None) if manual else None
                 observe = observe or getattr(self.observer,'observe_stream',None) or getattr(self.observer,'observe',None)
-                observation=observe(ocr,path) if observe else {'phase':'reading','text':ocr['text']}
+                observation=observe(dict(ocr,capture=(newest['captured_at'],newest['digest']),guard_epoch=newest['guard_epoch']),path) if observe else {'phase':'reading','text':ocr['text']}
                 with self.lock:
                     if not self._valid(newest):continue
                     self.latest.update(status='live',message='Reading Champions over USB',captured_at=newest['captured_at'],
@@ -731,6 +747,7 @@ class LiveMonitor:
             except Exception as error:
                 with self.lock:
                     if self._valid(newest):
+                        gaps += 1
                         self.metrics['recognition_errors']+=1
                         self.record_packet('recognition_error', newest, error=str(error))
                         self.latest.update(status='reading',message='Retrying recognition: '+str(error),

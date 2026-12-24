@@ -206,12 +206,16 @@ class MDAdvisor(LiveAdvisor):
 
     def observe_manual_events(self,ocr):
         with self.lock:
+            if 'guard_epoch' in ocr:
+                self.ledger.observe_capture_epoch(ocr['guard_epoch'])
             changed = self.observe_events(ocr,manual=True)
             collect_reveals(self,ocr)
             return changed
 
     def observe_manual(self, ocr, image=None):
         with self.lock:
+            if 'guard_epoch' in ocr:
+                self.ledger.observe_capture_epoch(ocr['guard_epoch'])
             self.manual_policy = True
             try:
                 view = self.observe_stream(ocr, image)

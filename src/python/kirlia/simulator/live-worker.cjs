@@ -53,7 +53,8 @@ class LiveWorker {
         if (!error) return resolve(result);
         if (worker === this.worker) this.retire(worker,error);
         if (!job.fallback) return reject(Error(error));
-        job.fallback.policy.reason = error;
+        if (job.fallback.search?.review) job.fallback.search.review.reason=error;
+        else job.fallback.policy.reason = error;
         resolve(job.fallback);
       };
       job.timer = setTimeout(() => job.finish('Search deadline reached'),budget);
