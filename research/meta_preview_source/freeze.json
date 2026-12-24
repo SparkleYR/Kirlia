@@ -1,0 +1,29 @@
+{
+  "schema": "kirlia.md.preview-source-freeze.v1",
+  "observedUtc": "2026-12-24T05:11:37Z",
+  "index": {
+    "url": "https://play.limitlesstcg.com/tournaments/completed?game=VGC&show=100&page=1",
+    "sha256": "df50017a54a3dc91147f253cb5b448ef1f3017a552a904d0a7a8bc48b7f66290",
+    "rows": 100,
+    "note": "Completed list, newest first; only dated event metadata, no winner or per-game record extracted. Same-date archival events are not prospective assessment."
+  },
+  "minEntrants": 16,
+  "maxPlace": 8,
+  "eventDateCutoffExclusive": "2026-12-24",
+  "datedRows": [
+    {"event":"6b0877a4ada8eea1c94d32e6","date":"2026-12-24T00:00:00.000Z","entrants":9,"title":"Hatterene Series Weekly #17 2027 - 7PM EST - M-D","status":"below-threshold-new-complete"},
+    {"event":"6b2aaf85ef9304f9b97ab9d2","date":"2026-12-23T23:00:00.000Z","entrants":11,"title":"Curry Champions VGC #5","status":"below-threshold-new-complete"},
+    {"event":"6afff40aada8eea1c94ce8cc","date":"2026-12-23T18:00:00.000Z","entrants":118,"title":"Alpensee Tour (Reg M-D) #89","status":"already-frozen-prior-event"},
+    {"event":"6b240ad7d3a8bbad6366be01","date":"2026-12-23T17:00:00.000Z","entrants":97,"title":"GLORY OF CHAMPIONS #4 - REGULATION M-D","status":"already-frozen-prior-event"},
+    {"event":"6b2a35eeef9304f9b97ab4e4","date":"2026-12-23T04:00:00.000Z","entrants":24,"title":"Pomelo Late Night Practice (M-D)","status":"same-date-archival-fit-only-candidate"},
+    {"event":"6b2887b2d5f70d6bd1a1d86d","date":"2026-12-23T01:00:00.000Z","entrants":15,"title":"HeroicTitan's VGC Battle Arena","status":"below-threshold"},
+    {"event":"6b283612d5f70d6bd1a1d347","date":"2026-12-23T00:35:00.000Z","entrants":24,"title":"Tuesday Throwdowns #6","status":"same-date-archival-fit-only-candidate"}
+  ],
+  "archival": [
+    {"event":"6b2a35eeef9304f9b97ab4e4","detailsUrl":"https://play.limitlesstcg.com/tournament/6b2a35eeef9304f9b97ab4e4/details","detailsSha256":"b0b78af29172c815b89a4a6b5f67dad7c91636df406fd4b7e9580a53b9098926","standingsUrl":"https://play.limitlesstcg.com/api/tournaments/6b2a35eeef9304f9b97ab4e4/standings","standingsSha256":"df887982aa0e290ddaea79bd4cb481aa8d1a9bf67e062cf8bdea2e255c5f8bbc","scope":"Organizer title explicit M-D, Champions Nintendo Switch, BO3, no team restriction stated; organizer requests pre-Mega registered species. Not necessarily elite players."},
+    {"event":"6b283612d5f70d6bd1a1d347","detailsUrl":"https://play.limitlesstcg.com/tournament/6b283612d5f70d6bd1a1d347/details","detailsSha256":"f7bfd46bf1f52d054522fd821ece105138415ee8004c611afc986e954710118d","standingsUrl":"https://play.limitlesstcg.com/api/tournaments/6b283612d5f70d6bd1a1d347/standings","standingsSha256":"8a88b84695c59510281946327f6b21c6bc50fe0d67374e4729918578f6731466","scope":"Organizer body explicit VGC 2026 Regulation M-D, Champions Switch, open team sheets, BO3, stable team throughout; no special competitive restriction stated."}
+  ],
+  "apiDocs":"https://docs.limitlesstcg.com/developer/tournaments",
+  "apiPermission":"https://docs.limitlesstcg.com/developer.html",
+  "officialSeason":"https://champions-news.pokemon-home.com/en/page/884.html"
+}

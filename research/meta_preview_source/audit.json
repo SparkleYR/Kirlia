@@ -1,0 +1,341 @@
+{
+  "schema": "kirlia.md.preview-source-availability.v1",
+  "nativeRevision": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "currentNativeRevision": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "officialSeason": "https://champions-news.pokemon-home.com/en/page/884.html",
+  "freezeSha256": "611c62cd7bb720591279d51f9db05d51767c4e8c925e647f264a92249a07bd66",
+  "scope": "Source-only feasibility, no outcome values consulted or generated. Native legality witness only with temporary HP point. Public provider account key and canonical base-six disjointness, conservative full frozen prior exclusion. All old named events in source metadata excluded. Unknown cross-provider aliases remain unknown; older placings lacking exact cache remain unresolved.",
+  "exclusionSummary": {
+    "priorAccountKeys": 1236,
+    "priorBaseSixes": 1124,
+    "excludedEvents": 62,
+    "excludedAccountKeys": 1248,
+    "excludedBaseSixes": 1541,
+    "namedPanelHashes": [
+      {
+        "label": "teacher/research/shared_slate_holdout/panel.json",
+        "sha256": "c506ede8b070812cd860ca48f9dada4ce07b1a4a7bc61bf131487bf0d49f5344"
+      },
+      {
+        "label": "teacher/research/shared_slate_v2/manifest.json",
+        "sha256": "4cf4ae441120e03437e470658f0137b8d024ba25b52012d89be0d53ae6a929ca"
+      },
+      {
+        "label": "teacher/research/teacher-transfer-v1/manifest.json",
+        "sha256": "ffbf864d15c5f25f424fb4c6a87f0e8dd7dd00bce11359791321aefd86965bb5"
+      },
+      {
+        "label": "teacher/research/oracle_v2/panel.json",
+        "sha256": "9e14f664d5c13216a9e1ddf3f5a0e88cb4880d46ec502bdc507b8e46195a8518"
+      },
+      {
+        "label": "teacher/research/backline_audit/panel.json",
+        "sha256": "d74f6b94e1bc272e1692b07c4a16bd10a051b0041291424c45bf31a9ac484e20"
+      },
+      {
+        "label": "teacher/research/early_forks/panel.json",
+        "sha256": "440e97dc8eb2dc5420f03abaaf77f9ffd969646992145df34e5d5bc118d0b686"
+      },
+      {
+        "label": "teacher/research/fast_expectation/panel.json",
+        "sha256": "51c58296bd671c53191d8d3f00faa7e0c4f5e71f362f53b4fb1e73b1b9a8cb9d"
+      },
+      {
+        "label": "teacher/research/outer_replacement/panel.json",
+        "sha256": "d5c76d3b95f8bfa519886be53c75d6d440c3f44d8f66f3edb46fdaccfe1d5811"
+      },
+      {
+        "label": "teacher/research/preview_breadth/panel.json",
+        "sha256": "068eefe8d0ad64c1911668d2a215874813c7f7ec90db6523193fe9bde50d0769"
+      },
+      {
+        "label": "teacher/research/preview_plan_race/evidence/panel.json",
+        "sha256": "2f237d2a5b985b95bf0d01778465cfdd06a4e6f77cc80ff8dc119dba5142f7cd"
+      },
+      {
+        "label": "teacher/research/preview_terminal_dag/panel.json",
+        "sha256": "e8d1a7b1de8738184d2cdafebb169a55e9706dd4eb911575e7356216f6b04188"
+      },
+      {
+        "label": "teacher/research/public_expectation/panel.json",
+        "sha256": "ea04585d7d3ebe16f548ce2eac2d3f358d4c039def8cf612585f9a54f510af49"
+      },
+      {
+        "label": "teacher/research/replacement_lab/panel.json",
+        "sha256": "7926d7b18e1b9257e88da062f28f71938a9aab89490ac4c884e121b6c48d39d8"
+      },
+      {
+        "label": "teacher/research/replacement_lab/synthetic-panel.json",
+        "sha256": "0462819f81a14649fc19a4f3810e02ed581860898b0131c0975c612886923125"
+      },
+      {
+        "label": "teacher/research/replacement_lab/exclusions.json",
+        "sha256": "87d9e2188dd9bddebebeb633ab600131c789b60b33caa278edc901d8b1f1b9c9"
+      },
+      {
+        "label": "teacher/research/simulator_throughput/panel.json",
+        "sha256": "f07b5eddca71cec09e47d5f74778457caaaecf127ff1c9eb7343f4e559e1e93c"
+      },
+      {
+        "label": "teacher/research/terminal_race/panel.json",
+        "sha256": "6bfef702e974380ef2523cdc7c36f4167e566601c6b6deb9f171fc49f868e21d"
+      },
+      {
+        "label": "teacher/research/terminal_holdout/source-lock.json",
+        "sha256": "a7e5a6dc87982144aea81d074258365e3c740e817237c858f0dacd2cffe0e521"
+      },
+      {
+        "label": "teacher/research/meta_validation/identity-only.json",
+        "sha256": "5a473120330f1da182a849692f509c602a0ed9d2e53cc1a381d60d438912cad1"
+      },
+      {
+        "label": "teacher/tests/fixtures/competitive/md-tournament-provenance-v1.json",
+        "sha256": "c1f12c734137d68ef0e21d00f9d5e973564a0ad0c10a5211faf0c07dccd515e2"
+      },
+      {
+        "label": "teacher/tests/fixtures/competitive/md-tournament-provenance-secondary-v1.json",
+        "sha256": "8b02389994eb4ba6ad1cc8552f58850f2921ab6773c4639f5132fc4dd8f2f3ca"
+      },
+      {
+        "label": "teacher/tests/fixtures/competitive/md-tournament-preview-public-v1.json",
+        "sha256": "424d4e5d56548101edab1d7510969667479e51675635e6aae6a95f3c5996ce6f"
+      },
+      {
+        "label": "teacher/tests/fixtures/competitive/md-robust-preview-public-v1.json",
+        "sha256": "a0c616ff7a3f80cc681fd851d34850df20d979c4d959ac3f8dcb111142b406c1"
+      },
+      {
+        "label": "teacher/tests/fixtures/competitive/md-synthetic-v1.json",
+        "sha256": "d22d936ef39d44b09e4b99ce625c12810b0a03ee3a87c9220a3e9adcf16bc373"
+      },
+      {
+        "label": "teacher/tests/fixtures/competitive/md-clock-holdout-v1.json",
+        "sha256": "c812a4fbc4789b0fb35172ca0cc453105061fdc5edc68dda89a069ee2e270fb3"
+      },
+      {
+        "label": "teacher/tests/fixtures/competitive/md-external-smoke-20261222.json",
+        "sha256": "b03bb740302ef6ec282fb0e312580752d1f28a3066a1b92401380dd7d7408bdc"
+      },
+      {
+        "label": "teacher/tests/fixtures/competitive/md-progress-holdout-v1.json",
+        "sha256": "11f630230694a80be51ce75d2405746a302266fda16c2db89768320e687e216d"
+      },
+      {
+        "label": "teacher/tests/fixtures/competitive/md-recovery-panel-v1.json",
+        "sha256": "db7e88993f6e4c5a5e221a32cdf309e2e19a4340ba8f72d4efe83afbb22d8303"
+      },
+      {
+        "label": "teacher/tests/fixtures/competitive/md-elite-panel-v2.json",
+        "sha256": "991a573783014059b9735eb582890915588d89e1b62e7682e6179f721ad3b466"
+      },
+      {
+        "label": "teacher/tests/fixtures/competitive/md-ladder-frame-v3.json",
+        "sha256": "241b8f41077a508334dabc07a7a4c21b2ffcec46c48f0bcbe7b547d3276bdc6c"
+      },
+      {
+        "label": "teacher/tests/fixtures/competitive/md-ladder-draw-v3.json",
+        "sha256": "608fce81cbe4a6344e08e7543b37b0613a180ca0442a88c968eb9e9393f8247c"
+      },
+      {
+        "label": "lab/research/preview_plan_race/out/panel.json",
+        "sha256": "2f237d2a5b985b95bf0d01778465cfdd06a4e6f77cc80ff8dc119dba5142f7cd"
+      },
+      {
+        "label": "lab/research/simulator_throughput/teacher_adapter/roster_qualification/manifest.json",
+        "sha256": "23ab7cfcae127bd878b9112c2cc02695ba66c8a8ba6f1ca10425d21d6100bdeb"
+      },
+      {
+        "label": "prospective early-regret team export",
+        "sha256": "ac0c68e5c06f73972e7b19c40c7a81f725f5c9901cce8aeb370da95b1af89812"
+      },
+      {
+        "label": "research/meta_trajectories/public-showdown-manifest.json",
+        "sha256": "f205ef69abd0e4dca17188fdfe45a5c1b8112f20a40ff9b12d3d342d2660ab6b"
+      },
+      {
+        "label": "research/meta_public_bo3/source-catalog.json",
+        "sha256": "e8ed334286f1288865421d1e39e26ea63a2ca3af925c6e51a4163be7c199eee3"
+      }
+    ],
+    "accountMatchesResolvedFromSourcePlacings": 54,
+    "unresolvedOlderSourcePlacings": [
+      {
+        "event": "6aeb39a8e94eae0f947470ff",
+        "placing": 6
+      },
+      {
+        "event": "6b1742a910f9412be58b8333",
+        "placing": 13
+      },
+      {
+        "event": "6aeb39a8e94eae0f947470ff",
+        "placing": 9
+      },
+      {
+        "event": "6aeb39a8e94eae0f947470ff",
+        "placing": 15
+      },
+      {
+        "event": "6b1bd7b2d3a8bbad636670ab",
+        "placing": 6
+      },
+      {
+        "event": "6b14d31775e96b8a5f6205fe",
+        "placing": 8
+      },
+      {
+        "event": "6b1ef825d3a8bbad63669022",
+        "placing": 2
+      },
+      {
+        "event": "6b258673d5f70d6bd1a1b6f5",
+        "placing": 4
+      },
+      {
+        "event": "6b29a18c5f0cd3586df6093c",
+        "placing": 2
+      },
+      {
+        "event": "6b18311f13afd1a674546c75",
+        "placing": 2
+      },
+      {
+        "event": "6b2200c30b0fde77631df13b",
+        "placing": 4
+      },
+      {
+        "event": "6b180d6110f9412be58b899a",
+        "placing": 7
+      },
+      {
+        "event": "6b226e980b0fde77631df22f",
+        "placing": 2
+      },
+      {
+        "event": "6b21b651d3a8bbad6366aa95",
+        "placing": 4
+      },
+      {
+        "event": "6b1eaf4e0b0fde77631dd0b8",
+        "placing": 1
+      },
+      {
+        "event": "6b212e910b0fde77631dea2f",
+        "placing": 1
+      },
+      {
+        "event": "6b1ef0900b0fde77631dd3c2",
+        "placing": 2
+      },
+      {
+        "event": "6b21b651d3a8bbad6366aa95",
+        "placing": 3
+      },
+      {
+        "event": "6b1ef0900b0fde77631dd3c2",
+        "placing": 5
+      },
+      {
+        "event": "6b0f1e53ada8eea1c94d6fbf",
+        "placing": 3
+      },
+      {
+        "event": "6b0f1e53ada8eea1c94d6fbf",
+        "placing": 9
+      },
+      {
+        "event": "6b0f1e53ada8eea1c94d6fbf",
+        "placing": 5
+      },
+      {
+        "event": "6b1a489c10f9412be58b9b99",
+        "placing": 3
+      },
+      {
+        "event": "6b1ff595d3a8bbad63669793",
+        "placing": 4
+      },
+      {
+        "event": "6b276a26d5f70d6bd1a1cce5",
+        "placing": 3
+      },
+      {
+        "event": "6b20ed5e0b0fde77631de98b",
+        "placing": 3
+      }
+    ],
+    "crossProviderShowdownKeys": 18
+  },
+  "prospective": {
+    "eligibleCompletedEventUpperBound": 0,
+    "qualifyingClustersConfirmed": 0,
+    "requiredForFullDesign": 30,
+    "calibrationTarget": 10,
+    "minimumCalGroups": 9
+  },
+  "archivalFitOnly": {
+    "events": [
+      {
+        "event": "6b2a35eeef9304f9b97ab4e4",
+        "sourceStandingSha256": "df887982aa0e290ddaea79bd4cb481aa8d1a9bf67e062cf8bdea2e255c5f8bbc",
+        "alreadyConsumedEvidence": {
+          "sourceManifest": "tests/fixtures/competitive/md-progress-holdout-v1.json",
+          "sourceManifestSha256": "11f630230694a80be51ce75d2405746a302266fda16c2db89768320e687e216d",
+          "exactStandingAndDetailsBytesMatch": true,
+          "selectedOldRegistrations": [
+            {
+              "id": "progress-6",
+              "placing": 3,
+              "baseSix": "heatran|indeedee|metagross|regidrago|staraptor|whimsicott"
+            }
+          ]
+        },
+        "rowCount": 24,
+        "publicSixCount": 24,
+        "topEightExamined": 8,
+        "rejectionCounts": {
+          "existingEvent": 4,
+          "existingEvent+existingBaseSix": 3,
+          "existingEvent+existingProviderAccount+existingBaseSix": 1
+        },
+        "accepted": []
+      },
+      {
+        "event": "6b283612d5f70d6bd1a1d347",
+        "sourceStandingSha256": "8a88b84695c59510281946327f6b21c6bc50fe0d67374e4729918578f6731466",
+        "alreadyConsumedEvidence": {
+          "sourceManifest": "tests/fixtures/competitive/md-progress-holdout-v1.json",
+          "sourceManifestSha256": "11f630230694a80be51ce75d2405746a302266fda16c2db89768320e687e216d",
+          "exactStandingAndDetailsBytesMatch": true,
+          "selectedOldRegistrations": [
+            {
+              "id": "progress-2",
+              "placing": 2,
+              "baseSix": "basculegion|froslass|regidrago|scovillain|sneasler|whimsicott"
+            }
+          ]
+        },
+        "rowCount": 24,
+        "publicSixCount": 24,
+        "topEightExamined": 8,
+        "rejectionCounts": {
+          "existingEvent+existingProviderAccount+existingBaseSix": 4,
+          "existingEvent+existingBaseSix": 3,
+          "existingEvent+existingProviderAccount": 1
+        },
+        "accepted": []
+      }
+    ],
+    "maximumNamedScreenSameEventDyads": 0,
+    "reservedCandidateDyads": [],
+    "realFitPilotRequired": 2,
+    "realFitPilotShortfall": 2,
+    "fullDesignMissingGroupsEvenIfArchiveUsed": 30
+  },
+  "conclusions": [
+    "No time-forward real event group is available in the dated completed frame at this check.",
+    "No legitimate independent calibration or assessment cohort can be formed yet.",
+    "Both archival events already contributed selected registrations to md-progress; no archived fit dyad qualifies. Use separate, source-linked synthetic stress groups for cost-only pilot if independently qualified, clearly labeled. No synthetic substitution for actual assessment or confidence calibration.",
+    "No cap relaxation, no calibration from fit pilot, no repeated seed/order/roster as independent source."
+  ]
+}

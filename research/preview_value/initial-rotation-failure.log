@@ -1,0 +1,47 @@
+✔ pure batch memoization is exactly equivalent under both source worlds, all 15 identities, raw order and provider variations; no mutable/Battle input (1158.847169ms)
+✔ native exact 7aa registered base and conditional Mega-Z/ordinary form speed callback parity (no outcome labels) (113.639785ms)
+✔ stable paired feature schema, exact same preview equals zero, raw lead/backline order matters, source metadata does not become a feature (87.492459ms)
+✔ weighted regularized paired model, exact anchor-zero, independent calibration uncertainty (5.970751ms)
+✔ participant identity/account leakage and censored/duplicate teacher labels cannot become independent samples (1.818936ms)
+✔ hierarchical weights do not elevate repeated groups or one provider with extra rows (0.387305ms)
+✔ supported conditional stress recommendation is not universal belief certificate or automatic deployment (8.383168ms)
+✔ missing identity/lead/world and adverse conditional tail force abstention despite optimistic mean (7.759721ms)
+✖ balanced incomplete fit rotation and complete calibration/assessment with exact paired seeds and cost (40.045125ms)
+✔ no scope qualification, missing source world, prior or crossed participant key cannot launch teacher manifest (7.72186ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 9
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4306.592591
+
+✖ failing tests:
+
+test at research/preview_value/sampling-plan.test.cjs:7:1
+✖ balanced incomplete fit rotation and complete calibration/assessment with exact paired seeds and cost (40.045125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+
+    [
+  +   14,
+      15,
+      15,
+  +   16
+  -   15,
+  -   15
+    ]
+
+      at TestContext.<anonymous> (<checkout>/research/preview_value/sampling-plan.test.cjs:8:253)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 14, 15, 15, 16 ],
+    expected: [ 15, 15, 15, 15 ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

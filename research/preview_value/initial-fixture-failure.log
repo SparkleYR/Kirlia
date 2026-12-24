@@ -1,0 +1,33 @@
+✖ native exact 7aa registered base and conditional Mega-Z/ordinary form speed callback parity (no outcome labels) (189.932613ms)
+✔ stable paired feature schema, exact same preview equals zero, raw lead/backline order matters, source metadata does not become a feature (124.613358ms)
+✔ weighted regularized paired model, exact anchor-zero, independent calibration uncertainty (7.511262ms)
+✔ participant identity/account leakage and censored/duplicate teacher labels cannot become independent samples (2.284346ms)
+✔ hierarchical weights do not elevate repeated groups or one provider with extra rows (0.522118ms)
+✔ supported conditional stress recommendation is not universal belief certificate or automatic deployment (9.742952ms)
+✔ missing identity/lead/world and adverse conditional tail force abstention despite optimistic mean (6.997861ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1972.822787
+
+✖ failing tests:
+
+test at research/preview_value/features.test.cjs:3:1
+✖ native exact 7aa registered base and conditional Mega-Z/ordinary form speed callback parity (no outcome labels) (189.932613ms)
+  AssertionError [ERR_ASSERTION]: You are limited to 1 of each item by Item Clause.;(You have more than 1 Choice Scarf)
+      at TestContext.<anonymous> (<checkout>/research/preview_value/features.test.cjs:6:83)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

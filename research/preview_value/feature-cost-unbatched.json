@@ -1,0 +1,11 @@
+{
+  "label": "only metadata feature construction on previously known synthetic structures; no labels/outcomes, no policy strength or product latency",
+  "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "allContexts": 480,
+  "featureCount": 555,
+  "featureHash": "813ab12d6a9b2e3551ede6df37399540074002c438af436524b0560a8be5558f",
+  "uniqueSchema": 1,
+  "totalMs": 3424.7977840000003,
+  "p50Ms": 5.119662999999946,
+  "p95Ms": 16.01634299999978
+}

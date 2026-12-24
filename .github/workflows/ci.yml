@@ -77,6 +77,8 @@ jobs:
         run: node --test research/preview_breadth/admissible.test.cjs
       - name: Verify expanded offline teacher parity archive
         run: python research/simulator_throughput/teacher_adapter/roster_qualification/verify_archive.py
+      - name: Verify independent preview source and conditional teacher schema
+        run: node --test --test-concurrency=1 research/meta_preview_source/audit.test.cjs research/preview_value/ranker.test.cjs research/preview_value/sampling-plan.test.cjs
       - name: Verify complete offline information-state teacher gate
         run: node --test research/comparative_architecture/offline_teacher_gate.test.cjs
       - name: Verify nonanticipative policy toy controls

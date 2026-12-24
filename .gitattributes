@@ -107,3 +107,8 @@ research/preview_terminal_dag/*.json.gz -text
 research/simulator_throughput/teacher_adapter/roster_qualification/*.json text eol=lf
 research/simulator_throughput/teacher_adapter/roster_qualification/*.json.gz -text
 research/comparative_architecture/*.json text eol=lf
+
+# Preserve the prospective preview value prototype lock.
+research/preview_value/*.cjs text eol=lf
+research/preview_value/*.json text eol=lf
+research/preview_value/*.sha256 text eol=lf
