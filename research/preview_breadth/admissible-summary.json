@@ -1,0 +1,37 @@
+{
+  "3000": {
+    "actualChoicesAllEqual": true,
+    "n": 4,
+    "nativeOld": 1920,
+    "nativeNew": 1874,
+    "allOpeningIdentityBlocks": 54,
+    "completeAll15": 1,
+    "logicalCompletedGate": 1,
+    "terminalPairs": 0,
+    "avoidedOpeningRunsByProof": 30,
+    "avoidedTerminalRunsByProof": 0,
+    "firstMedianMs": 32.88734649999992,
+    "firstP95Ms": 73.45736000000034,
+    "finalMedianMs": 1469.0479305,
+    "finalP95Ms": 2765.3049109999997,
+    "overBudget": 0
+  },
+  "18000": {
+    "actualChoicesAllEqual": true,
+    "n": 4,
+    "nativeOld": 3278,
+    "nativeNew": 2836,
+    "allOpeningIdentityBlocks": 60,
+    "completeAll15": 4,
+    "logicalCompletedGate": 4,
+    "terminalPairs": 14,
+    "avoidedOpeningRunsByProof": 30,
+    "avoidedTerminalRunsByProof": 8,
+    "firstMedianMs": 4.489755000000514,
+    "firstP95Ms": 19.067637999999533,
+    "finalMedianMs": 1897.2751325,
+    "finalP95Ms": 3181.046366999999,
+    "overBudget": 0
+  },
+  "matchingCompletedCellsAgainstFullOriginal": 542
+}

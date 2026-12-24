@@ -1,0 +1,98 @@
+{
+  "inspectionDate": "2026-12-24",
+  "source": {
+    "sha": "d79f9532947ac114dce1dda2456a590afcd375b2",
+    "date": "2026-07-25T14:38:55-05:00",
+    "subject": "rescrape reg a teams"
+  },
+  "submoduleGitlink": "913da3602a3aa1db79f9fdc5d5222eaf8d39569d",
+  "sourceConfig": {
+    "act_len": 107,
+    "format_map": {
+      "ma": "gen9championsvgc2026regma",
+      "mb": "gen9championsvgc2026regmb"
+    }
+  },
+  "sourceFiles": {
+    "vgc_bench/src/utils.py": "534b93ea18806b84a52f21998b8485b56915794751ab77497e882734caaf0313",
+    "vgc_bench/src/policy.py": "ab8969ebe18f88be955b19d1b9f77157a65ee23f38f9e8d1d5d601ae12f822a4",
+    "vgc_bench/src/policy_player.py": "3c8cefbdea8d68a6504d9dd5fbf97a2d689b80cecb3e7522d67138b8b129d86f",
+    "vgc_bench/src/env.py": "67a94726c34b647fbaf673365758e43526cfc6f089ca905f78ade1bca6eca0de",
+    "pyproject.toml": "d93698a0d0ef9b00214e41a83c9ad50578fa6aa3b520f87353a8efe772c8c93d"
+  },
+  "publishedTeamFiles": {
+    "reg_mb": 545,
+    "reg_ma": 951
+  },
+  "modelTrees": {
+    "HEAD": {
+      "version": {
+        "sha": "204c76741829ca0681629e41382043c385850d5c",
+        "date": "2026-06-21T17:00:28Z",
+        "subject": "Replace logs_bc with latest BC logs"
+      },
+      "fileCount": 104,
+      "checkpointCount": 101,
+      "checkpointDirectories": {
+        "results/saves_bc/seed1": 101
+      }
+    },
+    "sv^{}": {
+      "version": {
+        "sha": "c15e5bc11e8523de7fb338b70f2d5a512dbc25cf",
+        "date": "2026-05-29T19:22:55Z",
+        "subject": "Add reg_all self-play model checkpoints"
+      },
+      "fileCount": 207,
+      "checkpointCount": 202,
+      "checkpointDirectories": {
+        "results/saves_bc/seed1": 101,
+        "results/saves_bc_sp/reg_all/seed1": 101
+      }
+    }
+  },
+  "observedPriorSha256": "e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55",
+  "native": {
+    "sha": "7aa073fb2e466ad984fa24619312f87e42543a46",
+    "date": "2026-12-04T23:45:41-07:00",
+    "subject": "Champions: Ensure Tatsugiri is not considered a valid target for all moves (#12528)"
+  },
+  "nativeDexSha256": "d5a43ae401ec72c69139b0dccd569874faa2de93047a647441c27420c4849457",
+  "vocab": {
+    "moves": {
+      "size": 955,
+      "observedUnique": 369,
+      "weightedObservations": 43776,
+      "oov": {}
+    },
+    "items": {
+      "size": 586,
+      "observedUnique": 136,
+      "weightedObservations": 10944,
+      "oov": {}
+    },
+    "abilities": {
+      "size": 322,
+      "observedUnique": 151,
+      "weightedObservations": 10944,
+      "oov": {
+        "specialorder": 2
+      }
+    }
+  },
+  "megaForms": 69,
+  "megaOovRegistrationOpportunities": {
+    "lucariomegaz/auraguard": 11,
+    "tatsugiricurlymega/specialorder": 73,
+    "tatsugiridroopymega/specialorder": 20,
+    "tatsugiristretchymega/specialorder": 5
+  },
+  "unparsed": {},
+  "publicRefs": {
+    "model_main": "204c76741829ca0681629e41382043c385850d5c",
+    "model_sv_annotated_tag": "dbfe710794d6ec6d4c3fc7633e9150e61669eb9e",
+    "dataset_main": "74f260510b1dbcaf4c42c8bf653f726b51d476ef",
+    "poke_env_source_branch_at_audit": "379a04628e42b2a2c94790c0788204b652f7ae1b",
+    "source_sv_tag_peeled": "72057ce14bf28e88dd7250bd26a8bc520a4098d3"
+  }
+}

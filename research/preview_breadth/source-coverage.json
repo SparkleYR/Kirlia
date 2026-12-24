@@ -1,0 +1,54 @@
+[
+  {
+    "i": 0,
+    "v": 0,
+    "exactSetTrainingSupport": 5,
+    "exactSetEitherWorld": 1,
+    "exactWholeTrainingSupport": false,
+    "exactWholeAnyWorld": false,
+    "donorOverlap": [
+      3,
+      4
+    ],
+    "pointsVerified": 0
+  },
+  {
+    "i": 0,
+    "v": 2,
+    "exactSetTrainingSupport": 5,
+    "exactSetEitherWorld": 1,
+    "exactWholeTrainingSupport": false,
+    "exactWholeAnyWorld": false,
+    "donorOverlap": [
+      4,
+      4
+    ],
+    "pointsVerified": 0
+  },
+  {
+    "i": 1,
+    "v": 0,
+    "exactSetTrainingSupport": 2,
+    "exactSetEitherWorld": 1,
+    "exactWholeTrainingSupport": false,
+    "exactWholeAnyWorld": false,
+    "donorOverlap": [
+      4,
+      4
+    ],
+    "pointsVerified": 0
+  },
+  {
+    "i": 1,
+    "v": 2,
+    "exactSetTrainingSupport": 2,
+    "exactSetEitherWorld": 0,
+    "exactWholeTrainingSupport": false,
+    "exactWholeAnyWorld": false,
+    "donorOverlap": [
+      4,
+      4
+    ],
+    "pointsVerified": 0
+  }
+]

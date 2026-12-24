@@ -1,0 +1,31 @@
+{
+ "status":"PREREGISTERED_NOT_RUN; wait for corrected raw request-menu and corrected public actor qualification",
+ "purpose":"Bounded native nonanticipative opening-contingency feasibility, not win-rate evaluation; new synthetic early situation, not sealed training or heldout labels",
+ "native":"7aa073fb2e466ad984fa24619312f87e42543a46",
+ "priorSha256":"e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55",
+ "ownRegistration":"Frozen built-in md-practice.json own six, exact stats, no hidden opponent registration accessible to policy",
+ "ownBring":"1526 (Salamence, Primarina leads; Incineroar and Sneasler bench)",
+ "syntheticOpponentSix":[{"family":"garchomp","indexAlternatives":[0,1,7]},{"family":"milotic","index":0},{"family":"heatran","index":0},{"family":"floette","index":0},{"family":"rillaboom","index":0},{"family":"sneasler","index":0}],
+ "opponentBring":"1234 (Garchomp/Milotic leads; Heatran/Floette bench), fixed hidden brought identities, not revealed before play",
+ "opponentWorlds":"Garchompite Z Modest, Life Orb Jolly, Choice Scarf Jolly observed joint sets; same public six, other 5 slots same. No assertion of their joint team history. For synthetic speed-sensitive fixture use 32 attacking/32 Speed/2 HP per Garchomp as legal imputation; other five deterministic public fixture imputation from tournament_panel.fill. No actual historical SP inferred. Two-stone branch can Mega the Garchomp or Floette but cannot Mega both.",
+ "syntheticKnownMass":[1.0,0.8],
+ "knownWorldWeights":"Equal stress weights conditional on represented worlds only; no claim of empirical frequencies or calibrated M-D posterior. Remaining 0/.2 explicitly unknown [0,1] interval; no random invented build.",
+ "seeds":[41077,45833,51229,59417],
+ "seatMirror":[0,1],
+ "rootSemantics":[
+ "Qualified corrected-runtime incumbent actor pair (computed from public context only; exact native legal menu; if coincides with another candidate, deduplicate and record)",
+ "Mega Salamence Protect + Primarina Hyper Voice",
+ "Mega Salamence Draco Meteor into Garchomp + Primarina Moonblast into Garchomp",
+ "Mega Salamence Tailwind + Primarina Protect"
+ ],
+ "rawMenuGate":"For every corrected native initial public state, enumerate legal own complete joint actions from own request. Resolve named pairs uniquely by move slot, target and Mega token. All worlds for each seed/seat MUST have identical canonical spectator prefix (exclude nondeterministic timestamp only), own registration, own private request and unordered exact legal raw-command set SHA. If any mismatch or unresolved action, stop and report; do not substitute or inspect hidden roster in policy. Revalidate identity after replacements; phase menu is observable.",
+ "replyPolicies":[
+ "Qualified corrected-runtime independent own-public policy from opponent's perspective; receives own private registration and its spectator prefix, no student private facts or chosen simultaneous action",
+ "Prespecified simple legal opponent policy from opponent own-public context using only native menu and own move availability; freeze version and config BEFORE rollouts, not opponent hindsight/actual next student choice"
+ ],
+ "observationKey":"Exact canonical public prefix including prior revealed actions/form/item/order/HP bars and phase; own registered six and own exact request/menu; learner's earlier own actions and any prior-set public memory. Never native full-state hash, opponent hidden IDs, future RNG, or full-information oracle labels. Require same information-set policy action and complete own menu equality across native hidden clones. Different observed damage or form may split; unavailable or inconclusive reveal must not.",
+ "block":"For each seed and seat separately: all 3 worlds x 2 fixed reply policies x <=4 distinct root pairs (<=24 native transitions at T1). Sample reply before learner choice; shared chance seeds across candidates where mechanically valid. On T2, group by canonical public observation+own request, then compare <=4 uniformly generated legal continuation candidate pairs under identical opponent policy/chance across all hidden alternatives contributing to that node. <=192 additional nominal joint edges, actual pivot/replacement native calls counted separately. All root candidates and their hidden/chance/reply cells of a paired block must complete; no credit to partial optimistic blocks. Stop if menu changes unsupported, raw invalid, any strategy fusion or time/call cap; fallback to incumbent. Terminal child observes outcome, no fabricated continuation.",
+ "budget":"480 native transitions max per decision (including legal probes, failed visits, pivot/replacement, H/P), 2500 ms CPU and 3000 ms wall measured from request through output (calendar hardware separately). Actor initial valid answer retained; no expired overwrite. A native rollout feasibility pass never claims a terminal tactical improvement. Record cost for full common-policy graph construction, baseline independent latent-world optimiser as deliberately invalid optimistic ceiling, and shared-policy optimiser.",
+ "gates":["Every initial world byte-equivalent at public boundary, all mapped raw joint commands native legal, 100% complete paired T1/T2 blocks or honest abstain with incumbent", "Audit all hidden-world collapses: policy chosen is identical for same information key, menu mismatch rejects rather than revealing hidden state", "Canonical after-action observations allow conditioning on genuinely revealed form/item/order/damage; no guessing exact item from lone speed order", "UNKNOWN .2 intervals remain explicit; if bounds overlap no certified dominance", "Report observation branching counts, native call counts, deadline availability, first recommendation median/p95, common-policy vs fusion upper gap, unsupported/abstention counts and projected block cost. Treat this single matchup as feasibility only; no promotion, no actual strategic superiority, no comparison to external model numbers."],
+ "nextGate":"Only after successful feasibility: prespecify fresh independent date/event/build panels, genuinely diverse hidden alternatives and actual complete heldout outcomes, identical CPU/native-call/clock and fallback rules. Separate Bo1 and Bo3/OTS and closed-sheet strata. No reuse of this problem as independent evidence."
+}

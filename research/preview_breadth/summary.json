@@ -1,0 +1,110 @@
+{
+  "contaminated-first": {
+    "3000": {
+      "n": 4,
+      "screen": 49,
+      "completeScreen": 0,
+      "confirmationBlocks": 0,
+      "confirmedPairs": 0,
+      "complete": 0,
+      "changes": 0,
+      "firstMs": [
+        29.13,
+        64.43
+      ],
+      "finalMs": [
+        1685.99,
+        2890.32
+      ],
+      "native": 1906,
+      "externalTimeout": 0,
+      "overDeadline": 0,
+      "reasons": [
+        "soft clock",
+        "native cap",
+        "native cap",
+        "native cap"
+      ]
+    },
+    "18000": {
+      "n": 4,
+      "screen": 60,
+      "completeScreen": 4,
+      "confirmationBlocks": 3,
+      "confirmedPairs": 18,
+      "complete": 4,
+      "changes": 0,
+      "firstMs": [
+        6.27,
+        17.99
+      ],
+      "finalMs": [
+        2535.22,
+        2682.91
+      ],
+      "native": 3268,
+      "externalTimeout": 0,
+      "overDeadline": 0,
+      "reasons": [
+        "no opening survivor",
+        "terminal stratum conflict",
+        "terminal confirmation gain below floor",
+        "terminal confirmation gain below floor"
+      ]
+    }
+  },
+  "sanitized": {
+    "3000": {
+      "n": 4,
+      "screen": 49,
+      "completeScreen": 0,
+      "confirmationBlocks": 0,
+      "confirmedPairs": 0,
+      "complete": 0,
+      "changes": 0,
+      "firstMs": [
+        59.97,
+        77.78
+      ],
+      "finalMs": [
+        1789.81,
+        2724.66
+      ],
+      "native": 1920,
+      "externalTimeout": 0,
+      "overDeadline": 0,
+      "reasons": [
+        "native cap",
+        "native cap",
+        "native cap",
+        "native cap"
+      ]
+    },
+    "18000": {
+      "n": 4,
+      "screen": 60,
+      "completeScreen": 4,
+      "confirmationBlocks": 3,
+      "confirmedPairs": 18,
+      "complete": 4,
+      "changes": 0,
+      "firstMs": [
+        6.79,
+        14.98
+      ],
+      "finalMs": [
+        4202.05,
+        5124.0
+      ],
+      "native": 3278,
+      "externalTimeout": 0,
+      "overDeadline": 0,
+      "reasons": [
+        "terminal confirmation gain below floor",
+        "no opening survivor",
+        "terminal confirmation gain below floor",
+        "terminal confirmation gain below floor"
+      ]
+    }
+  }
+}

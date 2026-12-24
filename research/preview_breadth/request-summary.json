@@ -1,0 +1,50 @@
+{
+  "3000": {
+    "n": 4,
+    "screen": 60,
+    "complete": 4,
+    "changes": 0,
+    "native": 1536,
+    "maxNative": 480,
+    "confirmationPairs": 10,
+    "openingProofAvoid": 41,
+    "terminalProofAvoid": 4,
+    "visibleRestrictiveRejectsInCompletedRuns": 0,
+    "firstMedianMs": 13.349121500000365,
+    "firstP95Ms": 56.00714500000004,
+    "finalMedianMs": 1711.262472,
+    "finalP95Ms": 2286.1157,
+    "overBudget": 0,
+    "externalTimeout": 0,
+    "reasons": [
+      "all opening alternatives proved unable to pass",
+      "all opening alternatives proved unable to pass",
+      "terminal rejection proved",
+      "terminal rejection proved"
+    ]
+  },
+  "18000": {
+    "n": 4,
+    "screen": 60,
+    "complete": 4,
+    "changes": 0,
+    "native": 1536,
+    "maxNative": 480,
+    "confirmationPairs": 10,
+    "openingProofAvoid": 41,
+    "terminalProofAvoid": 4,
+    "visibleRestrictiveRejectsInCompletedRuns": 0,
+    "firstMedianMs": 7.822649000000183,
+    "firstP95Ms": 53.318059000000176,
+    "finalMedianMs": 1315.239184,
+    "finalP95Ms": 1549.1421249999985,
+    "overBudget": 0,
+    "externalTimeout": 0,
+    "reasons": [
+      "all opening alternatives proved unable to pass",
+      "all opening alternatives proved unable to pass",
+      "terminal rejection proved",
+      "terminal rejection proved"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+# Preserve literal provider response bytes, not newline-normalized JSON.
+metaroll-index-*.json -text
+metaroll-garchomp-*.json -text
+metaroll-comparison.json text eol=lf

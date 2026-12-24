@@ -91,3 +91,10 @@ research/md_rule_audit/results.json text eol=lf
 research/simulator_throughput/teacher_adapter/*.json text eol=lf
 research/simulator_throughput/teacher_adapter/*.json.gz -text
 research/teacher_regeneration/*.json.gz -text
+
+# Exact archived preview breadth protocol and replay artifacts.
+research/preview_breadth/*.cjs text eol=lf
+research/preview_breadth/*.json text eol=lf
+research/preview_breadth/*.md text eol=lf
+research/preview_breadth/*.sha256 text eol=lf
+research/preview_breadth/*.json.gz -text

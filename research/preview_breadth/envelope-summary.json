@@ -1,0 +1,315 @@
+{
+  "plannedContexts": 96,
+  "completedAllFiveContexts": 96,
+  "rawAttemptedNativeGames": 480,
+  "rawCompleteNativeGames": 480,
+  "failures": {},
+  "visibleRestrictiveRejects": 0,
+  "conditions": 96,
+  "stock": 46,
+  "oracleCellUpper": 94,
+  "stockLostButCandidateWon": 48,
+  "stockLostAndAllLost": 2,
+  "noWinInAnyCandidate": 2,
+  "positiveCellOpportunity": 48,
+  "stockWonButSomeCandidateLost": 38,
+  "oneCoherentHindsightUpper": 77,
+  "oneCoherentHindsightNoBringLossUpper": 71,
+  "fitStock": 14,
+  "fitSelected": 16,
+  "fitCount": 16,
+  "fitSelectionChanged": 1,
+  "transferStock": 6,
+  "transferSelected": 6,
+  "transferCount": 32,
+  "byOpposingBring": {
+    "0": {
+      "conditions": 32,
+      "stock": 28,
+      "oracleCellUpper": 32,
+      "stockLostButCandidateWon": 4,
+      "stockLostAndAllLost": 0,
+      "noWinInAnyCandidate": 0,
+      "positiveCellOpportunity": 4,
+      "stockWonButSomeCandidateLost": 24
+    },
+    "1": {
+      "conditions": 32,
+      "stock": 8,
+      "oracleCellUpper": 32,
+      "stockLostButCandidateWon": 24,
+      "stockLostAndAllLost": 0,
+      "noWinInAnyCandidate": 0,
+      "positiveCellOpportunity": 24,
+      "stockWonButSomeCandidateLost": 4
+    },
+    "2": {
+      "conditions": 32,
+      "stock": 10,
+      "oracleCellUpper": 30,
+      "stockLostButCandidateWon": 20,
+      "stockLostAndAllLost": 2,
+      "noWinInAnyCandidate": 2,
+      "positiveCellOpportunity": 20,
+      "stockWonButSomeCandidateLost": 10
+    }
+  },
+  "byRosterOwnVariant": [
+    {
+      "i": 0,
+      "v": 0,
+      "plannedConditions": 24,
+      "conditions": 24,
+      "stock": 14,
+      "oracleCellUpper": 22,
+      "stockLostButCandidateWon": 8,
+      "stockLostAndAllLost": 2,
+      "noWinInAnyCandidate": 2,
+      "positiveCellOpportunity": 8,
+      "stockWonButSomeCandidateLost": 8,
+      "plans": [
+        "1356",
+        "1345",
+        "1536",
+        "4536",
+        "3165"
+      ],
+      "scores": {
+        "1356": 14,
+        "1345": 18,
+        "1536": 8,
+        "4536": 16,
+        "3165": 19
+      },
+      "oneCoherentHindsightOrder": "3165",
+      "oneCoherentHindsightScore": 19,
+      "byBringPairedDelta": {
+        "1356": [
+          0,
+          0,
+          0
+        ],
+        "1345": [
+          0,
+          4,
+          0
+        ],
+        "1536": [
+          -4,
+          0,
+          -2
+        ],
+        "4536": [
+          -2,
+          4,
+          0
+        ],
+        "3165": [
+          0,
+          2,
+          3
+        ]
+      },
+      "maxCoherentNoLosingBring": 19,
+      "singleBringFitOrder": "1356",
+      "fitCount": 4,
+      "fitStock": 4,
+      "fitSelected": 4,
+      "transferCount": 8,
+      "transferStock": 2,
+      "transferSelected": 2
+    },
+    {
+      "i": 0,
+      "v": 2,
+      "plannedConditions": 24,
+      "conditions": 24,
+      "stock": 18,
+      "oracleCellUpper": 24,
+      "stockLostButCandidateWon": 6,
+      "stockLostAndAllLost": 0,
+      "noWinInAnyCandidate": 0,
+      "positiveCellOpportunity": 6,
+      "stockWonButSomeCandidateLost": 16,
+      "plans": [
+        "1356",
+        "1345",
+        "1536",
+        "4536",
+        "3165"
+      ],
+      "scores": {
+        "1356": 18,
+        "1345": 20,
+        "1536": 8,
+        "4536": 16,
+        "3165": 22
+      },
+      "oneCoherentHindsightOrder": "3165",
+      "oneCoherentHindsightScore": 22,
+      "byBringPairedDelta": {
+        "1356": [
+          0,
+          0,
+          0
+        ],
+        "1345": [
+          0,
+          4,
+          -2
+        ],
+        "1536": [
+          -4,
+          0,
+          -6
+        ],
+        "4536": [
+          -2,
+          0,
+          0
+        ],
+        "3165": [
+          0,
+          4,
+          0
+        ]
+      },
+      "maxCoherentNoLosingBring": 22,
+      "singleBringFitOrder": "1356",
+      "fitCount": 4,
+      "fitStock": 4,
+      "fitSelected": 4,
+      "transferCount": 8,
+      "transferStock": 4,
+      "transferSelected": 4
+    },
+    {
+      "i": 1,
+      "v": 0,
+      "plannedConditions": 24,
+      "conditions": 24,
+      "stock": 10,
+      "oracleCellUpper": 24,
+      "stockLostButCandidateWon": 14,
+      "stockLostAndAllLost": 0,
+      "noWinInAnyCandidate": 0,
+      "positiveCellOpportunity": 14,
+      "stockWonButSomeCandidateLost": 10,
+      "plans": [
+        "1234",
+        "1245",
+        "1423",
+        "4623",
+        "2143"
+      ],
+      "scores": {
+        "1234": 10,
+        "1245": 0,
+        "1423": 16,
+        "4623": 10,
+        "2143": 2
+      },
+      "oneCoherentHindsightOrder": "1423",
+      "oneCoherentHindsightScore": 16,
+      "byBringPairedDelta": {
+        "1234": [
+          0,
+          0,
+          0
+        ],
+        "1245": [
+          -8,
+          0,
+          -2
+        ],
+        "1423": [
+          -8,
+          8,
+          6
+        ],
+        "4623": [
+          -6,
+          4,
+          2
+        ],
+        "2143": [
+          -8,
+          0,
+          0
+        ]
+      },
+      "maxCoherentNoLosingBring": 10,
+      "singleBringFitOrder": "1234",
+      "fitCount": 4,
+      "fitStock": 4,
+      "fitSelected": 4,
+      "transferCount": 8,
+      "transferStock": 0,
+      "transferSelected": 0
+    },
+    {
+      "i": 1,
+      "v": 2,
+      "plannedConditions": 24,
+      "conditions": 24,
+      "stock": 4,
+      "oracleCellUpper": 24,
+      "stockLostButCandidateWon": 20,
+      "stockLostAndAllLost": 0,
+      "noWinInAnyCandidate": 0,
+      "positiveCellOpportunity": 20,
+      "stockWonButSomeCandidateLost": 4,
+      "plans": [
+        "1234",
+        "1245",
+        "1423",
+        "4623",
+        "2143"
+      ],
+      "scores": {
+        "1234": 4,
+        "1245": 0,
+        "1423": 20,
+        "4623": 15,
+        "2143": 4
+      },
+      "oneCoherentHindsightOrder": "1423",
+      "oneCoherentHindsightScore": 20,
+      "byBringPairedDelta": {
+        "1234": [
+          0,
+          0,
+          0
+        ],
+        "1245": [
+          -4,
+          0,
+          0
+        ],
+        "1423": [
+          0,
+          8,
+          8
+        ],
+        "4623": [
+          1,
+          4,
+          6
+        ],
+        "2143": [
+          0,
+          0,
+          0
+        ]
+      },
+      "maxCoherentNoLosingBring": 20,
+      "singleBringFitOrder": "2143",
+      "fitCount": 4,
+      "fitStock": 2,
+      "fitSelected": 4,
+      "transferCount": 8,
+      "transferStock": 0,
+      "transferSelected": 0
+    }
+  ]
+}

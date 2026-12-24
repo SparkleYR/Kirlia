@@ -1,0 +1,81 @@
+{
+  "schema": "kirlia.md.metaroll-source-sample.v1",
+  "regulation": "M-D",
+  "officialSeason": "https://champions-news.pokemon-home.com/en/page/884.html",
+  "metadata": {
+    "version": 1,
+    "game": "Pokémon Champions",
+    "source": "in-game ranked ladder",
+    "format": "doubles",
+    "season": "M-9",
+    "capturedAt": "2026-12-24T04:01:09.000Z",
+    "comparedTo": "2026-12-23T03:46:09.000Z",
+    "count": 288
+  },
+  "sourceDocs": "https://metaroll.app/api/v1/docs#using",
+  "attribution": "Usage data from MetaRoll (metaroll.app)",
+  "populationId": "pokemon-champions-in-game-ranked-doubles-M9",
+  "independentFromOtherMirrors": false,
+  "sampleSize": null,
+  "joinableAcrossCategories": false,
+  "rawFiles": [
+    {
+      "url": "https://metaroll.app/api/v1/index.json",
+      "filename": "metaroll-index-2026-12-24T040109Z.json",
+      "bytes": 748,
+      "sha256": "b19e7836bc44c8944a15c0a1904a5e25526bd8c6a795faeaa74e7e8c69db7d19"
+    },
+    {
+      "url": "https://metaroll.app/api/v1/pokemon/garchomp.json",
+      "filename": "metaroll-garchomp-2026-12-24T040109Z.json",
+      "bytes": 18881,
+      "sha256": "caf60e5ad7d67b466613370cdc80f30a6984c27187c1ea3de3b6a41285cacd2e"
+    }
+  ],
+  "sourceSpecificComparison": {
+    "species": "Garchomp",
+    "rankMetaRoll": 11,
+    "Dec24MetaRollItemsPercent": {
+      "Life Orb": 28.2,
+      "Garchompite Z": 27.8,
+      "Choice Scarf": 19.2,
+      "Garchompite": 2.6
+    },
+    "Dec23CBDItemsPercent": {
+      "Life Orb": 28.2,
+      "Garchompite Z": 27.8,
+      "Choice Scarf": 19.2,
+      "Garchompite": 2.6
+    },
+    "Dec24MetaRollNaturesPercent": {
+      "Jolly": 36.9,
+      "Adamant": 32.7,
+      "Modest": 21.2,
+      "Timid": 5.8
+    },
+    "Dec23CBDNaturesPercent": {
+      "Jolly": 37.0,
+      "Adamant": 32.6,
+      "Modest": 21.2,
+      "Timid": 5.8
+    },
+    "Dec24MetaRollSpreadRows": 30,
+    "Dec24MetaRollSpeedPointValuesReported": [
+      0,
+      2,
+      8,
+      23,
+      25,
+      28,
+      30,
+      32
+    ],
+    "Dec23CBDSpreadRows": 10,
+    "Dec23CBDSpeedPointValuesReported": [
+      32
+    ],
+    "Dec23CBDSource": "https://championsbattledata.com/pokemon_champions_assets/battle_data/M9/23_12_2026/Doubles/Garchomp.csv",
+    "Dec23CBDSourceSha256": "c736386da134a8476576eed66f009b6493537a1d7eb6b9e0d4ae9de2293a69e0"
+  },
+  "scope": "Different dated source presentations of the same upstream ranked population. No game denominator, paired item/nature/moves/SP, lead/bring, actual Mega evolution, or per-battle observations. Omitted distributions and rounded zero are unknown. Wider SP display coverage does not establish a population shift. Do not pool, multiply or normalize. Only these selected facts are analyzed; raw provider sample retained with explicit attribution, not a mirror. No runtime fetch or revised trainer snapshot."
+}

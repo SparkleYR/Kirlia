@@ -1,0 +1,451 @@
+{
+  "schema": "kirlia.md.public-ots-overlap.v1",
+  "nativeRevision": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "candidateNativeRevision": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "inputHashes": {
+    "sourceCatalog": "e8ed334286f1288865421d1e39e26ea63a2ca3af925c6e51a4163be7c199eee3",
+    "prior": "e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55",
+    "joint": "1267faacc31813bf410e3dd68e1def796ec56d05b3eded8886ffd4bbcac981d3"
+  },
+  "method": "Exact normalized canonical species/item/nature/ability/four moves, then exact form six and broader base-species six. No SP imputation except isolated native validator witness. Identical normalized public account name text across source services is a potential overlap, not person identity; aliases never retained. All same-series and same-event dependencies preserved.",
+  "panels": [
+    {
+      "name": "shared-slate-holdout",
+      "sha256": "c506ede8b070812cd860ca48f9dada4ce07b1a4a7bc61bf131487bf0d49f5344",
+      "count": 12
+    },
+    {
+      "name": "oracle-v2",
+      "sha256": "9e14f664d5c13216a9e1ddf3f5a0e88cb4880d46ec502bdc507b8e46195a8518",
+      "count": 8
+    },
+    {
+      "name": "shared-slate-v2",
+      "sha256": "4cf4ae441120e03437e470658f0137b8d024ba25b52012d89be0d53ae6a929ca",
+      "count": 128
+    },
+    {
+      "name": "teacher-transfer-v1",
+      "sha256": "ffbf864d15c5f25f424fb4c6a87f0e8dd7dd00bce11359791321aefd86965bb5",
+      "count": 96
+    },
+    {
+      "name": "md-recovery",
+      "sha256": "db7e88993f6e4c5a5e221a32cdf309e2e19a4340ba8f72d4efe83afbb22d8303",
+      "count": 18
+    },
+    {
+      "name": "md-elite",
+      "sha256": "991a573783014059b9735eb582890915588d89e1b62e7682e6179f721ad3b466",
+      "count": 4
+    },
+    {
+      "name": "md-progress",
+      "sha256": "11f630230694a80be51ce75d2405746a302266fda16c2db89768320e687e216d",
+      "count": 8
+    },
+    {
+      "name": "prospective-early-regret",
+      "sha256": "ac0c68e5c06f73972e7b19c40c7a81f725f5c9901cce8aeb370da95b1af89812",
+      "count": 32
+    },
+    {
+      "name": "victory-road-verify",
+      "sha256": "454ed435d5f4190995a382a4a66b115314867ab25d9ddf139b117ae45a1bb66a",
+      "count": 8
+    },
+    {
+      "name": "victory-road-replica",
+      "sha256": "4a964c68c1b7ea45c62b3da9cf35c433823168a22a60f60cf78b36311fdf24cf",
+      "count": 8
+    }
+  ],
+  "priorRows": 1824,
+  "priorEvents": 25,
+  "rows": [
+    {
+      "group": "smogon-r7-post6",
+      "id": "gen9championsvgc2026regmdbo3-2727889300",
+      "seat": 1,
+      "playerKey": "d32103411a91dbd95bf9970a8280265d",
+      "baseSix": "froslass|garchomp|heatran|regieleki|rillaboom|staraptor",
+      "exactSixHash": "258d372a88b24bb73a453e0ca76f4f3da8e205c686fdac4f57065e2327eb22e8",
+      "legalityWitness": {
+        "legal": true,
+        "rejections": [],
+        "candidateLegal": true,
+        "candidateRejections": [],
+        "spNotObserved": true
+      },
+      "prior": {
+        "individualExactSets": 5,
+        "exactSixRows": 0,
+        "exactSixEvents": [],
+        "formSixRows": 0,
+        "baseSixRows": 0,
+        "baseSixEvents": []
+      },
+      "previousShowdownAccountKey": false,
+      "previousShowdownBaseSix": false,
+      "potentialPriorAccountNameTextMatches": 0,
+      "selectedPanelBaseSixMatches": []
+    },
+    {
+      "group": "smogon-r7-post6",
+      "id": "gen9championsvgc2026regmdbo3-2727889300",
+      "seat": 2,
+      "playerKey": "484631f6de42a92d47a24b3deb995f94",
+      "baseSix": "aerodactyl|farigiraf|kingambit|raichu|regidrago|sylveon",
+      "exactSixHash": "8fe65c92f52d1ab07e76546ee8dcbb00e18059423f23d252bf38aeada3f8c9b8",
+      "legalityWitness": {
+        "legal": true,
+        "rejections": [],
+        "candidateLegal": true,
+        "candidateRejections": [],
+        "spNotObserved": true
+      },
+      "prior": {
+        "individualExactSets": 6,
+        "exactSixRows": 0,
+        "exactSixEvents": [],
+        "formSixRows": 0,
+        "baseSixRows": 0,
+        "baseSixEvents": []
+      },
+      "previousShowdownAccountKey": false,
+      "previousShowdownBaseSix": false,
+      "potentialPriorAccountNameTextMatches": 0,
+      "selectedPanelBaseSixMatches": []
+    },
+    {
+      "group": "smogon-r7-post6",
+      "id": "gen9championsvgc2026regmdbo3-2727890804",
+      "seat": 1,
+      "playerKey": "d32103411a91dbd95bf9970a8280265d",
+      "baseSix": "froslass|garchomp|heatran|regieleki|rillaboom|staraptor",
+      "exactSixHash": "258d372a88b24bb73a453e0ca76f4f3da8e205c686fdac4f57065e2327eb22e8",
+      "legalityWitness": {
+        "legal": true,
+        "rejections": [],
+        "candidateLegal": true,
+        "candidateRejections": [],
+        "spNotObserved": true
+      },
+      "prior": {
+        "individualExactSets": 5,
+        "exactSixRows": 0,
+        "exactSixEvents": [],
+        "formSixRows": 0,
+        "baseSixRows": 0,
+        "baseSixEvents": []
+      },
+      "previousShowdownAccountKey": false,
+      "previousShowdownBaseSix": false,
+      "potentialPriorAccountNameTextMatches": 0,
+      "selectedPanelBaseSixMatches": []
+    },
+    {
+      "group": "smogon-r7-post6",
+      "id": "gen9championsvgc2026regmdbo3-2727890804",
+      "seat": 2,
+      "playerKey": "484631f6de42a92d47a24b3deb995f94",
+      "baseSix": "aerodactyl|farigiraf|kingambit|raichu|regidrago|sylveon",
+      "exactSixHash": "8fe65c92f52d1ab07e76546ee8dcbb00e18059423f23d252bf38aeada3f8c9b8",
+      "legalityWitness": {
+        "legal": true,
+        "rejections": [],
+        "candidateLegal": true,
+        "candidateRejections": [],
+        "spNotObserved": true
+      },
+      "prior": {
+        "individualExactSets": 6,
+        "exactSixRows": 0,
+        "exactSixEvents": [],
+        "formSixRows": 0,
+        "baseSixRows": 0,
+        "baseSixEvents": []
+      },
+      "previousShowdownAccountKey": false,
+      "previousShowdownBaseSix": false,
+      "potentialPriorAccountNameTextMatches": 0,
+      "selectedPanelBaseSixMatches": []
+    },
+    {
+      "group": "smogon-r7-post6",
+      "id": "gen9championsvgc2026regmdbo3-2727892065",
+      "seat": 1,
+      "playerKey": "d32103411a91dbd95bf9970a8280265d",
+      "baseSix": "froslass|garchomp|heatran|regieleki|rillaboom|staraptor",
+      "exactSixHash": "258d372a88b24bb73a453e0ca76f4f3da8e205c686fdac4f57065e2327eb22e8",
+      "legalityWitness": {
+        "legal": true,
+        "rejections": [],
+        "candidateLegal": true,
+        "candidateRejections": [],
+        "spNotObserved": true
+      },
+      "prior": {
+        "individualExactSets": 5,
+        "exactSixRows": 0,
+        "exactSixEvents": [],
+        "formSixRows": 0,
+        "baseSixRows": 0,
+        "baseSixEvents": []
+      },
+      "previousShowdownAccountKey": false,
+      "previousShowdownBaseSix": false,
+      "potentialPriorAccountNameTextMatches": 0,
+      "selectedPanelBaseSixMatches": []
+    },
+    {
+      "group": "smogon-r7-post6",
+      "id": "gen9championsvgc2026regmdbo3-2727892065",
+      "seat": 2,
+      "playerKey": "484631f6de42a92d47a24b3deb995f94",
+      "baseSix": "aerodactyl|farigiraf|kingambit|raichu|regidrago|sylveon",
+      "exactSixHash": "8fe65c92f52d1ab07e76546ee8dcbb00e18059423f23d252bf38aeada3f8c9b8",
+      "legalityWitness": {
+        "legal": true,
+        "rejections": [],
+        "candidateLegal": true,
+        "candidateRejections": [],
+        "spNotObserved": true
+      },
+      "prior": {
+        "individualExactSets": 6,
+        "exactSixRows": 0,
+        "exactSixEvents": [],
+        "formSixRows": 0,
+        "baseSixRows": 0,
+        "baseSixEvents": []
+      },
+      "previousShowdownAccountKey": false,
+      "previousShowdownBaseSix": false,
+      "potentialPriorAccountNameTextMatches": 0,
+      "selectedPanelBaseSixMatches": []
+    },
+    {
+      "group": "smogon-r7-post10",
+      "id": "gen9championsvgc2026regmdbo3-2728005782",
+      "seat": 1,
+      "playerKey": "6516ab4b1f0e7c298dbfb7b706de0ef3",
+      "baseSix": "baxcalibur|froslass|heatran|regieleki|rillaboom|sneasler",
+      "exactSixHash": "c4c10611e224ccf31fa61bf711a788ce11793412a112500a7a89b42e56aeb672",
+      "legalityWitness": {
+        "legal": true,
+        "rejections": [],
+        "candidateLegal": true,
+        "candidateRejections": [],
+        "spNotObserved": true
+      },
+      "prior": {
+        "individualExactSets": 5,
+        "exactSixRows": 0,
+        "exactSixEvents": [],
+        "formSixRows": 0,
+        "baseSixRows": 0,
+        "baseSixEvents": []
+      },
+      "previousShowdownAccountKey": false,
+      "previousShowdownBaseSix": false,
+      "potentialPriorAccountNameTextMatches": 0,
+      "selectedPanelBaseSixMatches": []
+    },
+    {
+      "group": "smogon-r7-post10",
+      "id": "gen9championsvgc2026regmdbo3-2728005782",
+      "seat": 2,
+      "playerKey": "e91569b171035ff2326103b99f71419b",
+      "baseSix": "froslass|heatran|kingambit|regieleki|rillaboom|sneasler",
+      "exactSixHash": "a7b0c44d42ddd514dac5a22dcd013e9c181955ca36f1c17028d385034cbf50b4",
+      "legalityWitness": {
+        "legal": true,
+        "rejections": [],
+        "candidateLegal": true,
+        "candidateRejections": [],
+        "spNotObserved": true
+      },
+      "prior": {
+        "individualExactSets": 6,
+        "exactSixRows": 0,
+        "exactSixEvents": [],
+        "formSixRows": 5,
+        "baseSixRows": 5,
+        "baseSixEvents": [
+          "6ad8f1978a8383117e3f0c28",
+          "6b020ccde0b5cca158bbacdc",
+          "6b0ce453ada8eea1c94d5d7f"
+        ]
+      },
+      "previousShowdownAccountKey": false,
+      "previousShowdownBaseSix": false,
+      "potentialPriorAccountNameTextMatches": 0,
+      "selectedPanelBaseSixMatches": [
+        "prospective-early-regret"
+      ]
+    },
+    {
+      "group": "smogon-r7-post10",
+      "id": "gen9championsvgc2026regmdbo3-2728007759",
+      "seat": 1,
+      "playerKey": "6516ab4b1f0e7c298dbfb7b706de0ef3",
+      "baseSix": "baxcalibur|froslass|heatran|regieleki|rillaboom|sneasler",
+      "exactSixHash": "c4c10611e224ccf31fa61bf711a788ce11793412a112500a7a89b42e56aeb672",
+      "legalityWitness": {
+        "legal": true,
+        "rejections": [],
+        "candidateLegal": true,
+        "candidateRejections": [],
+        "spNotObserved": true
+      },
+      "prior": {
+        "individualExactSets": 5,
+        "exactSixRows": 0,
+        "exactSixEvents": [],
+        "formSixRows": 0,
+        "baseSixRows": 0,
+        "baseSixEvents": []
+      },
+      "previousShowdownAccountKey": false,
+      "previousShowdownBaseSix": false,
+      "potentialPriorAccountNameTextMatches": 0,
+      "selectedPanelBaseSixMatches": []
+    },
+    {
+      "group": "smogon-r7-post10",
+      "id": "gen9championsvgc2026regmdbo3-2728007759",
+      "seat": 2,
+      "playerKey": "e91569b171035ff2326103b99f71419b",
+      "baseSix": "froslass|heatran|kingambit|regieleki|rillaboom|sneasler",
+      "exactSixHash": "a7b0c44d42ddd514dac5a22dcd013e9c181955ca36f1c17028d385034cbf50b4",
+      "legalityWitness": {
+        "legal": true,
+        "rejections": [],
+        "candidateLegal": true,
+        "candidateRejections": [],
+        "spNotObserved": true
+      },
+      "prior": {
+        "individualExactSets": 6,
+        "exactSixRows": 0,
+        "exactSixEvents": [],
+        "formSixRows": 5,
+        "baseSixRows": 5,
+        "baseSixEvents": [
+          "6ad8f1978a8383117e3f0c28",
+          "6b020ccde0b5cca158bbacdc",
+          "6b0ce453ada8eea1c94d5d7f"
+        ]
+      },
+      "previousShowdownAccountKey": false,
+      "previousShowdownBaseSix": false,
+      "potentialPriorAccountNameTextMatches": 0,
+      "selectedPanelBaseSixMatches": [
+        "prospective-early-regret"
+      ]
+    },
+    {
+      "group": "smogon-r7-post10",
+      "id": "gen9championsvgc2026regmdbo3-2728009355",
+      "seat": 1,
+      "playerKey": "6516ab4b1f0e7c298dbfb7b706de0ef3",
+      "baseSix": "baxcalibur|froslass|heatran|regieleki|rillaboom|sneasler",
+      "exactSixHash": "c4c10611e224ccf31fa61bf711a788ce11793412a112500a7a89b42e56aeb672",
+      "legalityWitness": {
+        "legal": true,
+        "rejections": [],
+        "candidateLegal": true,
+        "candidateRejections": [],
+        "spNotObserved": true
+      },
+      "prior": {
+        "individualExactSets": 5,
+        "exactSixRows": 0,
+        "exactSixEvents": [],
+        "formSixRows": 0,
+        "baseSixRows": 0,
+        "baseSixEvents": []
+      },
+      "previousShowdownAccountKey": false,
+      "previousShowdownBaseSix": false,
+      "potentialPriorAccountNameTextMatches": 0,
+      "selectedPanelBaseSixMatches": []
+    },
+    {
+      "group": "smogon-r7-post10",
+      "id": "gen9championsvgc2026regmdbo3-2728009355",
+      "seat": 2,
+      "playerKey": "e91569b171035ff2326103b99f71419b",
+      "baseSix": "froslass|heatran|kingambit|regieleki|rillaboom|sneasler",
+      "exactSixHash": "a7b0c44d42ddd514dac5a22dcd013e9c181955ca36f1c17028d385034cbf50b4",
+      "legalityWitness": {
+        "legal": true,
+        "rejections": [],
+        "candidateLegal": true,
+        "candidateRejections": [],
+        "spNotObserved": true
+      },
+      "prior": {
+        "individualExactSets": 6,
+        "exactSixRows": 0,
+        "exactSixEvents": [],
+        "formSixRows": 5,
+        "baseSixRows": 5,
+        "baseSixEvents": [
+          "6ad8f1978a8383117e3f0c28",
+          "6b020ccde0b5cca158bbacdc",
+          "6b0ce453ada8eea1c94d5d7f"
+        ]
+      },
+      "previousShowdownAccountKey": false,
+      "previousShowdownBaseSix": false,
+      "potentialPriorAccountNameTextMatches": 0,
+      "selectedPanelBaseSixMatches": [
+        "prospective-early-regret"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "group": "smogon-r7-post6",
+      "gameRecords": 3,
+      "seatRecords": 6,
+      "distinctAccountKeys": 2,
+      "stableTwoPlayers": true,
+      "stablePerAccountExactSheet": true,
+      "strictNamedOverlapScreenPass": true,
+      "caution": "Retrospective one-event, repeated-series observations, not fresh or independent top-ranked games even if the checks pass."
+    },
+    {
+      "group": "smogon-r7-post10",
+      "gameRecords": 3,
+      "seatRecords": 6,
+      "distinctAccountKeys": 2,
+      "stableTwoPlayers": true,
+      "stablePerAccountExactSheet": true,
+      "strictNamedOverlapScreenPass": false,
+      "caution": "Retrospective one-event, repeated-series observations, not fresh or independent top-ranked games even if the checks pass."
+    }
+  ],
+  "summary": {
+    "seatRecords": 12,
+    "distinctAccountKeys": 4,
+    "distinctExactSheets": 4,
+    "legalSeats": 12,
+    "candidateLegalSeats": 12,
+    "exactSixOverlapSeats": 0,
+    "baseSixOverlapSeats": 3,
+    "oldShowdownAccountOverlapSeats": 0,
+    "potentialCrossProviderAccountTextSeats": 0,
+    "selectedPanelOverlapSeats": 3,
+    "strictGroupScreenPasses": 1
+  },
+  "limitations": [
+    "Base-species matching intentionally conflates distinct forms for exclusion.",
+    "No cross-provider account identity guarantee, alias linkage may be missed; names alone are not unique.",
+    "No prospective split; December 23 registration snapshot postdates these games.",
+    "Only exact compared named panels are screened; no claim to exclude all possible prior fixtures.",
+    "Native legality under both separately pinned simulators is a witness, not proof of actual game version or stats."
+  ]
+}

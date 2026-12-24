@@ -1,0 +1,1291 @@
+{
+  "schema": "kirlia.md.public-tournament-ots-source.v1",
+  "event": "Smogon VGC Fall Seasonal 2026 Round 7",
+  "organizerRules": "https://www.smogon.com/forums/threads/vgc-fall-season-2026-round-7-losers-only-now-reg-m-d.3792376/",
+  "format": "M-D doubles Bo3",
+  "dateWindow": "2026-12-07 through 14 UTC",
+  "selection": "All three complete plain-ID same-post groups identified by explicit public URL syntax; skip password/unlisted IDs. No outcome-dependent selection.",
+  "threadPageRawHash": null,
+  "threadHashLimitation": "Web-indexed organizer page rules/links available; direct page read timed out. Exact selected plain URL list digest is derived, not raw forum HTML hash.",
+  "selectedGroupsSha256": "1e00d9313be341ebba7949307562826011b73be6e6f0b04064cca8d4fbee8010",
+  "apiDocs": "https://github.com/smogon/pokemon-showdown-client/blob/master/WEB-API.md",
+  "records": [
+    {
+      "group": "smogon-r7-post6",
+      "id": "gen9championsvgc2026regmdbo3-2727889300",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmdbo3-2727889300",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmdbo3-2727889300.json",
+      "sourceSha256": "69c6eedc8027c0a103a6f75f9aca097471e32eb1814326ed1756b670679b7fdc",
+      "playedUtc": "2026-12-12T15:12:36+00:00",
+      "platform": "Showdown simulator tournament",
+      "format": "gen9championsvgc2026regmdbo3",
+      "private": false,
+      "terminalMarkerPresent": true,
+      "publicOtsBoth": true,
+      "playerKeys": [
+        "d32103411a91dbd95bf9970a8280265d",
+        "484631f6de42a92d47a24b3deb995f94"
+      ],
+      "ratingMetadata": null,
+      "previewSpecies": [
+        [
+          "Regieleki",
+          "Froslass",
+          "Rillaboom",
+          "Staraptor",
+          "Heatran",
+          "Garchomp"
+        ],
+        [
+          "Aerodactyl",
+          "Regidrago",
+          "Raichu",
+          "Sylveon",
+          "Kingambit",
+          "Farigiraf"
+        ]
+      ],
+      "sheets": [
+        [
+          {
+            "species": "Regieleki",
+            "item": "FocusSash",
+            "ability": "Transistor",
+            "moves": [
+              "Thunderbolt",
+              "Electroweb",
+              "VoltSwitch",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "CursedBody",
+            "moves": [
+              "Blizzard",
+              "ShadowBall",
+              "AuroraVeil",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Rillaboom",
+            "item": "AssaultVest",
+            "ability": "GrassySurge",
+            "moves": [
+              "GrassyGlide",
+              "WoodHammer",
+              "HighHorsepower",
+              "FakeOut"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Staraptor",
+            "item": "Staraptite",
+            "ability": "Intimidate",
+            "moves": [
+              "CloseCombat",
+              "BraveBird",
+              "Roost",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Heatran",
+            "item": "ShucaBerry",
+            "ability": "FlashFire",
+            "moves": [
+              "MagmaStorm",
+              "EarthPower",
+              "WillOWisp",
+              "Protect"
+            ],
+            "nature": "Bold",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Garchomp",
+            "item": "LifeOrb",
+            "ability": "RoughSkin",
+            "moves": [
+              "DragonClaw",
+              "StompingTantrum",
+              "RockSlide",
+              "Protect"
+            ],
+            "nature": "Jolly",
+            "sp": null,
+            "iv": null
+          }
+        ],
+        [
+          {
+            "species": "Aerodactyl",
+            "item": "Aerodactylite",
+            "ability": "Unnerve",
+            "moves": [
+              "RockSlide",
+              "WideGuard",
+              "DualWingbeat",
+              "Tailwind"
+            ],
+            "nature": "Jolly",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Regidrago",
+            "item": "DragonFang",
+            "ability": "DragonsMaw",
+            "moves": [
+              "DragonEnergy",
+              "DracoMeteor",
+              "EarthPower",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Raichu",
+            "item": "RaichuniteY",
+            "ability": "LightningRod",
+            "moves": [
+              "ZapCannon",
+              "FocusBlast",
+              "FakeOut",
+              "Protect"
+            ],
+            "nature": "Timid",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Sylveon",
+            "item": "ChoiceSpecs",
+            "ability": "Pixilate",
+            "moves": [
+              "HyperVoice",
+              "HyperBeam",
+              "QuickAttack",
+              "Moonblast"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Kingambit",
+            "item": "LifeOrb",
+            "ability": "Defiant",
+            "moves": [
+              "KowtowCleave",
+              "SuckerPunch",
+              "IronHead",
+              "LowKick"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Farigiraf",
+            "item": "SitrusBerry",
+            "ability": "ArmorTail",
+            "moves": [
+              "Psychic",
+              "TrickRoom",
+              "HelpingHand",
+              "Protect"
+            ],
+            "nature": "Calm",
+            "sp": null,
+            "iv": null
+          }
+        ]
+      ]
+    },
+    {
+      "group": "smogon-r7-post6",
+      "id": "gen9championsvgc2026regmdbo3-2727890804",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmdbo3-2727890804",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmdbo3-2727890804.json",
+      "sourceSha256": "cf717b72ac469065e216a8bdce7d3f55a06d5d2c66b8bcb0fe3902e4fe6b0bb3",
+      "playedUtc": "2026-12-12T15:16:36+00:00",
+      "platform": "Showdown simulator tournament",
+      "format": "gen9championsvgc2026regmdbo3",
+      "private": false,
+      "terminalMarkerPresent": true,
+      "publicOtsBoth": true,
+      "playerKeys": [
+        "d32103411a91dbd95bf9970a8280265d",
+        "484631f6de42a92d47a24b3deb995f94"
+      ],
+      "ratingMetadata": null,
+      "previewSpecies": [
+        [
+          "Regieleki",
+          "Froslass",
+          "Rillaboom",
+          "Staraptor",
+          "Heatran",
+          "Garchomp"
+        ],
+        [
+          "Aerodactyl",
+          "Regidrago",
+          "Raichu",
+          "Sylveon",
+          "Kingambit",
+          "Farigiraf"
+        ]
+      ],
+      "sheets": [
+        [
+          {
+            "species": "Regieleki",
+            "item": "FocusSash",
+            "ability": "Transistor",
+            "moves": [
+              "Thunderbolt",
+              "Electroweb",
+              "VoltSwitch",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "CursedBody",
+            "moves": [
+              "Blizzard",
+              "ShadowBall",
+              "AuroraVeil",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Rillaboom",
+            "item": "AssaultVest",
+            "ability": "GrassySurge",
+            "moves": [
+              "GrassyGlide",
+              "WoodHammer",
+              "HighHorsepower",
+              "FakeOut"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Staraptor",
+            "item": "Staraptite",
+            "ability": "Intimidate",
+            "moves": [
+              "CloseCombat",
+              "BraveBird",
+              "Roost",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Heatran",
+            "item": "ShucaBerry",
+            "ability": "FlashFire",
+            "moves": [
+              "MagmaStorm",
+              "EarthPower",
+              "WillOWisp",
+              "Protect"
+            ],
+            "nature": "Bold",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Garchomp",
+            "item": "LifeOrb",
+            "ability": "RoughSkin",
+            "moves": [
+              "DragonClaw",
+              "StompingTantrum",
+              "RockSlide",
+              "Protect"
+            ],
+            "nature": "Jolly",
+            "sp": null,
+            "iv": null
+          }
+        ],
+        [
+          {
+            "species": "Aerodactyl",
+            "item": "Aerodactylite",
+            "ability": "Unnerve",
+            "moves": [
+              "RockSlide",
+              "WideGuard",
+              "DualWingbeat",
+              "Tailwind"
+            ],
+            "nature": "Jolly",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Regidrago",
+            "item": "DragonFang",
+            "ability": "DragonsMaw",
+            "moves": [
+              "DragonEnergy",
+              "DracoMeteor",
+              "EarthPower",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Raichu",
+            "item": "RaichuniteY",
+            "ability": "LightningRod",
+            "moves": [
+              "ZapCannon",
+              "FocusBlast",
+              "FakeOut",
+              "Protect"
+            ],
+            "nature": "Timid",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Sylveon",
+            "item": "ChoiceSpecs",
+            "ability": "Pixilate",
+            "moves": [
+              "HyperVoice",
+              "HyperBeam",
+              "QuickAttack",
+              "Moonblast"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Kingambit",
+            "item": "LifeOrb",
+            "ability": "Defiant",
+            "moves": [
+              "KowtowCleave",
+              "SuckerPunch",
+              "IronHead",
+              "LowKick"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Farigiraf",
+            "item": "SitrusBerry",
+            "ability": "ArmorTail",
+            "moves": [
+              "Psychic",
+              "TrickRoom",
+              "HelpingHand",
+              "Protect"
+            ],
+            "nature": "Calm",
+            "sp": null,
+            "iv": null
+          }
+        ]
+      ]
+    },
+    {
+      "group": "smogon-r7-post6",
+      "id": "gen9championsvgc2026regmdbo3-2727892065",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmdbo3-2727892065",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmdbo3-2727892065.json",
+      "sourceSha256": "3f09993dd2f229d7549f07a14984e1180bd5bb69660760c557a00612ff60b269",
+      "playedUtc": "2026-12-12T15:19:55+00:00",
+      "platform": "Showdown simulator tournament",
+      "format": "gen9championsvgc2026regmdbo3",
+      "private": false,
+      "terminalMarkerPresent": true,
+      "publicOtsBoth": true,
+      "playerKeys": [
+        "d32103411a91dbd95bf9970a8280265d",
+        "484631f6de42a92d47a24b3deb995f94"
+      ],
+      "ratingMetadata": null,
+      "previewSpecies": [
+        [
+          "Regieleki",
+          "Froslass",
+          "Rillaboom",
+          "Staraptor",
+          "Heatran",
+          "Garchomp"
+        ],
+        [
+          "Aerodactyl",
+          "Regidrago",
+          "Raichu",
+          "Sylveon",
+          "Kingambit",
+          "Farigiraf"
+        ]
+      ],
+      "sheets": [
+        [
+          {
+            "species": "Regieleki",
+            "item": "FocusSash",
+            "ability": "Transistor",
+            "moves": [
+              "Thunderbolt",
+              "Electroweb",
+              "VoltSwitch",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "CursedBody",
+            "moves": [
+              "Blizzard",
+              "ShadowBall",
+              "AuroraVeil",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Rillaboom",
+            "item": "AssaultVest",
+            "ability": "GrassySurge",
+            "moves": [
+              "GrassyGlide",
+              "WoodHammer",
+              "HighHorsepower",
+              "FakeOut"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Staraptor",
+            "item": "Staraptite",
+            "ability": "Intimidate",
+            "moves": [
+              "CloseCombat",
+              "BraveBird",
+              "Roost",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Heatran",
+            "item": "ShucaBerry",
+            "ability": "FlashFire",
+            "moves": [
+              "MagmaStorm",
+              "EarthPower",
+              "WillOWisp",
+              "Protect"
+            ],
+            "nature": "Bold",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Garchomp",
+            "item": "LifeOrb",
+            "ability": "RoughSkin",
+            "moves": [
+              "DragonClaw",
+              "StompingTantrum",
+              "RockSlide",
+              "Protect"
+            ],
+            "nature": "Jolly",
+            "sp": null,
+            "iv": null
+          }
+        ],
+        [
+          {
+            "species": "Aerodactyl",
+            "item": "Aerodactylite",
+            "ability": "Unnerve",
+            "moves": [
+              "RockSlide",
+              "WideGuard",
+              "DualWingbeat",
+              "Tailwind"
+            ],
+            "nature": "Jolly",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Regidrago",
+            "item": "DragonFang",
+            "ability": "DragonsMaw",
+            "moves": [
+              "DragonEnergy",
+              "DracoMeteor",
+              "EarthPower",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Raichu",
+            "item": "RaichuniteY",
+            "ability": "LightningRod",
+            "moves": [
+              "ZapCannon",
+              "FocusBlast",
+              "FakeOut",
+              "Protect"
+            ],
+            "nature": "Timid",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Sylveon",
+            "item": "ChoiceSpecs",
+            "ability": "Pixilate",
+            "moves": [
+              "HyperVoice",
+              "HyperBeam",
+              "QuickAttack",
+              "Moonblast"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Kingambit",
+            "item": "LifeOrb",
+            "ability": "Defiant",
+            "moves": [
+              "KowtowCleave",
+              "SuckerPunch",
+              "IronHead",
+              "LowKick"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Farigiraf",
+            "item": "SitrusBerry",
+            "ability": "ArmorTail",
+            "moves": [
+              "Psychic",
+              "TrickRoom",
+              "HelpingHand",
+              "Protect"
+            ],
+            "nature": "Calm",
+            "sp": null,
+            "iv": null
+          }
+        ]
+      ]
+    },
+    {
+      "group": "smogon-r7-post10",
+      "id": "gen9championsvgc2026regmdbo3-2728005782",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmdbo3-2728005782",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmdbo3-2728005782.json",
+      "sourceSha256": "7eead038a50a51df5abf4d11c8bfb20842bf5cc40ce2906bc006f1b78565e49b",
+      "playedUtc": "2026-12-12T20:00:38+00:00",
+      "platform": "Showdown simulator tournament",
+      "format": "gen9championsvgc2026regmdbo3",
+      "private": false,
+      "terminalMarkerPresent": true,
+      "publicOtsBoth": true,
+      "playerKeys": [
+        "6516ab4b1f0e7c298dbfb7b706de0ef3",
+        "e91569b171035ff2326103b99f71419b"
+      ],
+      "ratingMetadata": null,
+      "previewSpecies": [
+        [
+          "Regieleki",
+          "Baxcalibur",
+          "Heatran",
+          "Froslass",
+          "Rillaboom",
+          "Sneasler"
+        ],
+        [
+          "Froslass",
+          "Regieleki",
+          "Heatran",
+          "Rillaboom",
+          "Sneasler",
+          "Kingambit"
+        ]
+      ],
+      "sheets": [
+        [
+          {
+            "species": "Regieleki",
+            "item": "FocusSash",
+            "ability": "Transistor",
+            "moves": [
+              "Thunderbolt",
+              "Electroweb",
+              "Screech",
+              "Protect"
+            ],
+            "nature": "Timid",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Baxcalibur",
+            "item": "AssaultVest",
+            "ability": "ThermalExchange",
+            "moves": [
+              "IcicleCrash",
+              "GlaiveRush",
+              "HighHorsepower",
+              "IceShard"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Heatran",
+            "item": "ShucaBerry",
+            "ability": "FlashFire",
+            "moves": [
+              "HeatWave",
+              "FlashCannon",
+              "EarthPower",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "SnowCloak",
+            "moves": [
+              "Blizzard",
+              "ShadowBall",
+              "AuroraVeil",
+              "Protect"
+            ],
+            "nature": "Timid",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Rillaboom",
+            "item": "LifeOrb",
+            "ability": "GrassySurge",
+            "moves": [
+              "WoodHammer",
+              "GrassyGlide",
+              "FakeOut",
+              "HighHorsepower"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Sneasler",
+            "item": "GrassySeed",
+            "ability": "Unburden",
+            "moves": [
+              "CloseCombat",
+              "DireClaw",
+              "Acrobatics",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          }
+        ],
+        [
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "CursedBody",
+            "moves": [
+              "Blizzard",
+              "ShadowBall",
+              "AuroraVeil",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Regieleki",
+            "item": "FocusSash",
+            "ability": "Transistor",
+            "moves": [
+              "Thunderbolt",
+              "VoltSwitch",
+              "Electroweb",
+              "Protect"
+            ],
+            "nature": "Timid",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Heatran",
+            "item": "ShucaBerry",
+            "ability": "FlashFire",
+            "moves": [
+              "HeatWave",
+              "EarthPower",
+              "Substitute",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Rillaboom",
+            "item": "AssaultVest",
+            "ability": "GrassySurge",
+            "moves": [
+              "WoodHammer",
+              "GrassyGlide",
+              "Uturn",
+              "FakeOut"
+            ],
+            "nature": "Careful",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Sneasler",
+            "item": "WhiteHerb",
+            "ability": "Unburden",
+            "moves": [
+              "CloseCombat",
+              "GunkShot",
+              "FakeOut",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Kingambit",
+            "item": "LifeOrb",
+            "ability": "Defiant",
+            "moves": [
+              "KowtowCleave",
+              "SuckerPunch",
+              "SwordsDance",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          }
+        ]
+      ]
+    },
+    {
+      "group": "smogon-r7-post10",
+      "id": "gen9championsvgc2026regmdbo3-2728007759",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmdbo3-2728007759",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmdbo3-2728007759.json",
+      "sourceSha256": "095dbf4d6abd94f9392ac3aeb71d8e1a64513332efb96c48862de35a9471bba1",
+      "playedUtc": "2026-12-12T20:05:27+00:00",
+      "platform": "Showdown simulator tournament",
+      "format": "gen9championsvgc2026regmdbo3",
+      "private": false,
+      "terminalMarkerPresent": true,
+      "publicOtsBoth": true,
+      "playerKeys": [
+        "6516ab4b1f0e7c298dbfb7b706de0ef3",
+        "e91569b171035ff2326103b99f71419b"
+      ],
+      "ratingMetadata": null,
+      "previewSpecies": [
+        [
+          "Regieleki",
+          "Baxcalibur",
+          "Heatran",
+          "Froslass",
+          "Rillaboom",
+          "Sneasler"
+        ],
+        [
+          "Froslass",
+          "Regieleki",
+          "Heatran",
+          "Rillaboom",
+          "Sneasler",
+          "Kingambit"
+        ]
+      ],
+      "sheets": [
+        [
+          {
+            "species": "Regieleki",
+            "item": "FocusSash",
+            "ability": "Transistor",
+            "moves": [
+              "Thunderbolt",
+              "Electroweb",
+              "Screech",
+              "Protect"
+            ],
+            "nature": "Timid",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Baxcalibur",
+            "item": "AssaultVest",
+            "ability": "ThermalExchange",
+            "moves": [
+              "IcicleCrash",
+              "GlaiveRush",
+              "HighHorsepower",
+              "IceShard"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Heatran",
+            "item": "ShucaBerry",
+            "ability": "FlashFire",
+            "moves": [
+              "HeatWave",
+              "FlashCannon",
+              "EarthPower",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "SnowCloak",
+            "moves": [
+              "Blizzard",
+              "ShadowBall",
+              "AuroraVeil",
+              "Protect"
+            ],
+            "nature": "Timid",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Rillaboom",
+            "item": "LifeOrb",
+            "ability": "GrassySurge",
+            "moves": [
+              "WoodHammer",
+              "GrassyGlide",
+              "FakeOut",
+              "HighHorsepower"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Sneasler",
+            "item": "GrassySeed",
+            "ability": "Unburden",
+            "moves": [
+              "CloseCombat",
+              "DireClaw",
+              "Acrobatics",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          }
+        ],
+        [
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "CursedBody",
+            "moves": [
+              "Blizzard",
+              "ShadowBall",
+              "AuroraVeil",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Regieleki",
+            "item": "FocusSash",
+            "ability": "Transistor",
+            "moves": [
+              "Thunderbolt",
+              "VoltSwitch",
+              "Electroweb",
+              "Protect"
+            ],
+            "nature": "Timid",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Heatran",
+            "item": "ShucaBerry",
+            "ability": "FlashFire",
+            "moves": [
+              "HeatWave",
+              "EarthPower",
+              "Substitute",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Rillaboom",
+            "item": "AssaultVest",
+            "ability": "GrassySurge",
+            "moves": [
+              "WoodHammer",
+              "GrassyGlide",
+              "Uturn",
+              "FakeOut"
+            ],
+            "nature": "Careful",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Sneasler",
+            "item": "WhiteHerb",
+            "ability": "Unburden",
+            "moves": [
+              "CloseCombat",
+              "GunkShot",
+              "FakeOut",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Kingambit",
+            "item": "LifeOrb",
+            "ability": "Defiant",
+            "moves": [
+              "KowtowCleave",
+              "SuckerPunch",
+              "SwordsDance",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          }
+        ]
+      ]
+    },
+    {
+      "group": "smogon-r7-post10",
+      "id": "gen9championsvgc2026regmdbo3-2728009355",
+      "url": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmdbo3-2728009355",
+      "api": "https://replay.pokemonshowdown.com/gen9championsvgc2026regmdbo3-2728009355.json",
+      "sourceSha256": "3bae3c420b6b849b5696cd5aa7785fe3f3fbb134ea9b0118c6700fdd506f606b",
+      "playedUtc": "2026-12-12T20:09:18+00:00",
+      "platform": "Showdown simulator tournament",
+      "format": "gen9championsvgc2026regmdbo3",
+      "private": false,
+      "terminalMarkerPresent": true,
+      "publicOtsBoth": true,
+      "playerKeys": [
+        "6516ab4b1f0e7c298dbfb7b706de0ef3",
+        "e91569b171035ff2326103b99f71419b"
+      ],
+      "ratingMetadata": null,
+      "previewSpecies": [
+        [
+          "Regieleki",
+          "Baxcalibur",
+          "Heatran",
+          "Froslass",
+          "Rillaboom",
+          "Sneasler"
+        ],
+        [
+          "Froslass",
+          "Regieleki",
+          "Heatran",
+          "Rillaboom",
+          "Sneasler",
+          "Kingambit"
+        ]
+      ],
+      "sheets": [
+        [
+          {
+            "species": "Regieleki",
+            "item": "FocusSash",
+            "ability": "Transistor",
+            "moves": [
+              "Thunderbolt",
+              "Electroweb",
+              "Screech",
+              "Protect"
+            ],
+            "nature": "Timid",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Baxcalibur",
+            "item": "AssaultVest",
+            "ability": "ThermalExchange",
+            "moves": [
+              "IcicleCrash",
+              "GlaiveRush",
+              "HighHorsepower",
+              "IceShard"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Heatran",
+            "item": "ShucaBerry",
+            "ability": "FlashFire",
+            "moves": [
+              "HeatWave",
+              "FlashCannon",
+              "EarthPower",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "SnowCloak",
+            "moves": [
+              "Blizzard",
+              "ShadowBall",
+              "AuroraVeil",
+              "Protect"
+            ],
+            "nature": "Timid",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Rillaboom",
+            "item": "LifeOrb",
+            "ability": "GrassySurge",
+            "moves": [
+              "WoodHammer",
+              "GrassyGlide",
+              "FakeOut",
+              "HighHorsepower"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Sneasler",
+            "item": "GrassySeed",
+            "ability": "Unburden",
+            "moves": [
+              "CloseCombat",
+              "DireClaw",
+              "Acrobatics",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          }
+        ],
+        [
+          {
+            "species": "Froslass",
+            "item": "Froslassite",
+            "ability": "CursedBody",
+            "moves": [
+              "Blizzard",
+              "ShadowBall",
+              "AuroraVeil",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Regieleki",
+            "item": "FocusSash",
+            "ability": "Transistor",
+            "moves": [
+              "Thunderbolt",
+              "VoltSwitch",
+              "Electroweb",
+              "Protect"
+            ],
+            "nature": "Timid",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Heatran",
+            "item": "ShucaBerry",
+            "ability": "FlashFire",
+            "moves": [
+              "HeatWave",
+              "EarthPower",
+              "Substitute",
+              "Protect"
+            ],
+            "nature": "Modest",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Rillaboom",
+            "item": "AssaultVest",
+            "ability": "GrassySurge",
+            "moves": [
+              "WoodHammer",
+              "GrassyGlide",
+              "Uturn",
+              "FakeOut"
+            ],
+            "nature": "Careful",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Sneasler",
+            "item": "WhiteHerb",
+            "ability": "Unburden",
+            "moves": [
+              "CloseCombat",
+              "GunkShot",
+              "FakeOut",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          },
+          {
+            "species": "Kingambit",
+            "item": "LifeOrb",
+            "ability": "Defiant",
+            "moves": [
+              "KowtowCleave",
+              "SuckerPunch",
+              "SwordsDance",
+              "Protect"
+            ],
+            "nature": "Adamant",
+            "sp": null,
+            "iv": null
+          }
+        ]
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "id": "smogtours-gen9championsvgc2026regmdbo3-1001323",
+      "group": "smogon-r7-post17",
+      "reason": "ambiguous player seat mapping"
+    },
+    {
+      "id": "smogtours-gen9championsvgc2026regmdbo3-1001326",
+      "group": "smogon-r7-post17",
+      "reason": "ambiguous player seat mapping"
+    },
+    {
+      "id": "smogtours-gen9championsvgc2026regmdbo3-1001329",
+      "group": "smogon-r7-post17",
+      "reason": "ambiguous player seat mapping"
+    }
+  ]
+}

@@ -1,0 +1,1328 @@
+{
+  "schema": "kirlia.md.public-tournament-early-labels.v1",
+  "labelIsolation": "Postgame bring labels for assessment only; never feed into preview or first turns. No battle outcomes included.",
+  "records": [
+    {
+      "group": "smogon-r7-post6",
+      "id": "gen9championsvgc2026regmdbo3-2727889300",
+      "observedLeads": {
+        "p1": [
+          "heatran",
+          "garchomp"
+        ],
+        "p2": [
+          "raichu",
+          "sylveon"
+        ]
+      },
+      "postgameObservedBringLabels": {
+        "p1": {
+          "observed": [
+            "garchomp",
+            "heatran",
+            "rillaboom",
+            "staraptor"
+          ],
+          "completeFourObserved": true,
+          "ambiguousIdentity": false
+        },
+        "p2": {
+          "observed": [
+            "aerodactyl",
+            "raichu",
+            "regidrago",
+            "sylveon"
+          ],
+          "completeFourObserved": true,
+          "ambiguousIdentity": false
+        }
+      },
+      "turns1to3ObservedEvents": [
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p1a",
+          "visibleSpecies": "heatran",
+          "registeredSpecies": "heatran"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p1b",
+          "visibleSpecies": "garchomp",
+          "registeredSpecies": "garchomp"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p2a",
+          "visibleSpecies": "raichu",
+          "registeredSpecies": "raichu"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p2b",
+          "visibleSpecies": "sylveon",
+          "registeredSpecies": "sylveon"
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "garchomp",
+          "move": "Protect",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "raichu",
+          "move": "Fake Out",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "heatran",
+          "move": "Magma Storm",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "sylveon",
+          "move": "Hyper Voice",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [
+            "p1a"
+          ],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "detailschange",
+          "slot": "p2a",
+          "visibleSpecies": "raichumegay",
+          "registeredSpecies": "raichu"
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "raichumegay",
+          "move": "Focus Blast",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "garchomp",
+          "move": "Stomping Tantrum",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "faint",
+          "slot": "p2b",
+          "actor": "sylveon"
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "heatran",
+          "move": "Magma Storm",
+          "logTargetSlot": "p2a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "switch",
+          "slot": "p2b",
+          "visibleSpecies": "aerodactyl",
+          "registeredSpecies": "aerodactyl"
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "aerodactyl",
+          "move": "Tailwind",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "raichumegay",
+          "move": "Zap Cannon",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "faint",
+          "slot": "p1a",
+          "actor": "heatran"
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "garchomp",
+          "move": "Dragon Claw",
+          "logTargetSlot": "p2a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "faint",
+          "slot": "p2a",
+          "actor": "raichumegay"
+        },
+        {
+          "turn": 3,
+          "kind": "switch",
+          "slot": "p2a",
+          "visibleSpecies": "regidrago",
+          "registeredSpecies": "regidrago"
+        },
+        {
+          "turn": 3,
+          "kind": "switch",
+          "slot": "p1a",
+          "visibleSpecies": "rillaboom",
+          "registeredSpecies": "rillaboom"
+        }
+      ],
+      "scope": "Lead/action/resolved event labels only; no submitted choice, outcome, counterfactual or hidden SP. Full-game bring observations are labels, never early features."
+    },
+    {
+      "group": "smogon-r7-post6",
+      "id": "gen9championsvgc2026regmdbo3-2727890804",
+      "observedLeads": {
+        "p1": [
+          "heatran",
+          "garchomp"
+        ],
+        "p2": [
+          "raichu",
+          "aerodactyl"
+        ]
+      },
+      "postgameObservedBringLabels": {
+        "p1": {
+          "observed": [
+            "froslass",
+            "garchomp",
+            "heatran",
+            "regieleki"
+          ],
+          "completeFourObserved": true,
+          "ambiguousIdentity": false
+        },
+        "p2": {
+          "observed": [
+            "aerodactyl",
+            "raichu",
+            "regidrago",
+            "sylveon"
+          ],
+          "completeFourObserved": true,
+          "ambiguousIdentity": false
+        }
+      },
+      "turns1to3ObservedEvents": [
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p1a",
+          "visibleSpecies": "heatran",
+          "registeredSpecies": "heatran"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p1b",
+          "visibleSpecies": "garchomp",
+          "registeredSpecies": "garchomp"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p2a",
+          "visibleSpecies": "raichu",
+          "registeredSpecies": "raichu"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p2b",
+          "visibleSpecies": "aerodactyl",
+          "registeredSpecies": "aerodactyl"
+        },
+        {
+          "turn": 1,
+          "kind": "detailschange",
+          "slot": "p2a",
+          "visibleSpecies": "raichumegay",
+          "registeredSpecies": "raichu"
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "raichumegay",
+          "move": "Zap Cannon",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "aerodactyl",
+          "move": "Tailwind",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "garchomp",
+          "move": "Stomping Tantrum",
+          "logTargetSlot": "p2a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "faint",
+          "slot": "p2a",
+          "actor": "raichumegay"
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "heatran",
+          "move": "Will-O-Wisp",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": true
+        },
+        {
+          "turn": 1,
+          "kind": "switch",
+          "slot": "p2a",
+          "visibleSpecies": "regidrago",
+          "registeredSpecies": "regidrago"
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "garchomp",
+          "move": "Protect",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "heatran",
+          "move": "Protect",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "aerodactyl",
+          "move": "Rock Slide",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "regidrago",
+          "move": "Dragon Energy",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "aerodactyl",
+          "move": "Rock Slide",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [
+            "p1a",
+            "p1b"
+          ],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "regidrago",
+          "move": "Dragon Energy",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [
+            "p1a",
+            "p1b"
+          ],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "faint",
+          "slot": "p1a",
+          "actor": "heatran"
+        },
+        {
+          "turn": 3,
+          "kind": "faint",
+          "slot": "p1b",
+          "actor": "garchomp"
+        },
+        {
+          "turn": 3,
+          "kind": "switch",
+          "slot": "p1b",
+          "visibleSpecies": "froslass",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 3,
+          "kind": "switch",
+          "slot": "p1a",
+          "visibleSpecies": "regieleki",
+          "registeredSpecies": "regieleki"
+        }
+      ],
+      "scope": "Lead/action/resolved event labels only; no submitted choice, outcome, counterfactual or hidden SP. Full-game bring observations are labels, never early features."
+    },
+    {
+      "group": "smogon-r7-post6",
+      "id": "gen9championsvgc2026regmdbo3-2727892065",
+      "observedLeads": {
+        "p1": [
+          "rillaboom",
+          "heatran"
+        ],
+        "p2": [
+          "aerodactyl",
+          "regidrago"
+        ]
+      },
+      "postgameObservedBringLabels": {
+        "p1": {
+          "observed": [
+            "heatran",
+            "regieleki",
+            "rillaboom",
+            "staraptor"
+          ],
+          "completeFourObserved": true,
+          "ambiguousIdentity": false
+        },
+        "p2": {
+          "observed": [
+            "aerodactyl",
+            "farigiraf",
+            "regidrago",
+            "sylveon"
+          ],
+          "completeFourObserved": true,
+          "ambiguousIdentity": false
+        }
+      },
+      "turns1to3ObservedEvents": [
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p1a",
+          "visibleSpecies": "rillaboom",
+          "registeredSpecies": "rillaboom"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p1b",
+          "visibleSpecies": "heatran",
+          "registeredSpecies": "heatran"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p2a",
+          "visibleSpecies": "aerodactyl",
+          "registeredSpecies": "aerodactyl"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p2b",
+          "visibleSpecies": "regidrago",
+          "registeredSpecies": "regidrago"
+        },
+        {
+          "turn": 1,
+          "kind": "switch",
+          "slot": "p2a",
+          "visibleSpecies": "farigiraf",
+          "registeredSpecies": "farigiraf"
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "regidrago",
+          "move": "Dragon Energy",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [
+            "p1a",
+            "p1b"
+          ],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "heatran",
+          "move": "Magma Storm",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": true
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "rillaboom",
+          "move": "Wood Hammer",
+          "logTargetSlot": "p2a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "farigiraf",
+          "move": "Helping Hand",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "regidrago",
+          "move": "Dragon Energy",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [
+            "p1a",
+            "p1b"
+          ],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "faint",
+          "slot": "p1a",
+          "actor": "rillaboom"
+        },
+        {
+          "turn": 2,
+          "kind": "faint",
+          "slot": "p1b",
+          "actor": "heatran"
+        },
+        {
+          "turn": 2,
+          "kind": "switch",
+          "slot": "p1b",
+          "visibleSpecies": "regieleki",
+          "registeredSpecies": "regieleki"
+        },
+        {
+          "turn": 2,
+          "kind": "switch",
+          "slot": "p1a",
+          "visibleSpecies": "staraptor",
+          "registeredSpecies": "staraptor"
+        },
+        {
+          "turn": 3,
+          "kind": "detailschange",
+          "slot": "p1a",
+          "visibleSpecies": "staraptormega",
+          "registeredSpecies": "staraptor"
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "regieleki",
+          "move": "Thunderbolt",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "staraptormega",
+          "move": "Close Combat",
+          "logTargetSlot": "p2a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "regidrago",
+          "move": "Dragon Energy",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [
+            "p1a",
+            "p1b"
+          ],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "farigiraf",
+          "move": "Trick Room",
+          "logTargetSlot": "p2a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        }
+      ],
+      "scope": "Lead/action/resolved event labels only; no submitted choice, outcome, counterfactual or hidden SP. Full-game bring observations are labels, never early features."
+    },
+    {
+      "group": "smogon-r7-post10",
+      "id": "gen9championsvgc2026regmdbo3-2728005782",
+      "observedLeads": {
+        "p1": [
+          "sneasler",
+          "heatran"
+        ],
+        "p2": [
+          "froslass",
+          "sneasler"
+        ]
+      },
+      "postgameObservedBringLabels": {
+        "p1": {
+          "observed": [
+            "froslass",
+            "heatran",
+            "rillaboom",
+            "sneasler"
+          ],
+          "completeFourObserved": true,
+          "ambiguousIdentity": false
+        },
+        "p2": {
+          "observed": [
+            "froslass",
+            "regieleki",
+            "rillaboom",
+            "sneasler"
+          ],
+          "completeFourObserved": true,
+          "ambiguousIdentity": false
+        }
+      },
+      "turns1to3ObservedEvents": [
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p1a",
+          "visibleSpecies": "sneasler",
+          "registeredSpecies": "sneasler"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p1b",
+          "visibleSpecies": "heatran",
+          "registeredSpecies": "heatran"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p2a",
+          "visibleSpecies": "froslass",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p2b",
+          "visibleSpecies": "sneasler",
+          "registeredSpecies": "sneasler"
+        },
+        {
+          "turn": 1,
+          "kind": "switch",
+          "slot": "p1b",
+          "visibleSpecies": "rillaboom",
+          "registeredSpecies": "rillaboom"
+        },
+        {
+          "turn": 1,
+          "kind": "detailschange",
+          "slot": "p2a",
+          "visibleSpecies": "froslassmega",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "sneasler",
+          "move": "Fake Out",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "cant",
+          "slot": "p1a",
+          "actor": "sneasler",
+          "reason": "flinch"
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "froslassmega",
+          "move": "Aurora Veil",
+          "logTargetSlot": "p2a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "switch",
+          "slot": "p1b",
+          "visibleSpecies": "froslass",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "sneasler",
+          "move": "Protect",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "sneasler",
+          "move": "Acrobatics",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "froslassmega",
+          "move": "Blizzard",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [
+            "p1a",
+            "p1b"
+          ],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "detailschange",
+          "slot": "p1b",
+          "visibleSpecies": "froslassmega",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "sneasler",
+          "move": "Protect",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "froslassmega",
+          "move": "Aurora Veil",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "froslassmega",
+          "move": "Shadow Ball",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "sneasler",
+          "move": "Close Combat",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        }
+      ],
+      "scope": "Lead/action/resolved event labels only; no submitted choice, outcome, counterfactual or hidden SP. Full-game bring observations are labels, never early features."
+    },
+    {
+      "group": "smogon-r7-post10",
+      "id": "gen9championsvgc2026regmdbo3-2728007759",
+      "observedLeads": {
+        "p1": [
+          "regieleki",
+          "froslass"
+        ],
+        "p2": [
+          "froslass",
+          "sneasler"
+        ]
+      },
+      "postgameObservedBringLabels": {
+        "p1": {
+          "observed": [
+            "baxcalibur",
+            "froslass",
+            "regieleki",
+            "sneasler"
+          ],
+          "completeFourObserved": true,
+          "ambiguousIdentity": false
+        },
+        "p2": {
+          "observed": [
+            "froslass",
+            "regieleki",
+            "rillaboom",
+            "sneasler"
+          ],
+          "completeFourObserved": true,
+          "ambiguousIdentity": false
+        }
+      },
+      "turns1to3ObservedEvents": [
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p1a",
+          "visibleSpecies": "regieleki",
+          "registeredSpecies": "regieleki"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p1b",
+          "visibleSpecies": "froslass",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p2a",
+          "visibleSpecies": "froslass",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p2b",
+          "visibleSpecies": "sneasler",
+          "registeredSpecies": "sneasler"
+        },
+        {
+          "turn": 1,
+          "kind": "detailschange",
+          "slot": "p1b",
+          "visibleSpecies": "froslassmega",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 1,
+          "kind": "detailschange",
+          "slot": "p2a",
+          "visibleSpecies": "froslassmega",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "regieleki",
+          "move": "Protect",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "froslassmega",
+          "move": "Shadow Ball",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "froslassmega",
+          "move": "Blizzard",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [
+            "p1b"
+          ],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "sneasler",
+          "move": "Close Combat",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "regieleki",
+          "move": "Thunderbolt",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "froslassmega",
+          "move": "Aurora Veil",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "froslassmega",
+          "move": "Shadow Ball",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "sneasler",
+          "move": "Close Combat",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "switch",
+          "slot": "p2a",
+          "visibleSpecies": "rillaboom",
+          "registeredSpecies": "rillaboom"
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "regieleki",
+          "move": "Protect",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "sneasler",
+          "move": "Close Combat",
+          "logTargetSlot": "p1a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "froslassmega",
+          "move": "Blizzard",
+          "logTargetSlot": "p2a",
+          "spreadSlotsReported": [
+            "p2a",
+            "p2b"
+          ],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "faint",
+          "slot": "p2b",
+          "actor": "sneasler"
+        },
+        {
+          "turn": 3,
+          "kind": "switch",
+          "slot": "p2b",
+          "visibleSpecies": "regieleki",
+          "registeredSpecies": "regieleki"
+        }
+      ],
+      "scope": "Lead/action/resolved event labels only; no submitted choice, outcome, counterfactual or hidden SP. Full-game bring observations are labels, never early features."
+    },
+    {
+      "group": "smogon-r7-post10",
+      "id": "gen9championsvgc2026regmdbo3-2728009355",
+      "observedLeads": {
+        "p1": [
+          "regieleki",
+          "froslass"
+        ],
+        "p2": [
+          "froslass",
+          "regieleki"
+        ]
+      },
+      "postgameObservedBringLabels": {
+        "p1": {
+          "observed": [
+            "baxcalibur",
+            "froslass",
+            "regieleki"
+          ],
+          "completeFourObserved": false,
+          "ambiguousIdentity": false
+        },
+        "p2": {
+          "observed": [
+            "froslass",
+            "regieleki",
+            "rillaboom",
+            "sneasler"
+          ],
+          "completeFourObserved": true,
+          "ambiguousIdentity": false
+        }
+      },
+      "turns1to3ObservedEvents": [
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p1a",
+          "visibleSpecies": "regieleki",
+          "registeredSpecies": "regieleki"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p1b",
+          "visibleSpecies": "froslass",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p2a",
+          "visibleSpecies": "froslass",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 0,
+          "kind": "switch",
+          "slot": "p2b",
+          "visibleSpecies": "regieleki",
+          "registeredSpecies": "regieleki"
+        },
+        {
+          "turn": 1,
+          "kind": "switch",
+          "slot": "p1b",
+          "visibleSpecies": "baxcalibur",
+          "registeredSpecies": "baxcalibur"
+        },
+        {
+          "turn": 1,
+          "kind": "detailschange",
+          "slot": "p2a",
+          "visibleSpecies": "froslassmega",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p2b",
+          "actor": "regieleki",
+          "move": "Electroweb",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [
+            "p1a",
+            "p1b"
+          ],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "regieleki",
+          "move": "Electroweb",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [
+            "p2a",
+            "p2b"
+          ],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 1,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "froslassmega",
+          "move": "Shadow Ball",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "switch",
+          "slot": "p2b",
+          "visibleSpecies": "sneasler",
+          "registeredSpecies": "sneasler"
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "regieleki",
+          "move": "Thunderbolt",
+          "logTargetSlot": "p2a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "froslassmega",
+          "move": "Blizzard",
+          "logTargetSlot": "p1b",
+          "spreadSlotsReported": [
+            "p1a",
+            "p1b"
+          ],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "faint",
+          "slot": "p1a",
+          "actor": "regieleki"
+        },
+        {
+          "turn": 2,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "baxcalibur",
+          "move": "High Horsepower",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 2,
+          "kind": "switch",
+          "slot": "p1a",
+          "visibleSpecies": "froslass",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 3,
+          "kind": "switch",
+          "slot": "p2b",
+          "visibleSpecies": "rillaboom",
+          "registeredSpecies": "rillaboom"
+        },
+        {
+          "turn": 3,
+          "kind": "detailschange",
+          "slot": "p1a",
+          "visibleSpecies": "froslassmega",
+          "registeredSpecies": "froslass"
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p2a",
+          "actor": "froslassmega",
+          "move": "Protect",
+          "logTargetSlot": "p2a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p1b",
+          "actor": "baxcalibur",
+          "move": "Ice Shard",
+          "logTargetSlot": "p2b",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        },
+        {
+          "turn": 3,
+          "kind": "move",
+          "slot": "p1a",
+          "actor": "froslassmega",
+          "move": "Shadow Ball",
+          "logTargetSlot": "p2a",
+          "spreadSlotsReported": [],
+          "calledOrIndirect": false,
+          "loggedMiss": false
+        }
+      ],
+      "scope": "Lead/action/resolved event labels only; no submitted choice, outcome, counterfactual or hidden SP. Full-game bring observations are labels, never early features."
+    }
+  ]
+}

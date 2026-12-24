@@ -1,0 +1,2 @@
+# These derived artifacts and source catalog are addressed by exact bytes.
+*.json text eol=lf

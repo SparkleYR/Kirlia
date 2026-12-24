@@ -1,0 +1,205 @@
+[
+  {
+    "i": 0,
+    "v": 0,
+    "anchor": "1356",
+    "actualRobustBest": "3165",
+    "actualRobustGain": 5,
+    "actualTrueOpeningProxy": [
+      {
+        "p": "1356",
+        "mean": 0,
+        "worst": 0,
+        "passes": false
+      },
+      {
+        "p": "1345",
+        "mean": 0,
+        "worst": 0,
+        "passes": false
+      },
+      {
+        "p": "1536",
+        "mean": 0.041160286796906274,
+        "worst": -0.2310376342400792,
+        "passes": false
+      },
+      {
+        "p": "4536",
+        "mean": 0.02940222908594155,
+        "worst": -0.17610099882712135,
+        "passes": false
+      },
+      {
+        "p": "3165",
+        "mean": -0.0019283712882387054,
+        "worst": -0.04953745829542011,
+        "passes": false
+      }
+    ],
+    "publicOpeningElimination": {
+      "p": "3165",
+      "after": 15,
+      "skipped": 0,
+      "proof": {
+        "criterion": "all remaining max +2 still below mean floor",
+        "upper": 0.013571321089022315,
+        "limit": 0.08
+      }
+    },
+    "publicOpeningScore": null,
+    "publicSelectedForConfirmation": null,
+    "publicFinal": "1356",
+    "publicReason": "all opening alternatives proved unable to pass"
+  },
+  {
+    "i": 0,
+    "v": 2,
+    "anchor": "1356",
+    "actualRobustBest": "3165",
+    "actualRobustGain": 4,
+    "actualTrueOpeningProxy": [
+      {
+        "p": "1356",
+        "mean": 0,
+        "worst": 0,
+        "passes": false
+      },
+      {
+        "p": "1345",
+        "mean": 0,
+        "worst": 0,
+        "passes": false
+      },
+      {
+        "p": "1536",
+        "mean": 0.09761053591136525,
+        "worst": 0,
+        "passes": true
+      },
+      {
+        "p": "4536",
+        "mean": 0.048465704131371974,
+        "worst": -0.09420402728726159,
+        "passes": false
+      },
+      {
+        "p": "3165",
+        "mean": -0.005158304401372514,
+        "worst": -0.08408864316142477,
+        "passes": false
+      }
+    ],
+    "publicOpeningElimination": {
+      "p": "3165",
+      "after": 1,
+      "skipped": 14,
+      "proof": {
+        "criterion": "observed downside below fixed floor",
+        "observed": -0.39188145926788764,
+        "limit": -0.35
+      }
+    },
+    "publicOpeningScore": null,
+    "publicSelectedForConfirmation": null,
+    "publicFinal": "1356",
+    "publicReason": "all opening alternatives proved unable to pass"
+  },
+  {
+    "i": 1,
+    "v": 0,
+    "anchor": "1234",
+    "actualRobustBest": "1234",
+    "actualRobustGain": 0,
+    "actualTrueOpeningProxy": [
+      {
+        "p": "1234",
+        "mean": 0,
+        "worst": 0,
+        "passes": false
+      },
+      {
+        "p": "1245",
+        "mean": -0.04302853437094683,
+        "worst": -0.35904669260700395,
+        "passes": false
+      },
+      {
+        "p": "1423",
+        "mean": 0.06202295474321229,
+        "worst": -0.18516134228853262,
+        "passes": false
+      },
+      {
+        "p": "4623",
+        "mean": 0.08157777661166898,
+        "worst": -0.11389830508474573,
+        "passes": true
+      },
+      {
+        "p": "2143",
+        "mean": 0,
+        "worst": 0,
+        "passes": false
+      }
+    ],
+    "publicOpeningElimination": null,
+    "publicOpeningScore": null,
+    "publicSelectedForConfirmation": "4623",
+    "publicFinal": "1234",
+    "publicReason": "terminal rejection proved"
+  },
+  {
+    "i": 1,
+    "v": 2,
+    "anchor": "1234",
+    "actualRobustBest": "1423",
+    "actualRobustGain": 16,
+    "actualTrueOpeningProxy": [
+      {
+        "p": "1234",
+        "mean": 0,
+        "worst": 0,
+        "passes": false
+      },
+      {
+        "p": "1245",
+        "mean": -0.04302853437094683,
+        "worst": -0.35904669260700395,
+        "passes": false
+      },
+      {
+        "p": "1423",
+        "mean": 0.04082182533244006,
+        "worst": -0.18516134228853262,
+        "passes": false
+      },
+      {
+        "p": "4623",
+        "mean": 0.17845809691781533,
+        "worst": -0.11389830508474573,
+        "passes": true
+      },
+      {
+        "p": "2143",
+        "mean": 0,
+        "worst": 0,
+        "passes": false
+      }
+    ],
+    "publicOpeningElimination": {
+      "p": "1423",
+      "after": 9,
+      "skipped": 6,
+      "proof": {
+        "criterion": "observed downside below fixed floor",
+        "observed": -0.35096987325191664,
+        "limit": -0.35
+      }
+    },
+    "publicOpeningScore": null,
+    "publicSelectedForConfirmation": "4623",
+    "publicFinal": "1234",
+    "publicReason": "terminal rejection proved"
+  }
+]

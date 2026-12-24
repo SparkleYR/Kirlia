@@ -1,0 +1,338 @@
+{
+  "label": "synthetic mathematical control; not Pokemon probabilities",
+  "nonanticipative": {
+    "unknownMass": 0,
+    "bestLowerAction": "probe",
+    "certifiedAction": "probe",
+    "abstain": false,
+    "choices": [
+      {
+        "action": "probe",
+        "conditionalKnown": 0.7000000000000001,
+        "lower": 0.7000000000000001,
+        "upper": 0.7000000000000001,
+        "policy": {
+          "observationHistory": [
+            "initial preview"
+          ],
+          "action": "probe",
+          "children": [
+            {
+              "observation": "public speed/item evidence=fast",
+              "probabilityConditionalKnown": 0.375,
+              "value": 0.8,
+              "policy": {
+                "observationHistory": [
+                  "initial preview",
+                  "probe",
+                  "public speed/item evidence=fast"
+                ],
+                "action": "guardFast",
+                "children": [
+                  {
+                    "observation": "battle-end",
+                    "probabilityConditionalKnown": 1,
+                    "value": 0.8,
+                    "policy": {
+                      "terminal": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "observation": "probe inconclusive",
+              "probabilityConditionalKnown": 0.25,
+              "value": 0.4,
+              "policy": {
+                "observationHistory": [
+                  "initial preview",
+                  "probe",
+                  "probe inconclusive"
+                ],
+                "action": "guardFast",
+                "children": [
+                  {
+                    "observation": "battle-end",
+                    "probabilityConditionalKnown": 1,
+                    "value": 0.4,
+                    "policy": {
+                      "terminal": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "observation": "public speed/item evidence=slow",
+              "probabilityConditionalKnown": 0.375,
+              "value": 0.8,
+              "policy": {
+                "observationHistory": [
+                  "initial preview",
+                  "probe",
+                  "public speed/item evidence=slow"
+                ],
+                "action": "strikeSlow",
+                "children": [
+                  {
+                    "observation": "battle-end",
+                    "probabilityConditionalKnown": 1,
+                    "value": 0.8,
+                    "policy": {
+                      "terminal": true
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "action": "withdraw",
+        "conditionalKnown": 0.6,
+        "lower": 0.6,
+        "upper": 0.6,
+        "policy": {
+          "observationHistory": [
+            "initial preview"
+          ],
+          "action": "withdraw",
+          "children": [
+            {
+              "observation": "battle-end",
+              "probabilityConditionalKnown": 1,
+              "value": 0.6,
+              "policy": {
+                "terminal": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "action": "pressure",
+        "conditionalKnown": 0.5,
+        "lower": 0.5,
+        "upper": 0.5,
+        "policy": {
+          "observationHistory": [
+            "initial preview"
+          ],
+          "action": "pressure",
+          "children": [
+            {
+              "observation": "no distinguishing reveal",
+              "probabilityConditionalKnown": 1,
+              "value": 0.5,
+              "policy": {
+                "observationHistory": [
+                  "initial preview",
+                  "pressure",
+                  "no distinguishing reveal"
+                ],
+                "action": "guardFast",
+                "children": [
+                  {
+                    "observation": "battle-end",
+                    "probabilityConditionalKnown": 1,
+                    "value": 0.5,
+                    "policy": {
+                      "terminal": true
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "stats": {
+      "infoSets": 14,
+      "transitions": 20
+    }
+  },
+  "fusionInvalid": {
+    "action": "pressure",
+    "values": [
+      {
+        "action": "pressure",
+        "value": 1
+      },
+      {
+        "action": "probe",
+        "value": 0.8
+      },
+      {
+        "action": "withdraw",
+        "value": 0.6
+      }
+    ],
+    "stats": {
+      "infoSets": 20,
+      "transitions": 12
+    },
+    "invalidOptimistic": true
+  },
+  "unknownMassControl": {
+    "unknownMass": 0.2,
+    "bestLowerAction": "probe",
+    "certifiedAction": null,
+    "abstain": true,
+    "choices": [
+      {
+        "action": "probe",
+        "conditionalKnown": 0.7000000000000001,
+        "lower": 0.56,
+        "upper": 0.76,
+        "policy": {
+          "observationHistory": [
+            "initial preview"
+          ],
+          "action": "probe",
+          "children": [
+            {
+              "observation": "public speed/item evidence=fast",
+              "probabilityConditionalKnown": 0.375,
+              "value": 0.8,
+              "policy": {
+                "observationHistory": [
+                  "initial preview",
+                  "probe",
+                  "public speed/item evidence=fast"
+                ],
+                "action": "guardFast",
+                "children": [
+                  {
+                    "observation": "battle-end",
+                    "probabilityConditionalKnown": 1,
+                    "value": 0.8,
+                    "policy": {
+                      "terminal": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "observation": "probe inconclusive",
+              "probabilityConditionalKnown": 0.25,
+              "value": 0.4,
+              "policy": {
+                "observationHistory": [
+                  "initial preview",
+                  "probe",
+                  "probe inconclusive"
+                ],
+                "action": "guardFast",
+                "children": [
+                  {
+                    "observation": "battle-end",
+                    "probabilityConditionalKnown": 1,
+                    "value": 0.4,
+                    "policy": {
+                      "terminal": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "observation": "public speed/item evidence=slow",
+              "probabilityConditionalKnown": 0.375,
+              "value": 0.8,
+              "policy": {
+                "observationHistory": [
+                  "initial preview",
+                  "probe",
+                  "public speed/item evidence=slow"
+                ],
+                "action": "strikeSlow",
+                "children": [
+                  {
+                    "observation": "battle-end",
+                    "probabilityConditionalKnown": 1,
+                    "value": 0.8,
+                    "policy": {
+                      "terminal": true
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "action": "withdraw",
+        "conditionalKnown": 0.6,
+        "lower": 0.48,
+        "upper": 0.6799999999999999,
+        "policy": {
+          "observationHistory": [
+            "initial preview"
+          ],
+          "action": "withdraw",
+          "children": [
+            {
+              "observation": "battle-end",
+              "probabilityConditionalKnown": 1,
+              "value": 0.6,
+              "policy": {
+                "terminal": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "action": "pressure",
+        "conditionalKnown": 0.5,
+        "lower": 0.4,
+        "upper": 0.6000000000000001,
+        "policy": {
+          "observationHistory": [
+            "initial preview"
+          ],
+          "action": "pressure",
+          "children": [
+            {
+              "observation": "no distinguishing reveal",
+              "probabilityConditionalKnown": 1,
+              "value": 0.5,
+              "policy": {
+                "observationHistory": [
+                  "initial preview",
+                  "pressure",
+                  "no distinguishing reveal"
+                ],
+                "action": "guardFast",
+                "children": [
+                  {
+                    "observation": "battle-end",
+                    "probabilityConditionalKnown": 1,
+                    "value": 0.5,
+                    "policy": {
+                      "terminal": true
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "stats": {
+      "infoSets": 14,
+      "transitions": 20
+    }
+  },
+  "simultaneousMatrix": {
+    "pFirst": 0.5,
+    "security": 0.5,
+    "pureSecurity": 0
+  }
+}

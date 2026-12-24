@@ -1,0 +1,7 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),{openingReject,terminalReject}=require('./prune.cjs'),{stream}=require('../../src/python/kirlia/simulator/md_actions.cjs');
+test('bounded opening pruning cannot remove a complete path satisfying its frozen mean and worst threshold',()=>{const rng=stream(48911);for(let i=0;i<50000;i++){const d=Array.from({length:15},()=>4*rng()-2),m=d.reduce((a,b)=>a+b,0)/15,yes=m>=.08&&Math.min(...d)>=-.35;if(yes)for(let j=0;j<=15;j++)assert.equal(openingReject(d.slice(0,j),15),null);else if(openingReject(d,15)?.criterion==='observed downside below fixed floor')assert(Math.min(...d)<-.35);}
+ const r=Array(10).fill(-.31); // cannot yet conclude failure; later cells can recover
+ assert.equal(openingReject(r,15),null);assert(openingReject([-.351],15));});
+test('all 3^6 terminal outcome-difference combinations; no possible fully passing gate is pruned',()=>{const grid=Array.from({length:6},(_,i)=>({world:i%2,four:['1234','2345','1456'][Math.floor(i/2)],style:i%2?'reserve':'pressure',swap:i%3===0}));
+ function visit(d=[]){if(d.length<6){for(const x of [-1,0,1])visit([...d,x]);return;}const ok=d.reduce((a,b)=>a+b,0)/6>=.25&&['world','four','style','swap'].every(k=>[...new Set(grid.map(r=>r[k]))].every(v=>d.filter((_,i)=>grid[i][k]===v).reduce((a,b)=>a+b,0)>=0));if(ok)for(let i=0;i<=6;i++){const rows=d.slice(0,i).map((x,j)=>({c:grid[j],vals:{a:x<0?1:0,b:x>0?1:0}}));assert.equal(terminalReject(rows,grid,'a','b'),null);}}visit();});
