@@ -1,0 +1,1457 @@
+{
+  "schema": "md-fresh-dynamic-mechanical-v1",
+  "scope": "all originally dynamic-abstained fresh frames, helper independent exact public evidence; no policy outcome or labels",
+  "helperSha": "8b31d1fc95731f08408911bbe2d4bcb2ed14ba7f9bfaf7b8cc6283cdb9842850",
+  "sourceFrameSha": "07978693e2b426d3f9282e003b835e631f22eaf4ca17acfe4e3c082e4acb21ab",
+  "selected": 34,
+  "results": [
+    {
+      "case": 6,
+      "seat": 0,
+      "turn": 2,
+      "phase": 1,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 2,
+        "type": [],
+        "binding": [
+          {
+            "slot": "p2a",
+            "side": "opponent",
+            "species": "tyranitarmega",
+            "entry": 3,
+            "source": {
+              "slot": "p1a",
+              "side": "own",
+              "species": "scovillainmega",
+              "entry": 1
+            },
+            "move": "firespin",
+            "turn": 1,
+            "remaining": [
+              4,
+              5
+            ],
+            "divisors": [
+              8
+            ],
+            "residuals": 1
+          }
+        ],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 2,
+      "worldChecks": 2,
+      "actual": {
+        "type": [],
+        "binding": [
+          {
+            "slot": "p2a",
+            "species": "tyranitarmega",
+            "duration": 4,
+            "divisor": 8,
+            "sourceSlot": "p1a",
+            "trapped": true
+          }
+        ],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 6,
+      "seat": 1,
+      "turn": 2,
+      "phase": 1,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 2,
+        "type": [],
+        "binding": [
+          {
+            "slot": "p2a",
+            "side": "own",
+            "species": "tyranitarmega",
+            "entry": 3,
+            "source": {
+              "slot": "p1a",
+              "side": "opponent",
+              "species": "scovillainmega",
+              "entry": 1
+            },
+            "move": "firespin",
+            "turn": 1,
+            "remaining": [
+              4,
+              5
+            ],
+            "divisors": [
+              8
+            ],
+            "residuals": 1
+          }
+        ],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 2,
+      "worldChecks": 2,
+      "actual": {
+        "type": [],
+        "binding": [
+          {
+            "slot": "p2a",
+            "species": "tyranitarmega",
+            "duration": 4,
+            "divisor": 8,
+            "sourceSlot": "p1a",
+            "trapped": true
+          }
+        ],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 6,
+      "seat": 0,
+      "turn": 3,
+      "phase": 2,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 3,
+        "type": [],
+        "binding": [
+          {
+            "slot": "p2a",
+            "side": "opponent",
+            "species": "tyranitarmega",
+            "entry": 3,
+            "source": {
+              "slot": "p1a",
+              "side": "own",
+              "species": "scovillainmega",
+              "entry": 1
+            },
+            "move": "firespin",
+            "turn": 1,
+            "remaining": [
+              3,
+              4
+            ],
+            "divisors": [
+              8
+            ],
+            "residuals": 2
+          }
+        ],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 2,
+      "worldChecks": 2,
+      "actual": {
+        "type": [],
+        "binding": [
+          {
+            "slot": "p2a",
+            "species": "tyranitarmega",
+            "duration": 3,
+            "divisor": 8,
+            "sourceSlot": "p1a",
+            "trapped": true
+          }
+        ],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 6,
+      "seat": 1,
+      "turn": 3,
+      "phase": 2,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 3,
+        "type": [],
+        "binding": [
+          {
+            "slot": "p2a",
+            "side": "own",
+            "species": "tyranitarmega",
+            "entry": 3,
+            "source": {
+              "slot": "p1a",
+              "side": "opponent",
+              "species": "scovillainmega",
+              "entry": 1
+            },
+            "move": "firespin",
+            "turn": 1,
+            "remaining": [
+              3,
+              4
+            ],
+            "divisors": [
+              8
+            ],
+            "residuals": 2
+          }
+        ],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 2,
+      "worldChecks": 2,
+      "actual": {
+        "type": [],
+        "binding": [
+          {
+            "slot": "p2a",
+            "species": "tyranitarmega",
+            "duration": 3,
+            "divisor": 8,
+            "sourceSlot": "p1a",
+            "trapped": true
+          }
+        ],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 6,
+      "seat": 0,
+      "turn": 4,
+      "phase": 4,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 4,
+        "type": [],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 6,
+      "seat": 1,
+      "turn": 4,
+      "phase": 4,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 4,
+        "type": [],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 7,
+      "seat": 0,
+      "turn": 2,
+      "phase": 1,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 2,
+        "type": [
+          {
+            "slot": "p1b",
+            "side": "own",
+            "species": "greninjamega",
+            "entry": 2,
+            "type": "Normal",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p1b",
+            "species": "greninjamega",
+            "types": [
+              "Normal"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 7,
+      "seat": 1,
+      "turn": 2,
+      "phase": 1,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 2,
+        "type": [
+          {
+            "slot": "p1b",
+            "side": "opponent",
+            "species": "greninjamega",
+            "entry": 2,
+            "type": "Normal",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p1b",
+            "species": "greninjamega",
+            "types": [
+              "Normal"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 7,
+      "seat": 0,
+      "turn": 3,
+      "phase": 2,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 3,
+        "type": [
+          {
+            "slot": "p1b",
+            "side": "own",
+            "species": "greninjamega",
+            "entry": 2,
+            "type": "Normal",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p1b",
+            "species": "greninjamega",
+            "types": [
+              "Normal"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 7,
+      "seat": 1,
+      "turn": 3,
+      "phase": 2,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 3,
+        "type": [
+          {
+            "slot": "p1b",
+            "side": "opponent",
+            "species": "greninjamega",
+            "entry": 2,
+            "type": "Normal",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p1b",
+            "species": "greninjamega",
+            "types": [
+              "Normal"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 7,
+      "seat": 0,
+      "turn": 4,
+      "phase": 3,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 4,
+        "type": [
+          {
+            "slot": "p1b",
+            "side": "own",
+            "species": "greninjamega",
+            "entry": 2,
+            "type": "Normal",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p1b",
+            "species": "greninjamega",
+            "types": [
+              "Normal"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 7,
+      "seat": 1,
+      "turn": 4,
+      "phase": 3,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 4,
+        "type": [
+          {
+            "slot": "p1b",
+            "side": "opponent",
+            "species": "greninjamega",
+            "entry": 2,
+            "type": "Normal",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p1b",
+            "species": "greninjamega",
+            "types": [
+              "Normal"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 19,
+      "seat": 0,
+      "turn": 2,
+      "phase": 1,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 2,
+        "type": [
+          {
+            "slot": "p1b",
+            "side": "own",
+            "species": "greninjamega",
+            "entry": 2,
+            "type": "Normal",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p1b",
+            "species": "greninjamega",
+            "types": [
+              "Normal"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 19,
+      "seat": 1,
+      "turn": 2,
+      "phase": 1,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 2,
+        "type": [
+          {
+            "slot": "p1b",
+            "side": "opponent",
+            "species": "greninjamega",
+            "entry": 2,
+            "type": "Normal",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p1b",
+            "species": "greninjamega",
+            "types": [
+              "Normal"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 19,
+      "seat": 0,
+      "turn": 3,
+      "phase": 2,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 3,
+        "type": [
+          {
+            "slot": "p1b",
+            "side": "own",
+            "species": "greninjamega",
+            "entry": 2,
+            "type": "Normal",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p1b",
+            "species": "greninjamega",
+            "types": [
+              "Normal"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 19,
+      "seat": 1,
+      "turn": 3,
+      "phase": 2,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 3,
+        "type": [
+          {
+            "slot": "p1b",
+            "side": "opponent",
+            "species": "greninjamega",
+            "entry": 2,
+            "type": "Normal",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p1b",
+            "species": "greninjamega",
+            "types": [
+              "Normal"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 19,
+      "seat": 0,
+      "turn": 4,
+      "phase": 3,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 4,
+        "type": [
+          {
+            "slot": "p1b",
+            "side": "own",
+            "species": "greninjamega",
+            "entry": 2,
+            "type": "Normal",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p1b",
+            "species": "greninjamega",
+            "types": [
+              "Normal"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 19,
+      "seat": 1,
+      "turn": 4,
+      "phase": 3,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 4,
+        "type": [
+          {
+            "slot": "p1b",
+            "side": "opponent",
+            "species": "greninjamega",
+            "entry": 2,
+            "type": "Normal",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p1b",
+            "species": "greninjamega",
+            "types": [
+              "Normal"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 48,
+      "seat": 0,
+      "turn": 2,
+      "phase": 1,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 2,
+        "type": [
+          {
+            "slot": "p2b",
+            "side": "opponent",
+            "species": "greninjamega",
+            "entry": 4,
+            "type": "Dark",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p2b",
+            "species": "greninjamega",
+            "types": [
+              "Dark"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 48,
+      "seat": 1,
+      "turn": 2,
+      "phase": 1,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 2,
+        "type": [
+          {
+            "slot": "p2b",
+            "side": "own",
+            "species": "greninjamega",
+            "entry": 4,
+            "type": "Dark",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p2b",
+            "species": "greninjamega",
+            "types": [
+              "Dark"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 48,
+      "seat": 0,
+      "turn": 3,
+      "phase": 2,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 3,
+        "type": [
+          {
+            "slot": "p2b",
+            "side": "opponent",
+            "species": "greninjamega",
+            "entry": 4,
+            "type": "Dark",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p2b",
+            "species": "greninjamega",
+            "types": [
+              "Dark"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 48,
+      "seat": 1,
+      "turn": 3,
+      "phase": 2,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 3,
+        "type": [
+          {
+            "slot": "p2b",
+            "side": "own",
+            "species": "greninjamega",
+            "entry": 4,
+            "type": "Dark",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p2b",
+            "species": "greninjamega",
+            "types": [
+              "Dark"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 48,
+      "seat": 0,
+      "turn": 4,
+      "phase": 3,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 4,
+        "type": [
+          {
+            "slot": "p2b",
+            "side": "opponent",
+            "species": "greninjamega",
+            "entry": 4,
+            "type": "Dark",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p2b",
+            "species": "greninjamega",
+            "types": [
+              "Dark"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 48,
+      "seat": 1,
+      "turn": 4,
+      "phase": 3,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 4,
+        "type": [
+          {
+            "slot": "p2b",
+            "side": "own",
+            "species": "greninjamega",
+            "entry": 4,
+            "type": "Dark",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p2b",
+            "species": "greninjamega",
+            "types": [
+              "Dark"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 56,
+      "seat": 0,
+      "turn": 2,
+      "phase": 1,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 2,
+        "type": [
+          {
+            "slot": "p2b",
+            "side": "opponent",
+            "species": "greninjamega",
+            "entry": 4,
+            "type": "Dark",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p2b",
+            "species": "greninjamega",
+            "types": [
+              "Dark"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 56,
+      "seat": 1,
+      "turn": 2,
+      "phase": 1,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 2,
+        "type": [
+          {
+            "slot": "p2b",
+            "side": "own",
+            "species": "greninjamega",
+            "entry": 4,
+            "type": "Dark",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p2b",
+            "species": "greninjamega",
+            "types": [
+              "Dark"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 56,
+      "seat": 0,
+      "turn": 3,
+      "phase": 2,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 3,
+        "type": [
+          {
+            "slot": "p2b",
+            "side": "opponent",
+            "species": "greninjamega",
+            "entry": 4,
+            "type": "Dark",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p2b",
+            "species": "greninjamega",
+            "types": [
+              "Dark"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 56,
+      "seat": 1,
+      "turn": 3,
+      "phase": 2,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 3,
+        "type": [
+          {
+            "slot": "p2b",
+            "side": "own",
+            "species": "greninjamega",
+            "entry": 4,
+            "type": "Dark",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p2b",
+            "species": "greninjamega",
+            "types": [
+              "Dark"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 56,
+      "seat": 0,
+      "turn": 4,
+      "phase": 3,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 4,
+        "type": [
+          {
+            "slot": "p2b",
+            "side": "opponent",
+            "species": "greninjamega",
+            "entry": 4,
+            "type": "Dark",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p2b",
+            "species": "greninjamega",
+            "types": [
+              "Dark"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 56,
+      "seat": 1,
+      "turn": 4,
+      "phase": 3,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 4,
+        "type": [
+          {
+            "slot": "p2b",
+            "side": "own",
+            "species": "greninjamega",
+            "entry": 4,
+            "type": "Dark",
+            "ability": "protean",
+            "turn": 1,
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [
+          {
+            "slot": "p2b",
+            "species": "greninjamega",
+            "types": [
+              "Dark"
+            ],
+            "ability": "protean",
+            "consumed": true
+          }
+        ],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 57,
+      "seat": 0,
+      "turn": 3,
+      "phase": 3,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 3,
+        "type": [],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 57,
+      "seat": 1,
+      "turn": 3,
+      "phase": 3,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 3,
+        "type": [],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 57,
+      "seat": 0,
+      "turn": 4,
+      "phase": 4,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 0,
+        "turn": 4,
+        "type": [],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    },
+    {
+      "case": 57,
+      "seat": 1,
+      "turn": 4,
+      "phase": 4,
+      "ok": true,
+      "proof": {
+        "schema": "md-public-type-binding-7aa-v1",
+        "seat": 1,
+        "turn": 4,
+        "type": [],
+        "binding": [],
+        "issues": []
+      },
+      "actualMembership": true,
+      "variants": 1,
+      "worldChecks": 1,
+      "actual": {
+        "type": [],
+        "binding": [],
+        "typeMissing": [],
+        "bindingMissing": []
+      }
+    }
+  ]
+}

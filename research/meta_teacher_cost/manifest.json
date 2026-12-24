@@ -1,0 +1,1029 @@
+{
+  "schema": "md-matched-js-offline-cost-pilot-v1",
+  "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "actorSha": "3bf59e6bbdc9ceb03c730b85e5a6b1afb0e25d63d38278876f28f65ab069d4e9",
+  "phaseSha": "8d6b96dde89b356fddb471034e42cc25a4ef000f396ed15f0f3aa83dd6ff8f37",
+  "scriptSha": "f4bd04afc5f629c0524a91085daa271f125000827b818cea7426a1825176a9d6",
+  "programSha": "3fec9d7b43e3a95ce8dbbcbfaf56473a3b712f6aebbdbc9c2ea7e5e2d2ab48ef",
+  "decisionMs": 3000,
+  "blockMs": 60000,
+  "blockNativeChoose": 15000,
+  "scope": "one canonical represented identity each of two fresh fit-only synthetic contexts, paired candidate terminal cost, no teacher promotion or held outcomes",
+  "rows": [
+    {
+      "context": {
+        "id": "fit-cost-1",
+        "group": "3f0c28-1",
+        "variants": [
+          0,
+          1
+        ],
+        "focus": 0,
+        "seed": [
+          4399,
+          22151,
+          601,
+          43891
+        ],
+        "rolls": [
+          [
+            113,
+            17131,
+            743,
+            41311
+          ],
+          [
+            119,
+            18133,
+            751,
+            42313
+          ]
+        ]
+      },
+      "common": {
+        "complete": true,
+        "reason": "public nomination slate",
+        "choices": [
+          {
+            "command": "move 2 1, move 3 2",
+            "source": "actor anchor"
+          },
+          {
+            "command": "move 1 2, move 3 2",
+            "source": "first distinct corrected independent fully scored row"
+          },
+          {
+            "command": "move 2 1, move 4",
+            "source": "speed-control plan probe"
+          }
+        ],
+        "actor": {
+          "chosen": "move 2 1, move 3 2",
+          "status": "computed",
+          "reason": "frozen actor direct public projection",
+          "elapsedMs": 303.79657899999984
+        },
+        "independent": {
+          "chosen": "move 2 1, move 3 2",
+          "status": "computed",
+          "reason": "complete corrected public independent grid",
+          "elapsedMs": 713.42299
+        }
+      },
+      "slateMs": 1027.2809779999998,
+      "available": true,
+      "publicPrefix": [
+        "|gametype|doubles",
+        "|player|p1|A||",
+        "|player|p2|B||",
+        "|gen|9",
+        "|tier|[Gen 9 Champions] VGC 2026 Reg M-D",
+        "|rule|Species Clause: Limit one of each Pokemon",
+        "|rule|Item Clause: Limit 1 of each item",
+        "|clearpoke",
+        "|poke|p1|Charizard, L50, F|",
+        "|poke|p1|Whimsicott, L50, M|",
+        "|poke|p1|Glimmora, L50, F|",
+        "|poke|p1|Floette-Eternal, L50, F|",
+        "|poke|p1|Indeedee-F, L50, F|",
+        "|poke|p1|Regidrago, L50|",
+        "|poke|p2|Froslass, L50, F|",
+        "|poke|p2|Regieleki, L50|",
+        "|poke|p2|Heatran, L50, M|",
+        "|poke|p2|Kingambit, L50, F|",
+        "|poke|p2|Rillaboom, L50, F|",
+        "|poke|p2|Sneasler, L50, F|",
+        "|teampreview|4",
+        "|teamsize|p1|4",
+        "|teamsize|p2|4",
+        "|start",
+        "|switch|p1a: Glimmora|Glimmora, L50, F|100/100",
+        "|switch|p1b: Indeedee|Indeedee-F, L50, F|100/100",
+        "|switch|p2a: Froslass|Froslass, L50, F|100/100",
+        "|switch|p2b: Sneasler|Sneasler, L50, F|100/100",
+        "|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee",
+        "|-enditem|p1b: Indeedee|Psychic Seed",
+        "|-boost|p1b: Indeedee|spd|1|[from] item: Psychic Seed",
+        "|turn|1"
+      ],
+      "source": {
+        "identity": "froslass|heatran|kingambit|sneasler",
+        "round": 0,
+        "keys": [
+          "froslass/0",
+          "regieleki/0",
+          "heatran/0",
+          "kingambit/0",
+          "rillaboom/0",
+          "sneasler/0"
+        ],
+        "worlds": 12,
+        "legalIdentities": 6,
+        "sourceNativeIdentities": 6,
+        "teams": [
+          [
+            {
+              "species": "Charizard",
+              "item": "Charizardite Y",
+              "ability": "Blaze",
+              "moves": [
+                "Heat Wave",
+                "Protect",
+                "Solar Beam",
+                "Weather Ball"
+              ],
+              "nature": "Modest",
+              "evs": {
+                "hp": 32,
+                "spa": 32,
+                "spd": 2
+              },
+              "level": 50,
+              "name": "Charizard",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "F"
+            },
+            {
+              "species": "Whimsicott",
+              "item": "Focus Sash",
+              "ability": "Prankster",
+              "moves": [
+                "Encore",
+                "Moonblast",
+                "Protect",
+                "Tailwind"
+              ],
+              "nature": "Timid",
+              "evs": {
+                "hp": 32,
+                "def": 17,
+                "spd": 17
+              },
+              "level": 50,
+              "name": "Whimsicott",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "M"
+            },
+            {
+              "species": "Glimmora",
+              "item": "Life Orb",
+              "ability": "Toxic Debris",
+              "moves": [
+                "Earth Power",
+                "Power Gem",
+                "Sludge Bomb",
+                "Spiky Shield"
+              ],
+              "nature": "Modest",
+              "evs": {
+                "hp": 32,
+                "spa": 32,
+                "spd": 2
+              },
+              "level": 50,
+              "name": "Glimmora",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "F"
+            },
+            {
+              "species": "Floette-Eternal",
+              "item": "Floettite",
+              "ability": "Flower Veil",
+              "moves": [
+                "Dazzling Gleam",
+                "Light of Ruin",
+                "Moonblast",
+                "Protect"
+              ],
+              "nature": "Modest",
+              "evs": {
+                "hp": 32,
+                "spa": 32,
+                "spd": 2
+              },
+              "level": 50,
+              "name": "Floette",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "F"
+            },
+            {
+              "species": "Indeedee-F",
+              "item": "Psychic Seed",
+              "ability": "Psychic Surge",
+              "moves": [
+                "Follow Me",
+                "Imprison",
+                "Psychic",
+                "Trick Room"
+              ],
+              "nature": "Bold",
+              "evs": {
+                "hp": 32,
+                "def": 17,
+                "spd": 17
+              },
+              "level": 50,
+              "name": "Indeedee",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "F"
+            },
+            {
+              "species": "Regidrago",
+              "item": "Choice Scarf",
+              "ability": "Dragon's Maw",
+              "moves": [
+                "Breaking Swipe",
+                "Draco Meteor",
+                "Dragon Energy",
+                "Earth Power"
+              ],
+              "nature": "Modest",
+              "evs": {
+                "hp": 32,
+                "spa": 32,
+                "spd": 2
+              },
+              "level": 50,
+              "name": "Regidrago",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "N"
+            }
+          ],
+          [
+            {
+              "species": "Froslass",
+              "item": "Froslassite",
+              "ability": "Cursed Body",
+              "nature": "Timid",
+              "moves": [
+                "Aurora Veil",
+                "Blizzard",
+                "Protect",
+                "Shadow Ball"
+              ],
+              "evs": {
+                "hp": 32,
+                "atk": 0,
+                "def": 2,
+                "spa": 32,
+                "spd": 0,
+                "spe": 0
+              },
+              "level": 50,
+              "gender": "F",
+              "name": "Froslass",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              }
+            },
+            {
+              "species": "Regieleki",
+              "item": "Focus Sash",
+              "ability": "Transistor",
+              "nature": "Timid",
+              "moves": [
+                "Electroweb",
+                "Protect",
+                "Thunderbolt",
+                "Volt Switch"
+              ],
+              "evs": {
+                "hp": 32,
+                "atk": 0,
+                "def": 2,
+                "spa": 32,
+                "spd": 0,
+                "spe": 0
+              },
+              "level": 50,
+              "name": "Regieleki",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "N"
+            },
+            {
+              "species": "Heatran",
+              "item": "Shuca Berry",
+              "ability": "Flash Fire",
+              "nature": "Modest",
+              "moves": [
+                "Earth Power",
+                "Flash Cannon",
+                "Heat Wave",
+                "Protect"
+              ],
+              "evs": {
+                "hp": 32,
+                "atk": 0,
+                "def": 2,
+                "spa": 32,
+                "spd": 0,
+                "spe": 0
+              },
+              "level": 50,
+              "gender": "M",
+              "name": "Heatran",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              }
+            },
+            {
+              "species": "Kingambit",
+              "item": "Life Orb",
+              "ability": "Defiant",
+              "nature": "Adamant",
+              "moves": [
+                "Kowtow Cleave",
+                "Protect",
+                "Sucker Punch",
+                "Swords Dance"
+              ],
+              "evs": {
+                "hp": 32,
+                "atk": 32,
+                "def": 2,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+              },
+              "level": 50,
+              "gender": "F",
+              "name": "Kingambit",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              }
+            },
+            {
+              "species": "Rillaboom",
+              "item": "Assault Vest",
+              "ability": "Grassy Surge",
+              "nature": "Adamant",
+              "moves": [
+                "Fake Out",
+                "Grassy Glide",
+                "High Horsepower",
+                "Wood Hammer"
+              ],
+              "evs": {
+                "hp": 32,
+                "atk": 32,
+                "def": 2,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+              },
+              "level": 50,
+              "gender": "F",
+              "name": "Rillaboom",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              }
+            },
+            {
+              "species": "Sneasler",
+              "item": "White Herb",
+              "ability": "Unburden",
+              "nature": "Adamant",
+              "moves": [
+                "Close Combat",
+                "Dire Claw",
+                "Fake Out",
+                "Protect"
+              ],
+              "evs": {
+                "hp": 32,
+                "atk": 32,
+                "def": 2,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+              },
+              "level": 50,
+              "gender": "F",
+              "name": "Sneasler",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              }
+            }
+          ]
+        ],
+        "orders": [
+          "team 3516",
+          "team 1634"
+        ],
+        "setupSeed": [
+          831,
+          107,
+          929,
+          311
+        ],
+        "publicHash": "9ec391c6fcf70230a3b02365038a08a92520fa216ddc19894d4df61e8ec74020",
+        "ownHashes": [
+          "437725622465a910548142a46c77b99c5ba736f7bcb0624e1db088e5d7f7d47f",
+          "cd2bec21a64e7f6c590a109190d95e3d6111d5829686ba3372f3eb10b23ad796"
+        ]
+      },
+      "replies": {
+        "actor": {
+          "command": "move 3 mega, move 1 2",
+          "result": {
+            "chosen": "move 3 mega, move 1 2",
+            "status": "computed",
+            "reason": "frozen actor direct public projection",
+            "elapsedMs": 72.88232100000005
+          },
+          "fallback": false
+        },
+        "independent": {
+          "command": "move 3 mega, move 1 2",
+          "result": {
+            "chosen": "move 3 mega, move 1 2",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 273.68223799999987
+          },
+          "fallback": false
+        }
+      }
+    },
+    {
+      "context": {
+        "id": "fit-cost-2",
+        "group": "4d5c33-2",
+        "variants": [
+          1,
+          0
+        ],
+        "focus": 1,
+        "seed": [
+          5399,
+          26113,
+          607,
+          49031
+        ],
+        "rolls": [
+          [
+            127,
+            19139,
+            757,
+            43321
+          ],
+          [
+            131,
+            20143,
+            761,
+            44323
+          ]
+        ]
+      },
+      "common": {
+        "complete": true,
+        "reason": "public nomination slate",
+        "choices": [
+          {
+            "command": "move 2 2, move 1 1 mega",
+            "source": "actor anchor"
+          },
+          {
+            "command": "move 2 2 mega, move 4",
+            "source": "first distinct corrected independent fully scored row"
+          },
+          {
+            "command": "move 2 2, move 2",
+            "source": "speed-control plan probe"
+          }
+        ],
+        "actor": {
+          "chosen": "move 2 2, move 1 1 mega",
+          "status": "computed",
+          "reason": "frozen actor direct public projection",
+          "elapsedMs": 67.61539400000038
+        },
+        "independent": {
+          "chosen": "move 2 2 mega, move 4",
+          "status": "computed",
+          "reason": "complete corrected public independent grid",
+          "elapsedMs": 221.60907700000007
+        }
+      },
+      "slateMs": 294.199396,
+      "available": true,
+      "publicPrefix": [
+        "|gametype|doubles",
+        "|player|p1|A||",
+        "|player|p2|B||",
+        "|gen|9",
+        "|tier|[Gen 9 Champions] VGC 2026 Reg M-D",
+        "|rule|Species Clause: Limit one of each Pokemon",
+        "|rule|Item Clause: Limit 1 of each item",
+        "|clearpoke",
+        "|poke|p1|Regidrago, L50|",
+        "|poke|p1|Whimsicott, L50, F|",
+        "|poke|p1|Heatran, L50, M|",
+        "|poke|p1|Dondozo, L50, M|",
+        "|poke|p1|Glimmora, L50, M|",
+        "|poke|p1|Tatsugiri-Droopy, L50, M|",
+        "|poke|p2|Scovillain, L50, M|",
+        "|poke|p2|Flamigo, L50, F|",
+        "|poke|p2|Regieleki, L50|",
+        "|poke|p2|Farigiraf, L50, M|",
+        "|poke|p2|Sylveon, L50, M|",
+        "|poke|p2|Tatsugiri-Droopy, L50, M|",
+        "|teampreview|4",
+        "|teamsize|p1|4",
+        "|teamsize|p2|4",
+        "|start",
+        "|switch|p1a: Regidrago|Regidrago, L50|100/100",
+        "|switch|p1b: Whimsicott|Whimsicott, L50, F|100/100",
+        "|switch|p2a: Scovillain|Scovillain, L50, M|100/100",
+        "|switch|p2b: Tatsugiri|Tatsugiri-Droopy, L50, M|100/100",
+        "|turn|1"
+      ],
+      "source": {
+        "identity": "dondozo|glimmora|regidrago|whimsicott",
+        "round": 0,
+        "keys": [
+          "regidrago/0",
+          "whimsicott/0",
+          "heatran/0",
+          "dondozo/2",
+          "glimmora/0",
+          "tatsugiri/56"
+        ],
+        "worlds": 12,
+        "legalIdentities": 6,
+        "sourceNativeIdentities": 6,
+        "teams": [
+          [
+            {
+              "species": "Regidrago",
+              "item": "Life Orb",
+              "ability": "Dragon's Maw",
+              "nature": "Timid",
+              "moves": [
+                "Draco Meteor",
+                "Dragon Energy",
+                "Earth Power",
+                "Protect"
+              ],
+              "evs": {
+                "hp": 32,
+                "atk": 0,
+                "def": 2,
+                "spa": 32,
+                "spd": 0,
+                "spe": 0
+              },
+              "level": 50,
+              "name": "Regidrago",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "N"
+            },
+            {
+              "species": "Whimsicott",
+              "item": "Focus Sash",
+              "ability": "Prankster",
+              "nature": "Timid",
+              "moves": [
+                "Encore",
+                "Moonblast",
+                "Protect",
+                "Tailwind"
+              ],
+              "evs": {
+                "hp": 32,
+                "atk": 0,
+                "def": 2,
+                "spa": 32,
+                "spd": 0,
+                "spe": 0
+              },
+              "level": 50,
+              "gender": "F",
+              "name": "Whimsicott",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              }
+            },
+            {
+              "species": "Heatran",
+              "item": "Shuca Berry",
+              "ability": "Flash Fire",
+              "nature": "Modest",
+              "moves": [
+                "Earth Power",
+                "Flash Cannon",
+                "Heat Wave",
+                "Protect"
+              ],
+              "evs": {
+                "hp": 32,
+                "atk": 0,
+                "def": 2,
+                "spa": 32,
+                "spd": 0,
+                "spe": 0
+              },
+              "level": 50,
+              "gender": "M",
+              "name": "Heatran",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              }
+            },
+            {
+              "species": "Dondozo",
+              "item": "Leftovers",
+              "ability": "Unaware",
+              "nature": "Jolly",
+              "moves": [
+                "Earthquake",
+                "Order Up",
+                "Protect",
+                "Wave Crash"
+              ],
+              "evs": {
+                "hp": 32,
+                "atk": 32,
+                "def": 2,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+              },
+              "level": 50,
+              "gender": "M",
+              "name": "Dondozo",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              }
+            },
+            {
+              "species": "Glimmora",
+              "item": "Glimmoranite",
+              "ability": "Toxic Debris",
+              "nature": "Modest",
+              "moves": [
+                "Earth Power",
+                "Power Gem",
+                "Sludge Bomb",
+                "Spiky Shield"
+              ],
+              "evs": {
+                "hp": 32,
+                "atk": 0,
+                "def": 2,
+                "spa": 32,
+                "spd": 0,
+                "spe": 0
+              },
+              "level": 50,
+              "gender": "M",
+              "name": "Glimmora",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              }
+            },
+            {
+              "species": "Tatsugiri-Droopy",
+              "item": "Tatsugirinite",
+              "ability": "Commander",
+              "nature": "Modest",
+              "moves": [
+                "Dragon Pulse",
+                "Icy Wind",
+                "Muddy Water",
+                "Protect"
+              ],
+              "evs": {
+                "hp": 32,
+                "atk": 0,
+                "def": 2,
+                "spa": 32,
+                "spd": 0,
+                "spe": 0
+              },
+              "level": 50,
+              "gender": "M",
+              "name": "Tatsugiri",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              }
+            }
+          ],
+          [
+            {
+              "species": "Scovillain",
+              "item": "Scovillainite",
+              "ability": "Moody",
+              "moves": [
+                "Leech Seed",
+                "Overheat",
+                "Protect",
+                "Rage Powder"
+              ],
+              "nature": "Calm",
+              "evs": {
+                "hp": 32,
+                "def": 17,
+                "spd": 17
+              },
+              "level": 50,
+              "name": "Scovillain",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "M"
+            },
+            {
+              "species": "Flamigo",
+              "item": "Choice Band",
+              "ability": "Scrappy",
+              "moves": [
+                "Brave Bird",
+                "Close Combat",
+                "Throat Chop",
+                "U-turn"
+              ],
+              "nature": "Jolly",
+              "evs": {
+                "hp": 32,
+                "atk": 32,
+                "spd": 2
+              },
+              "level": 50,
+              "name": "Flamigo",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "F"
+            },
+            {
+              "species": "Regieleki",
+              "item": "Life Orb",
+              "ability": "Transistor",
+              "moves": [
+                "Electroweb",
+                "Extreme Speed",
+                "Protect",
+                "Thunderbolt"
+              ],
+              "nature": "Timid",
+              "evs": {
+                "hp": 32,
+                "spa": 32,
+                "spd": 2
+              },
+              "level": 50,
+              "name": "Regieleki",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "N"
+            },
+            {
+              "species": "Farigiraf",
+              "item": "Sitrus Berry",
+              "ability": "Armor Tail",
+              "moves": [
+                "Imprison",
+                "Protect",
+                "Trick Room",
+                "Twin Beam"
+              ],
+              "nature": "Calm",
+              "evs": {
+                "hp": 32,
+                "def": 17,
+                "spd": 17
+              },
+              "level": 50,
+              "name": "Farigiraf",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "M"
+            },
+            {
+              "species": "Sylveon",
+              "item": "Choice Specs",
+              "ability": "Pixilate",
+              "moves": [
+                "Hyper Voice",
+                "Moonblast",
+                "Mystical Fire",
+                "Psyshock"
+              ],
+              "nature": "Modest",
+              "evs": {
+                "hp": 32,
+                "spa": 32,
+                "spd": 2
+              },
+              "level": 50,
+              "name": "Sylveon",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "M"
+            },
+            {
+              "species": "Tatsugiri-Droopy",
+              "item": "Tatsugirinite",
+              "ability": "Storm Drain",
+              "moves": [
+                "Draco Meteor",
+                "Icy Wind",
+                "Muddy Water",
+                "Protect"
+              ],
+              "nature": "Modest",
+              "evs": {
+                "hp": 32,
+                "spa": 32,
+                "spd": 2
+              },
+              "level": 50,
+              "name": "Tatsugiri",
+              "ivs": {
+                "hp": 31,
+                "atk": 31,
+                "def": 31,
+                "spa": 31,
+                "spd": 31,
+                "spe": 31
+              },
+              "gender": "M"
+            }
+          ]
+        ],
+        "orders": [
+          "team 1245",
+          "team 1623"
+        ],
+        "setupSeed": [
+          831,
+          107,
+          929,
+          311
+        ],
+        "publicHash": "cb89d0b0d56d1713dbdf780e3876e1fe199547bb61310b74ab5e42f96ad5e908",
+        "ownHashes": [
+          "53275713cd639a897144e78b2bff538f926eb97fe450bd832a0fe6b0c054a16f",
+          "67ad019ca9e21d8c4708b07789c20ad65b7330fedb19fb6061743ceb34d513c7"
+        ]
+      },
+      "replies": {
+        "actor": {
+          "command": "move 2, move 4",
+          "result": {
+            "chosen": "move 2, move 4",
+            "status": "computed",
+            "reason": "frozen actor direct public projection",
+            "elapsedMs": 35.686469999999645
+          },
+          "fallback": false
+        },
+        "independent": {
+          "command": "move 2, move 4",
+          "result": {
+            "chosen": "move 2, move 4",
+            "status": "computed",
+            "reason": "complete corrected public independent grid",
+            "elapsedMs": 147.3322760000001
+          },
+          "fallback": false
+        }
+      }
+    }
+  ]
+}

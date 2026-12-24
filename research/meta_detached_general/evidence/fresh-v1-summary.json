@@ -1,0 +1,74 @@
+{
+  "actualRustJSFrames": 586,
+  "frameViewExact": 586,
+  "moveFrames": 512,
+  "forcedFrames": 74,
+  "forcedExactRawChoice": 74,
+  "moveExactScenarioAndLedger": 471,
+  "moveBothComputedExactActionAndLedger": 471,
+  "computedExactPolicyActions": 942,
+  "byTurn": {
+    "1": {
+      "frames": 128,
+      "exact": 128
+    },
+    "2": {
+      "frames": 128,
+      "exact": 117
+    },
+    "3": {
+      "frames": 128,
+      "exact": 114
+    },
+    "4": {
+      "frames": 128,
+      "exact": 112
+    }
+  },
+  "unsupported": {
+    "Detached general unsupported: pruned/locked/called move request not yet qualified": 4,
+    "Detached own-history unsupported: public binding/residual awaiting separate corrected projection": 10,
+    "Detached own-history unsupported: public dynamic typing awaiting separate corrected projection": 24,
+    "Detached general unsupported: own natural action count unresolved from visible history": 3
+  },
+  "ledgerMismatchAmongSupported": 0,
+  "cumulativeAcrossRepeatedHistoryTelemetry": {
+    "ppInferred": 1212,
+    "ppRefreshed": 8192,
+    "ppMarkedUnknown": 115
+  },
+  "latencyMs": {
+    "actor": {
+      "direct": {
+        "median": 36.334147000001394,
+        "p95": 88.38214000000153,
+        "max": 500.84837800000014
+      },
+      "detached": {
+        "median": 36.440334000013536,
+        "p95": 77.22638500001631,
+        "max": 343.56188900000006
+      }
+    },
+    "independent": {
+      "direct": {
+        "median": 197.04798899998423,
+        "p95": 407.40760899998713,
+        "max": 1199.4086629999947
+      },
+      "detached": {
+        "median": 204.62830799999938,
+        "p95": 408.04730999999447,
+        "max": 1193.844459
+      }
+    }
+  },
+  "all64ReachedT4": true,
+  "T4RootExecuted": 0,
+  "terminalLabels": 0,
+  "hashes": {
+    "fresh-v1.jsonl.gz": "685eb274851a2d641049b65f1ec7cb4167b83625ecaa158a6aa469bf2d43089c",
+    "t2-project-diagnostic.jsonl.gz": "af5869b37cb04c4a5b0be52754cbfa9f9083263bd5d91b040e39c421fcc49e49",
+    "fresh-rust-own-history-views.jsonl.gz": "07978693e2b426d3f9282e003b835e631f22eaf4ca17acfe4e3c082e4acb21ab"
+  }
+}

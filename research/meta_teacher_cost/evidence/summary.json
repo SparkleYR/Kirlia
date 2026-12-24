@@ -1,0 +1,162 @@
+{
+  "planned": 8,
+  "firstAttempts": 8,
+  "completeBlocks": 8,
+  "completeTerminalBranches": 24,
+  "independentlyReplayVerifiedBranches": 24,
+  "wallMs": {
+    "min": 704.2024110000002,
+    "median": 1164.3001420000003,
+    "p95": 3473.776369,
+    "max": 3473.776369
+  },
+  "nativeChoose": {
+    "total": 1662,
+    "min": 72,
+    "median": 175.0,
+    "p95": 440,
+    "max": 440
+  },
+  "stats": {
+    "policyRequests": 132,
+    "scriptedRequests": 55,
+    "decisions": 132,
+    "computed": 132,
+    "retries": 0,
+    "infoCacheHits": 0,
+    "reuseRechecks": 0,
+    "reuseUnavailable": 0,
+    "reuseDisagreements": 0
+  },
+  "referenceFallbacks": 0,
+  "turns": {
+    "min": 2,
+    "median": 4.0,
+    "p95": 6,
+    "max": 6
+  },
+  "conditionalValues": [
+    {
+      "context": "fit-cost-1",
+      "policy": "actor",
+      "roll": 0,
+      "triplet": [
+        1,
+        1,
+        1
+      ],
+      "conditionalTurns": [
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "context": "fit-cost-1",
+      "policy": "actor",
+      "roll": 1,
+      "triplet": [
+        1,
+        1,
+        0
+      ],
+      "conditionalTurns": [
+        4,
+        4,
+        6
+      ]
+    },
+    {
+      "context": "fit-cost-1",
+      "policy": "independent",
+      "roll": 0,
+      "triplet": [
+        0,
+        1,
+        1
+      ],
+      "conditionalTurns": [
+        6,
+        5,
+        5
+      ]
+    },
+    {
+      "context": "fit-cost-1",
+      "policy": "independent",
+      "roll": 1,
+      "triplet": [
+        1,
+        1,
+        1
+      ],
+      "conditionalTurns": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "context": "fit-cost-2",
+      "policy": "actor",
+      "roll": 0,
+      "triplet": [
+        0,
+        0,
+        0
+      ],
+      "conditionalTurns": [
+        2,
+        4,
+        2
+      ]
+    },
+    {
+      "context": "fit-cost-2",
+      "policy": "actor",
+      "roll": 1,
+      "triplet": [
+        0,
+        0,
+        0
+      ],
+      "conditionalTurns": [
+        2,
+        4,
+        2
+      ]
+    },
+    {
+      "context": "fit-cost-2",
+      "policy": "independent",
+      "roll": 0,
+      "triplet": [
+        0,
+        0,
+        0
+      ],
+      "conditionalTurns": [
+        2,
+        4,
+        2
+      ]
+    },
+    {
+      "context": "fit-cost-2",
+      "policy": "independent",
+      "roll": 1,
+      "triplet": [
+        0,
+        0,
+        0
+      ],
+      "conditionalTurns": [
+        2,
+        4,
+        2
+      ]
+    }
+  ],
+  "manifestSha": "fe863e1f73011c1bf8d2649b82e4dd25450849beb853240321cefb83ab8b69c8",
+  "receiptSha": "0814c8959f7409c9cf9b4b61e04995333d99539b0095f094a6bc39a5dbc2bdb1"
+}

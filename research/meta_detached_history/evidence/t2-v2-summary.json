@@ -1,0 +1,38 @@
+{
+  "repeatedSame128MechanicalViews": 128,
+  "exactCurrentView": 128,
+  "fullLedgerScenario": 117,
+  "bothComputedExactChoicesAndLedger": 117,
+  "computedExactPolicyActions": 234,
+  "unsupported": {
+    "supported": 117,
+    "Detached T2 unsupported: pruned/called/recharge current move list unresolved": 1,
+    "Detached T2 unsupported: previously active living bench PP not observed after possible use/loss": 2,
+    "Detached T2 unsupported: public dynamic typing awaiting corrected native projection": 4,
+    "Detached T2 unsupported: public binding/residual awaiting corrected native projection": 4
+  },
+  "ledgerMismatches": 0,
+  "latencyMs": {
+    "actor": {
+      "direct": {
+        "p50": 36.4125950000016,
+        "p95": 90.97773999999981
+      },
+      "detached": {
+        "p50": 34.556809999994584,
+        "p95": 100.48268100000132
+      }
+    },
+    "independent": {
+      "direct": {
+        "p50": 178.00937499999418,
+        "p95": 333.41139300000214
+      },
+      "detached": {
+        "p50": 173.64167599999928,
+        "p95": 353.4715299999989
+      }
+    }
+  },
+  "terminalLabels": 0
+}

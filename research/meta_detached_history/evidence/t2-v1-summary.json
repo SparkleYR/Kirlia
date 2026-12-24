@@ -1,0 +1,58 @@
+{
+  "actualMatchedRustJSViews": 128,
+  "directPolicyViewChecks": 128,
+  "directViewExact": 127,
+  "transportUnknownFieldMismatch": 1,
+  "exactFullScenarioLedger": 99,
+  "exactLedgerAndBothPolicyChoiceParity": 99,
+  "diagnosticComputedAndChoiceExact": 206,
+  "diagnosticPolicyComparisons": 254,
+  "unsupported": {
+    "projection available": 103,
+    "Detached T2 unsupported: own departure/faint/reslot PP history not yet qualified": 24
+  },
+  "realLedgerDifferences": [
+    {
+      "case": 48,
+      "seat": 1,
+      "fields": [
+        {
+          "field": "ledger.pokemon.own.greninjamega.volatiles.typechange",
+          "detached": {}
+        }
+      ]
+    },
+    {
+      "case": 49,
+      "seat": 0,
+      "fields": [
+        {
+          "field": "ledger.pokemon.own.excadrill.volatiles.partiallytrapped",
+          "direct": {}
+        }
+      ]
+    },
+    {
+      "case": 56,
+      "seat": 1,
+      "fields": [
+        {
+          "field": "ledger.pokemon.own.greninjamega.volatiles.typechange",
+          "detached": {}
+        }
+      ]
+    },
+    {
+      "case": 57,
+      "seat": 0,
+      "fields": [
+        {
+          "field": "ledger.pokemon.own.excadrill.volatiles.partiallytrapped",
+          "direct": {}
+        }
+      ]
+    }
+  ],
+  "rootExecutionsAfterT2": 0,
+  "terminalLabels": 0
+}

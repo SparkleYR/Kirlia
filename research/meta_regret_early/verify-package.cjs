@@ -28,4 +28,4 @@ function main(){
  const views=rows(dt+'rust-actual-t1-views.jsonl.gz'),rr=rows(dt+'rust-policy-parity-first-attempt.jsonl.gz');assert.equal(views.length,128);assert.ok(views.every(v=>v.ok));assert.equal(rr.length,128);assert.ok(rr.every(r=>r.ok&&r.sampleParity));assert.equal(rr.reduce((n,r)=>n+r.rows.filter(x=>x.parity).length,0),256);
  console.log(JSON.stringify({frozenSourceAndArtifactHashChecks:checks,independentReplayReceipts:ind.length,structuralV1Contexts:sv1.length,structuralV2Contexts:sv2.length,replyContexts:rep.length,initialDetachedActionParity:old.parity,actualRustViews:views.length,rustPolicyParity:256,terminalLabels:0,scope:'archive verification, not new execution or performance'}));
 }
-if(require.main===module)main();
+if(require.main===module){main();require('../meta_detached_general/verify-history-package.cjs').verify();require('../meta_teacher_cost/verify-cost-package.cjs').verify();}
