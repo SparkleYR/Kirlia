@@ -1,0 +1,26 @@
+# Next trainer local verification and remaining deploy gates
+
+Separate exact native candidate only: `7aa073fb2e466ad984fa24619312f87e42543a46` freshly cloned/built in its own directory. Old bridge, old meta engine, old trainer and prior external practice launchers remain unchanged. The optional next actor has its own corrected runtime worker; the basic mode remains available.
+
+## Final full native smoke
+
+`evidence/final-smoke.json` records **18 complete independently replayed local matches, 81 turns**, including every one of the retained 12 fixtures, dedicated Garchomp-Z/Commander demonstrations, real terminal student choices, and three experimental actor-mode games. There were **129 completed analysis phases, zero unavailable**, analysis-only p50/p95 381/885ms, 79 frames with selected marginal notes, 32 frames displaying current swallowed-host context. Across the three experimental actor games, 27/27 computed moves, no fallback, maximum measured selected-controller elapsed 1.851s. This is end-to-end local functional evidence, not actual phone/tournament latency, proof that every unseen state is supported, or competitive outcome evidence.
+
+The pre-Fire-Boost 15/15 smoke remains archived separately. The exact proof adapter and integrated next observer then added confirmed, native-matching Fire Boost pre/post Mega and actual switch-clearing ranges, including acting and opposing seats; historical ranges are not relabelled.
+
+## Qualification and controls
+
+- Independent mechanics worker migration controls: Commander native eligible-target damage on spread/single-target/ally/protected cases and both physical seats, unaffected speed, priority, weather, replacement/revival and bridge controls.
+- Data worker audit confirms 1,824/1,824 accepted registered source teams still native-legal, 491/491 single-field missing-category witnesses valid, 99/99 selected marginal property/hook digests identical across pins.
+- Fire Boost: actual verified low/high damage through Mega and cleared on same-entry switch, actual hidden ability counterfactual, explicit end and forged/mixed-pin rejection.
+- Legal reserve support: six original control groups and 982 native public checkpoints across 104 complete simulations; new exact-7aa actual Commander/UI checks validate host/passenger counts and reveal-based reserve possibilities, not bring probabilities.
+- Combined local Node invocation: **47/47** tests (new + old viewer controls, migration, marginal, reserve, Fire Boost and actor worker). Separately **1/1** authoritative audit result control and **10/10** offline data freshness guard tests. Full source-qualified actor development experiments and direct-vs-worker tests are described in `../meta_actor_next/README.md`.
+- Actual next Node-equivalent launch commands exercised all four modes on Linux: basic Watch 7 turns, basic Play 3, actor Watch 4 with 8 computed moves, actor Play 3 with 3 computed moves. The first launcher-harness Play check was blocked because terminal prompt and verified-log message occupied the same output line, not because the game failed. Corrected extraction checks the same complete replay artifact and all four modes passed on rerun. Windows `.cmd` entrypoints are included in hosted CI checks, not executed on Windows here.
+
+## Gates not yet observed here
+
+- A working Chromium binary is unavailable in this local execution environment (system wrapper points to missing executable, prior official Playwright browser download denied). Cloud browser explicitly refuses file URLs and cannot be used to verify this local file; no workarounds upload the page to external services. The new actual Chromium file-refresh responsive checks are therefore **not locally verified**.
+- Hosted Windows/Ubuntu CI matrix (including actual Windows launchers and local-page Chromium tests) is configured as the next release gate; do not describe it as passed until the relevant branch run confirms it.
+- The experimental actor is a corrected public-only optional port, not a claim of superiority vs elite humans or other engines. Fresh external heldout roster/battle evaluation after mechanics changes, stronger opponent-policy comparison, and new teacher labels for affected old Commander states remain necessary before strategic promotion.
+
+Historical snapshots and archived evidence use their original distinct native revisions and sources. Source context is frozen 2026-12-23, M-D/M-9 Doubles. The optional offline data freshness guard can verify source hashes without network; only a separate explicit preparation check goes online. There is never a runtime external data request during practice.

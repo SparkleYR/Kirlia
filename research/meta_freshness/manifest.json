@@ -1,0 +1,123 @@
+{
+  "schema": "kirlia.md.offline-meta-integrity.v1",
+  "version": "md-m9-2026-12-23-r1",
+  "regulation": "M-D",
+  "season": "M-9",
+  "format": "Doubles",
+  "regulationWindow": {
+    "startUtc": "2026-12-02T02:00:00Z",
+    "endExclusiveUtc": "2027-03-03T02:00:00Z",
+    "notice": "https://champions-news.pokemon-home.com/en/page/878.html",
+    "sha256": "5057c77bf5e6a6a95bd1584fa868d91942043e7a2d1b5c4fdc1772ca6b05d08a"
+  },
+  "seasonWindow": {
+    "startUtc": "2026-12-02T02:00:00Z",
+    "endExclusiveUtc": "2027-01-06T02:00:00Z",
+    "notice": "https://champions-news.pokemon-home.com/en/page/884.html",
+    "sha256": "dd29ec0a482c192b52ab5741986c856af4375bec874d1f4c751e45fe6d20dbe6"
+  },
+  "dateConvention": "Date-only labels are UTC civil days; precise timestamps require timezone. Official endpoint displayed to minute 01:59 interpreted through 01:59:59; 02:00 exclusive. No season mapping assumed after its end.",
+  "rankedAsOf": "2026-12-23",
+  "registrationAsOf": "2026-12-23",
+  "recencyPolicy": {
+    "rankedMaxUtcAgeDays": 1,
+    "registrationReviewUtcAgeDays": 7,
+    "metadataCheckMaxHours": 24,
+    "meaning": "Project review thresholds, not source guarantees, automatic invalidation or game rules."
+  },
+  "sourceGroups": [
+    {
+      "id": "pokemon-champions-in-game-ranked-doubles-M9",
+      "kind": "ranked_item_move_stat_marginals",
+      "presentations": [
+        "ChampionsBattleData",
+        "MunchStats",
+        "Pokéginer"
+      ],
+      "asOf": "2026-12-23",
+      "populationN": null,
+      "countAsIndependent": false,
+      "meaning": "One underlying in-game ranked population, multiple/transcribed presentations; Pokéginer mirrors provider fallback."
+    },
+    {
+      "id": "limitless-md-registrations-dec2-23",
+      "kind": "joint_public_registration_sample",
+      "presentations": [
+        "Limitless event sheets",
+        "Victory Road external item check"
+      ],
+      "asOf": "2026-12-23",
+      "countAsIndependent": false,
+      "meaning": "25 accepted source events, 1824 teams; VR not directly ingested but exact whole builds overlap, not independent validation or pooled frequencies."
+    },
+    {
+      "id": "showdown-public-upload-sample",
+      "kind": "rated_public_simulation_trajectories",
+      "presentations": [
+        "Pokémon Showdown replay API"
+      ],
+      "asOf": "2026-12-23",
+      "countAsIndependent": false,
+      "meaning": "Separate simulator platform, seven public observations, no joint ranked counts pool."
+    }
+  ],
+  "files": [
+    {
+      "path": "research/shared_slate_holdout/panel.json",
+      "sha256": "c506ede8b070812cd860ca48f9dada4ce07b1a4a7bc61bf131487bf0d49f5344"
+    },
+    {
+      "path": "research/meta_only/observed-sets.json",
+      "sha256": "e66533e47a8ddd47758e902b6a0aa59fcbdfdbb0c7e6a3cbd7704e6421f63d55"
+    },
+    {
+      "path": "research/meta_only/registration-teams.json",
+      "sha256": "1267faacc31813bf410e3dd68e1def796ec56d05b3eded8886ffd4bbcac981d3"
+    },
+    {
+      "path": "research/meta_only/audit.json",
+      "sha256": "a46d808df27f651404fc4f51b5d61d027d17cbed54a63c9fc3dbaebf85297ef7"
+    },
+    {
+      "path": "research/meta_only/ranked-garchomp.json",
+      "sha256": "77fdd258e936faa9c0e4dcb7af5404a759d4a7730e3a4694576205d13509ed26"
+    },
+    {
+      "path": "research/meta_only/victory-road-check.json",
+      "sha256": "0b6e803c42561e118cf4af4a9dae35578ad6a938ca7575d8dd6bf81677961b2f"
+    },
+    {
+      "path": "research/meta_only/vr-overlap.json",
+      "sha256": "789d9e064d4d9595db6d9055fdf91df26bb3d1860b79636f7f9685158e9051a9"
+    },
+    {
+      "path": "research/meta_ranked/gap-study.json",
+      "sha256": "3cadc250283944f6d63bc2067fcc6fa33412a17c9d5db526c92e6a2da2a897e9"
+    },
+    {
+      "path": "research/meta_ranked/native-gap-audit.json",
+      "sha256": "3a7a19943350c9cecd9824a603ac2600f38e4856c7d75f0d060e69f8b9d89b45"
+    },
+    {
+      "path": "research/meta_ranked/summary.json",
+      "sha256": "0f7dc881f7190c6a2e7dafe74675f587dd861d5cb09fb7a27622c8bd1a2b29e5"
+    },
+    {
+      "path": "research/meta_ranked/cross-check.json",
+      "sha256": "20f86f2179832df1682d8e24b689655594694bacd17b2ee19908cdbb38e04f31"
+    },
+    {
+      "path": "research/meta_marginal/catalog.json",
+      "sha256": "165a573990c8da77359bc6350a28371aa528b8a312c016db697d26cd7b6cb473"
+    },
+    {
+      "path": "research/meta_trajectories/public-showdown-manifest.json",
+      "sha256": "f205ef69abd0e4dca17188fdfe45a5c1b8112f20a40ff9b12d3d342d2660ab6b"
+    },
+    {
+      "path": "research/md_rule_audit/results.json",
+      "sha256": "d7f87d97eda72c21240dbaa883f1b3b18e5abd28f680d182f006b6622ac97c87"
+    }
+  ],
+  "trust": "Versioned manifest integrity, not external signature/certificate. Source raw digests are preserved inside derived files; optional raw cache checks verify bytes if available, never mandatory downloads."
+}

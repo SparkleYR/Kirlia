@@ -1,0 +1,93 @@
+{
+  "scope": "fresh fixed seeds 30911/59231 on same six development rosters; both physical seats corrected 7aa; synchronous direct raw-preserving actors, not released worker parity or external heldout",
+  "total": 72,
+  "failed": 0,
+  "arms": {
+    "scripted": {
+      "wins": 11,
+      "draws": 0,
+      "losses": 13,
+      "n": 24,
+      "decisions": 0,
+      "computed": 0,
+      "fallbackReasons": {},
+      "actorElapsedMs": null,
+      "observedProofs": 0,
+      "changedFromScript": 0,
+      "over3s": 0
+    },
+    "gated_actor": {
+      "wins": 16,
+      "draws": 0,
+      "losses": 8,
+      "n": 24,
+      "decisions": 144,
+      "computed": 132,
+      "fallbackReasons": {
+        "verified active Fire Boost requires separately qualified actor hydration": 12
+      },
+      "actorElapsedMs": {
+        "median": 18.866031999999905,
+        "p95": 41.09179799999947,
+        "max": 92.77380300000004
+      },
+      "observedProofs": 12,
+      "changedFromScript": 104,
+      "over3s": 0
+    },
+    "hydrated_actor": {
+      "wins": 16,
+      "draws": 0,
+      "losses": 8,
+      "n": 24,
+      "decisions": 144,
+      "computed": 144,
+      "fallbackReasons": {},
+      "actorElapsedMs": {
+        "median": 20.43886450000082,
+        "p95": 43.66185899999982,
+        "max": 78.28840499999978
+      },
+      "observedProofs": 16,
+      "changedFromScript": 114,
+      "over3s": 0
+    }
+  },
+  "proofPrefixesTotal": 28,
+  "unaffectedBothComputed": 260,
+  "unaffectedDifferent": 0,
+  "byOpponent": {
+    "snow": {
+      "scripted": 4,
+      "gated_actor": 4,
+      "hydrated_actor": 4
+    },
+    "Garchomp-Z": {
+      "scripted": 0,
+      "gated_actor": 0,
+      "hydrated_actor": 0
+    },
+    "rain": {
+      "scripted": 0,
+      "gated_actor": 2,
+      "hydrated_actor": 2
+    },
+    "general-fast": {
+      "scripted": 4,
+      "gated_actor": 4,
+      "hydrated_actor": 4
+    },
+    "Trick Room": {
+      "scripted": 1,
+      "gated_actor": 4,
+      "hydrated_actor": 4
+    },
+    "Commander": {
+      "scripted": 2,
+      "gated_actor": 2,
+      "hydrated_actor": 2
+    }
+  },
+  "sameHydratedGatedOutcomes": 24,
+  "sameHydratedGatedRawTapes": 18
+}

@@ -1,0 +1,222 @@
+{
+  "scope": "same six previously selected development rosters, both physical seats and two seeds; direct synchronous adapter, not released worker parity or external validation",
+  "old": {
+    "complete": 48,
+    "failed": 0,
+    "native": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+    "weights": {
+      "ready": true,
+      "format": "gen9championsvgc2026regmd",
+      "actor_sha256": "f245e1c4f550f609612a30d8ebeb342b161163ea690a73db8c729ce1f606440b",
+      "preview_sha256": "4d29662fbdb9404e0645ade195a95d0cea5f9fbda476b058810e3c4695363cd0",
+      "preview_training_actor": "0266b438af56159c8c0dbdd09202860bc3f38c0a9ebbc6eb52201593dcebcacb",
+      "runtime": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+      "scope": "direct synchronous portability research only"
+    },
+    "wins": {
+      "scripted": 11,
+      "actor": 15
+    },
+    "byOpponent": {
+      "snow": {
+        "scripted": 4,
+        "actor": 2
+      },
+      "Garchomp-Z": {
+        "scripted": 0,
+        "actor": 1
+      },
+      "rain": {
+        "scripted": 0,
+        "actor": 0
+      },
+      "general-fast": {
+        "scripted": 4,
+        "actor": 4
+      },
+      "Trick Room": {
+        "scripted": 0,
+        "actor": 4
+      },
+      "Commander": {
+        "scripted": 3,
+        "actor": 4
+      }
+    },
+    "rosterDeltaPP": {
+      "snow": -50.0,
+      "Garchomp-Z": 25.0,
+      "rain": 0,
+      "general-fast": 0,
+      "Trick Room": 100,
+      "Commander": 25.0
+    },
+    "descriptiveRosterBootstrap95PP": [
+      -16.666666666666664,
+      54.166666666666664
+    ],
+    "actorDecisions": 139,
+    "computed": 125,
+    "fallback": 14,
+    "fallbackReasons": {
+      "verified active Fire Boost requires separately qualified actor hydration": 14
+    },
+    "slotRemap": 1,
+    "changedFromScript": 102,
+    "deadlineOverruns": 0,
+    "actorTotalMs": {
+      "median": 24.423099999999977,
+      "p95": 62.06642800000009,
+      "max": 123.50432200000068
+    }
+  },
+  "corrected": {
+    "complete": 48,
+    "failed": 0,
+    "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+    "weights": {
+      "ready": true,
+      "format": "gen9championsvgc2026regmd",
+      "actor_sha256": "f245e1c4f550f609612a30d8ebeb342b161163ea690a73db8c729ce1f606440b",
+      "preview_sha256": "4d29662fbdb9404e0645ade195a95d0cea5f9fbda476b058810e3c4695363cd0",
+      "preview_training_actor": "0266b438af56159c8c0dbdd09202860bc3f38c0a9ebbc6eb52201593dcebcacb",
+      "runtime": "7aa073fb2e466ad984fa24619312f87e42543a46",
+      "scope": "direct synchronous portability research only"
+    },
+    "wins": {
+      "scripted": 11,
+      "actor": 15
+    },
+    "byOpponent": {
+      "snow": {
+        "scripted": 4,
+        "actor": 2
+      },
+      "Garchomp-Z": {
+        "scripted": 0,
+        "actor": 1
+      },
+      "rain": {
+        "scripted": 0,
+        "actor": 0
+      },
+      "general-fast": {
+        "scripted": 4,
+        "actor": 4
+      },
+      "Trick Room": {
+        "scripted": 0,
+        "actor": 4
+      },
+      "Commander": {
+        "scripted": 3,
+        "actor": 4
+      }
+    },
+    "rosterDeltaPP": {
+      "snow": -50.0,
+      "Garchomp-Z": 25.0,
+      "rain": 0,
+      "general-fast": 0,
+      "Trick Room": 100,
+      "Commander": 25.0
+    },
+    "descriptiveRosterBootstrap95PP": [
+      -16.666666666666664,
+      54.166666666666664
+    ],
+    "actorDecisions": 139,
+    "computed": 125,
+    "fallback": 14,
+    "fallbackReasons": {
+      "verified active Fire Boost requires separately qualified actor hydration": 14
+    },
+    "slotRemap": 1,
+    "changedFromScript": 102,
+    "deadlineOverruns": 0,
+    "actorTotalMs": {
+      "median": 26.861713000000236,
+      "p95": 67.19296000000031,
+      "max": 136.23453700000027
+    }
+  },
+  "crossPin": {
+    "sameScores": 48,
+    "sameNativeCommands": 48,
+    "sameTranscriptHashes": 40,
+    "differentTranscriptCases": [
+      {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 47011,
+        "swap": false,
+        "arm": "scripted"
+      },
+      {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 47011,
+        "swap": false,
+        "arm": "actor"
+      },
+      {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 47011,
+        "swap": true,
+        "arm": "scripted"
+      },
+      {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 47011,
+        "swap": true,
+        "arm": "actor"
+      },
+      {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 53867,
+        "swap": false,
+        "arm": "scripted"
+      },
+      {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 53867,
+        "swap": false,
+        "arm": "actor"
+      },
+      {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 53867,
+        "swap": true,
+        "arm": "scripted"
+      },
+      {
+        "j": 5,
+        "tag": "Commander",
+        "index": 0,
+        "commander": true,
+        "seed": 53867,
+        "swap": true,
+        "arm": "actor"
+      }
+    ]
+  }
+}

@@ -1,0 +1,721 @@
+{
+  "scope": "same-seed narrow raw Commander alias witness; actor always retains exact legal raw command, no global normalization",
+  "rows": [
+    {
+      "native": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+      "seat": 0,
+      "explicit": {
+        "native": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+        "seat": 0,
+        "target": 1,
+        "cmd": [
+          "move 1 1, move 2 1",
+          "move 1 1, pass"
+        ],
+        "hostLoss": 129,
+        "fishLoss": 0,
+        "board": [
+          [
+            {
+              "species": "salamence",
+              "hp": 113,
+              "maxhp": 172,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": -2,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "primarina",
+              "hp": 157,
+              "maxhp": 157,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "species": "dondozo",
+              "hp": 128,
+              "maxhp": 257,
+              "boosts": {
+                "atk": 1,
+                "def": 2,
+                "spa": 2,
+                "spd": 2,
+                "spe": 2,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "tatsugiri",
+              "hp": 145,
+              "maxhp": 145,
+              "boosts": {
+                "atk": -1,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": true,
+              "fainted": false
+            }
+          ]
+        ],
+        "moves": [
+          "|move|p1a: Salamence|Draco Meteor|p2a: Dondozo",
+          "|move|p1b: Primarina|Moonblast|p2a: Dondozo"
+        ],
+        "publicDigest": "bbd1f1b67a5857744fbedf205bcd46b979738a03df579cf39f2367394739569e"
+      },
+      "rawAlias": {
+        "native": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+        "seat": 0,
+        "target": 2,
+        "cmd": [
+          "move 1 2, move 2 2",
+          "move 1 1, pass"
+        ],
+        "hostLoss": 121,
+        "fishLoss": 0,
+        "board": [
+          [
+            {
+              "species": "salamence",
+              "hp": 116,
+              "maxhp": 172,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": -2,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "primarina",
+              "hp": 157,
+              "maxhp": 157,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "species": "dondozo",
+              "hp": 136,
+              "maxhp": 257,
+              "boosts": {
+                "atk": 1,
+                "def": 2,
+                "spa": 2,
+                "spd": 2,
+                "spe": 2,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "tatsugiri",
+              "hp": 145,
+              "maxhp": 145,
+              "boosts": {
+                "atk": -1,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": true,
+              "fainted": false
+            }
+          ]
+        ],
+        "moves": [
+          "|move|p1a: Salamence|Draco Meteor|p2a: Dondozo",
+          "|move|p1b: Primarina|Moonblast|p2a: Dondozo"
+        ],
+        "publicDigest": "395fe84a87e77a2a9b4e04be59c1459bb00c9f81af425df096cbeb91d7cb0a3a"
+      },
+      "sameHostDamage": false,
+      "samePublicLog": false,
+      "sameBoard": false
+    },
+    {
+      "native": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+      "seat": 1,
+      "explicit": {
+        "native": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+        "seat": 1,
+        "target": 1,
+        "cmd": [
+          "move 1 1, pass",
+          "move 1 1, move 2 1"
+        ],
+        "hostLoss": 129,
+        "fishLoss": 0,
+        "board": [
+          [
+            {
+              "species": "dondozo",
+              "hp": 128,
+              "maxhp": 257,
+              "boosts": {
+                "atk": 1,
+                "def": 2,
+                "spa": 2,
+                "spd": 2,
+                "spe": 2,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "tatsugiri",
+              "hp": 145,
+              "maxhp": 145,
+              "boosts": {
+                "atk": -1,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": true,
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "species": "salamence",
+              "hp": 113,
+              "maxhp": 172,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": -2,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "primarina",
+              "hp": 157,
+              "maxhp": 157,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            }
+          ]
+        ],
+        "moves": [
+          "|move|p2a: Salamence|Draco Meteor|p1a: Dondozo",
+          "|move|p2b: Primarina|Moonblast|p1a: Dondozo"
+        ],
+        "publicDigest": "1fa4341f6ed0c9fc793334ce8d4a7c39b90f1569037c7ebca12ae17c07b4be4d"
+      },
+      "rawAlias": {
+        "native": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+        "seat": 1,
+        "target": 2,
+        "cmd": [
+          "move 1 1, pass",
+          "move 1 2, move 2 2"
+        ],
+        "hostLoss": 121,
+        "fishLoss": 0,
+        "board": [
+          [
+            {
+              "species": "dondozo",
+              "hp": 136,
+              "maxhp": 257,
+              "boosts": {
+                "atk": 1,
+                "def": 2,
+                "spa": 2,
+                "spd": 2,
+                "spe": 2,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "tatsugiri",
+              "hp": 145,
+              "maxhp": 145,
+              "boosts": {
+                "atk": -1,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": true,
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "species": "salamence",
+              "hp": 116,
+              "maxhp": 172,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": -2,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "primarina",
+              "hp": 157,
+              "maxhp": 157,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            }
+          ]
+        ],
+        "moves": [
+          "|move|p2a: Salamence|Draco Meteor|p1a: Dondozo",
+          "|move|p2b: Primarina|Moonblast|p1a: Dondozo"
+        ],
+        "publicDigest": "2aa40b2ea4c9ddf45738342151fb1f3a95c022bbd0cdebca1fa77f605ffdfd38"
+      },
+      "sameHostDamage": false,
+      "samePublicLog": false,
+      "sameBoard": false
+    },
+    {
+      "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+      "seat": 0,
+      "explicit": {
+        "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+        "seat": 0,
+        "target": 1,
+        "cmd": [
+          "move 1 1, move 2 1",
+          "move 1 1, pass"
+        ],
+        "hostLoss": 129,
+        "fishLoss": 0,
+        "board": [
+          [
+            {
+              "species": "salamence",
+              "hp": 113,
+              "maxhp": 172,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": -2,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "primarina",
+              "hp": 157,
+              "maxhp": 157,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "species": "dondozo",
+              "hp": 128,
+              "maxhp": 257,
+              "boosts": {
+                "atk": 1,
+                "def": 2,
+                "spa": 2,
+                "spd": 2,
+                "spe": 2,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "tatsugiri",
+              "hp": 145,
+              "maxhp": 145,
+              "boosts": {
+                "atk": -1,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": true,
+              "fainted": false
+            }
+          ]
+        ],
+        "moves": [
+          "|move|p1a: Salamence|Draco Meteor|p2a: Dondozo",
+          "|move|p1b: Primarina|Moonblast|p2a: Dondozo"
+        ],
+        "publicDigest": "bbd1f1b67a5857744fbedf205bcd46b979738a03df579cf39f2367394739569e"
+      },
+      "rawAlias": {
+        "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+        "seat": 0,
+        "target": 2,
+        "cmd": [
+          "move 1 2, move 2 2",
+          "move 1 1, pass"
+        ],
+        "hostLoss": 121,
+        "fishLoss": 0,
+        "board": [
+          [
+            {
+              "species": "salamence",
+              "hp": 116,
+              "maxhp": 172,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": -2,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "primarina",
+              "hp": 157,
+              "maxhp": 157,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "species": "dondozo",
+              "hp": 136,
+              "maxhp": 257,
+              "boosts": {
+                "atk": 1,
+                "def": 2,
+                "spa": 2,
+                "spd": 2,
+                "spe": 2,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "tatsugiri",
+              "hp": 145,
+              "maxhp": 145,
+              "boosts": {
+                "atk": -1,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": true,
+              "fainted": false
+            }
+          ]
+        ],
+        "moves": [
+          "|move|p1a: Salamence|Draco Meteor|p2a: Dondozo",
+          "|move|p1b: Primarina|Moonblast|p2a: Dondozo"
+        ],
+        "publicDigest": "395fe84a87e77a2a9b4e04be59c1459bb00c9f81af425df096cbeb91d7cb0a3a"
+      },
+      "sameHostDamage": false,
+      "samePublicLog": false,
+      "sameBoard": false
+    },
+    {
+      "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+      "seat": 1,
+      "explicit": {
+        "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+        "seat": 1,
+        "target": 1,
+        "cmd": [
+          "move 1 1, pass",
+          "move 1 1, move 2 1"
+        ],
+        "hostLoss": 129,
+        "fishLoss": 0,
+        "board": [
+          [
+            {
+              "species": "dondozo",
+              "hp": 128,
+              "maxhp": 257,
+              "boosts": {
+                "atk": 1,
+                "def": 2,
+                "spa": 2,
+                "spd": 2,
+                "spe": 2,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "tatsugiri",
+              "hp": 145,
+              "maxhp": 145,
+              "boosts": {
+                "atk": -1,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": true,
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "species": "salamence",
+              "hp": 113,
+              "maxhp": 172,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": -2,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "primarina",
+              "hp": 157,
+              "maxhp": 157,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            }
+          ]
+        ],
+        "moves": [
+          "|move|p2a: Salamence|Draco Meteor|p1a: Dondozo",
+          "|move|p2b: Primarina|Moonblast|p1a: Dondozo"
+        ],
+        "publicDigest": "1fa4341f6ed0c9fc793334ce8d4a7c39b90f1569037c7ebca12ae17c07b4be4d"
+      },
+      "rawAlias": {
+        "native": "7aa073fb2e466ad984fa24619312f87e42543a46",
+        "seat": 1,
+        "target": 2,
+        "cmd": [
+          "move 1 1, pass",
+          "move 1 2, move 2 2"
+        ],
+        "hostLoss": 121,
+        "fishLoss": 0,
+        "board": [
+          [
+            {
+              "species": "dondozo",
+              "hp": 136,
+              "maxhp": 257,
+              "boosts": {
+                "atk": 1,
+                "def": 2,
+                "spa": 2,
+                "spd": 2,
+                "spe": 2,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "tatsugiri",
+              "hp": 145,
+              "maxhp": 145,
+              "boosts": {
+                "atk": -1,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": true,
+              "fainted": false
+            }
+          ],
+          [
+            {
+              "species": "salamence",
+              "hp": 116,
+              "maxhp": 172,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": -2,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            },
+            {
+              "species": "primarina",
+              "hp": 157,
+              "maxhp": 157,
+              "boosts": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "swallowed": false,
+              "fainted": false
+            }
+          ]
+        ],
+        "moves": [
+          "|move|p2a: Salamence|Draco Meteor|p1a: Dondozo",
+          "|move|p2b: Primarina|Moonblast|p1a: Dondozo"
+        ],
+        "publicDigest": "2aa40b2ea4c9ddf45738342151fb1f3a95c022bbd0cdebca1fa77f605ffdfd38"
+      },
+      "sameHostDamage": false,
+      "samePublicLog": false,
+      "sameBoard": false
+    }
+  ]
+}

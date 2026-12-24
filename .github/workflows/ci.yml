@@ -53,6 +53,23 @@ jobs:
       - name: Exercise complete offline HTML practice and public replay
         timeout-minutes: 5
         run: node research/meta_ui/completed-example.cjs
+      - name: Build separate corrected M-D offline simulator (7aa)
+        run: python research/meta_ui_next/setup_native.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Verify corrected native mechanics, proof hydration and bounded next actor
+        timeout-minutes: 6
+        run: node --test --test-concurrency=1 research/native_migration/migration.test.cjs research/md_rule_audit/flashfire_adapter.test.cjs research/md_rule_audit/audit-results.test.cjs research/reserve_support/support.test.cjs research/meta_marginal/extension.test.cjs research/meta_ui_next/controls.test.cjs research/meta_ui_next/fireboost.test.cjs research/meta_actor_next/worker-controller.test.cjs
+        env:
+          KIRLIA_NATIVE_7AA: out/engine/md-next/upstream
+      - name: Verify frozen data freshness guard without network
+        run: python -m unittest discover -s research/meta_freshness -p test_guard.py
+      - name: Exercise next owned offline fixture and student games
+        timeout-minutes: 6
+        run: node research/meta_ui_next/campaign.cjs
+      - name: Verify separate basic and experimental actor launchers
+        timeout-minutes: 6
+        run: python research/meta_ui_next/launcher_smoke.py
       - name: Install browser test driver
         if: matrix.python == '3.12'
         run: python -m pip install playwright
@@ -60,6 +77,10 @@ jobs:
         if: matrix.python == '3.12'
         timeout-minutes: 5
         run: python research/meta_ui/browser_check.py
+      - name: Verify corrected next Garchomp and Commander local HTML in Chromium
+        if: matrix.python == '3.12'
+        timeout-minutes: 6
+        run: python research/meta_ui_next/browser_check.py
       - name: Exercise no-input practice launchers and verify saved replay
         timeout-minutes: 5
         run: python tools/recovery_launcher_smoke.py

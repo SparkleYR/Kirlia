@@ -1,0 +1,1903 @@
+{
+  "old": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "candidate": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "rows": [
+    {
+      "a": {
+        "which": "Hyper Voice",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Primarina|Hyper Voice|p2a: Dondozo|[spread] p2a"
+      },
+      "b": {
+        "which": "Hyper Voice",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 29,
+        "spread": false,
+        "loss": 29,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 29,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Primarina|Hyper Voice|p2a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Hyper Voice",
+        "seat": 0,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 29,
+        "spread": false,
+        "loss": 29,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 29,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Primarina|Hyper Voice|p2a: Dondozo"
+      },
+      "b": {
+        "which": "Hyper Voice",
+        "seat": 0,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 29,
+        "spread": false,
+        "loss": 29,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 29,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Primarina|Hyper Voice|p2a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Hyper Voice",
+        "seat": 0,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 23,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Primarina|Hyper Voice|p2b: Milotic|[spread] p2a,p2b"
+      },
+      "b": {
+        "which": "Hyper Voice",
+        "seat": 0,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 23,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Primarina|Hyper Voice|p2b: Milotic|[spread] p2a,p2b"
+      }
+    },
+    {
+      "a": {
+        "which": "Hyper Voice",
+        "seat": 0,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Primarina|Hyper Voice|p2b: Milotic|[spread] p2a"
+      },
+      "b": {
+        "which": "Hyper Voice",
+        "seat": 0,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Primarina|Hyper Voice|p2b: Milotic|[spread] p2a"
+      }
+    },
+    {
+      "a": {
+        "which": "Hyper Voice",
+        "seat": 1,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Primarina|Hyper Voice|p1a: Dondozo|[spread] p1a"
+      },
+      "b": {
+        "which": "Hyper Voice",
+        "seat": 1,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 29,
+        "spread": false,
+        "loss": 29,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 29,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Primarina|Hyper Voice|p1a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Hyper Voice",
+        "seat": 1,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 29,
+        "spread": false,
+        "loss": 29,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 29,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Primarina|Hyper Voice|p1a: Dondozo"
+      },
+      "b": {
+        "which": "Hyper Voice",
+        "seat": 1,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 29,
+        "spread": false,
+        "loss": 29,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 29,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Primarina|Hyper Voice|p1a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Hyper Voice",
+        "seat": 1,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 23,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Primarina|Hyper Voice|p1b: Milotic|[spread] p1a,p1b"
+      },
+      "b": {
+        "which": "Hyper Voice",
+        "seat": 1,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 23,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Primarina|Hyper Voice|p1b: Milotic|[spread] p1a,p1b"
+      }
+    },
+    {
+      "a": {
+        "which": "Hyper Voice",
+        "seat": 1,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Primarina|Hyper Voice|p1b: Milotic|[spread] p1a"
+      },
+      "b": {
+        "which": "Hyper Voice",
+        "seat": 1,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Primarina|Hyper Voice|p1b: Milotic|[spread] p1a"
+      }
+    },
+    {
+      "a": {
+        "which": "Rock Slide",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 15,
+        "spread": true,
+        "loss": 15,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 15,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Rock Slide|p2a: Dondozo|[spread] p2a"
+      },
+      "b": {
+        "which": "Rock Slide",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 20,
+        "spread": false,
+        "loss": 20,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 20,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Rock Slide|p2a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Rock Slide",
+        "seat": 0,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 20,
+        "spread": false,
+        "loss": 20,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 20,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Rock Slide|p2a: Dondozo"
+      },
+      "b": {
+        "which": "Rock Slide",
+        "seat": 0,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 20,
+        "spread": false,
+        "loss": 20,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 20,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Rock Slide|p2a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Rock Slide",
+        "seat": 0,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 15,
+        "spread": true,
+        "loss": 15,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 15,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 46,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Rock Slide|p2b: Milotic|[spread] p2a,p2b"
+      },
+      "b": {
+        "which": "Rock Slide",
+        "seat": 0,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 15,
+        "spread": true,
+        "loss": 15,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 15,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 46,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Rock Slide|p2b: Milotic|[spread] p2a,p2b"
+      }
+    },
+    {
+      "a": {
+        "which": "Rock Slide",
+        "seat": 0,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 15,
+        "spread": true,
+        "loss": 15,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 15,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Rock Slide|p2b: Milotic|[spread] p2a"
+      },
+      "b": {
+        "which": "Rock Slide",
+        "seat": 0,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 15,
+        "spread": true,
+        "loss": 15,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 15,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Rock Slide|p2b: Milotic|[spread] p2a"
+      }
+    },
+    {
+      "a": {
+        "which": "Rock Slide",
+        "seat": 1,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 15,
+        "spread": true,
+        "loss": 15,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 15,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Garchomp|Rock Slide|p1a: Dondozo|[spread] p1a"
+      },
+      "b": {
+        "which": "Rock Slide",
+        "seat": 1,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 20,
+        "spread": false,
+        "loss": 20,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 20,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Garchomp|Rock Slide|p1a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Rock Slide",
+        "seat": 1,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 20,
+        "spread": false,
+        "loss": 20,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 20,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Garchomp|Rock Slide|p1a: Dondozo"
+      },
+      "b": {
+        "which": "Rock Slide",
+        "seat": 1,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 20,
+        "spread": false,
+        "loss": 20,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 20,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Garchomp|Rock Slide|p1a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Rock Slide",
+        "seat": 1,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 15,
+        "spread": true,
+        "loss": 15,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 15,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 46,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Garchomp|Rock Slide|p1b: Milotic|[spread] p1a,p1b"
+      },
+      "b": {
+        "which": "Rock Slide",
+        "seat": 1,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 15,
+        "spread": true,
+        "loss": 15,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 15,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 46,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Garchomp|Rock Slide|p1b: Milotic|[spread] p1a,p1b"
+      }
+    },
+    {
+      "a": {
+        "which": "Rock Slide",
+        "seat": 1,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 15,
+        "spread": true,
+        "loss": 15,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 15,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Garchomp|Rock Slide|p1b: Milotic|[spread] p1a"
+      },
+      "b": {
+        "which": "Rock Slide",
+        "seat": 1,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 15,
+        "spread": true,
+        "loss": 15,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 15,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Garchomp|Rock Slide|p1b: Milotic|[spread] p1a"
+      }
+    },
+    {
+      "a": {
+        "which": "Heat Wave",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Heatran|Heat Wave|p2a: Dondozo|[spread] p2a"
+      },
+      "b": {
+        "which": "Heat Wave",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 28,
+        "spread": false,
+        "loss": 28,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 28,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Heatran|Heat Wave|p2a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Heat Wave",
+        "seat": 0,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 28,
+        "spread": false,
+        "loss": 28,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 28,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Heatran|Heat Wave|p2a: Dondozo"
+      },
+      "b": {
+        "which": "Heat Wave",
+        "seat": 0,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 28,
+        "spread": false,
+        "loss": 28,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 28,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Heatran|Heat Wave|p2a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Heat Wave",
+        "seat": 0,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 23,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Heatran|Heat Wave|p2b: Milotic|[spread] p2a,p2b"
+      },
+      "b": {
+        "which": "Heat Wave",
+        "seat": 0,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 23,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Heatran|Heat Wave|p2b: Milotic|[spread] p2a,p2b"
+      }
+    },
+    {
+      "a": {
+        "which": "Heat Wave",
+        "seat": 0,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Heatran|Heat Wave|p2b: Milotic|[spread] p2a"
+      },
+      "b": {
+        "which": "Heat Wave",
+        "seat": 0,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Heatran|Heat Wave|p2b: Milotic|[spread] p2a"
+      }
+    },
+    {
+      "a": {
+        "which": "Heat Wave",
+        "seat": 1,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Heatran|Heat Wave|p1a: Dondozo|[spread] p1a"
+      },
+      "b": {
+        "which": "Heat Wave",
+        "seat": 1,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 28,
+        "spread": false,
+        "loss": 28,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 28,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Heatran|Heat Wave|p1a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Heat Wave",
+        "seat": 1,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 28,
+        "spread": false,
+        "loss": 28,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 28,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Heatran|Heat Wave|p1a: Dondozo"
+      },
+      "b": {
+        "which": "Heat Wave",
+        "seat": 1,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 28,
+        "spread": false,
+        "loss": 28,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 28,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Heatran|Heat Wave|p1a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Heat Wave",
+        "seat": 1,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 23,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Heatran|Heat Wave|p1b: Milotic|[spread] p1a,p1b"
+      },
+      "b": {
+        "which": "Heat Wave",
+        "seat": 1,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 23,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Heatran|Heat Wave|p1b: Milotic|[spread] p1a,p1b"
+      }
+    },
+    {
+      "a": {
+        "which": "Heat Wave",
+        "seat": 1,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Heatran|Heat Wave|p1b: Milotic|[spread] p1a"
+      },
+      "b": {
+        "which": "Heat Wave",
+        "seat": 1,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 21,
+        "spread": true,
+        "loss": 21,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 21,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Heatran|Heat Wave|p1b: Milotic|[spread] p1a"
+      }
+    },
+    {
+      "a": {
+        "which": "Dragon Energy",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 84,
+        "spread": true,
+        "loss": 84,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 84,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Regidrago|Dragon Energy|p2a: Dondozo|[spread] p2a"
+      },
+      "b": {
+        "which": "Dragon Energy",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 112,
+        "spread": false,
+        "loss": 112,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 112,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Regidrago|Dragon Energy|p2a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Dragon Energy",
+        "seat": 0,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 112,
+        "spread": false,
+        "loss": 112,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 112,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Regidrago|Dragon Energy|p2a: Dondozo"
+      },
+      "b": {
+        "which": "Dragon Energy",
+        "seat": 0,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 112,
+        "spread": false,
+        "loss": 112,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 112,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Regidrago|Dragon Energy|p2a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Dragon Energy",
+        "seat": 0,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 84,
+        "spread": true,
+        "loss": 84,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 84,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 88,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Regidrago|Dragon Energy|p2b: Milotic|[spread] p2a,p2b"
+      },
+      "b": {
+        "which": "Dragon Energy",
+        "seat": 0,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 84,
+        "spread": true,
+        "loss": 84,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 84,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 88,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Regidrago|Dragon Energy|p2b: Milotic|[spread] p2a,p2b"
+      }
+    },
+    {
+      "a": {
+        "which": "Dragon Energy",
+        "seat": 0,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 84,
+        "spread": true,
+        "loss": 84,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 84,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Regidrago|Dragon Energy|p2b: Milotic|[spread] p2a"
+      },
+      "b": {
+        "which": "Dragon Energy",
+        "seat": 0,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 84,
+        "spread": true,
+        "loss": 84,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 84,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Regidrago|Dragon Energy|p2b: Milotic|[spread] p2a"
+      }
+    },
+    {
+      "a": {
+        "which": "Dragon Energy",
+        "seat": 1,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 84,
+        "spread": true,
+        "loss": 84,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 84,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Regidrago|Dragon Energy|p1a: Dondozo|[spread] p1a"
+      },
+      "b": {
+        "which": "Dragon Energy",
+        "seat": 1,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 112,
+        "spread": false,
+        "loss": 112,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 112,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Regidrago|Dragon Energy|p1a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Dragon Energy",
+        "seat": 1,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 112,
+        "spread": false,
+        "loss": 112,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 112,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Regidrago|Dragon Energy|p1a: Dondozo"
+      },
+      "b": {
+        "which": "Dragon Energy",
+        "seat": 1,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 112,
+        "spread": false,
+        "loss": 112,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 112,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Regidrago|Dragon Energy|p1a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Dragon Energy",
+        "seat": 1,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 84,
+        "spread": true,
+        "loss": 84,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 84,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 88,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Regidrago|Dragon Energy|p1b: Milotic|[spread] p1a,p1b"
+      },
+      "b": {
+        "which": "Dragon Energy",
+        "seat": 1,
+        "kind": "two",
+        "ownAlly": true,
+        "target": null,
+        "host": 84,
+        "spread": true,
+        "loss": 84,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 84,
+            "spreadHit": true
+          },
+          {
+            "target": "milotic",
+            "damage": 88,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Regidrago|Dragon Energy|p1b: Milotic|[spread] p1a,p1b"
+      }
+    },
+    {
+      "a": {
+        "which": "Dragon Energy",
+        "seat": 1,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 84,
+        "spread": true,
+        "loss": 84,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 84,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Regidrago|Dragon Energy|p1b: Milotic|[spread] p1a"
+      },
+      "b": {
+        "which": "Dragon Energy",
+        "seat": 1,
+        "kind": "twoProtect",
+        "ownAlly": true,
+        "target": null,
+        "host": 84,
+        "spread": true,
+        "loss": 84,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 84,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p2a: Regidrago|Dragon Energy|p1b: Milotic|[spread] p1a"
+      }
+    },
+    {
+      "a": {
+        "which": "Earthquake",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 28,
+        "spread": true,
+        "loss": 28,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 28,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Earthquake|p2a: Dondozo|[spread] p2a"
+      },
+      "b": {
+        "which": "Earthquake",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": null,
+        "host": 28,
+        "spread": true,
+        "loss": 28,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 28,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Earthquake|p2a: Dondozo|[spread] p2a"
+      }
+    },
+    {
+      "a": {
+        "which": "Earthquake",
+        "seat": 0,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 28,
+        "spread": true,
+        "loss": 28,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 28,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Earthquake|p2a: Dondozo|[spread] p2a"
+      },
+      "b": {
+        "which": "Earthquake",
+        "seat": 0,
+        "kind": "solo",
+        "ownAlly": true,
+        "target": null,
+        "host": 28,
+        "spread": true,
+        "loss": 28,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 28,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Earthquake|p2a: Dondozo|[spread] p2a"
+      }
+    },
+    {
+      "a": {
+        "which": "Earthquake",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": false,
+        "target": null,
+        "host": 28,
+        "spread": true,
+        "loss": 60,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 28,
+            "spreadHit": true
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Earthquake|p2a: Dondozo|[spread] p2a"
+      },
+      "b": {
+        "which": "Earthquake",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": false,
+        "target": null,
+        "host": 39,
+        "spread": false,
+        "loss": 71,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 39,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Earthquake|p2a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Earthquake",
+        "seat": 0,
+        "kind": "solo",
+        "ownAlly": false,
+        "target": null,
+        "host": 39,
+        "spread": false,
+        "loss": 71,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 39,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Earthquake|p2a: Dondozo"
+      },
+      "b": {
+        "which": "Earthquake",
+        "seat": 0,
+        "kind": "solo",
+        "ownAlly": false,
+        "target": null,
+        "host": 39,
+        "spread": false,
+        "loss": 71,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 39,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Garchomp|Earthquake|p2a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Moonblast",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": 1,
+        "host": 61,
+        "spread": false,
+        "loss": 61,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 61,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Primarina|Moonblast|p2a: Dondozo"
+      },
+      "b": {
+        "which": "Moonblast",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": 1,
+        "host": 61,
+        "spread": false,
+        "loss": 61,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 61,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Primarina|Moonblast|p2a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Moonblast",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": 2,
+        "host": 61,
+        "spread": false,
+        "loss": 61,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 61,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Primarina|Moonblast|p2a: Dondozo"
+      },
+      "b": {
+        "which": "Moonblast",
+        "seat": 0,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": 2,
+        "host": 61,
+        "spread": false,
+        "loss": 61,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 61,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p1a: Primarina|Moonblast|p2a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Moonblast",
+        "seat": 1,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": 1,
+        "host": 61,
+        "spread": false,
+        "loss": 61,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 61,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Primarina|Moonblast|p1a: Dondozo"
+      },
+      "b": {
+        "which": "Moonblast",
+        "seat": 1,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": 1,
+        "host": 61,
+        "spread": false,
+        "loss": 61,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 61,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Primarina|Moonblast|p1a: Dondozo"
+      }
+    },
+    {
+      "a": {
+        "which": "Moonblast",
+        "seat": 1,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": 2,
+        "host": 61,
+        "spread": false,
+        "loss": 61,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 61,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Primarina|Moonblast|p1a: Dondozo"
+      },
+      "b": {
+        "which": "Moonblast",
+        "seat": 1,
+        "kind": "linked",
+        "ownAlly": true,
+        "target": 2,
+        "host": 61,
+        "spread": false,
+        "loss": 61,
+        "partnerLoss": 0,
+        "hits": [
+          {
+            "target": "dondozo",
+            "damage": 61,
+            "spreadHit": false
+          }
+        ],
+        "move": "|move|p2a: Primarina|Moonblast|p1a: Dondozo"
+      }
+    }
+  ],
+  "orderUp": {
+    "old": [
+      {
+        "afterFaint": {
+          "isActive": true,
+          "fainted": false,
+          "hostBoost": {
+            "atk": 2,
+            "def": 2,
+            "spa": 2,
+            "spd": 2,
+            "spe": 2,
+            "accuracy": 0,
+            "evasion": 0
+          },
+          "commanded": true
+        },
+        "boost0": {
+          "atk": 2,
+          "def": 2,
+          "spa": 2,
+          "spd": 2,
+          "spe": 2,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "first": {
+          "atk": 2,
+          "def": 2,
+          "spa": 2,
+          "spd": 2,
+          "spe": 2,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "final": {
+          "atk": 3,
+          "def": 2,
+          "spa": 2,
+          "spd": 2,
+          "spe": 2,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "log": [
+          "|-boost|p1a: Dondozo|atk|2",
+          "|-boost|p1a: Dondozo|spa|2",
+          "|-boost|p1a: Dondozo|spe|2",
+          "|-boost|p1a: Dondozo|def|2",
+          "|-boost|p1a: Dondozo|spd|2",
+          "|move|p1a: Dondozo|Order Up|p2a: Vaporeon",
+          "|move|p1a: Dondozo|Order Up|p2b: Milotic",
+          "|-boost|p1a: Dondozo|atk|1"
+        ]
+      },
+      {
+        "afterFaint": {
+          "isActive": false,
+          "fainted": true,
+          "hostBoost": {
+            "atk": 2,
+            "def": 2,
+            "spa": 2,
+            "spd": 2,
+            "spe": 2,
+            "accuracy": 0,
+            "evasion": 0
+          },
+          "commanded": true
+        },
+        "boost0": {
+          "atk": 2,
+          "def": 2,
+          "spa": 2,
+          "spd": 2,
+          "spe": 2,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "first": {
+          "atk": 2,
+          "def": 2,
+          "spa": 2,
+          "spd": 2,
+          "spe": 2,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "final": {
+          "atk": 3,
+          "def": 2,
+          "spa": 2,
+          "spd": 2,
+          "spe": 2,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "log": [
+          "|-boost|p1a: Dondozo|atk|2",
+          "|-boost|p1a: Dondozo|spa|2",
+          "|-boost|p1a: Dondozo|spe|2",
+          "|-boost|p1a: Dondozo|def|2",
+          "|-boost|p1a: Dondozo|spd|2",
+          "|move|p1a: Dondozo|Order Up|p2a: Vaporeon",
+          "|move|p1a: Dondozo|Order Up|p2b: Milotic",
+          "|-boost|p1a: Dondozo|atk|1"
+        ]
+      }
+    ],
+    "new": [
+      {
+        "afterFaint": {
+          "isActive": true,
+          "fainted": false,
+          "hostBoost": {
+            "atk": 2,
+            "def": 2,
+            "spa": 2,
+            "spd": 2,
+            "spe": 2,
+            "accuracy": 0,
+            "evasion": 0
+          },
+          "commanded": true
+        },
+        "boost0": {
+          "atk": 2,
+          "def": 2,
+          "spa": 2,
+          "spd": 2,
+          "spe": 2,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "first": {
+          "atk": 2,
+          "def": 2,
+          "spa": 2,
+          "spd": 2,
+          "spe": 2,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "final": {
+          "atk": 3,
+          "def": 2,
+          "spa": 2,
+          "spd": 2,
+          "spe": 2,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "log": [
+          "|-boost|p1a: Dondozo|atk|2",
+          "|-boost|p1a: Dondozo|spa|2",
+          "|-boost|p1a: Dondozo|spe|2",
+          "|-boost|p1a: Dondozo|def|2",
+          "|-boost|p1a: Dondozo|spd|2",
+          "|move|p1a: Dondozo|Order Up|p2a: Vaporeon",
+          "|move|p1a: Dondozo|Order Up|p2b: Milotic",
+          "|-boost|p1a: Dondozo|atk|1"
+        ]
+      },
+      {
+        "afterFaint": {
+          "isActive": false,
+          "fainted": true,
+          "hostBoost": {
+            "atk": 2,
+            "def": 2,
+            "spa": 2,
+            "spd": 2,
+            "spe": 2,
+            "accuracy": 0,
+            "evasion": 0
+          },
+          "commanded": true
+        },
+        "boost0": {
+          "atk": 2,
+          "def": 2,
+          "spa": 2,
+          "spd": 2,
+          "spe": 2,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "first": {
+          "atk": 2,
+          "def": 2,
+          "spa": 2,
+          "spd": 2,
+          "spe": 2,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "final": {
+          "atk": 2,
+          "def": 2,
+          "spa": 2,
+          "spd": 2,
+          "spe": 2,
+          "accuracy": 0,
+          "evasion": 0
+        },
+        "log": [
+          "|-boost|p1a: Dondozo|atk|2",
+          "|-boost|p1a: Dondozo|spa|2",
+          "|-boost|p1a: Dondozo|spe|2",
+          "|-boost|p1a: Dondozo|def|2",
+          "|-boost|p1a: Dondozo|spd|2",
+          "|move|p1a: Dondozo|Order Up|p2a: Vaporeon",
+          "|move|p1a: Dondozo|Order Up|p2b: Milotic"
+        ]
+      }
+    ]
+  }
+}

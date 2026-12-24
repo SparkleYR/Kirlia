@@ -1,0 +1,98 @@
+'use strict';
+// Owned, offline native match only. No path, URL, log, JSON or stream is accepted
+// as match state. User input in play mode consists only of native menu choices.
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const {pathToFileURL}=require('node:url'),{spawn}=require('node:child_process'),{createInterface}=require('node:readline');
+const A=require('../../tools/offline_arena.cjs'),{arenaLegal}=require('../../tools/recovery_menu.cjs');
+const {render}=require('./page.cjs'),scripted=require('./scripted.cjs');
+const {runtime,publicLines,PIN}=require('./runtime.cjs'),{boardState,compactReserve,visibleBoard,policyBoard,consoleBoard}=require('./annotations.cjs');
+const {summarize}=require('./marginal_panel.cjs'),{analyzeMarginal}=require('../meta_marginal/extension.cjs');
+const ROOT=path.resolve(__dirname,'../..');
+const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms)),digest=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
+function options(args){const o={play:false,open:false,seed:null,paceMs:2400,example:false,commander:false},seen=new Set();for(let i=0;i<args.length;i++){
+ const k=args[i];if(seen.has(k))throw Error('Duplicate option: '+k);seen.add(k);
+ if(k==='--play')o.play=true;else if(k==='--open')o.open=true;else if(k==='--garchomp-example')o.example=true;else if(k==='--commander-example')o.commander=true;else if(k==='--help')o.help=true;
+ else if(k==='--seed'||k==='--pace-ms'){const x=args[++i];if(!/^\d{1,5}$/.test(x||'')||+x>(k==='--seed'?65535:30000))throw Error('Invalid '+k);o[k==='--seed'?'seed':'paceMs']=+x;}
+ else throw Error('Unsupported option: '+k+' (local simulated matches only).');
+ }if(o.example&&o.commander)throw Error('Choose one teaching exercise.');return o;}
+function battle(owner,teams,seed){return new owner.sim.Battle({formatid:A.FORMAT,seed:[591,seed,2111,(seed*1709)%65536],p1:{name:'Student',team:structuredClone(teams[0])},p2:{name:'Opponent',team:structuredClone(teams[1])},send(){}});}
+function moments(lines){const events=[];for(const l of lines){const [,k,a,v,t]=l.split('|');const name=x=>x?.split(': ').slice(1).join(': ')||x;
+ if(k==='move')events.push(name(a)+' used '+v+(t?' → '+name(t):''));
+ if(k==='faint')events.push(name(a)+' fainted.'); if(k==='detailschange')events.push(name(a)+' → '+v.split(',')[0]);
+ if(k==='switch'||k==='drag')events.push((a.startsWith('p1')?'Student: ':'Opponent: ')+v.split(',')[0]+' entered.');
+ }return events.slice(-3);}
+function publicInputs(b,registration){return {publicLines:publicLines(b),ownRegistration:structuredClone(registration),ownRequest:structuredClone(b.p1.activeRequest??{}),seat:0};}
+function phaseOf(b){return b.ended?'complete':b.p1.requestState||'wait';}
+function fixture(owner,seed,example,commander){
+ const own=A.team(owner,require('../../src/python/kirlia/resources/md-practice.json').paste);
+ if(commander){
+  // Exact public 12/06 M-D champion registration; unpublished SP imputed.
+  const prior=require('../meta_only/observed-sets.json'),r=require('../meta_only/registration-teams.json').teams.find(x=>x.event==='6b0cca30ada8eea1c94d5c1d'&&x.placing===1);
+  const team=r.sets.map(x=>{const m=prior.species[x.family].sets[x.index];return {species:m.species,item:m.item,ability:m.ability,moves:m.moves,nature:m.nature,level:50,evs:m.sp||{hp:32,[owner.sim.Dex.mod('champions').species.get(m.species).baseStats.atk>=owner.sim.Dex.mod('champions').species.get(m.species).baseStats.spa?'atk':'spa']:32,spd:2}};});
+  return {teams:[own,A.team(owner,team)],id:'commander-exercise'};
+ }
+ const panel=require('../shared_slate_holdout/panel.json'),r=example?panel.rosters.find(x=>x.id==='event-05'):panel.rosters[seed%panel.rosters.length];
+ return {teams:[own,A.team(owner,r.team)],id:r.id};
+}
+async function atomic(file,body){const tmp=file+'.'+crypto.randomBytes(4).toString('hex')+'.tmp';await fs.promises.writeFile(tmp,body,{flag:'wx',mode:0o600});
+ try{let i=0;for(;;){try{await fs.promises.rename(tmp,file);return;}catch(e){if(!['EPERM','EACCES','EBUSY'].includes(e.code)||++i>=8)throw e;await wait(25*i);}}}finally{await fs.promises.unlink(tmp).catch(()=>{});}}
+function openPage(file,print){const u=pathToFileURL(file).href,prog=process.platform==='win32'?'rundll32.exe':process.platform==='darwin'?'open':'xdg-open',
+ args=process.platform==='win32'?['url.dll,FileProtocolHandler',u]:[u],p=spawn(prog,args,{detached:true,stdio:'ignore',shell:false});p.on('error',()=>print('Open battle.html manually from: '+file));p.unref();}
+function verify(owner,teams,seed,tape,expect){const b=battle(owner,teams,seed);try{for(const row of tape){const ph=b.sides.map(s=>s.requestState||'');if(b.ended||JSON.stringify(ph)!==JSON.stringify(row.phase))throw Error('Independent replay phase mismatch');for(let i=0;i<2;i++)if(ph[i]&&!b.choose(b.sides[i].id,row.commands[i]))throw Error('Replay refused a command');}
+ if(!b.ended||digest(publicLines(b))!==expect)throw Error('Complete game public replay mismatch');}finally{b.destroy();}}
+function makeDir(){const base=path.join(ROOT,'out','meta-practice-next');fs.mkdirSync(base,{recursive:true});return fs.mkdtempSync(path.join(base,'battle-'));}
+async function run(o,{ask=async()=>null,print=console.log,dir=makeDir(),onPage=()=>{},analyze=null}={}){
+ const page=path.join(dir,'battle.html'),log=path.join(dir,'battle-public.json'),seed=o.seed??crypto.randomInt(65536);
+ let rev=0,saw=false,owner=null,eOwner=null,b=null,unavailable=0;
+ async function frame(s){const x={...s,revision:rev++,writtenAt:new Date().toISOString()};await atomic(page,render(x));await onPage(x,page);if(!saw){saw=true;print('Offline study page: '+page);if(o.open)openPage(page,print);}}
+ try{
+  await frame({phase:'initializing',message:'Preparing a new offline M-D match.'});owner=runtime();eOwner=runtime();
+  if(owner.runtime.revision!==PIN||eOwner.runtime.revision!==PIN)throw Error('Incorrect M-D simulator revision.');
+  if(!analyze)analyze=require('./engine-next.cjs').analyze;
+  const {teams,id}=fixture(owner,seed,o.example,o.commander);b=battle(owner,teams,seed);const transcript=[];
+  print('Next mechanics-first practice | Basic scripted sparring policy | '+(o.play?'You control the Student seat; enter choices here.':'Both seats are simulated; no input needed.')+(o.example?' | Selected Garchomp-lead exercise.':o.commander?' | Selected Commander-lead exercise.':''));
+  let pos=0,stopped=false;
+  while(!b.ended&&transcript.length<500){
+   const inputs=publicInputs(b,teams[0]),lines=inputs.publicLines,ph=b.sides.map(s=>s.requestState||''),pub=A.board(lines),phase=phaseOf(b);
+   const {swallowed,pub:declassified}=boardState(owner,lines,teams[0]),board=visibleBoard(declassified,swallowed,phase),events=moments(lines.slice(pos)),context=require('../meta_ui/panels.cjs').context(pub,phase,lines),reserve=phase==='teampreview'?null:compactReserve(owner.sim.Dex.mod('champions'),lines);
+   // Invalidate the previous assessment before synchronously computing for the new
+   // request. A delayed or failed computation cannot relabel an old forecast with a new turn.
+   if(phase!=='wait')await frame({phase,turn:b.turn,...board,context,reserve,lastEvents:events,pending:true,message:'Assessing this board. No forecast yet.'});
+   let analysis;if(phase==='wait'){analysis={confirmed:['The student has no decision in this phase.'],possible:[],ruledOut:[],unknown:[]};}
+   else {try{analysis=analyze({...inputs,owner:eOwner});if(!analysis||typeof analysis!=='object'||typeof analysis.then==='function')throw Error('No engine assessment');}catch(e){unavailable++;analysis={headline:'Analysis unavailable for this state.',unknown:['No claims are made for this phase. The local simulation can continue.']};print('Engine could not assess '+phase+': '+e.message);}}
+   let marginal=null;
+   if(phase==='move'){try{marginal=summarize(analyzeMarginal({...inputs,owner:eOwner}));}catch(e){print('Ranked marginal context unavailable for this phase: '+e.message);}}
+   await frame({phase,turn:b.turn,...board,context,reserve,marginal,analysis,lastEvents:events});pos=lines.length;
+   if(!o.play&&o.paceMs)await wait(o.paceMs);
+   const commands=[null,null];
+   for(let i=0;i<2;i++)if(ph[i]){
+    const clone=owner.clone(b);clone.prng=new owner.sim.PRNG([103,181,307,431]);
+    try{const legal=arenaLegal(owner,clone,i);let cmd;
+     if(i===0&&o.play)cmd=await A.human(clone,0,legal,consoleBoard(pub,swallowed),ask,print);
+     else if(ph[i]==='teampreview')cmd=o.example&&i===1?'team 6125':o.commander?'team '+(i?'5614':'4516'):scripted.preview(clone,i,pub);
+     else if(ph[i]==='switch'||ph[i]==='move')cmd=scripted.choose(clone,i,legal,policyBoard(pub,swallowed));
+     else throw Error('Unknown native phase '+ph[i]);
+     if(cmd===null&&i===0&&o.play){stopped=true;break;}
+     if(!legal.includes(cmd))throw Error('Decision outside native legal menu');commands[i]=cmd;
+    }finally{clone.destroy();}
+   }
+   if(stopped)break;
+   for(let i=0;i<2;i++)if(ph[i]&&!b.choose(b.sides[i].id,commands[i]))throw Error('Native simulator rejected decision');
+   transcript.push({phase:ph,commands});
+  }
+  const lines=publicLines(b),phase=b.ended?'complete':'quit';let exported=false;
+  if(b.ended){verify(owner,teams,seed,transcript,digest(lines));const report={schema:'kirlia-meta-next-public-1',source:'internally generated corrected offline M-D simulation',sparring_policy:'basic-scripted-v1',native_revision:PIN,complete:true,turns:b.turn,winner:b.winner||'draw',public_transcript_sha256:digest(lines),public_lines:lines};
+   await fs.promises.writeFile(log,JSON.stringify(report,null,2)+'\n',{flag:'wx',mode:0o600});exported=true;print('Verified whole match. Public log: '+log);}
+  const msg=b.ended?(b.winner?b.winner+' won.':'The match was drawn.')+' Completed offline simulation.':stopped?'Practice ended before the match finished. No completed log exported.':'Phase limit reached. No completed log exported.';
+  await frame({phase,turn:b.turn,message:msg,...visibleBoard(A.board(lines),{},phase),lastEvents:moments(lines.slice(pos)),exported});return {complete:b.ended,turns:b.turn,page,log:exported?log:null,id,seed,frames:rev,unavailable};
+ }catch(e){await frame({phase:'error',message:'Practice unavailable.',analysis:{unknown:[String(e.message).slice(0,500)]}}).catch(()=>{});throw e;}
+ finally{b?.destroy();}
+}
+async function main(){const o=options(process.argv.slice(2));if(o.help){console.log('node research/meta_ui_next/arena.cjs [--open] [--play] [--seed 0..65535] [--pace-ms 0..30000] [--garchomp-example|--commander-example]\nNo input source. Starts its own local M-D simulator, writes a passive battle.html and a spectator-only completed log.');return;}
+ let rl,iter;async function ask(s){if(!rl){rl=createInterface({input:process.stdin,crlfDelay:Infinity});iter=rl[Symbol.asyncIterator]();}process.stdout.write(s);const z=await iter.next();return z.done?null:z.value;}
+ let latest,stopping=false;
+ const stop=async()=>{if(stopping)return;stopping=true;try{if(latest)await atomic(latest.page,render({phase:'quit',turn:latest.turn,revision:latest.revision+1,message:'Practice process stopped. No current forecast.'}));}finally{process.exit(130);}};
+ process.once('SIGINT',stop);process.once('SIGTERM',stop);
+ try{await run(o,{ask,onPage:(f,page)=>{latest={page,turn:f.turn,revision:f.revision};}});}finally{process.removeListener('SIGINT',stop);process.removeListener('SIGTERM',stop);rl?.close();}}
+module.exports={options,moments,fixture,publicInputs,run,verify,atomic,phaseOf};
+if(require.main===module)main().catch(e=>{console.error('Kirlia offline: '+e.message);process.exitCode=1;});

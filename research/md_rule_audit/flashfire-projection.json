@@ -1,0 +1,20 @@
+{
+  "schema": "kirlia.md.flashfire-projection-audit.v1",
+  "nativePin": "362d3972f02ecc7a1cf69de7d4415e37754202df",
+  "nativeFireBoostLog": [
+    "|-start|p2a: Heatran|ability: Flash Fire",
+    "|detailschange|p2a: Heatran|Heatran-Mega, L50, F",
+    "|-mega|p2a: Heatran|Heatran|Heatranite"
+  ],
+  "nativeCurrentAbility": "watercompaction",
+  "nativeBoostRetained": true,
+  "reducerPublicVolatileKeys": [
+    "abilityflashfire"
+  ],
+  "snapshotFromPublicLedgerBoost": false,
+  "snapshotEvenWithCanonicalObservedKeyBoost": false,
+  "nativeNoncriticalHighRoll": 150,
+  "snapshotNoncriticalHighRoll": 100,
+  "canonicalSnapshotNoncriticalHighRoll": 100,
+  "scope": "Controlled known legal sets in test harness; public reducer receives only own team and spectator prefix. No production correction; compare one Fire hit with identical declared stats, status and target, not a full range."
+}
