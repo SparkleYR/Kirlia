@@ -9,23 +9,17 @@ Kirlia reads the English landscape screen of an Android phone running Champions.
 3. Verify **Your six** before team preview. Use **Correct readings / supply your team** and **Apply corrections** to supply your actual sets. Load the Salamence and Sneasler preset only if it matches your in-game team.
 4. Play manually. Check the opponent preview and the likely sets under **Suggestions & warnings**. Correct a missed portrait or move before trusting the next recommendation. The launcher leaves autoplay off.
 
-### Live doubles policy
+### Android private doubles practice
 
-The default M-D advisor allows one personal Protect-style move across your pair per turn. The same Pokémon can try Protect again next turn. A confirmed success reduces its next chance. Endure, Wide Guard and Quick Guard are separate choices. Kirlia still simulates opposing double Protect. If both of your slots are forced to use personal guards, Kirlia withholds the joint plan. Snow uses the simulator's Snowscape condition with the observed duration.
+For a manually played **private practice match**, start the M-D service from PowerShell:
 
-The Windows launcher, PowerShell script and M-D service default to `switch-entry`. Kirlia checks early survival and the risk to an incoming Pokémon on turns 1–3. To change modes, finish any active match and run one of these commands from PowerShell.
+```powershell
+.\tools\restart_live.ps1 -PhonePractice
+```
 
-| Launcher | Additional search |
-| --- | --- |
-| `.\tools\restart_live.ps1` | Early survival and switch-in checks (default) |
-| `.\tools\restart_live.ps1 -Review survival` | Check unanswered double knockouts on turns 1–3 |
-| `.\tools\restart_live.ps1 -Review standard` | Run the primary search alone |
-| `.\tools\restart_live.ps1 -Review winpath` | Compare completed endgames with all four known per side, up to three survivors each and five in total |
-| `.\tools\restart_live.ps1 -Review broader` | Try more endgame actions and targets in the same paired evaluation |
+Connect before team selection. The read-only practice service waits for two distinct captured frames showing the English **Private Battle / Double Battle** team picker in the supported landscape layout. It does not accept a generic battle screen, public Casual, Ranked, competition or Singles. If the header is not readable, or capture loses continuity during play, advice stays off until a verified private preview. There is no phone autoplay in this mode. Check your practice six before the first match: practice has a separate dashboard profile and recording directory (`out/live/android-practice`).
 
-The worker keeps the completed primary advice during review. An override requires a complete comparison and agreement across the simulated sets. The dashboard exposes the selected mode at `/api/live/model` under `live_policy`. An ordinary restart restores `switch-entry`. The practice trials did not establish a consistent win-rate gain for the challengers.
-
-After a manually played Ranked Doubles recording closes, Kirlia cross-checks earlier announcements against later visible menus. Two independent frames must agree on the exact opposing species and move. Recovered legal executions count once per game in local move history. They do not establish a permanent moveslot or alter earlier decisions. The completed-session tools also report whether the displayed simulations included those moves.
+In a verified private match the primary search allows **at most one personal Protect-style move** across your two actions per turn. Consecutive single Protect stays legal, as do Endure, Quick Guard, Wide Guard, and opposing double Protect. The default is the primary search alone. Optional experiments: add `-Review survival`, `-Review switch-entry`, `-Review winpath`, or `-Review broader`. None has established a general win-rate gain. The launcher's `live_policy` output identifies the requested practice mode; `verified` only becomes true after the private preview. A regular restart does not opt into the Android practice policy.
 
 ## First installation
 

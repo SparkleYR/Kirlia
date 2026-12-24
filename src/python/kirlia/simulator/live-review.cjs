@@ -36,11 +36,11 @@ function verify({owner,scenarios,ledger,screens,review,anchor,deadline,createPos
   try {
     for (const [index,scenario] of scenarios.entries()) {
       check();
-      const b=createPosition(owner,scenario,ledger,index);
+      const b=createPosition(owner,scenario,ledger,index,true);
       try {
         const cmd=screens[index].commands.get(incumbent);
         if (!cmd) return {...report,reason:'No common incumbent'};
-        const legal=(position,i)=>liveChoices(owner,position,i,scenario);
+        const legal=(position,i)=>liveChoices(owner,position,i,scenario,true);
         const score=position=>value(position,scenario.known_four);
         function order(position,i,menu,style) {
           const legalSet=new Set(menu);

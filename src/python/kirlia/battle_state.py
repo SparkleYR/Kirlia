@@ -8,13 +8,15 @@ import re
 from .effect_events import EffectReducer, STATS as STAT_NAMES
 
 MAJOR = {'slp', 'brn', 'par', 'psn', 'tox', 'frz', None}
-GUARDS = {'protect','detect','spikyshield','kingsshield','banefulbunker','silktrap','burningbulwark','obstruct','maxguard'}
-STALL_MOVES = GUARDS | {'endure', 'quickguard', 'wideguard'}
+GUARDS = {'protect','detect','spikyshield','kingsshield','banefulbunker','silktrap','burningbulwark'}
+PERSONAL_GUARDS = GUARDS | {'obstruct','maxguard'}
+STALL_MOVES = PERSONAL_GUARDS | {'endure', 'quickguard', 'wideguard'}
 
 
 class BattleLedger:
     def __init__(self):
         self.turn = 0
+        self.practice_guards = False
         self.guard_votes = {}
         self.capture_epoch = None
         self.turn_source = 'unknown'
@@ -106,12 +108,12 @@ class BattleLedger:
         record.update(item_active=False, item_source='observed item loss')
         record['volatiles']['itemlost'] = {'turn': self.turn, 'source': 'observed item loss'}
 
-    @staticmethod
-    def faint(record):
+    def faint(self,record):
         health = record.get('health') or ''
         zero = '0/'+health.split('/')[-1].strip() if '/' in health else '0%'
-        record.pop('protect_chain',None)
-        record.pop('protected_turn',None)
+        if self.practice_guards:
+            record.pop('protect_chain',None)
+            record.pop('protected_turn',None)
         record.update(fainted=True, hp=0, health=zero, boosts={}, volatiles={}, was_active=True)
         record.pop('rest_sleep',None)
 
@@ -258,7 +260,7 @@ class BattleLedger:
             moves = {advisor_id(team[1])}
         elif hit or brace:
             side = 'opponent' if text.lower().startswith('the opposing ') else 'own'
-            moves = GUARDS if hit else {'endure'}
+            moves = PERSONAL_GUARDS if hit else {'endure'}
         else:
             return
         actors = [mon for mon in self.slots[side].values()
@@ -303,7 +305,7 @@ class BattleLedger:
             if not .50 < line['y'] < .87:
                 continue
             text = line['text'].strip()
-            if getattr(advisor,'live_md',False) and (' protected ' in text.lower() or 'brac' in text.lower()):
+            if self.practice_guards and (' protected ' in text.lower() or 'brac' in text.lower()):
                 self.guard_success(text,line.get('capture'))
             key = (self.turn, advisor_id(text))
             if key in self.seen:
@@ -405,7 +407,7 @@ class BattleLedger:
                     'leechseed': ('was seeded',), 'yawn': ('grew drowsy',), 'protect': ('protected itself',),
                     'recharge': ('must recharge',)}
                 for name, phrases in patterns.items():
-                    if name == 'protect' and getattr(advisor,'live_md',False):
+                    if name == 'protect' and self.practice_guards:
                         continue
                     if any(phrase in lower for phrase in phrases):
                         record['volatiles'][name] = {'source': 'observed text', 'turn': self.turn}
@@ -422,7 +424,7 @@ class BattleLedger:
                         record.pop('awaiting_first_action',None)
                         if record['active_turns'] is None:
                             record['active_turns'] = 0
-                        if record['last_move'] not in STALL_MOVES:
+                        if record['last_move'] not in (STALL_MOVES if self.practice_guards else GUARDS):
                             self.guard_votes.pop((side,actor),None)
                             record.pop('protected_turn',None)
                             record.pop('protect_chain',None)
@@ -435,7 +437,7 @@ class BattleLedger:
                     items = advisor.match('items', text)
                     if len(items) == 1:
                         advisor.note(actor, side=side, item=items[0]['id'], source='observed item loss/consumption')
-                if 'protected itself' in lower and not getattr(advisor,'live_md',False):
+                if 'protected itself' in lower and not self.practice_guards:
                     previous = record.get('protected_turn')
                     if previous!=self.turn:
                         record['protect_chain'] = record.get('protect_chain', 0)+1 if previous == self.turn-1 else 1

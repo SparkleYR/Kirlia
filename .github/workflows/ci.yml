@@ -43,6 +43,10 @@ jobs:
         run: python tools/setup_live.py
         env:
           GH_TOKEN: ${{ github.token }}
+      - name: Start read-only Android private practice without a phone
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: .\tools\smoke_phone_practice_launcher.ps1
       - run: npm run test:bridge
       - name: Exercise no-input practice launchers and verify saved replay
         timeout-minutes: 5

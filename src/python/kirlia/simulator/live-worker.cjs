@@ -8,7 +8,7 @@ if (!isMainThread) {
   parentPort.on('message', message => {
     const id = message.id;
     try {
-      const result = analyzeLive(owner, message, fallback => parentPort.postMessage({id, fallback}));
+      const result = analyzeLive(owner, message, fallback => parentPort.postMessage({id, fallback}), message.watchdogEnd);
       parentPort.postMessage({id, result});
     } catch (error) { parentPort.postMessage({id, error:error.message}); }
   });
@@ -58,7 +58,10 @@ class LiveWorker {
         resolve(job.fallback);
       };
       job.timer = setTimeout(() => job.finish('Search deadline reached'),budget);
-      worker.postMessage(message);
+      // performance.now() uses the same process time origin in Node workers.
+      // Queueing and cold start consume the budget too. Never accept an input deadline.
+      worker.postMessage(message.practice_context==='verified-private-doubles' ?
+        {...message, watchdogEnd:job.end} : message);
     });
   }
   close() {

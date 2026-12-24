@@ -123,7 +123,7 @@ class CompletedOpponentMoves:
 
     def feed(self, row):
         kind = row.get('kind')
-        if kind in ('capture_gap','capture_error'):
+        if kind in ('capture_gap','capture_error','recognition_error'):
             self.active.clear()
             self.votes.clear()
             return
@@ -141,6 +141,12 @@ class CompletedOpponentMoves:
                 return
             active = self._board(view)
             if turn!=self.turn or active!=self.active:
+                # File order alone does not assign a capture to this board.
+                # A delayed menu can precede both proof frames in capture time.
+                # These events are outside the preceding board; never let the
+                # same stale proof reappear a turn later under its old turn.
+                self.proofs = {key:(t,at) for key,(t,at) in self.proofs.items()
+                               if t!=self.turn or type(at)==type(stamp) and at<stamp}
                 self.votes.clear()
                 self.active = active
                 if turn!=self.turn:

@@ -404,21 +404,18 @@ class LiveMonitor:
             journal.write('session.json',{'session':journal.directory.name,'state':state,'mode':'manual',
                           'format':mode,'trace':trace.name,'outcome':journal.outcome})
             if learn:
-                from .live_learning import completed_executions
-                pairs = set(self.observer.match_reveals)
-                try:
-                    recovered = completed_executions(self.observer, trace)
-                    self.latest['reconciled_executions'] = len(recovered - pairs)
-                    pairs.update(recovered)
-                except (OSError, EOFError, ValueError, KeyError, TypeError, AttributeError) as error:
-                    self.latest['reconciliation_error'] = str(error)
-                learning.complete(journal.directory.name, pairs)
+                # Preserve the original ranked history boundary. Reconstructed
+                # evidence belongs to a closed recording, never the live policy.
+                learning.complete(journal.directory.name, self.observer.match_reveals)
                 self.latest['learning'] = learning.status()
         finally:
             journal.close()
 
     def record_observation(self, packet, ocr, observation):
         from .match_recording import Journal
+        if (getattr(self.observer,'phone_practice',False) and self.manual_match and
+                observation.get('phase')=='practice_waiting'):
+            self.finish_manual('practice_scope_lost')
         screen = observation.get('ranked_controls',{})
         kind = screen.get('kind')
         phase = observation.get('phase')
@@ -540,6 +537,8 @@ class LiveMonitor:
         # Call under the monitor lock. In-flight recognition must not publish
         # a result from the old epoch after either a device or internal pause.
         self.epoch += 1
+        if getattr(self.observer,'phone_practice',False):
+            self.observer.revoke()
         self.frames.clear();self.buffer_bytes = 0;self.png = None
         self.latest.pop('observation', None);self.latest.pop('ocr', None)
         self.latest.update(status='paused', message=str(error), capture_issue=issue)
@@ -692,13 +691,19 @@ class LiveMonitor:
                             if not self._valid(packet):continue
                             manual = self.archive is None or self.archive is self.manual_journal
                         read = getattr(self.observer,'observe_manual_events',None) if manual else None
-                        changed=(read or self.observer.observe_events)(dict(message,capture=(packet['captured_at'],packet['digest']),guard_epoch=packet['guard_epoch']))
+                        if getattr(self.observer,'phone_practice',False):
+                            message_for_observer=dict(message,capture=(packet['captured_at'],packet['digest']),guard_epoch=packet['guard_epoch'])
+                        else:
+                            message_for_observer=message
+                        changed=(read or self.observer.observe_events)(message_for_observer)
                         with self.lock:
                             self.metrics['event_frames']+=1
                             self.record_packet('event_ocr', packet, seq=packet['seq'], ocr=message)
                             self.metrics['last_event_latency_seconds']=round(time.monotonic()-packet['mono'],3)
                             if message.get('text'):
                                 self.history.append({'captured_at':packet['captured_at'],'text':message['text'],'phase':'message-stream'})
+                            if changed and getattr(self.observer,'phone_practice',False) and not self.observer.practice_context:
+                                self.latest.pop('observation',None)
                             if changed and self.latest.get('observation'):
                                 self.latest['observation']['suggestions']=[]
                                 self.latest['observation'].pop('decision_reference',None)
@@ -722,7 +727,9 @@ class LiveMonitor:
                     manual = self.archive is None or self.archive is self.manual_journal
                 observe = getattr(self.observer,'observe_manual',None) if manual else None
                 observe = observe or getattr(self.observer,'observe_stream',None) or getattr(self.observer,'observe',None)
-                observation=observe(dict(ocr,capture=(newest['captured_at'],newest['digest']),guard_epoch=newest['guard_epoch']),path) if observe else {'phase':'reading','text':ocr['text']}
+                full_ocr=(dict(ocr,capture=(newest['captured_at'],newest['digest']),guard_epoch=newest['guard_epoch'])
+                          if getattr(self.observer,'phone_practice',False) else ocr)
+                observation=observe(full_ocr,path) if observe else {'phase':'reading','text':ocr['text']}
                 with self.lock:
                     if not self._valid(newest):continue
                     self.latest.update(status='live',message='Reading Champions over USB',captured_at=newest['captured_at'],
@@ -748,6 +755,9 @@ class LiveMonitor:
                 with self.lock:
                     if self._valid(newest):
                         gaps += 1
+                        if getattr(self.observer,'phone_practice',False):
+                            self.observer.revoke()
+                            self.latest.pop('observation',None)
                         self.metrics['recognition_errors']+=1
                         self.record_packet('recognition_error', newest, error=str(error))
                         self.latest.update(status='reading',message='Retrying recognition: '+str(error),
@@ -776,6 +786,9 @@ class LiveMonitor:
                 thread.join(timeout=max(0,deadline-time.monotonic()))
                 if thread.is_alive():raise ValueError('The previous capture operation is finishing. Retry shortly.')
         self.thread=self.capture_thread=None
+        if getattr(self.observer,'phone_practice',False):
+            self.observer.reset()
+            with self.lock:self.latest.pop('observation',None)
         if hasattr(self.ocr,'close'):self.ocr.close()
         if self.event_ocr is not self.ocr:self.event_ocr.close()
         with self.lock:

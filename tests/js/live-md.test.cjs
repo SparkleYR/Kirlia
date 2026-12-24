@@ -45,12 +45,37 @@ test('visible menu handles a shared bench, trapping, Mega, and revival',()=>{
   assert.deepEqual(menu(r),['pass, switch 4']);
 });
 
+test('watchdog keeps completed primary after a no-actor practice review fails',async()=>{
+  const worker=new EventEmitter();worker.terminate=()=>{};
+  const service=new LiveWorker(null,null,()=>worker);
+  worker.postMessage=msg=>{
+    assert.equal(msg.watchdogEnd,service.job.end);
+    assert(Number.isFinite(msg.watchdogEnd));
+    const incumbent={recommendations:[{choice:'move 1 1, move 2'}],search:{requested_turns:2,
+      review:{mode:'survival',complete:false,changed:false}}};
+    worker.emit('message',{id:msg.id,fallback:incumbent});
+    worker.emit('message',{id:msg.id,error:'Review unavailable'});
+  };
+  try {
+    const result=await service.run({id:81,practice_context:'verified-private-doubles',watchdogEnd:Infinity,budget_ms:3000});
+    assert.equal(result.recommendations[0].choice,'move 1 1, move 2');
+    assert.equal(result.policy,undefined);
+    assert.equal(result.search.fallback,undefined);
+    assert(!result.search.review.changed && !result.search.review.complete);
+    assert.equal(result.search.review.reason,'Review unavailable');
+  } finally {service.close();}
+});
+
 test('watchdog returns only the current legal fallback and ignores a retired thread',async()=>{
   const workers=[];
   const service=new LiveWorker(null,null,()=>{
     const worker=new EventEmitter();
     worker.terminate=()=>{};
-    worker.postMessage=({id})=>worker.emit('message',{id,fallback:{id,policy:{}}});
+    worker.postMessage=msg=>{
+      // The ordinary worker protocol is unchanged outside practice.
+      assert.equal(Object.hasOwn(msg,'watchdogEnd'),false);
+      worker.emit('message',{id:msg.id,fallback:{id:msg.id,policy:{}}});
+    };
     workers.push(worker);
     return worker;
   });
@@ -119,20 +144,22 @@ native('Fire Boost requires activation and survives a same-entry Mega ability ch
 
 const {verify}=require('../../src/python/kirlia/simulator/live-review.cjs');
 const {personal}=require('../../src/python/kirlia/simulator/single-protect.cjs');
+const practice={practice_context:'verified-private-doubles'};
 native('personal guard limit precedes the actor, shortlist, watchdog and continuation on our side',()=>{
   const team=[mon('gallade','steadfast','quickguard','wideguard','protect','swordsdance'),
     mon('gardevoir','synchronize','protect','calmmind')];
   const scenario={own:team,opponent:team,allow_mega:{}};
   const ledger={turn:4,field:{trickroom:{remaining:[1,1]}},
     pokemon:{own:{gallade:{protect_chain:2,protected_turn:3}}}};
-  const b=createPosition(owner,scenario,ledger);
+  const b=createPosition(owner,scenario,ledger,0,true);
   try {
-    const ours=liveChoices(owner,b,0,scenario);
+    const ours=liveChoices(owner,b,0,scenario,true);
     assert(ours.includes('move 1, move 1'));
     assert(!ours.includes('move 3, move 1'));
     assert(ours.includes('move 2, move 1'));
     assert(ours.includes('move 3, move 2'));
-    assert(liveChoices(owner,b,1,scenario).includes('move 3, move 1'));
+    assert(liveChoices(owner,b,1,scenario,true).includes('move 3, move 1'));
+    assert(liveChoices(owner,b,0,scenario).includes('move 3, move 1'));
     const guard=b.p1.active[0].volatiles.stall;
     assert.equal(guard.counter,9);
     assert.equal(guard.duration,1);
@@ -140,13 +167,13 @@ native('personal guard limit precedes the actor, shortlist, watchdog and continu
     try {assert.equal(next.p1.active[0].volatiles.stall,undefined);} finally {next.destroy();}
   } finally {b.destroy();}
   const emitted=[];
-  const result=analyzeLive(owner,{scenarios:[scenario],ledger,depth:1},row=>emitted.push(row));
+  const result=analyzeLive(owner,{...practice,scenarios:[scenario],ledger,depth:1},row=>emitted.push(row));
   assert(emitted.length && result.recommendations.length);
   for(const model of [result,...emitted]) for(const row of model.recommendations){
     assert(row.actions.filter(a=>personal.has(a.move)).length<=1);
   }
   const only=[mon('gallade','steadfast','protect'),mon('gardevoir','synchronize','protect')];
-  assert.throws(()=>analyzeLive(owner,{scenarios:[{own:only,opponent:team}],ledger}),/policy conflict/);
+  assert.throws(()=>analyzeLive(owner,{...practice,scenarios:[{own:only,opponent:team}],ledger}),/policy conflict/);
 });
 
 const id=s=>s.replace(/[^a-z0-9]/gi,'').toLowerCase();
@@ -162,9 +189,9 @@ function snowFixture(reversed=false){
 function reviewBoard(req,anchor,mode,deadline=performance.now()+8000) {
   const {scenarios,ledger}=req;
   const screens=scenarios.map((s,i)=>{
-    const b=createPosition(owner,s,ledger,i);
+    const b=createPosition(owner,s,ledger,i,true);
     try {
-      const rows=liveChoices(owner,b,0,s);
+      const rows=liveChoices(owner,b,0,s,true);
       return {commands:new Map(rows.map(cmd=>[ownChoiceKey(b,cmd),cmd]))};
     } finally {b.destroy();}
   });
@@ -172,19 +199,50 @@ function reviewBoard(req,anchor,mode,deadline=performance.now()+8000) {
     createPosition,liveChoices,value,ownChoiceKey});
 }
 
-native('phone defaults to switch review and honors a standard override',()=>{
+native('only a verified private practice request can opt in to a reviewer',()=>{
   const fixture=snowFixture();
-  const primary=analyzeLive(owner,{...fixture,depth:1});
-  assert.equal(primary.search.review.mode,'switch-entry');
-  assert(primary.search.review.complete,primary.search.review.reason);
-  const plain=analyzeLive(owner,{...fixture,depth:1,review:'standard'});
+  const unverified=analyzeLive(owner,{...fixture,depth:1,review:'switch-entry',practice_context:'Ranked Doubles'});
+  assert.equal(unverified.search.review,undefined);
+  const plain=analyzeLive(owner,{...fixture,...practice,depth:1});
   assert.equal(plain.search.review,undefined);
+  // Trigger the real worker's progressive callback deterministically. The
+  // incumbent has no actor policy here. It must remain absent, NOT a truthy
+  // {active:false} without a reason (which crashes the manual renderer).
+  const emitted=[];
+  const reviewed=analyzeLive(owner,{...fixture,...practice,depth:1,review:'switch-entry'},
+    row=>emitted.push(structuredClone(row)),0); // startup consumed this job's clock
+  assert.equal(reviewed.search.review.mode,'switch-entry');
+  assert.equal(reviewed.search.review.complete,false);
+  assert.equal(reviewed.search.review.nodes,0);
+  assert.match(reviewed.search.review.reason,/budget/);
+  assert.deepEqual(reviewed.recommendations,plain.recommendations);
+  const incumbent=emitted.find(r=>r.search.review);
+  assert(incumbent);
+  assert.equal(incumbent.search.fallback,undefined);
+  assert.equal(incumbent.policy,undefined);
+  assert.deepEqual(incumbent.recommendations,plain.recommendations);
+});
+
+native('phone worker does not retain a practice attestation across serialized requests', async()=>{
+  const worker=new LiveWorker(root,'gen9championsvgc2026regmd');
+  const only=[mon('gallade','steadfast','protect'),mon('gardevoir','synchronize','protect')];
+  const input={scenarios:[{own:only,opponent:only}],ledger:{turn:4},depth:1,budget_ms:8000};
+  try {
+    await assert.rejects(worker.run({...input,...practice,id:1}), /policy conflict/);
+    for(const [id,context] of [[2,undefined],[3,'competition'],[4,true]]) {
+      const plain=await worker.run({...input,id,practice_context:context,review:'broader'});
+      assert.equal(plain.search.review,undefined);
+      assert(plain.recommendations.length);
+      assert(plain.recommendations[0].actions.every(a=>a.move==='protect'));
+      assert.equal(plain.recommendations[0].actions.length,2);
+    }
+  } finally {worker.close();}
 });
 
 native('live native snow and optional switch review follow the entrant in either slot',()=>{
   for (const reverse of [false,true]) {
     const req=snowFixture(reverse);
-    const b=createPosition(owner,req.scenarios[0],req.ledger);
+    const b=createPosition(owner,req.scenarios[0],req.ledger,0,true);
     try {
       assert.equal(b.field.effectiveWeather(),'snowscape');
       assert.equal(b.field.weatherState.duration,3);

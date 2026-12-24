@@ -48,10 +48,15 @@ def retire_old_roster(advisor):
 
 
 class LiveService:
-    def __init__(self, database='out/champions.db', state_directory='out/live', *, md_models=None):
+    def __init__(self, database='out/champions.db', state_directory='out/live', *, md_models=None, phone_practice=False, practice_review='standard'):
         from .data import build_database
         self.state_directory = Path(state_directory) if state_directory is not None else None
         profile = self.state_directory/'player-profile.json' if self.state_directory else None
+        self.phone_practice=phone_practice
+        if phone_practice and md_models is None:
+            raise ValueError('Android practice requires the M-D models')
+        if practice_review!='standard' and not phone_practice:
+            raise ValueError('Additional review requires Android practice')
         self.planner = None
         if md_models is not None:
             from .md_live import MDAdvisor
@@ -59,7 +64,15 @@ class LiveService:
             client = SimulatorClient(timeout=15, format=MD_FORMAT, live_md=True)
             try:
                 build_database(database, client=client)
-                self.advisor = MDAdvisor(database, client, md_models, profile_path=profile)
+                if phone_practice:
+                    from .phone_practice import PhonePracticeAdvisor, MODES
+                    if practice_review not in MODES:
+                        raise ValueError('Unknown Android practice review')
+                    self.advisor=PhonePracticeAdvisor(database,client,md_models,profile_path=profile)
+                    self.advisor.practice_review=practice_review
+                    self.advisor.learning=None
+                else:
+                    self.advisor=MDAdvisor(database,client,md_models,profile_path=profile)
                 self.advisor.enable_background_search()
                 self.planner = self.advisor.planner
             except Exception:
@@ -90,7 +103,7 @@ class LiveService:
             if not md_models and self.advisor.profile and not self.advisor.profile.data['review']:
                 self.advisor.profile.data['review']=view.get('own_team',[])
                 self.advisor.profile.save()
-            if prior.get('status') == 'live' and 0 <= age < 20 and view.get('phase') in ('battle', 'move_selection', 'target_selection'):
+            if not phone_practice and prior.get('status') == 'live' and 0 <= age < 20 and view.get('phase') in ('battle', 'move_selection', 'target_selection'):
                 self.advisor.configure({'own_team':[row['species'] for row in view.get('own_team',[])],
                     'opponent_team':view.get('opponent_team',[])},persist_team=False)
                 self.advisor.phase = view['phase']
@@ -108,7 +121,9 @@ class LiveService:
             print(f'Preview icon recognition unavailable: {error}', flush=True)
         self.monitor = LiveMonitor(self.advisor, directory=self.state_directory or 'out/live')
         self.autoplay = None
-        if md_models is not None:
+        if phone_practice:
+            self.monitor.manual_archive_root=self.monitor.directory/'recordings'
+        elif md_models is not None:
             from .autoplay import RankedAutoplay
             self.autoplay = RankedAutoplay(self.monitor, self.advisor, 'out/live')
             self.monitor.manual_archive_root = self.autoplay.directory
@@ -313,7 +328,7 @@ def handler_for(service):
                         self.respond(404, {'error': 'No completed battle log is available yet.'})
                         return
                     self.download_trace(*recording)
-                elif parsed.path.startswith('/api/autoplay/log/') and isinstance(service, LiveService):
+                elif parsed.path.startswith('/api/autoplay/log/') and isinstance(service, LiveService) and not getattr(service,'phone_practice',False):
                     from .autoplay import MATCH_FOLDER
                     ident = parsed.path.rsplit('/',1)[-1]
                     root = Path('out/live').resolve()
@@ -331,7 +346,7 @@ def handler_for(service):
                             return
                         self.download_trace(ident, trace)
                 elif parsed.path == '/api/live/practice' and isinstance(service, LiveService):
-                    self.respond(200, practice_sheet() if service.autoplay else {})
+                    self.respond(200, practice_sheet() if service.autoplay or service.phone_practice else {})
                 elif parsed.path == '/api/live/model' and isinstance(service, LiveService):
                     self.respond(200, {'backend':'Pokemon Showdown Champions' if service.planner else 'unavailable',
                         'meta':service.advisor.meta.metadata(), 'opponent_model':service.advisor.meta.replay_report,
@@ -339,8 +354,10 @@ def handler_for(service):
                         'simulator':service.planner.client.metadata if service.planner else None,
                         'learning':service.advisor.learning.status() if getattr(service.advisor,'learning',None) else None,
                         'manual_policies':getattr(service.advisor,'policy_status',None),
-                        'live_policy':dict(max_personal_guards=1, review=service.planner.review_mode)
-                                      if getattr(service.advisor,'live_md',False) else None,
+                        'live_policy':dict(mode='android-private-practice',requires='Private Battle / Double Battle preview',
+                                           max_personal_guards=1,review=service.advisor.practice_review,
+                                           verified=bool(service.advisor.practice_context),phone_input=False)
+                                      if getattr(service,'phone_practice',False) else None,
                         'loaded_replay_model':bool(service.planner and service.planner.replay.model),
                         'tournament_model':service.planner.tournaments.metadata() if service.planner else {},
                         'loaded_tournament_model':bool(service.planner and service.planner.tournaments.model)})
@@ -464,7 +481,7 @@ def handler_for(service):
                                 raise ValueError('Start the dashboard with the M-D model bundle to enable autoplay')
                             result = autoplay.start()
                         elif self.path == '/api/autoplay/load-tested-team':
-                            if not autoplay:
+                            if not autoplay and not service.phone_practice:
                                 raise ValueError('Load the M-D dashboard first')
                             if service.monitor.snapshot().get('manual_match'):
                                 raise ValueError('Finish the current game before replacing its six.')
@@ -510,8 +527,12 @@ def create_server(port=8765, service=None):
     return ThreadingHTTPServer(("127.0.0.1", port), handler_for(service)), service
 
 
-def serve(port=8765, connect=False, md_models=None):
-    md_service = LiveService('out/champions-md-live.db', 'out/live/md-dashboard', md_models=md_models) if md_models else None
+def serve(port=8765, connect=False, md_models=None, *, phone_practice=False, practice_review='standard'):
+    if phone_practice and not md_models:
+        raise ValueError('Android practice requires M-D')
+    directory='out/live/android-practice' if phone_practice else 'out/live/md-dashboard'
+    md_service = LiveService('out/champions-md-live.db', directory, md_models=md_models,
+                             phone_practice=phone_practice,practice_review=practice_review) if md_models else None
     server, service = create_server(port, md_service)
     print(f"Kirlia live match assistant: http://127.0.0.1:{server.server_address[1]}", flush=True)
     if connect:

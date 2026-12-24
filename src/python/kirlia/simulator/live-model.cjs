@@ -4,9 +4,12 @@
 // modify the simulator's research sessions. All hidden set inputs are assumptions.
 const SIDES = ['own', 'opponent'];
 const STATS = ['hp', 'atk', 'def', 'spa', 'spd', 'spe'];
-const {singleProtectMenu, personal:PROTECT} = require('./single-protect.cjs');
+const PROTECT = new Set(['protect', 'detect', 'spikyshield', 'kingsshield', 'banefulbunker', 'silktrap', 'burningbulwark']);
+const {singleProtectMenu} = require('./single-protect.cjs');
+const PRACTICE_CONTEXT = 'verified-private-doubles';
+const PRACTICE_REVIEWS = new Set(['survival', 'switch-entry', 'winpath', 'broader']);
 
-function createPosition(owner, scenario, ledger, scenarioIndex=0) {
+function createPosition(owner, scenario, ledger, scenarioIndex=0, practice=false) {
   const dex = owner.sim.Dex.mod('champions');
   const teams = SIDES.map(side => {
     const rows = scenario[side];
@@ -97,11 +100,11 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0) {
           mon.addVolatile('choicelock',mon);
           battle.clearActiveMove();
         }
-        if (observed.protected_turn === ledger.turn-1 && Number.isInteger(observed.protect_chain) && observed.protect_chain>0) {
+        if (observed.protected_turn === ledger.turn-1 && (practice ? Number.isInteger(observed.protect_chain) && observed.protect_chain>0 : observed.protect_chain)) {
           mon.addVolatile('stall',mon);
-          mon.volatiles.stall.counter=3**Math.min(6,observed.protect_chain);
+          mon.volatiles.stall.counter=Math.min(729,3**observed.protect_chain);
           // The previous turn's residual tick already happened on the phone.
-          if (owner.runtime?.live) mon.volatiles.stall.duration=1;
+          if (practice) mon.volatiles.stall.duration=1;
         }
         for (let name of Object.keys(observed.volatiles || {})) {
           if (name==='itemlost' && slot<2 && !mon.item && mon.hasAbility('unburden')) mon.addVolatile('unburden',mon);
@@ -127,7 +130,7 @@ function createPosition(owner, scenario, ledger, scenarioIndex=0) {
     const field = ledger.field || {};
     const stillActive=effect=>effect && effect.remaining?.[Math.min(1,scenarioIndex)]!==0;
     if (stillActive(field.weather) && field.weather.id) {
-      const weather = owner.runtime?.live && field.weather.id==='snow' ? 'snowscape' : field.weather.id;
+      const weather = practice && field.weather.id==='snow' ? 'snowscape' : field.weather.id;
       battle.field.setWeather(weather,source);
     }
     if (stillActive(field.terrain) && field.terrain.id) battle.field.setTerrain(field.terrain.id,source);
@@ -328,11 +331,11 @@ function choiceDetails(battle, side, choice) {
   }).filter(Boolean);
 }
 
-function liveChoices(owner,battle,side,scenario,advise=true) {
+function liveChoices(owner,battle,side,scenario,practice=false) {
   let legal=owner.legal(battle,side).filter(choice=>scenario.allow_mega?.[SIDES[side]] || !choice.includes('mega'));
   // Constrain our advice before screening, including fallback and follow-ups.
   // Legal opposing double guards remain possible.
-  if (advise && owner.runtime?.live && side===0 && battle.p1.requestState==='move') {
+  if (practice && side===0 && battle.p1.requestState==='move') {
     legal=singleProtectMenu(battle.p1.activeRequest,legal);
   }
   const occupied=legal.filter(choice=>choice.split(',').every(command=>{
@@ -517,7 +520,7 @@ function entryPressure(battle, side) {
   return pressure;
 }
 
-function endgameValue(owner,battle,scenario,stats) {
+function endgameValue(owner,battle,scenario,stats,practice) {
   const known=scenario.known_four;
   if (battle.ended || !known?.own || !known.opponent || !battle.sides.some(side=>side.pokemonLeft===1) ||
       battle.sides.some(side=>side.pokemon.some(mon=>!mon.fainted && !mon.isActive))) return value(battle,known);
@@ -528,7 +531,7 @@ function endgameValue(owner,battle,scenario,stats) {
   try {
     for (let depth=0;depth<2 && !position.ended;depth++) {
       if (position.sides.some(side=>side.requestState!=='move')) break;
-      const commands=position.sides.map((_,side)=>screen(position,side,liveChoices(owner,position,side,scenario),[],1)[0]);
+      const commands=position.sides.map((_,side)=>screen(position,side,liveChoices(owner,position,side,scenario,practice),[],1)[0]);
       const next=owner.advanceBattle(position,commands);
       if (position!==battle) position.destroy();
       position=next;
@@ -538,11 +541,11 @@ function endgameValue(owner,battle,scenario,stats) {
   } finally { if (position!==battle) position.destroy(); }
 }
 
-function continuation(owner, battle, scenario, stats, start, logStart) {
+function continuation(owner, battle, scenario, stats, start, logStart, practice) {
   const baseline = value(battle,scenario.known_four) - start;
   if (battle.ended) return {view:'terminal', values:new Map([['wait',baseline]])};
   const legal = battle.sides.map((side,i) => side.requestState
-    ? liveChoices(owner,battle,i,scenario)
+    ? liveChoices(owner,battle,i,scenario,practice)
     : [null]);
   const choices = legal.map((rows,i) => {
     if (battle.sides[i].requestState !== 'move') return rows;
@@ -565,7 +568,7 @@ function continuation(owner, battle, scenario, stats, start, logStart) {
       const work=owner.advanceBattle(battle,[row,column]);
       try {
         const positioning=replacing ? .12*(entryPressure(work,work.p1)-entryPressure(work,work.p2)) : 0;
-        const score=endgameValue(owner,work,scenario,stats)-start+positioning;
+        const score=endgameValue(owner,work,scenario,stats,practice)-start+positioning;
         total+=score;
         worst=Math.min(worst,score);
         stats.continuation_nodes++;
@@ -786,8 +789,12 @@ function guardAlternatives(battle,commands,table) {
 }
 
 function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=null,
-                            review='switch-entry',budget_ms=8000}, publishFallback) {
-  const deadline=performance.now()+Math.min(10000,Math.max(100,budget_ms))-100;
+                            review='standard',budget_ms=8000,practice_context}, publishFallback, watchdogEnd=Infinity) {
+  // Only the capture service may attach the private-preview attestation.
+  // Never infer it from the runtime, a requested review or a sampled world.
+  // Keep it request-local: this worker is reused between different matches.
+  const practice=owner.runtime?.live===true && practice_context===PRACTICE_CONTEXT;
+  const deadline=practice ? Math.min(watchdogEnd,performance.now()+Math.min(10000,Math.max(100,budget_ms)))-100 : null;
   if (!Array.isArray(scenarios) || scenarios.length<1 || scenarios.length>5) throw new Error('Require one to five live set scenarios');
   if (![1,2].includes(depth)) throw new Error('Live search depth must be one or two turns');
   const all = [], screens = [], combined = new Map();
@@ -817,7 +824,7 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
   search.refinement_samples=refinementSamples;
   for (let scenarioIndex=0;scenarioIndex<scenarios.length;scenarioIndex++) {
     const scenario = scenarios[scenarioIndex];
-    const battle = createPosition(owner,scenario,ledger,scenarioIndex);
+    const battle = createPosition(owner,scenario,ledger,scenarioIndex,practice);
     try {
       const table = [], speeds = [];
       for (let side=0;side<2;side++) {
@@ -853,7 +860,7 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
           }
         });
       }
-      const legal = [0,1].map(side=>liveChoices(owner,battle,side,scenario,joint));
+      const legal = [0,1].map(side=>liveChoices(owner,battle,side,scenario,joint && practice));
       const rows = screen(battle,0,legal[0],table,12), columns = screen(battle,1,legal[1],table,8);
       const guardBypasses = [];
       if (owner.runtime?.live && joint) {
@@ -895,7 +902,7 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
   }
   if (policy?.active) {
     for (const [scenarioIndex,screen] of screens.entries()) {
-      const battle=createPosition(owner,scenarios[scenarioIndex],ledger,scenarioIndex);
+      const battle=createPosition(owner,scenarios[scenarioIndex],ledger,scenarioIndex,practice);
       const legal=[Array.from(screen.commands.values())], table=all[scenarioIndex].damage;
       try {
         for (const [cmd,plan] of manual.preserveOptions(battle,ledger,legal[0],table,choiceDetails)){
@@ -972,7 +979,7 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
     const scenario=scenarios[scenarioIndex];
     all[scenarioIndex].screened_joint[0]=common.length;
     if (!joint || !scenarios.every(s=>s.own.every(mon=>mon.moves.length))) continue;
-    const battle=createPosition(owner,scenario,ledger,scenarioIndex);
+    const battle=createPosition(owner,scenario,ledger,scenarioIndex,practice);
     try {
       const weights=replyWeights(all[scenarioIndex].responses,action=>
         manual ? replyWeight(battle,scenario,action,all[scenarioIndex].damage) :
@@ -1043,7 +1050,7 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
   }
   const complete=[...combined.values()].filter(row=>row.scenarios===scenarios.length);
   let productive=complete.filter(row=>!hasProductiveAlternative(row,complete,all));
-  if (manual && !owner.runtime?.live) {
+  if (manual && !practice) {
     // A single survivor can still benefit from stalling a timer.
     const expires=effect=>effect?.remaining?.[1]===1;
     const stall=Object.values(ledger.field||{}).some(expires) ||
@@ -1118,7 +1125,7 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
     const shortlist=ranked.slice(0,6);
     search.policy_rollouts.candidates=shortlist.length;
     for (const [index,screen] of screens.entries()) {
-      const battle=createPosition(owner,scenarios[index],ledger,index);
+      const battle=createPosition(owner,scenarios[index],ledger,index,practice);
       try {
         for (const record of shortlist) {
           let endings=0;
@@ -1160,14 +1167,14 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
     const branches=[];
     for (const branch of record.branches) {
       const scenario=scenarios[branch.scenarioIndex];
-      const battle=createPosition(owner,scenario,ledger,branch.scenarioIndex);
+      const battle=createPosition(owner,scenario,ledger,branch.scenarioIndex,practice);
       try {
         const start=value(battle,scenario.known_four);
         for (const response of branch.responses) for (let sample=0;sample<refinementSamples;sample++) {
           battle.prng=new owner.sim.PRNG(seed(branch.scenarioIndex,sample));
           const work=owner.advanceBattle(battle,[branch.command,response.choice]);
           try {
-            branches.push(continuation(owner,work,scenario,search,start,battle.log.length));
+            branches.push(continuation(owner,work,scenario,search,start,battle.log.length,practice));
           } finally {work.destroy();}
         }
       } finally {battle.destroy();}
@@ -1199,11 +1206,11 @@ function analyzeLive(owner,{scenarios,ledger={},joint=true,depth=2,audit_moves=n
     const threat=branches.flatMap(branch=>branch.responses).sort((a,b)=>a.score-b.score)[0];
     return {...row,adverse_reply:threat.actions};
   });
-  if (owner.runtime?.live && joint && recommendations.length && !audit_moves && review!=='standard') {
+  if (practice && joint && recommendations.length && !audit_moves && PRACTICE_REVIEWS.has(review)) {
     // Keep the fully scored incumbent available to the watchdog during the
     // optional review. A partial grid never changes the recommendation.
     publishFallback?.({backend:'Pokemon Showdown Champions',scenarios:all,recommendations,
-      policy:{...policy,active:Boolean(policy?.active)},search:{...search,review:{mode:review,complete:false}},
+      policy,search:{...search,review:{mode:review,complete:false,changed:false}},
       limitations:['Review deadline reached. Using the completed primary search.']});
     const outcome=require('./live-review.cjs').verify({owner,scenarios,ledger,screens,review,
       anchor:recommendations[0].choice,deadline,createPosition,liveChoices,value,ownChoiceKey});

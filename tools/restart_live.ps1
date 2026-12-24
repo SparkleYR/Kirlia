@@ -1,8 +1,9 @@
-param([int]$Port = 8765, [switch]$NoCapture, [switch]$LegacyMC, [switch]$IfNotRunning,
+param([int]$Port = 8765, [switch]$NoCapture, [switch]$LegacyMC, [switch]$IfNotRunning, [switch]$PhonePractice,
       [ValidateSet('standard','survival','switch-entry','winpath','broader')]
-      [string]$Review = 'switch-entry')
+      [string]$Review = 'standard')
 $ErrorActionPreference = 'Stop'
-$env:KIRLIA_LIVE_REVIEW = $Review.ToLowerInvariant()
+if ($PhonePractice -and $LegacyMC) { throw 'Phone practice requires the M-D service.' }
+if ($PSBoundParameters.ContainsKey('Review') -and -not $PhonePractice) { throw '-Review is available only with -PhonePractice.' }
 $kirliaRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $kirliaDirectory = Join-Path $kirliaRoot 'out/live'
 $kirliaModels = 'models/md-live'
@@ -26,6 +27,10 @@ if (Test-Path -LiteralPath $kirliaPidFile) {
             $kirliaPreviousState = $null
             try { $kirliaPreviousState = Invoke-RestMethod "http://127.0.0.1:$Port/api/live" -TimeoutSec 2 } catch {}
             if ($IfNotRunning) {
+                $wasPractice = $kirliaOld.CommandLine -match '--phone-practice(\s|$)'
+                if ($wasPractice -ne $PhonePractice.IsPresent -or ($wasPractice -and $kirliaOld.CommandLine -notmatch "--practice-review\s+$Review(\s|$)")) {
+                    throw 'The running service has a different mode. Finish any recording and restart explicitly.'
+                }
                 if ($null -eq $kirliaPreviousState) { throw 'The existing Kirlia process has not answered. Check out/live/server-errors.log or restart it explicitly.' }
                 [ordered]@{pid=$kirliaOldId;status=$kirliaPreviousState.status;message=$kirliaPreviousState.message} | ConvertTo-Json
                 exit 0
@@ -50,6 +55,7 @@ $kirliaWindowed = Join-Path (Split-Path $kirliaPython) 'pythonw.exe'
 if (!(Test-Path -LiteralPath $kirliaWindowed)) { $kirliaWindowed = $kirliaPython }
 $kirliaArgs = @('-u','-m','kirlia','serve','--port',"$Port")
 if ($LegacyMC) { $kirliaArgs += '--legacy-mc' } else { $kirliaArgs += @('--md-models',$kirliaModels) }
+if ($PhonePractice) { $kirliaArgs += @('--phone-practice','--practice-review',$Review.ToLowerInvariant()) }
 if (-not $NoCapture) { $kirliaArgs += '--connect' }
 $kirliaProcess = Start-Process -FilePath $kirliaWindowed -ArgumentList $kirliaArgs `
     -WorkingDirectory $kirliaRoot -WindowStyle Hidden -PassThru `

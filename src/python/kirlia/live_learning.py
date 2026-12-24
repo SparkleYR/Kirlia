@@ -200,11 +200,39 @@ def collect_reveals(advisor, ocr):
 def completed_executions(advisor, trace):
     """Reconcile a closed trace with later visible boards before updating priors."""
     from .completed_opponent_moves import CompletedOpponentMoves
-    from .match_recording import open_trace
+    from .match_recording import open_trace, result_outcome
     evidence = CompletedOpponentMoves(advisor.data)
+    # A menu after an OCR announcement is not proof that the recording
+    # finished. Scan once, then release pairs only after both the original
+    # result screen and the terminal record agree on a single manual M-D game.
+    started = ended = False
+    result = None
     with open_trace(trace, 'rt') as source:
         for line in source:
-            evidence.feed(json.loads(line))
+            row = json.loads(line)
+            if not isinstance(row, dict):
+                raise ValueError('Invalid match record')
+            kind = row.get('kind')
+            if not started:
+                if kind!='match_start' or row.get('regulation')!='M-D' or row.get('source')!='manual':
+                    raise ValueError('Expected a manual M-D match start')
+                started = True
+            elif ended or kind=='match_start':
+                raise ValueError('Records outside a single match')
+            elif kind=='result_screen':
+                confirmed = result_outcome(row.get('ocr') or {})
+                if confirmed not in ('win','loss','draw') or confirmed!=row.get('outcome') or (
+                        result is not None and confirmed!=result):
+                    raise ValueError('Unconfirmed or conflicting result screen')
+                result = confirmed
+            elif kind=='match_end':
+                if row.get('status')!='completed_manual' or result is None or result!=row.get('outcome'):
+                    raise ValueError('Missing or mismatched completed result')
+                ended = True
+            elif result is None:
+                evidence.feed(row)
+    if not ended:
+        raise ValueError('Incomplete recording; no recovered executions')
     return {(row['species'],row['move']) for turn in evidence.report()
             for row in turn['missing_prior_executions']
             if advisor.legal_moves(row['species'], [row['move']])}

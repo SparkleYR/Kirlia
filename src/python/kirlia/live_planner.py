@@ -3,7 +3,6 @@ from copy import deepcopy
 from datetime import datetime, timezone
 import json
 import math
-import os
 from pathlib import Path
 
 from .form_identity import registered_source
@@ -55,15 +54,15 @@ class LivePlanner:
     def close(self):
         self.client.close()
 
-    @property
-    def review_mode(self):
-        return os.environ.get('KIRLIA_LIVE_REVIEW','switch-entry')
-
-    def evaluate_position(self, scenarios, state, joint, depth=2):
+    def evaluate_position(self, scenarios, state, joint, depth=2, *, practice_context=None, review='standard'):
         budget = {}
-        if getattr(self.client,'live_md',False) and joint:
-            budget['budget_ms'] = getattr(self,'budget_ms',8000)
-            budget['review'] = self.review_mode
+        if getattr(self.client,'live_md',False):
+            if joint:
+                budget['budget_ms'] = getattr(self,'budget_ms',8000)
+            if practice_context == 'verified-private-doubles':
+                budget['practice_context']=practice_context
+                if joint:
+                    budget['review']=review
         try:
             return self.client.request('live-model', scenarios=scenarios, ledger=state, joint=joint,
                                        depth=depth, **budget)
@@ -397,10 +396,13 @@ class LivePlanner:
         depth=1 if len(scenarios)>3 or short_clock else 2
         if getattr(self.client,'live_md',False):
             self.budget_ms = min(2500,max(500,(seconds-2)*1000)) if short_clock else 8000
-        key = json.dumps({'scenarios': scenarios, 'state': state, 'joint': joint, 'depth':depth}, sort_keys=True)
+        private = getattr(advisor,'practice_context',None)=='verified-private-doubles' and manual
+        kwargs = dict(practice_context=advisor.practice_context,review=advisor.practice_review) if private else {}
+        key = json.dumps({'scenarios': scenarios, 'state': state, 'joint': joint, 'depth':depth,
+                          'scope':kwargs,'generation':getattr(advisor,'match_generation',None) if private else None}, sort_keys=True)
         try:
             if key != self.cache_key:
-                model = self.evaluate_position(scenarios, state, joint, depth)
+                model = self.evaluate_position(scenarios, state, joint, depth, **kwargs)
                 self.cache_key, self.cache = key, model
             else:
                 model = deepcopy(self.cache)
