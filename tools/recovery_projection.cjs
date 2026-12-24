@@ -10,7 +10,7 @@ const condition=x=>/^\d+(?:\/\d+)?(?: [a-z]+)?$/.test(String(x||''));
 const fields=new Set(['trickroom','magicroom','wonderroom','gravity','watersport','mudsport','fairylock']);
 const terrains=new Set(['grassyterrain','electricterrain','mistyterrain','psychicterrain']);
 const changes=new Set(['skillswap','entrainment','roleplay','simplebeam','worryseed','mummy','lingeringaroma','wanderingspirit','receiver','powerofalchemy','trace']);
-const guards=new Set(['protect','detect','kingsshield','spikyshield','banefulbunker','silktrap','burningbulwark','endure']);
+const guardHistory=require('./practice_guard_history.cjs');
 const stats=new Set(['atk','def','spa','spd','spe','accuracy','evasion']);
 function normalize(lines){
  if(!Array.isArray(lines)||lines.some(l=>typeof l!=='string'||l.startsWith('|split|')))throw Error('Complete spectator prefix required');
@@ -48,7 +48,7 @@ function reduce(dex,lines,seat,ownTeam){
   if(r.replaced)r.lost=null;else if(native(r.species).has(a))r.registeredAbility=a;
  };
  const clearLink=(key,r)=>{const p=pairs[key];if(p&&(p.host===r||p.partner===r))delete pairs[key];};
- const depart=(r,side)=>{if(!r)return;r.active=false;r.boosts={};r.volatiles={};r.lost=null;r.gas=false;r.suppressed=false;r.replaced=false;r.ability=r.registeredAbility||null;r.ability_evidence=r.ability?'known registration or prior reveal':null;clearLink(side,r);};
+ const depart=(r,side)=>{if(!r)return;guardHistory.clear(r);r.active=false;r.boosts={};r.volatiles={};r.lost=null;r.gas=false;r.suppressed=false;r.replaced=false;r.ability=r.registeredAbility||null;r.ability_evidence=r.ability?'known registration or prior reveal':null;clearLink(side,r);};
  const health=(r,v)=>{
   if(!r||!v)return;const [h,status]=v.split(' '),[a,b]=h.split('/').map(Number);
   if(b>0)r.hp=a/b;else if(a===0)r.hp=0;
@@ -136,9 +136,7 @@ function reduce(dex,lines,seat,ownTeam){
     if(target){if(outgoing)setAbility(target,outgoing,'explicit public Skill Swap',true);else{target.ability=null;target.replaced=true;target.lost=null;}}
    }else if(target){target.replaced=true;target.ability=null;target.lost=null;}
   }
-  if(r&&k==='-singleturn'&&guards.has(id(what?.replace(/^move: /,'')))&&r.moveTurn===turn&&guards.has(r.last_move)&&r.guardTurn!==turn){
-   r.guardChain=r.guardTurn===turn-1?r.guardChain+1:1;r.guardTurn=turn;
-  }
+  if(r)guardHistory.observe(r,k,what,turn);
   if(r&&['-boost','-unboost','-setboost'].includes(k))modify(r,what,extra,k);
   if(r&&k==='-clearboost')r.boosts={};
   if(r&&k==='-clearnegativeboost')for(const st of Object.keys(r.boosts)){if(r.boosts[st]<0)delete r.boosts[st];}
@@ -292,11 +290,12 @@ function correctForecast(request,sample){
    else{
     for(const k of ['hp','status','boosts','fainted','confirmed_faint','was_active','last_move','active_turns','protected_turn','protect_chain','item_active','ability','ability_evidence','ability_suppressed','ability_replaced'])if(known[k]!==undefined&&known[k]!==null)row[k]=structuredClone(known[k]);
     row.status=known.status??null;
-    for(const k of ['protected_turn','protect_chain'])if(known[k]===undefined)delete row[k];
     if(known.volatiles)row.volatiles=structuredClone(known.volatiles);
     if(known.item!==undefined)row.item=known.item;
     if(known.item_active===false)row.item_active=false;
    }
+   // A complete simulator prefix disproves a stale chain on EITHER side.
+   for(const k of ['protected_turn','protect_chain'])if(known[k]===undefined)delete row[k];
   }
  }
  ledger.field=structuredClone(sample.ledger.field);ledger.sides=structuredClone(sample.ledger.sides);ledger.interactions=structuredClone(sample.ledger.interactions);

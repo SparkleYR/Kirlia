@@ -1,7 +1,7 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict');
 const {owner}=require('../../tools/strategy_eval.cjs');
-const {createPosition}=require('../../src/python/kirlia/simulator/live-model.cjs');
+const {createPosition}=require('../../tools/practice_native_position.cjs');
 const {gate,cells,nativeLegal,runPolicy}=require('../../tools/practice_progress_policy.cjs');
 const {parse}=require('../../tools/offline_arena.cjs');
 const mk=(species,ability,moves)=>({species,ability,moves,nature:'Timid',evs:{hp:2,spa:32,spe:32}});

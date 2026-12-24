@@ -67,6 +67,12 @@ class Evidence:
         self.last_board_at = ''
         self.gaps = 0
 
+    def _break_guard_continuity(self, side=None, actor=None):
+        # Even a proved success cannot be carried through a possible
+        # withdrawal/re-entry. Already reported earlier cutoffs remain valid.
+        self.proofs = {p for p in self.proofs if not (p.kind=='guard' and
+                       (side is None or (p.side,p.actor)==(side,actor)))}
+
     def _slot(self, label, side):
         actor = identifier(label)
         species = self.board.get(side, {}).values()
@@ -115,8 +121,9 @@ class Evidence:
 
     def feed(self, row):
         self.terrain.feed(row)
-        if row['kind'] in ('capture_gap','capture_error'):
+        if row['kind'] in ('capture_gap','capture_error','recognition_error'):
             self.board = {}
+            self._break_guard_continuity()
             self.reactions.clear()
             self.guard_votes.clear()
             self.guard_uses.clear()
@@ -138,7 +145,10 @@ class Evidence:
             words = line.get('words') or []
             if not words or not .50 < min(w['y'] for w in words)/ocr['height'] < .87:
                 continue
-            self.line(line['text'],at or row.get('frame'))
+            # An event OCR and an engine reading of the same screenshot are
+            # one witness. Repeated delivery of an identical frame isn't two.
+            self.line(line['text'],(row.get('frame'),at) if row.get('frame') and at
+                      else at or row.get('frame'))
 
     def line(self, text, capture):
         text = ' '.join(text.replace('’',"'").strip().split())
@@ -146,7 +156,11 @@ class Evidence:
         if wd:
             owners = [s for s in self.board if self._slot(wd[2],s)]
             if len(owners)==1:
-                self.withdrawn[identifier(wd[1]),owners[0]].add(identifier(wd[2]))
+                actor=identifier(wd[2])
+                self.withdrawn[identifier(wd[1]),owners[0]].add(actor)
+                self._break_guard_continuity(owners[0],actor)
+                self.guard_uses.pop((owners[0],actor),None)
+                self.guard_votes.pop((owners[0],actor),None)
             return
         send = re.fullmatch(r"(.+?) sent out ([\w .:'-]+)[!.]",text,re.I)
         if send:
@@ -162,7 +176,17 @@ class Evidence:
             actor,move = identifier(use[1]),identifier(use[2])
             self.used.add((side,actor))
             if self._slot(actor,side):
-                self.guard_uses[side,actor] = move
+                prev = self.guard_uses.get((side,actor))
+                # A progressively drawn / degraded copy of the exact banner
+                # must not erase it. Never discard a different catalog move.
+                fragment = (prev in GUARDS and move not in GUARDS and
+                            move not in self.data.get('moves',{}) and
+                            ((len(move)>=2 and prev.startswith(move)) or
+                             move.startswith(prev[:4])))
+                if not fragment:
+                    self.guard_uses[side,actor] = move
+                    if move not in GUARDS:
+                        self.guard_votes.pop((side,actor),None)
             return
         # An item, a recommended Mega action, or an incomplete first half of
         # the animation never suffices. Stone and target must resolve via the
@@ -190,11 +214,14 @@ class Evidence:
             return
         # Do not repair arbitrary 'protected' fragments. Require a preceding
         # eligible move by this same actor and matching, separate captures.
-        guard = re.fullmatch(r"(.+?) protected itsel(?:f)?[.! ]*",message,re.I)
+        guard = re.fullmatch(r"(.+?) protected (?:itself|itsel|itse f)[.! ]*",message,re.I)
         if guard and capture:
             actor = self._slot(guard[1],side)
             if actor and self.guard_uses.get((side,actor)) in GUARDS:
                 votes = self.guard_votes[side,actor]
+                if isinstance(capture,tuple) and any(isinstance(v,tuple) and
+                        (v[0]==capture[0] or v[1]==capture[1]) for v in votes):
+                    return
                 votes.add(capture)
                 if len(votes)>=2:
                     self.proofs.add(Proof('guard',side,actor,self.turn))
@@ -228,7 +255,14 @@ class Evidence:
             else:
                 if (record.get('protected_turn') or 0)>=t or record.get('last_move_turn')!=t or record.get('last_move') not in GUARDS or current not in ledger.slots[side].values():
                     continue
-                record['protect_chain'] = (record.get('protect_chain',0)+1 if record.get('protected_turn')==t-1 else 1)
+                # Archived next-turn snapshots may have missed *several*
+                # success banners. Count witnessed consecutive turns across
+                # detached snapshots, without counting the same turn twice.
+                chain=1
+                while chain<6 and Proof('guard',side,actor,t-chain) in self.proofs:
+                    chain+=1
+                prev=record.get('protect_chain',0) if record.get('protected_turn')==t-1 else 0
+                record['protect_chain'] = min(6,max(chain,1+prev))
                 record['protected_turn'] = t
             changed.append(proof)
         return changed

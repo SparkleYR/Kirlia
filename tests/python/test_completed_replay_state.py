@@ -153,6 +153,44 @@ class CompletedEvidenceTests(unittest.TestCase):
         self.assertEqual(a.ledger.mon('own','scizor')['protected_turn'],1)
         self.assertEqual(self.e.apply(a),[])
 
+    def test_guard_survives_partial_banner_not_conflicting_move_and_never_fuzzy_actor(self):
+        def run(other,successes):
+            e=Evidence({**DATA,'moves':{'protect':{},'protectiveexample':{},'swordsdance':{}}})
+            e.feed(fight(1))
+            for i,text in enumerate(['Scizor used Protect!',*other,*successes]):
+                e.feed(ocr(text,str(110+i)))
+            return e.proofs
+        done=['Scizor protected itse f!']*2
+        self.assertIn(Proof('guard','own','scizor',1),run(['Scizor used Pr','Scizor used Protééfl'],done))
+        for other,banners in [
+            (['Scizor used Swords Dance!'],done),(['Scizor used Protective Example!'],done),
+            ([],['Sci or protected itse f!']*3),([],['Scizor protected its ally!']*3),
+            ([],['The opposing Scizor protected itself!']*3),([],['But it failed!']*3)]:
+            self.assertFalse(run(other,banners))
+
+    def test_one_screenshot_cannot_vote_twice_even_if_redelivered_later(self):
+        self.e.feed(ocr('Scizor used Protect!'))
+        for frame,t in [('A','112'),('A','115'),('B','112')]:
+            self.e.feed({**ocr('Scizor protected itse f!',t),'frame':frame})
+        self.assertFalse(self.e.proofs)
+        self.e.feed({**ocr('Scizor protected itse f!','116'),'frame':'C'})
+        self.assertIn(Proof('guard','own','scizor',1),self.e.proofs)
+
+    def test_consecutive_confirmed_turns_reconstruct_chain_on_detached_snapshot(self):
+        self.guard_evidence()
+        self.e.feed(fight(2))
+        for i,t in enumerate(['Scizor used Detect!','Scizor protected itself!','Scizor protected itse f!']):
+            self.e.feed(ocr(t,str(210+i)))
+        a=advisor(3);r=a.ledger.mon('own','scizor');r.update(last_move_turn=2,last_move='detect')
+        self.assertEqual(self.e.apply(a),[Proof('guard','own','scizor',2)])
+        self.assertEqual(r['protect_chain'],2)
+
+    def test_gap_or_withdrawal_invalidates_carry_from_a_confirmed_guard(self):
+        for interruption in [{'kind':'recognition_error'},ocr('Red withdrew Scizor!','190')]:
+            self.e=Evidence(DATA);self.e.feed(fight(1));a=self.guard_evidence()
+            self.e.feed(interruption)
+            self.assertEqual(self.e.apply(a),[])
+
     def test_duplicate_frame_menu_failure_and_wrong_actor_not_success(self):
         for lines in [
             [('Scizor used Protect!',110),('Scizor protected itsel',111),('Scizor protected itsel',111)],

@@ -3,7 +3,8 @@
 // or remote RNG enters this worker: rebuild one explicitly hypothetical world.
 const {performance}=require('node:perf_hooks');
 const {runPolicy:seed}=require('./recovery_actor_policy.cjs');
-const {createPosition,value}=require('../src/python/kirlia/simulator/live-model.cjs');
+const {value}=require('../src/python/kirlia/simulator/live-model.cjs');
+const {createPosition}=require('./practice_native_position.cjs');
 const {owner,sim,rankPairs}=require('./strategy_eval.cjs');
 const {actions,key,menuMap,privateWorldBoard}=require('./recovery_actions.cjs');
 const {ruleCmd}=require('./offline_arena.cjs');

@@ -1,4 +1,4 @@
-"""Exercise both user-facing launchers in a fresh GitHub Actions checkout."""
+"""Exercise the baseline, optional survival and replay launchers in a fresh GitHub Actions checkout."""
 import hashlib
 import json
 import os
@@ -13,6 +13,7 @@ def launch(mode):
         # No variable user input enters this command string. cmd builtins
         # read from NUL at the launcher's final pause, not the CI console.
         name = {"watch": "Watch and save offline practice.cmd",
+                "survival": "Watch early survival practice.cmd",
                 "replay": "Replay last offline practice.cmd"}[mode]
         command = f'cmd.exe /d /c call "{name}"'
     else:
@@ -32,22 +33,28 @@ def main():
     folder = ROOT / "out/watched-practice"
     if folder.exists() and any(folder.iterdir()):
         raise SystemExit("Refusing to read or replace existing saved practice.")
-    launch("watch")
-    files = list(folder.glob("practice-*.json"))
-    if len(files) != 1:
-        raise RuntimeError("Expected one new saved match")
-    data = files[0].read_bytes()
-    record = json.loads(data)
-    if (record.get("seed") != 14051
-        or record.get("offline_policy", {}).get("side") != "trainer"
-        or record["offline_policy"].get("controller") != "public-actor"
-        or not record["offline_policy"].get("decisions")
-        or not record.get("opponent", "").startswith("recovery-top-")
-        or record.get("report", {}).get("status") != "complete"):
-        raise RuntimeError("Watch did not finish a local public-actor practice battle")
-    if "Replay verified against the pinned simulator." not in launch("replay") or files[0].read_bytes() != data:
-        raise RuntimeError("Replay did not reproduce the match without rewriting it")
-    print("Both no-input practice launchers passed; saved replay SHA-256:", hashlib.sha256(data).hexdigest())
+    saved = {}
+    for mode, controller in (("watch", "public-actor"), ("survival", "survival-challenger")):
+        launch(mode)
+        files = set(folder.glob("practice-*.json"))
+        new = files - set(saved)
+        if len(new) != 1 or len(files) != len(saved) + 1:
+            raise RuntimeError(f"{mode}: expected one new saved match")
+        file = new.pop()
+        data = file.read_bytes()
+        record = json.loads(data)
+        if (record.get("seed") != 14051
+            or record.get("offline_policy", {}).get("side") != "trainer"
+            or record["offline_policy"].get("controller") != controller
+            or not record["offline_policy"].get("decisions")
+            or not record.get("opponent", "").startswith("recovery-top-")
+            or record.get("report", {}).get("status") != "complete"):
+            raise RuntimeError(f"{mode} did not finish a local practice battle")
+        saved[file] = data
+        if ("Replay verified against the pinned simulator." not in launch("replay")
+            or any(path.read_bytes() != old for path, old in saved.items())):
+            raise RuntimeError(f"{mode}: replay failed or rewrote saved practice")
+        print(f"{mode} and replay passed; SHA-256:", hashlib.sha256(data).hexdigest())
 
 
 if __name__ == "__main__":

@@ -51,3 +51,30 @@ These checks run only in the closed-journal reviewer. They do not change move ch
 - A known, unambiguous White Herb holder had lowered stats, spent the item, and showed a corroborated restoration message, but the same negative stages were still recorded *during the restoration animation*. This is not a blanket reset of all stages at the next turn.
 - A confirmed Mega Stone holder set Aurora Veil. The journal nevertheless kept a possible duration longer than five turns. The item, form, setter, and effect start must agree. This check does not guess a garbled expiry message or assume every screen has a five-turn duration.
 - When an existing postgame guard repair has a corroborated success, identify which next-turn record lacked it. A last move of Protect without a success banner is NOT evidence that the guard succeeded. For ambiguous text, only the recorded facts appear in `strategy_evidence`.
+
+### Consecutive guards: offline state, not a blanket Protect penalty
+
+The closed reviewer requires a preceding exact guard use and two separate
+success captures naming the active species and side. It tolerates a partial
+redraw of the same move and a narrowly split English “itself”; it does not
+fuzzy-match Pokémon names or infer success from a recommendation or a failed
+attempt. A gap or observed withdrawal invalidates continuity. The recorded
+decision is preserved, separate from the reconstructed ledger.
+
+In standalone simulated practice, the spectator protocol supplies exact
+activation events instead of OCR. On regular Kirlia's pinned M-D simulator,
+successful Wide Guard and Quick Guard also **build** the personal stall counter
+but do not themselves roll against it. Called guards build the counter without
+proving a permanent moveslot. Both seats' counterfactual roots retain the
+native one-turn remaining duration. A failed roll, switching out, or a turn
+without a successful guard clears the counter. Repeated Protect is still legal,
+and can be the winning play when a partner or residual damage supplies progress.
+These are mechanics fixes, not evidence of a higher win rate or a different
+outcome in a recorded game.
+
+Reproduce (with the regular pinned simulator installed):
+
+```
+python -m unittest discover -s tests/python -p test_completed_replay_state.py
+node --test tests/js/offline-guard-history.test.cjs tests/js/practice-native-mechanics.test.cjs tests/js/practice-progress.test.cjs
+```

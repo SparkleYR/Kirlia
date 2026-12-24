@@ -16,6 +16,8 @@ On Windows, double-click **Watch and save offline practice.cmd** in the checkout
 
 On macOS/Linux the same two operations are `node tools/recovery_watch.cjs watch` and `node tools/recovery_watch.cjs replay`. A saved replay is not camera footage or a phone recording; it contains both local seats' commands and the complete team. Keep it private unless you want to share that information.
 
+The optional **Watch early survival practice.cmd** is an experiment, not the recommended default. It plays a local match with actor-first hazard verification; see the [paired results and failure cases](MD_OFFLINE_SURVIVAL.md). The ordinary Watch launcher still uses the unchanged frozen actor.
+
 ## Play
 
 1. The default team is Kirlia's six (Salamence, Incineroar, Rillaboom, Heatran, Primarina, Sneasler). The opponent's six **species**, not hidden moves, items or exact HP, appear at preview. Enter four distinct numbers such as `3614`: the first two are your leads and the remaining two are your reserves. Use `--team` to supply your own six in Showdown text or a JSON array; the native M-D validator checks it. There is no in-app team editor.
