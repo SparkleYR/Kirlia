@@ -1,12 +1,14 @@
 """Read-only audit of an already closed archive, not a monitor or planner."""
 from collections import Counter
 try:
+    from .completed_opponent_moves import CompletedOpponentMoves
     from .completed_commander import CommanderReview, PARTNERS
     from .completed_species_hud import SpeciesHUD
     from .completed_item_loss import ItemLossEvidence
     from .completed_strategy_evidence import ArchivedStrategy
     from .completed_state_contracts import ClosedStateContracts
 except ImportError:
+    from completed_opponent_moves import CompletedOpponentMoves
     from completed_commander import CommanderReview, PARTNERS
     from completed_species_hud import SpeciesHUD
     from completed_item_loss import ItemLossEvidence
@@ -28,10 +30,13 @@ class SessionReview:
         self.item_changes = set()
         self.current = {}
         self.strategy = ArchivedStrategy()
+        self.opponent_moves = CompletedOpponentMoves(data) if species_names else None
         self.contracts = ClosedStateContracts(data)
 
     def feed(self,row):
         self.commander.feed(row)
+        if self.opponent_moves:
+            self.opponent_moves.feed(row)
         self.contracts.feed(row)
         self.items.feed(row)
         if self.species:
@@ -51,6 +56,20 @@ class SessionReview:
         w = self.windows.setdefault(turn,dict(turn=turn,direct=False,reference=False,
                                               statuses=set(),withheld=set(),commander_spreads=set(),
                                               targeted_hidden_partner=set(),stage_corrections=set()))
+        if v.get('suggestions') and not w['direct']:
+            # A ready result can still be the deadline's unscored legal
+            # shortlist. Record the first display, not a later refinement.
+            a = v.get('analysis') or {}
+            search = a.get('search') or {}
+            if a.get('status')=='ready' and search.get('fallback') is True:
+                w['first_search'] = 'fallback'
+                if (search.get('requested_turns')==0
+                        and (a.get('policy') or {}).get('reason')=='Search deadline reached'
+                        and 'Legal shortlist only. Rollouts did not finish.' in (a.get('limits') or [])):
+                    w['first_search'] = 'deadline_legal_shortlist_no_completed_rollout'
+            elif (a.get('status')=='ready' and type(search.get('continuation_nodes')) is int
+                  and search['continuation_nodes']>0):
+                w['first_search'] = 'has_completed_continuations'
         w['direct'] |= bool(v.get('suggestions'))
         w['reference'] |= bool(v.get('decision_reference'))
         status = (v.get('analysis') or {}).get('status')
@@ -104,6 +123,7 @@ class SessionReview:
         for turn,w in sorted(self.windows.items()):
             windows.append(dict(turn=turn,availability=('direct' if w['direct'] else
                                 'reference_only' if w['reference'] else 'not_journaled'),
+                                first_displayed_search=w.get('first_search'),
                                 analysis_statuses=sorted(w['statuses']),
                                 unreadable_slot_warning=sorted(w['withheld']),
                                 commander_spreads=[dict(move=m,exposed_opponent=h,unreachable_partner=p)
@@ -121,6 +141,8 @@ class SessionReview:
                    decisions=windows,
                    strategy_evidence=self.strategy.report(),
                    state_contract_warnings=self.contracts.report())
+        if self.opponent_moves:
+            out['opponent_move_reconciliation'] = self.opponent_moves.report()
         if self.species:
             out['verified_species_nameplates'] = self.species.report()
         return out

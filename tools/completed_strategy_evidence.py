@@ -109,7 +109,33 @@ def _score_evidence(view, selected):
                 if hits:
                     out['tactical_adjustment_changed_retained_ranking']['charged_exposure'] = {
                         'cost':raw[0]['exposure'], 'possible_pre_action_ko_sources':hits}
-    policy = view['analysis'].get('policy') or {}
+    a = view['analysis']
+    search = a.get('search') or {}
+    if search.get('preservation_candidates') == 0 and type(search.get('preservation_candidates')) is int:
+        # This counter is not "no Protect/switch was considered". Match the
+        # selected raw command and its retained score before attributing risk.
+        matching = [r for r in a.get('top_recommendations',[]) if isinstance(r,dict)
+                    and _command(r)==selected and _num(r.get('score'))
+                    and math.isclose(r['score'],top['score'],abs_tol=_TOL,rel_tol=1e-10)]
+        exposed = []
+        if len(matching)==1:
+            for h in matching[0].get('incoming') or []:
+                if (isinstance(h,dict) and all(_id(h.get(k)) for k in ('actor','move','target'))
+                    and all(_num(h.get(k)) for k in ('min','max','hp','foe_speed','own_speed'))
+                    and h['foe_speed']>=h['own_speed']>0 and h['max']>=h['min']>=h['hp']>0
+                    and h['hp']<=1 and h['target'] in {slot[1] for slot in selected}):
+                    exposed.append({k:h[k] for k in ('actor','move','target','min','max','hp','foe_speed','own_speed')})
+        if exposed:
+            # Only count explicit, well-formed alternatives marked as screened
+            # out. These rows need not exhaust available defensive commands.
+            depri = [_command(r) for r in search.get('candidate_evidence') or []
+                     if isinstance(r,dict) and r.get('reason')=='lower first-turn score']
+            guards = {c for c in depri if c and any(x[2]=='protect' for x in c)}
+            out['preservation_audit'] = dict(dedicated_candidates=0,
+                selected_line_modeled_incoming_ko_ranges=exposed,
+                recorded_lower_first_turn_protect_pairs=len(guards),
+                retained_defensive_pairs=sum(any(x[2]=='protect' or x[3] for x in c) for c,r in checked))
+    policy = a.get('policy') or {}
     weights = [r.get('actor_weight') for c,r in checked]
     if (policy.get('active') is True and all(_num(w) and 0<=w<=1 for w in weights)):
         i = max(range(len(weights)), key=weights.__getitem__)
