@@ -28,11 +28,18 @@ from . import manual_state
 from .preview_validation import validate_preview
 
 
+ACTIVE_PHASES = ('preview','battle','move_selection','target_selection','switch_selection','battle_animation')
+PRACTICE_CONTEXT = 'verified-private-doubles'
+PRACTICE_REVIEWS = ('standard','survival','switch-entry','winpath','broader')
+
+
 class MDAdvisor(LiveAdvisor):
     manual_policy = False
     learning = None
     live_md = False
     preview_cache = None
+    practice_context = None
+    practice_review = 'standard'
 
     def __init__(self, database, client, models, icons=None, profile_path=None, *,
                  experimental_first_entry_coverage=False):
@@ -66,11 +73,27 @@ class MDAdvisor(LiveAdvisor):
         self.search_worker = None
         self.pending_search = None
         self.match_generation = 0
+        if self.live_md:
+            self.ledger.practice_guards = True
 
     def reset(self):
         super().reset()
+        self.practice_context = None
+        if getattr(self,'live_md',False):
+            self.ledger.practice_guards = True
         self.match_reveals = set()
         self.match_generation = getattr(self,'match_generation',0)+1
+
+    def _apply_practice_scope(self, view):
+        if getattr(self,'live_md',False) and view.get('phase') in ACTIVE_PHASES and not getattr(self,'singles',False):
+            self.practice_context = PRACTICE_CONTEXT
+            self.ledger.practice_guards = True
+            view['practice_context'] = PRACTICE_CONTEXT
+        else:
+            self.practice_context = None
+            self.ledger.practice_guards = False
+            view['practice_context'] = None
+        return view
 
     def enable_background_search(self):
         self.search_worker = ThreadPoolExecutor(max_workers=1, thread_name_prefix='ranked-search')
@@ -144,6 +167,9 @@ class MDAdvisor(LiveAdvisor):
             view['reference_context'] = deepcopy(context)
 
     def battle_advice(self, result):
+        if getattr(self,'live_md',False) and not getattr(self,'singles',False):
+            self.practice_context = PRACTICE_CONTEXT
+            self.ledger.practice_guards = True
         if self.manual_policy:
             manual_state.pending_slot(self,result)
             if result['phase']=='target_selection' and self.decision_plan:
@@ -271,7 +297,7 @@ class MDAdvisor(LiveAdvisor):
                 observation['active']['opponent'].insert(info['slot'],dict(
                     name=info['label']+' · unconfirmed',slot=info['slot'],species=None,
                     hp=info.get('hp'),types=[],source='unconfirmed nickname'))
-            return observation
+            return self._apply_practice_scope(observation)
 
     def learned_preview(self, own, foe):
         if not self.policy_status['ready']:

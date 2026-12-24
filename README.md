@@ -9,17 +9,13 @@ Kirlia reads the English landscape screen of an Android phone running Champions.
 3. Verify **Your six** before team preview. Use **Correct readings / supply your team** and **Apply corrections** to supply your actual sets. Load the Salamence and Sneasler preset only if it matches your in-game team.
 4. Play manually. Check the opponent preview and the likely sets under **Suggestions & warnings**. Correct a missed portrait or move before trusting the next recommendation. The launcher leaves autoplay off.
 
-### Android private doubles practice
+### Android doubles practice and tactical review
 
-For a manually played **private practice match**, start the M-D service from PowerShell:
+The default **Start Kirlia Live.cmd** / `.\tools\restart_live.ps1` launcher runs the unified M-D pipeline on `out/live/md-dashboard`, keeping your saved team profile and learned ranked observations (`md-observations.json`). It works on all Doubles modes (Private, Casual, Ranked, Competition, or noisy/missing headers) and can start from preview or mid-battle. Singles screens are tracked without Doubles recommendations, and non-match screens (lobby, shop, box, result) stay outside active match scope.
 
-```powershell
-.\tools\restart_live.ps1 -PhonePractice
-```
+In an active Doubles match the primary search uses the updated guard history, `snowscape` and `stall.duration` handling, the watchdog deadline, and allows **at most one personal Protect-style move** across your two actions per turn. Consecutive single Protect stays legal, as do Endure, Quick Guard, Wide Guard, and opposing double Protect. The default review mode is `standard` (primary search alone). Optional experiments: add `-Review survival`, `-Review switch-entry`, `-Review winpath`, or `-Review broader` to `.\tools\restart_live.ps1`. None has established a general win-rate gain.
 
-Connect before team selection. The read-only practice service waits for two distinct captured frames showing the English **Private Battle / Double Battle** team picker in the supported landscape layout. It does not accept a generic battle screen, public Casual, Ranked, competition or Singles. If the header is not readable, or capture loses continuity during play, advice stays off until a verified private preview. There is no phone autoplay in this mode. Check your practice six before the first match: practice has a separate dashboard profile and recording directory (`out/live/android-practice`).
-
-In a verified private match the primary search allows **at most one personal Protect-style move** across your two actions per turn. Consecutive single Protect stays legal, as do Endure, Quick Guard, Wide Guard, and opposing double Protect. The default is the primary search alone. Optional experiments: add `-Review survival`, `-Review switch-entry`, `-Review winpath`, or `-Review broader`. None has established a general win-rate gain. The launcher's `live_policy` output identifies the requested practice mode; `verified` only becomes true after the private preview. A regular restart does not opt into the Android practice policy.
+Passing `-PhonePractice` remains available as an optional read-only alias (no autoplay, no writes to `md-observations.json`, separate `out/live/android-practice` profile) using the exact same OCR and planning pipeline.
 
 ## First installation
 

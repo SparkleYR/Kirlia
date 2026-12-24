@@ -1,4 +1,4 @@
-"""The phone-practice launch flag is not proof of the match on screen."""
+"""Android practice mode starts OCR on any Doubles battle while keeping phone input disabled."""
 from contextlib import redirect_stderr
 from io import BytesIO, StringIO
 from pathlib import Path
@@ -40,68 +40,88 @@ class PrivateScope(TestCase):
         self.advice=mock_advice.start()
         self.addCleanup(mock_advice.stop)
 
-    def unlock(self):
-        self.assertFalse(self.a.observe_manual(picker(1))['suggestions'])
-        self.assertEqual(self.a.observe_manual(picker(2))['practice_context'],PRIVATE)
-
-    def test_detached_images_and_nonmanual_stream_never_unlock(self):
-        for unused in range(2):
-            self.assertFalse(self.a.observe(picker(1))['suggestions'])
-            self.assertFalse(self.a.observe_stream(picker(2))['suggestions'])
-        self.assertFalse(self.a.observe_events(fight()))
-        self.assertIsNone(self.a.practice_context)
-
-    def test_positive_header_and_two_captures_only(self):
-        for header,x in [('Ranked Battle Double Battle',.45),('Casual Battle Double Battle',.45),
-                         ('Private Battle Single Battle',.45),('Online Competition Double Battle',.45),
-                         ('Private Battle Double Battle',.18),('Private Battle Double Battle Ranked Battle',.45),
-                         ('Not Private Battle Double Battle',.45),('',.45)]:
-            for n in (1,2):
-                self.assertFalse(self.a.observe_manual(picker(n,header,x))['suggestions'])
-        self.assertFalse(self.a.observe_manual(fight())['suggestions'])
-        self.assertFalse(self.a.observe_manual(picker(1))['suggestions'])
-        self.assertFalse(self.a.observe_manual(picker(1))['suggestions'])
-        self.assertFalse(self.a.observe_manual(dict(picker(2),capture=(2,'frame1')))['suggestions'])
-        self.advice.assert_not_called()
-        self.assertEqual(self.a.observe_manual(picker(2))['practice_context'],PRIVATE)
-        self.assertTrue(self.a.observe_manual(fight())['suggestions'])
-
-    def test_declared_mode_and_transitions_cannot_retain_earlier_recommendation(self):
-        for boundary in [picker(5,'Ranked Battle Double Battle'),picker(5,''),
-                         dict(fight(5),text='Enter Competition'),dict(fight(5),text='You won!'),
-                         fight(5,(1,1,0)),dict(fight(5),capture=None),dict(fight(5),width=1600)]:
-            self.a.reset();self.unlock()
-            self.a.observe_manual(fight())
-            future=Mock()
-            self.a.pending_search=('old',future)
-            self.a.decision_plan=('old',)
-            result=self.a.observe_manual(boundary)
-            self.assertFalse(result['suggestions'])
-            self.assertIsNone(self.a.decision_plan)
-            self.assertIsNone(self.a.pending_search)
-            future.cancel.assert_called_once()
-            self.assertFalse(self.a.observe_manual(fight(6))['suggestions'])
-
-    def test_picker_transition_and_capture_discontinuity(self):
-        self.unlock()
-        transitional=dict(fight(3),text='Preparing for battle')
-        self.assertFalse(self.a.observe_manual(transitional)['suggestions'])
-        self.assertTrue(self.a.observe_manual(fight())['suggestions'])
-        self.assertTrue(self.a.observe_manual_events(fight(5,(1,0,1))))
-        self.assertFalse(self.a.observe_manual(fight(6,(1,0,1)))['suggestions'])
+    def test_all_doubles_modes_and_noisy_headers_start_immediately(self):
+        for header,x in [('Private Battle Double Battle',.45),
+                         ('Ranked Battle Double Battle',.45),
+                         ('Ran Battle Double Battle',.45),
+                         ('Casual Battle Double Battle',.45),
+                         ('Online Competition Double Battle',.45),
+                         ('Private Battle Double Battle',.18),
+                         ('',.45)]:
+            self.a.reset()
+            result=self.a.observe_manual(picker(1,header,x))
+            self.assertEqual(result['practice_context'],PRIVATE)
+            self.assertTrue(result['suggestions'])
+            self.assertTrue(self.a.ledger.practice_guards)
         self.a.reset()
-        self.a.observe_manual(picker(1))
-        self.assertFalse(self.a.observe_manual(picker(2,epoch=(2,0,0)))['suggestions'])
+        mid_battle=self.a.observe_manual(fight())
+        self.assertEqual(mid_battle['practice_context'],PRIVATE)
+        self.assertTrue(mid_battle['suggestions'])
+        self.a.reset()
+        wide=self.a.observe_manual(dict(fight(),width=1600,height=900))
+        self.assertEqual(wide['practice_context'],PRIVATE)
+        self.assertTrue(wide['suggestions'])
 
-    def test_cropped_result_or_competition_immediately_blocks_then_finalizes_on_full_result(self):
-        for signal in ('Tournament Battle','You won!'):
-            self.a.reset();self.unlock()
-            self.a.observe_manual(fight())
-            event=dict(fight(5),text=signal)
-            self.assertTrue(self.a.observe_manual_events(event))
+    def test_observe_stream_and_events_not_blocked(self):
+        with patch.object(MDAdvisor,'observe',return_value=dict(phase='battle',suggestions=['ok'])) as obs, \
+             patch.object(MDAdvisor,'observe_stream',return_value=dict(phase='preview',suggestions=['ok'])) as stream, \
+             patch.object(MDAdvisor,'observe_events',return_value=True) as ev, \
+             patch.object(MDAdvisor,'observe_manual_events',return_value=True) as mev:
+            self.assertEqual(self.a.observe(picker(1))['practice_context'],PRIVATE)
+            self.assertEqual(self.a.observe_stream(picker(2))['practice_context'],PRIVATE)
+            self.assertTrue(self.a.observe_events(fight()))
+            self.assertTrue(self.a.observe_manual_events(fight()))
+            obs.assert_called_once()
+            stream.assert_called_once()
+            ev.assert_called_once()
+            mev.assert_called_once()
+
+    def test_singles_and_non_match_screens_clear_practice_scope(self):
+        for phase in ('outside_match','collection','shop','item_inventory','result'):
+            self.a.practice_context=PRIVATE
+            self.a.ledger.practice_guards=True
+            payload=dict(phase=phase,suggestions=[],**({'outcome':'win'} if phase=='result' else {}))
+            with patch.object(MDAdvisor,'observe_manual',return_value=payload):
+                out=self.a.observe_manual(fight())
+            self.assertEqual(out['phase'],phase)
+            self.assertIsNone(out['practice_context'])
             self.assertIsNone(self.a.practice_context)
-            self.assertEqual(self.a.observe_manual(event)['phase'],'result' if signal=='You won!' else 'practice_waiting')
-            self.assertFalse(self.a.observe_manual(fight(6))['suggestions'])
+            self.assertFalse(self.a.ledger.practice_guards)
+            if phase=='result':
+                self.assertEqual(out['outcome'],'win')
+        self.a.singles=True
+        out=self.a.observe_manual(picker(1,'Private Battle Single Battle'))
+        self.assertIsNone(out['practice_context'])
+        self.assertIsNone(self.a.practice_context)
+        self.assertFalse(self.a.ledger.practice_guards)
+
+    def test_capture_continuity_gap_does_not_lock_out_battle(self):
+        self.assertEqual(self.a.observe_manual(fight(1,(1,0,0)))['practice_context'],PRIVATE)
+        self.assertEqual(self.a.observe_manual(fight(2,(1,1,0)))['practice_context'],PRIVATE)
+        self.assertEqual(self.a.observe_manual(dict(fight(3),capture=None,guard_epoch=None))['practice_context'],PRIVATE)
+
+    def test_revoke_cancels_pending_search_and_allows_immediate_resume(self):
+        self.a.observe_manual(fight())
+        future=Mock()
+        self.a.pending_search=('old',future)
+        self.a.decision_plan=('old',)
+        self.a.revoke()
+        self.assertIsNone(self.a.decision_plan)
+        self.assertIsNone(self.a.pending_search)
+        self.assertIsNone(self.a.practice_context)
+        future.cancel.assert_called_once()
+        resumed=self.a.observe_manual(fight(6))
+        self.assertEqual(resumed['practice_context'],PRIVATE)
+        self.assertTrue(resumed['suggestions'])
+
+    def test_battle_advice_sets_practice_scope_before_dispatch(self):
+        seen={}
+        def check(advisor,result):
+            seen['context']=advisor.practice_context
+            seen['guards']=advisor.ledger.practice_guards
+        with patch.object(MDAdvisor,'battle_advice',autospec=True,side_effect=check):
+            self.a.battle_advice({'phase':'battle'})
+        self.assertEqual(seen,{'context':PRIVATE,'guards':True})
 
     def test_planner_request_ignores_ambient_review_without_proof(self):
         p=LivePlanner.__new__(LivePlanner)
@@ -122,9 +142,36 @@ class PrivateScope(TestCase):
             self.assertTrue(run.call_args.kwargs['phone_practice'])
             self.assertTrue(run.call_args.kwargs['connect'])
             self.assertEqual(run.call_args.kwargs['practice_review'],'switch-entry')
-        for argv in (['serve','--legacy-mc','--phone-practice'],['serve','--practice-review','broader']):
+        with patch('kirlia.server.serve') as run:
+            main(['serve','--connect','--practice-review','broader'])
+            self.assertNotIn('phone_practice',run.call_args.kwargs)
+            self.assertEqual(run.call_args.kwargs['practice_review'],'broader')
+        for argv in (['serve','--legacy-mc','--phone-practice'],['serve','--legacy-mc','--practice-review','broader']):
             with self.assertRaises(SystemExit), redirect_stderr(StringIO()):
                 main(argv)
+
+    def test_default_md_service_uses_unified_pipeline_and_keeps_learning(self):
+        with TemporaryDirectory() as temp:
+            service=LiveService(Path(temp)/'md.db',temp,md_models=MODELS,practice_review='survival')
+            self.addCleanup(service.close)
+            self.assertIsInstance(service.advisor,PhonePracticeAdvisor)
+            self.assertTrue(service.advisor.live_md)
+            self.assertTrue(service.advisor.ledger.practice_guards)
+            self.assertEqual(service.advisor.practice_review,'survival')
+            self.assertIsNotNone(service.advisor.learning)
+            self.assertEqual(service.advisor.learning.path,Path(temp)/'md-observations.json')
+            server,_=create_server(0,service)
+            thread=Thread(target=server.serve_forever,daemon=True)
+            thread.start()
+            self.addCleanup(server.server_close)
+            self.addCleanup(server.shutdown)
+            url='http://127.0.0.1:'+str(server.server_address[1])
+            with urlopen(url+'/api/live/model',timeout=5) as r:
+                policy=json.load(r)['live_policy']
+            self.assertEqual(policy['mode'],'md-live')
+            self.assertEqual(policy['review'],'survival')
+            self.assertEqual(policy['max_personal_guards'],1)
+            self.assertFalse(policy['verified'])
 
 
 @skipUnless((ROOT/'out/engine/md-live/upstream/dist/sim/index.js').is_file(),'live M-D runtime')
@@ -161,11 +208,10 @@ class NativePracticeService(TestCase):
                 def close(self):pass
                 def recognize(self,path):
                     with Image.open(path) as img:n=img.getpixel((0,0))[0]
-                    view=({1:picker(1),2:picker(2),3:fight(),
-                           4:screen([('You won!',.45,.7)]),
+                    view=({1:picker(1),2:fight(),
+                           3:screen([('You won!',.45,.7)]),
+                           4:picker(4,'Casual Battle Double Battle'),
                            5:picker(5,'Ranked Battle Double Battle')})[n]
-                    # Only trusted monitor metadata, never fixture metadata,
-                    # can attest a capture timestamp and continuity.
                     return {k:v for k,v in view.items() if k not in ('capture','guard_epoch')}
             device=Device()
             service.monitor.capture=device
@@ -185,8 +231,7 @@ class NativePracticeService(TestCase):
                     time.sleep(.025)
                 self.fail(f"Expected {phase}; got {last.get('status')}, {last.get('last_recognition_error')}")
             post('/api/live/connect')
-            self.assertFalse(decision(1,'practice_waiting')['observation']['suggestions'])
-            view=decision(2,'preview')
+            view=decision(1,'preview')
             self.assertEqual(view['observation']['practice_context'],PRIVATE)
             self.assertTrue(view['manual_recording'])
             self.assertTrue(model()['verified'])
@@ -194,10 +239,13 @@ class NativePracticeService(TestCase):
                 post('/api/autoplay/start')
             self.assertEqual(denied.exception.code,400)
             self.assertIsNone(service.autoplay)
-            decision(3,'battle')
-            self.assertFalse(decision(4,'result')['manual_recording'])
-            self.assertFalse(decision(5,'practice_waiting')['observation']['suggestions'])
+            decision(2,'battle')
+            self.assertFalse(decision(3,'result')['manual_recording'])
             self.assertFalse(model()['verified'])
+            casual=decision(4,'preview')
+            self.assertEqual(casual['observation']['practice_context'],PRIVATE)
+            self.assertTrue(casual['manual_recording'])
+            self.assertTrue(model()['verified'])
             recordings=list((Path(temp)/'recordings').glob('manual-*/session.json'))
             self.assertEqual(len(recordings),1)
             archive=json.loads(recordings[0].read_bytes())

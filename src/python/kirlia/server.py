@@ -55,24 +55,22 @@ class LiveService:
         self.phone_practice=phone_practice
         if phone_practice and md_models is None:
             raise ValueError('Android practice requires the M-D models')
-        if practice_review!='standard' and not phone_practice:
-            raise ValueError('Additional review requires Android practice')
+        if practice_review!='standard' and md_models is None:
+            raise ValueError('Additional review requires the M-D models')
         self.planner = None
         if md_models is not None:
-            from .md_live import MDAdvisor
+            from .md_live import PRACTICE_REVIEWS
+            from .phone_practice import PhonePracticeAdvisor
             from .simulator.client import MD_FORMAT
+            if practice_review not in PRACTICE_REVIEWS:
+                raise ValueError('Unknown Android practice review')
             client = SimulatorClient(timeout=15, format=MD_FORMAT, live_md=True)
             try:
                 build_database(database, client=client)
+                self.advisor=PhonePracticeAdvisor(database,client,md_models,profile_path=profile)
+                self.advisor.practice_review=practice_review
                 if phone_practice:
-                    from .phone_practice import PhonePracticeAdvisor, MODES
-                    if practice_review not in MODES:
-                        raise ValueError('Unknown Android practice review')
-                    self.advisor=PhonePracticeAdvisor(database,client,md_models,profile_path=profile)
-                    self.advisor.practice_review=practice_review
                     self.advisor.learning=None
-                else:
-                    self.advisor=MDAdvisor(database,client,md_models,profile_path=profile)
                 self.advisor.enable_background_search()
                 self.planner = self.advisor.planner
             except Exception:
@@ -354,10 +352,12 @@ def handler_for(service):
                         'simulator':service.planner.client.metadata if service.planner else None,
                         'learning':service.advisor.learning.status() if getattr(service.advisor,'learning',None) else None,
                         'manual_policies':getattr(service.advisor,'policy_status',None),
-                        'live_policy':dict(mode='android-private-practice',requires='Private Battle / Double Battle preview',
-                                           max_personal_guards=1,review=service.advisor.practice_review,
-                                           verified=bool(service.advisor.practice_context),phone_input=False)
-                                      if getattr(service,'phone_practice',False) else None,
+                        'live_policy':dict(mode='android-private-practice' if getattr(service,'phone_practice',False) else 'md-live',
+                                           requires='Doubles preview or battle screen',
+                                           max_personal_guards=1,review=getattr(service.advisor,'practice_review','standard'),
+                                           verified=bool(getattr(service.advisor,'practice_context',None)),
+                                           phone_input=bool(getattr(service,'autoplay',None)))
+                                      if getattr(service.advisor,'live_md',False) else None,
                         'loaded_replay_model':bool(service.planner and service.planner.replay.model),
                         'tournament_model':service.planner.tournaments.metadata() if service.planner else {},
                         'loaded_tournament_model':bool(service.planner and service.planner.tournaments.model)})

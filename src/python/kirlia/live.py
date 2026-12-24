@@ -691,7 +691,7 @@ class LiveMonitor:
                             if not self._valid(packet):continue
                             manual = self.archive is None or self.archive is self.manual_journal
                         read = getattr(self.observer,'observe_manual_events',None) if manual else None
-                        if getattr(self.observer,'phone_practice',False):
+                        if getattr(self.observer,'phone_practice',False) or getattr(self.observer,'live_md',False):
                             message_for_observer=dict(message,capture=(packet['captured_at'],packet['digest']),guard_epoch=packet['guard_epoch'])
                         else:
                             message_for_observer=message
@@ -728,7 +728,7 @@ class LiveMonitor:
                 observe = getattr(self.observer,'observe_manual',None) if manual else None
                 observe = observe or getattr(self.observer,'observe_stream',None) or getattr(self.observer,'observe',None)
                 full_ocr=(dict(ocr,capture=(newest['captured_at'],newest['digest']),guard_epoch=newest['guard_epoch'])
-                          if getattr(self.observer,'phone_practice',False) else ocr)
+                          if getattr(self.observer,'phone_practice',False) or getattr(self.observer,'live_md',False) else ocr)
                 observation=observe(full_ocr,path) if observe else {'phase':'reading','text':ocr['text']}
                 with self.lock:
                     if not self._valid(newest):continue

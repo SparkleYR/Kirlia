@@ -396,10 +396,12 @@ class LivePlanner:
         depth=1 if len(scenarios)>3 or short_clock else 2
         if getattr(self.client,'live_md',False):
             self.budget_ms = min(2500,max(500,(seconds-2)*1000)) if short_clock else 8000
-        private = getattr(advisor,'practice_context',None)=='verified-private-doubles' and manual
-        kwargs = dict(practice_context=advisor.practice_context,review=advisor.practice_review) if private else {}
+        live_practice = bool(getattr(self.client,'live_md',False)) and manual
+        context = getattr(advisor,'practice_context',None) or ('verified-private-doubles' if live_practice else None)
+        kwargs = (dict(practice_context=context,review=getattr(advisor,'practice_review','standard'))
+                  if live_practice and context=='verified-private-doubles' else {})
         key = json.dumps({'scenarios': scenarios, 'state': state, 'joint': joint, 'depth':depth,
-                          'scope':kwargs,'generation':getattr(advisor,'match_generation',None) if private else None}, sort_keys=True)
+                          'scope':kwargs,'generation':getattr(advisor,'match_generation',None) if kwargs else None}, sort_keys=True)
         try:
             if key != self.cache_key:
                 model = self.evaluate_position(scenarios, state, joint, depth, **kwargs)

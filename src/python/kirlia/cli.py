@@ -41,7 +41,7 @@ def main(argv=None):
     serve = commands.add_parser("serve", help="Run the local JSON API")
     serve.add_argument("--port", type=int, default=8765)
     serve.add_argument("--connect", action="store_true", help="Start read-only capture from the connected Android USB phone")
-    serve.add_argument('--phone-practice',action='store_true',help='Read only verified Private Doubles practice previews; no phone input')
+    serve.add_argument('--phone-practice',action='store_true',help='Read-only Android practice mode for Doubles battles; no phone input')
     serve.add_argument('--practice-review',choices=('standard','survival','switch-entry','winpath','broader'))
     profile = serve.add_mutually_exclusive_group()
     profile.add_argument("--md-models", type=Path, default=Path("models/md-live"),
@@ -56,9 +56,11 @@ def main(argv=None):
         return 0
     if args.command == "serve":
         from .server import serve
-        if args.practice_review and not args.phone_practice or args.phone_practice and args.legacy_mc:
-            parser.error('Use --practice-review with --phone-practice and the M-D service only')
-        settings = dict(phone_practice=True, practice_review=args.practice_review or 'standard') if args.phone_practice else {}
+        if (args.practice_review or args.phone_practice) and args.legacy_mc:
+            parser.error('Use --practice-review and --phone-practice with the M-D service only')
+        settings = dict(practice_review=args.practice_review or 'standard')
+        if args.phone_practice:
+            settings['phone_practice'] = True
         serve(port=args.port, connect=args.connect, md_models=None if args.legacy_mc else args.md_models, **settings)
         return 0
     try:
